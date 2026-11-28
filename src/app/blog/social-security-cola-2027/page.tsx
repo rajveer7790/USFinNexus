@@ -2,19 +2,20 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ReviewedGuide from '@/components/ReviewedGuide';
 const title = "Social Security COLA 2027: Confirmed 3.6% Increase and Payment Planning";
-const description = "SSA confirms a 3.6% Social Security COLA for 2027. See gross-benefit examples, payment timing and why your bank deposit can rise by a different amount.";
+const description = "SSA confirms a 3.6% Social Security COLA for 2027. Compare gross benefit and estimated bank deposit changes after the standard Medicare Part B premium.";
 const url = 'https://usfinnexus.com/blog/social-security-cola-2027';
 const image = '/images/social-security-cola-2027.webp';
-export const metadata: Metadata = { title, description, alternates: { canonical: url }, openGraph: { title, description, url, type: 'article', images: [{ url: image, width: 1200, height: 630 }] }, twitter: { card: 'summary_large_image', title, description, images: [image] } };
+export const metadata: Metadata = { title, description, alternates: { canonical: url }, openGraph: { title, description, url, type: 'article', publishedTime: '2026-09-12', modifiedTime: '2026-11-28', images: [{ url: image, width: 1200, height: 630 }] }, twitter: { card: 'summary_large_image', title, description, images: [image] } };
 export default function Page() {
  const faqs: [string,string][] = [
  ['What is the official Social Security COLA for 2027?', 'SSA has confirmed a 3.6% cost-of-living adjustment for 2027. Earlier forecasts and this article’s original pre-announcement discussion have been superseded by the official announcement.'],
  ['How much is a 3.6% increase on a $2,000 benefit?', 'A simple gross-benefit estimate is $2,000 × 1.036 = $2,072, an increase of $72 a month. This is an illustration before deductions and SSA rounding, not a personalized payment notice.'],
  ['When does the 2027 Social Security COLA reach payments?', 'The adjustment applies to December 2026 Social Security benefits, normally paid in January 2027. Individual payment dates and SSI timing should be checked against the official SSA calendar.'],
  ['Will my bank deposit increase by exactly 3.6%?', 'Not necessarily. The COLA changes the gross benefit. Medicare premiums, withholding and other deductions can change the net deposit, so use your personalized SSA notice for budgeting.'],
+ ['How much of a $72 COLA increase is left after the standard Part B premium rises?', 'About $65.50 a month in this example. Subtract the $6.50 increase in the standard Part B premium from the $72 gross increase. This assumes the standard premium is withheld in both years and every other deduction stays the same.'],
  ['Do I have to pay someone to apply for the COLA?', 'No. Eligible benefit adjustments are handled by SSA. Do not pay an unsolicited caller or share account credentials to unlock a cost-of-living increase.']
  ];
- return <ReviewedGuide title={title} description={description} path="/blog/social-security-cola-2027" published="2026-09-12" image={image} alt="Retired couple reviewing their household budget and Social Security paperwork" faqs={faqs} answer={<>The 2027 Social Security COLA is officially 3.6%. It applies to December 2026 benefits normally paid in January 2027. Multiply your current gross benefit by 1.036 for a rough estimate, then check your SSA notice for deductions and the actual payment.</>}>
+ return <ReviewedGuide title={title} description={description} path="/blog/social-security-cola-2027" published="2026-09-12" modified="2026-11-28" image={image} alt="Retired couple reviewing their household budget and Social Security paperwork" faqs={faqs} answer={<>The 2027 Social Security COLA is officially 3.6%. It applies to December 2026 benefits normally paid in January 2027. Multiply your current gross benefit by 1.036 for a rough estimate, then check your SSA notice for deductions and the actual payment.</>}>
  <p><strong>Correction and update, October 17, 2026:</strong> This article originally explained the announcement timeline before the final figure was available. SSA has now announced the adjustment. The old “not announced” language has been removed from the article, its description and its FAQ answers.</p>
  <h2>What SSA has confirmed</h2>
  <p>The <a href="https://www.ssa.gov/news/en/cola/factsheets/2027.html">SSA 2027 COLA fact sheet</a> confirms a 3.6% increase. Its estimated average retired-worker benefit rises from $2,095 to $2,170. That average describes a population; it is not a flat dollar increase promised to every retiree.</p>
@@ -30,7 +31,18 @@ export default function Page() {
  <p>Check the <Link href="/blog/social-security-payment-schedule-2027">2027 Social Security payment schedule guide</Link> and the linked official calendar for your payment group. Do not assume all beneficiaries receive a deposit on the same day. Keep a cash buffer for bills due before the monthly deposit arrives.</p>
  <h2>Why your net increase may be smaller</h2>
  <p>A useful household worksheet has separate lines for gross Social Security, Medicare deductions, federal withholding, other adjustments and the resulting deposit. Compare the old and new versions line by line. That is more informative than applying 3.6% to last month’s bank balance.</p>
- <p>For example, a $72 gross increase does not necessarily mean $72 more spending money. If a deduction increases, part of the gross improvement is absorbed. This is a general explanation, not a prediction of your 2027 Medicare premium. Check your actual Medicare and SSA notices rather than carrying a prior-year premium into a new budget.</p>
+ <h3>2027 benefit increases after the standard Part B premium</h3>
+ <p><a href="https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles">CMS lists the standard Part B premium</a> at $209.40 per month for 2027, up $6.50 from $202.90 in 2026. If SSA withholds that standard premium in both years and everything else stays the same, subtract $6.50 from your estimated gross increase to estimate your deposit change.</p>
+ <figure className="not-prose rounded-xl border border-slate-200 p-4">
+ <figcaption className="font-semibold">Estimated monthly deposit increase by 2026 gross benefit</figcaption>
+ <ul className="mt-3 space-y-3">
+ {[[1500,47.50],[2000,65.50],[2500,83.50],[3000,101.50]].map(([gross, net]) => <li key={gross}>
+ <div className="flex justify-between gap-2 text-sm"><span>${gross.toLocaleString('en-US')} gross in 2026</span><strong>+${net.toFixed(2)}</strong></div>
+ <div aria-hidden="true" className="mt-1 h-2 rounded bg-slate-100"><div className="h-2 rounded bg-teal-700" style={{width: `${net / 101.5 * 100}%`}} /></div>
+ </li>)}
+ </ul>
+ </figure>
+ <p>For example, a $2,000 gross benefit less $202.90 is $1,797.10 in 2026. A $2,072 gross estimate less $209.40 is $1,862.60 in 2027, a $65.50 increase. The illustration excludes benefit rounding, income-related premiums, withholding and other deductions. If you pay Part B separately, its increase affects your household budget even though it does not come out of this deposit. Compare your own notices with our <Link href="/blog/medicare-part-b-premium-2027-what-to-know">2027 Medicare Part B guide</Link> for context.</p>
  <h2>Build a budget around bills, not the average benefit</h2>
  <p>List housing, utilities, groceries, transportation, insurance and debt payments. Identify bills with a confirmed new amount separately from bills whose renewal price is unknown. Then compare essential expenses with the expected net income.</p>
  <p>The <Link href="/calculators/budget">budget calculator</Link> can organize that worksheet. If the added income is already needed for essential costs, avoid committing it to a new recurring purchase before the notices arrive. A one-time repair also deserves a separate reserve; a monthly surplus can disappear quickly when every dollar has been assigned twice.</p>
