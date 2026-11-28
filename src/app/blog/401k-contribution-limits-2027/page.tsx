@@ -23,18 +23,18 @@ const faqs = [
 
 export const metadata: Metadata = completeEditorialMetadata({
   title, description, alternates: { canonical: url },
-  openGraph: { type: 'article', locale: 'en_US', title, description, url, siteName: 'USFinNexus', publishedTime: date, modifiedTime: date, images: [{ url: image, width: 1200, height: 630, alt }] },
+  openGraph: { type: 'article', locale: 'en_US', title, description, url, siteName: 'USFinNexus', publishedTime: date, modifiedTime: "2026-11-28", images: [{ url: image, width: 1200, height: 630, alt }] },
   twitter: { card: 'summary_large_image', title, description, images: [{ url: image, alt }] },
 });
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-11-13" dateModified="2026-11-13" authorName="USFinNexus Editorial Team" keywords={['401k contribution limits 2027', '2027 401k catch-up', 'Roth catch-up wage threshold 2027', '401k payroll contribution']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-11-13" dateModified="2026-11-28" authorName="USFinNexus Editorial Team" keywords={['401k contribution limits 2027', '2027 401k catch-up', 'Roth catch-up wage threshold 2027', '401k payroll contribution']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <div className="max-w-4xl mx-auto py-7 sm:py-9">
       <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/401k-contribution-limits-2027' }]} />
       <article className="prose prose-slate max-w-none">
-        <header className="fn-article-head"><span className="fn-article-kicker">Retirement &amp; workplace benefits</span><h1>{title}</h1><p className="fn-article-deck">The IRS announced higher workplace retirement limits on November 12. Here is how to turn the new numbers into a realistic 2027 payroll election.</p><div className="fn-article-byline"><span>By <Link href="/about">USFinNexus Editorial Team</Link></span><span>Published and reviewed <time dateTime={date}>November 13, 2026</time></span></div></header>
+        <header className="fn-article-head"><span className="fn-article-kicker">Retirement &amp; workplace benefits</span><h1>{title}</h1><p className="fn-article-deck">The IRS announced higher workplace retirement limits on November 12. Here is how to turn the new numbers into a realistic 2027 payroll election.</p><div className="fn-article-byline"><span>By <Link href="/about">USFinNexus Editorial Team</Link></span><span>Published <time dateTime={date}>November 13, 2026</time> · Updated <time dateTime="2026-11-28">November 28, 2026</time></span></div></header>
         <figure><EditorialImage src="/images/401k-contribution-limits-2027.webp" alt={alt} width={1200} height={630} priority sizes="(min-width: 1050px) 790px, 100vw" className="w-full h-auto rounded-xl my-5" /><figcaption>Original AI-generated editorial illustration of workplace retirement planning.</figcaption></figure>
         <p><strong>Quick answer:</strong> The 2027 employee 401(k) limit is $25,500. With an eligible catch-up, the usual age-50-plus total is $34,000; for people attaining ages 60 through 63 during 2027, it can reach $37,250. The separate employee-plus-employer annual-additions ceiling is generally $75,000 before eligible catch-ups, subject to compensation and plan rules. These limits apply to 2027, not to remaining 2026 paychecks.</p>
         <p>A higher ceiling is useful only if your payroll election, household budget and employer plan fit together. Before increasing a percentage, check which limit you qualify for, whether bonuses count as eligible compensation and how the employer match works throughout the year. A plan can restrict contributions below the tax-law maximum. Treat the national figures as boundaries for planning, not a guarantee that your employer will accept every possible contribution type.</p>
@@ -63,6 +63,16 @@ export default function Page() {
         <p>Start with the amount you actually intend to save, which can be below the maximum. Divide it by the number of eligible paychecks and then check the employer’s rounding and percentage rules. Bonuses, unpaid leave and a midyear start can make a simple annual division inaccurate. The following illustrations assume a full year of evenly spaced eligible pay and no other deferrals.</p>
         <h3>Monthly and biweekly examples</h3>
         <p>For a $25,500 target, twelve equal monthly deposits would be $2,125 each. Across 26 biweekly checks, the unrounded amount is about $980.7692 per check. Rounding every check to $980.77 would produce $25,500.02, so payroll may need to cap or adjust the final deposit. Confirm how the system handles that small difference; do not create a rigid transfer schedule independent of its controls.</p>
+        <h3>Per-paycheck 401(k) targets by age for 2027</h3>
+        <p>Use the number of eligible pay dates on your employer’s calendar. A biweekly schedule usually means 26 checks, while semimonthly means 24. The table assumes your plan permits the applicable catch-up and your pay can support the election. Each amount is the annual target divided by the number of checks, rounded to cents for display.</p>
+        <div className="overflow-x-auto"><table>
+          <caption>Illustrative employee deferral targets by pay frequency</caption>
+          <thead><tr><th scope="col">Age by year-end</th><th scope="col">Annual target</th><th scope="col">26 checks</th><th scope="col">24 checks</th><th scope="col">12 checks</th></tr></thead>
+          <tbody><tr><td>Under 50</td><td>$25,500</td><td>$980.77</td><td>$1,062.50</td><td>$2,125.00</td></tr>
+          <tr><td>50–59 or 64 and older</td><td>$34,000</td><td>$1,307.69</td><td>$1,416.67</td><td>$2,833.33</td></tr>
+          <tr><td>60–63</td><td>$37,250</td><td>$1,432.69</td><td>$1,552.08</td><td>$3,104.17</td></tr></tbody>
+        </table></div>
+        <p>For a midyear change, subtract year-to-date employee deferrals from your target and divide the remainder by the eligible paychecks left. For example, an employee targeting $25,500 who has already deferred $12,000 and has 12 checks left would need $1,125 per check. Include any relevant deferrals from a former employer. Confirm how payroll handles its final-check cap, any plan-specific percentage limit and the timing of the employer match.</p>
         <h3>A percentage-based election</h3>
         <p>With an assumed $120,000 of evenly paid eligible annual salary, a 21.25% election produces $25,500 before rounding. That percentage will not produce the same total if eligible compensation is lower, bonuses use a separate election or a raise changes pay midyear. Recalculate after material payroll changes instead of leaving the percentage untouched until December.</p>
         <p>Use the <Link href="/calculators/paycheck">paycheck calculator</Link> for a clearly labeled estimate of cash-flow effects, checking its supported tax year and assumptions before relying on a result. The <Link href="/calculators/retirement">retirement calculator</Link> can compare long-term saving scenarios, but modeled growth is not a promised return and cannot establish your plan’s legal contribution allowance.</p>
