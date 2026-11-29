@@ -56,6 +56,8 @@ export default function Page() {
       </div>
       <p>Calculation: balance multiplied by the rate change, divided by 12. It assumes the full change passes through, the balance stays the same and interest only. &quot;Hold&quot; means no change from the Fed; your rate can still move for other reasons.</p>
 
+      <p>For the latest data behind the debate, see the <Link href="/blog/beige-book-november-2026-inflation-fed">November Beige Book and inflation report</Link>.</p>
+
       <h2>What happens to a HELOC?</h2>
       <p>Find the index and margin in your agreement, then check when the lender applies index changes and what caps exist. A line in its draw period may show the increase as a higher interest-only payment. A repayment-period line also includes principal. Test your balance in the <Link href="/calculators/heloc">HELOC calculator</Link>.</p>
 
