@@ -9,8 +9,8 @@ import ArticleSchema from '@/components/ArticleSchema';
 const url = 'https://usfinnexus.com/blog/aca-open-enrollment-2027';
 
 export const metadata: Metadata = {
-    title: 'ACA Open Enrollment 2027: Dates, Deadlines | USFinNexus',
-    description: 'ACA Open Enrollment for 2027 starts November 1. See federal Marketplace deadlines, January coverage dates, subsidy updates and a practical plan-comparison checklist.',
+    title: 'ACA Open Enrollment 2027: December 15 Deadline',
+    description: 'Enroll by December 15 for January 1 coverage through HealthCare.gov. Compare Marketplace plans by annual premium, prescriptions and out-of-pocket costs.',
     alternates: { canonical: url },
     openGraph: {
         type: 'article',
@@ -45,7 +45,7 @@ export default function AcaOpenEnrollment2027Page() {
             description="A practical guide to federal Marketplace enrollment dates, household updates, premium tax credits and plan comparison for 2027 coverage."
             url={url}
             datePublished="2026-09-12"
-            dateModified="2026-09-12"
+            dateModified="2026-11-29"
             authorName="USFinNexus Editorial Team"
             image="https://usfinnexus.com/images/aca-open-enrollment-2027.webp"
             keywords={['ACA Open Enrollment 2027', 'HealthCare.gov 2027 deadline', 'Marketplace insurance 2027', '2027 health insurance enrollment']}
@@ -56,7 +56,7 @@ export default function AcaOpenEnrollment2027Page() {
                 <header className="mb-10">
                     <span className="inline-block px-3 py-1 rounded-full text-xs font-bold mb-4 bg-teal-100 text-teal-800">Health Insurance</span>
                     <h1 className="text-3xl md:text-5xl font-black mb-6 leading-tight">ACA Open Enrollment 2027: Dates, Deadlines and Checklist</h1>
-                    <div className="flex flex-wrap items-center gap-3 text-sm font-medium text-slate-500"><span>By {USFinNexusEditorialTeam.name}</span><span>·</span><span>September 12, 2026</span><span>·</span><span>12 min read</span></div>
+                    <div className="flex flex-wrap items-center gap-3 text-sm font-medium text-slate-500"><span>By {USFinNexusEditorialTeam.name}</span><span>·</span><span>Updated November 29, 2026</span><span>·</span><span>12 min read</span></div>
                 </header>
                 <img src="/images/aca-open-enrollment-2027.webp" width="1200" height="630" alt="Family comparing 2027 health insurance Marketplace plans and household costs" className="w-full rounded-2xl mb-10" />
                 <div className="prose prose-lg max-w-none text-slate-800">
@@ -90,6 +90,24 @@ export default function AcaOpenEnrollment2027Page() {
                     </ul>
                     <p>A healthy person may value a lower premium, while someone expecting surgery, pregnancy care, specialist visits or costly prescriptions may care more about the deductible, network and maximum exposure. Compare a low-use scenario and a high-use scenario rather than assuming the cheapest premium wins.</p>
 
+
+                    <h3>Compare Two Plans Across Three Care Scenarios</h3>
+                    <p>For a full year of coverage, multiply your net monthly premium by 12 and add what you expect to pay for covered, in-network care. Then repeat the calculation for a high-use year. A higher monthly premium can make financial sense if the new plan reduces your cost sharing by more than the difference in premiums.</p>
+                    <p>Suppose Plan A costs $220 a month and has an $8,000 in-network out-of-pocket limit. Plan B costs $350 a month and has a $5,000 limit. The figures below are hypothetical for one person with 12 months of coverage. The care costs are assumed amounts the member pays under each plan, after applying the plan’s cost-sharing rules.</p>
+                    <div className="overflow-x-auto">
+                        <table>
+                            <caption>Illustrative annual costs, including premiums and covered in-network care</caption>
+                            <thead><tr><th scope="col">Care scenario</th><th scope="col">Plan A</th><th scope="col">Plan B</th></tr></thead>
+                            <tbody>
+                                <tr><th scope="row">Low use</th><td>$2,640 + $250 = $2,890</td><td>$4,200 + $200 = $4,400</td></tr>
+                                <tr><th scope="row">Regular visits and prescriptions</th><td>$2,640 + $2,500 = $5,140</td><td>$4,200 + $1,200 = $5,400</td></tr>
+                                <tr><th scope="row">Reach each plan’s limit</th><td>$2,640 + $8,000 = $10,640</td><td>$4,200 + $5,000 = $9,200</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p>Plan B costs $1,560 more in annual premiums. In the regular-use example, it saves $1,300 on care, so Plan A still costs $260 less overall. In the high-use example, Plan B saves $3,000 on care and $1,440 overall. Use your own quotes and projected care costs to find the savings needed to justify a higher premium.</p>
+                    <p>Before comparing totals, confirm that both plans cover the doctors, facilities and prescriptions you expect to use. Check how much you could pay early in the year if you need care before you have built up savings. The out-of-pocket limit excludes premiums, noncovered services and out-of-network care. See <a href="https://www.healthcare.gov/choose-a-plan/your-total-costs/" className="text-blue-700 underline">HealthCare.gov’s guide to total yearly costs</a> and its <a href="https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/" className="text-blue-700 underline">definition of the out-of-pocket limit</a>.</p>
+
                     <h2>Check Whether the Plan Is HSA-Eligible</h2>
                     <p>Not every high-deductible plan is eligible for Health Savings Account contributions. The plan should explicitly identify its HSA eligibility. If you want to contribute in 2027, verify the plan status and then check the IRS contribution rules for that tax year.</p>
                     <p>HSA eligibility can be affected by other coverage, including certain health flexible spending arrangements. Read our <Link href="/blog/health-savings-account-hsa-investment-guide" className="text-blue-700 underline">HSA account and investing guide</Link> for the mechanics, but use current IRS limits before making a contribution.</p>
@@ -120,8 +138,8 @@ export default function AcaOpenEnrollment2027Page() {
 
                     <h2>Frequently Asked Questions</h2>
                     {faqs.map(([q, a]) => <div key={q} className="not-prose bg-slate-50 border border-slate-200 rounded-xl p-5 mb-4"><h3 className="text-lg font-bold text-slate-900 mt-0">{q}</h3><p className="text-slate-700 mb-0">{a}</p></div>)}
-                    <div className="border-t mt-10 pt-6 text-sm text-slate-600"><p><strong>Sources and disclaimer:</strong> Federal dates were checked against <a href="https://www.healthcare.gov/quick-guide/dates-and-deadlines/" className="text-blue-700 underline">HealthCare.gov</a> on September 12, 2026. Tax-credit information should be verified with the <a href="https://www.irs.gov/affordable-care-act/individuals-and-families/the-premium-tax-credit-the-basics" className="text-blue-700 underline">IRS</a>. State deadlines and plan details can differ. This article is educational and is not insurance, legal, tax or financial advice.</p></div>
-                    <AuthorBio author={USFinNexusEditorialTeam} updatedDate="September 12, 2026" />
+                    <div className="border-t mt-10 pt-6 text-sm text-slate-600"><p><strong>Sources and disclaimer:</strong> Federal dates were checked against <a href="https://www.healthcare.gov/quick-guide/dates-and-deadlines/" className="text-blue-700 underline">HealthCare.gov</a> on November 29, 2026. Tax-credit information should be verified with the <a href="https://www.irs.gov/affordable-care-act/individuals-and-families/the-premium-tax-credit-the-basics" className="text-blue-700 underline">IRS</a>. State deadlines and plan details can differ. This article is educational and is not insurance, legal, tax or financial advice.</p></div>
+                    <AuthorBio author={USFinNexusEditorialTeam} updatedDate="November 29, 2026" />
                 </div>
             </article>
             <div className="mt-16"><RelatedCalculators limit={4} title="Related Budget and Tax Calculators" /><RelatedArticles currentSlug="aca-open-enrollment-2027" /></div>
