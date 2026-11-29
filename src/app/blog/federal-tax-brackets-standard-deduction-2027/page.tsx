@@ -38,7 +38,7 @@ const separate = [
 
 export const metadata: Metadata = completeEditorialMetadata({
   title, description, alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-11-06', modifiedTime: '2026-11-06', siteName: 'USFinNexus', images: [{ url: image, width: 1200, height: 630, alt: 'Taxpayer reviewing a 2027 federal tax bracket planning worksheet' }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-11-06', modifiedTime: '2026-11-29', siteName: 'USFinNexus', images: [{ url: image, width: 1200, height: 630, alt: 'Taxpayer reviewing a 2027 federal tax bracket planning worksheet' }] },
   twitter: { card: 'summary_large_image', title, description, images: [image] },
 });
 
@@ -48,12 +48,12 @@ function BracketTable({ rows, label }: { rows: string[][]; label: string }) {
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-11-06" dateModified="2026-11-06" authorName="USFinNexus Editorial Team" keywords={['2027 tax brackets', '2027 standard deduction', 'federal tax brackets 2027', 'IRS tax inflation adjustments 2027', '2027 tax rates']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-11-06" dateModified="2026-11-29" authorName="USFinNexus Editorial Team" keywords={['2027 tax brackets', '2027 standard deduction', 'federal tax brackets 2027', 'IRS tax inflation adjustments 2027', '2027 tax rates']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <main className="mx-auto max-w-4xl px-4 py-8">
       <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/federal-tax-brackets-standard-deduction-2027' }]} />
       <article className="prose prose-slate max-w-none">
-        <p className="text-sm font-semibold text-blue-700">Taxes · Published and reviewed November 6, 2026 · USFinNexus Editorial Team</p>
+        <p className="text-sm font-semibold text-blue-700">Taxes · Published November 6, 2026 · Updated November 29, 2026 · USFinNexus Editorial Team</p>
         <h1>{title}</h1>
         <p className="lead"><strong>Answer first:</strong> The IRS kept the seven federal ordinary-income tax rates at 10%, 12%, 22%, 24%, 32%, 35% and 37% for tax year 2027, but raised the income thresholds. The standard deduction is $16,600 for single filers and married people filing separately, $33,200 for married couples filing jointly, and $24,925 for heads of household. These figures apply to 2027 income and generally to returns filed in 2028.</p>
         <figure><EditorialImage src="/images/federal-tax-brackets-standard-deduction-2027.webp" width={1200} height={630} priority alt="Taxpayer reviewing a 2027 federal tax bracket planning worksheet" className="h-auto w-full rounded-2xl" /><figcaption>Original editorial image illustrating a year-ahead federal tax review.</figcaption></figure>
@@ -84,6 +84,16 @@ export default function Page() {
         <h2>How marginal brackets actually work</h2>
         <p>A bracket is not a single rate applied to every dollar. Suppose a single filer has $75,000 of taxable income in 2027. The first $12,800 is taxed at 10%, the next $39,225 is taxed at 12%, and the remaining $22,975 is taxed at 22%. That produces approximately $11,041.50 of regular federal income tax before credits, additional taxes and other special calculations.</p>
         <p>The person&apos;s marginal rate is 22% because the last dollar falls in the 22% band. The effective rate in this simplified example is about 14.7% of taxable income. Neither percentage is automatically the rate on gross pay. Payroll withholding can also differ because it spreads an estimate across paychecks and incorporates Form W-4 information.</p>
+
+        <h3>Compare 2026 and 2027 tax on the same wages</h3>
+        <p>Holding wages constant isolates the effect of the larger standard deduction and wider tax brackets. These examples assume a single filer younger than 65 who is eligible for the regular standard deduction, has ordinary wages as their only income and has no adjustments or credits. They show federal income tax calculated from the rate schedules before return-table rounding. Payroll taxes, withholding, state tax and additional deductions are outside the example.</p>
+        <div className="overflow-x-auto"><table><caption>Estimated federal income tax at the same wages in both tax years</caption>
+          <thead><tr><th scope="col">Annual wages</th><th scope="col">2026 tax</th><th scope="col">2027 tax</th><th scope="col">Estimated reduction</th></tr></thead>
+          <tbody><tr><td>$45,000</td><td>$3,220.00</td><td>$3,152.00</td><td>$68.00</td></tr>
+          <tr><td>$70,000</td><td>$6,570.00</td><td>$6,289.50</td><td>$280.50</td></tr>
+          <tr><td>$110,000</td><td>$15,370.00</td><td>$15,089.50</td><td>$280.50</td></tr></tbody></table></div>
+        <p>At $70,000, subtract the $16,100 standard deduction in 2026 and $16,600 in 2027. That gives taxable income of $53,900 and $53,400, respectively. In 2026, tax the first $12,400 at 10%, the next $38,000 at 12%, and the remaining $3,500 at 22%. For 2027 the corresponding slices are $12,800, $39,225 and $1,375. See the <a href="https://www.irs.gov/newsroom/working-families-tax-cuts-individuals-and-workers">IRS 2026 thresholds</a> and the <a href="https://www.irs.gov/irb/2026-48_irb">IRS bulletin with the 2027 rate schedules</a>.</p>
+        <p>Your paycheck and refund can change by different amounts. Compare projected annual liability with projected withholding and other tax payments. When filing in 2027 for tax year 2026, use the 2026 rules and the <Link href="/blog/2026-schedule-1a-filing-checklist">2026 filing records checklist</Link> if you are reviewing potential additional deductions. Use the <Link href="/calculators/income-tax">federal income tax calculator</Link> for supported tax years and review which deductions it includes before comparing results.</p>
 
         <h2>Why the 2027 thresholds moved—and what that means</h2>
         <p>The IRS adjusts many dollar limits for inflation each year. A higher bracket threshold does not mean Congress created a new tax rate, and it does not guarantee that every household&apos;s tax bill will fall. It means more taxable income can fit inside each existing band before the next marginal rate begins. A worker whose pay rises roughly with inflation may therefore avoid a purely inflation-driven jump into a higher band, a result sometimes described as reducing “bracket creep.”</p>
