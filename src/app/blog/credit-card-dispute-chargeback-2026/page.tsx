@@ -6,9 +6,9 @@ import CalculatorFAQ from '@/components/CalculatorFAQ';
 
 const url = 'https://usfinnexus.com/blog/credit-card-dispute-chargeback-2026';
 const image = 'https://usfinnexus.com/images/credit-card-dispute-chargeback-2026.webp';
-const title = 'Credit Card Dispute 2026: Chargeback Steps, 60-Day Rule and Evidence';
-const metadataTitle = 'Credit Card Dispute 2026: Chargeback Steps and Evidence';
-const description = 'Learn how to dispute a credit card charge in 2026, protect Fair Credit Billing Act rights, organize evidence and handle merchant or issuer responses.';
+const title = 'Credit Card Dispute Time Limit: The 60-Day Rule (2026)';
+const metadataTitle = title;
+const description = 'How long do you have to dispute a credit card charge? Usually 60 days from the first statement showing it. See steps, timelines and evidence.';
 const faqs = [
   { question: 'How long do I have to dispute a credit card billing error?', answer: 'For Fair Credit Billing Act protections, send a written billing-error notice so the issuer receives it within 60 days after the first statement containing the error. Network and issuer policies may offer other windows, but do not rely on them instead of the statutory process.' },
   { question: 'Should I contact the merchant before the card issuer?', answer: 'For many quality or cancellation problems, contacting the merchant first can resolve the issue faster. For fraud, a lost card or a deadline-sensitive billing error, notify the issuer immediately and preserve your written rights.' },
@@ -28,17 +28,17 @@ export const metadata: Metadata = {
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} datePublished="2026-10-08" dateModified="2026-10-08" authorName="USFinNexus Editorial Team" image={image} keywords={['credit card dispute 2026', 'chargeback process', '60 day credit card dispute rule', 'billing error dispute letter']} />
+    <ArticleSchema title={title} description={description} url={url} datePublished="2026-10-08" dateModified="2026-11-29" authorName="USFinNexus Editorial Team" image={image} keywords={['credit card dispute 2026', 'chargeback process', '60 day credit card dispute rule', 'billing error dispute letter']} />
     <main className="max-w-4xl mx-auto px-4 py-8">
       <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/credit-card-dispute-chargeback-2026' }]} />
       <article className="prose prose-slate max-w-none">
-        <p className="text-sm font-bold uppercase tracking-wider text-blue-700">Credit cards · Reviewed October 8, 2026</p>
+        <p className="text-sm font-bold uppercase tracking-wider text-blue-700">Credit cards · Updated November 29, 2026</p>
         <h1>How to Dispute a Credit Card Charge: Steps and Timelines</h1>
         <p className="lead"><strong>Answer first:</strong> If a credit card statement contains an unauthorized charge, wrong amount, duplicate charge, missing credit or another qualifying billing error, notify the issuer immediately and send a written billing-error notice to the address designated for disputes. To preserve federal Fair Credit Billing Act rights, the issuer generally must receive that notice within 60 days after the first statement showing the error.</p>
         <div className="not-prose my-8 overflow-hidden rounded-2xl border border-slate-200 bg-slate-950"><img src="/images/credit-card-dispute-chargeback-2026.webp" alt="Credit card statement, magnifying glass and secure dispute checklist" width="1200" height="630" className="h-auto w-full" /></div>
         <aside className="not-prose my-8 rounded-2xl border border-amber-200 bg-amber-50 p-5 text-sm leading-6 text-amber-950">Educational information only. This guide is not legal, credit or financial advice. Issuer agreements, payment-network rules and state law can add requirements. Check the current CFPB and FTC guidance and your cardholder agreement.</aside>
 
-        <h2>What counts as a billing error?</h2>
+        <h2>How long do you have to dispute a credit card charge?</h2><p><strong>For federal billing-error protection, your written dispute generally needs to reach the card issuer within 60 days after the first statement showing the error was sent to you.</strong> Send it to the billing-inquiry address, not the payment address. After 60 days those federal billing-error rights may not apply, but contact the issuer anyway, because card agreements and network rules can allow other disputes.</p><div className="overflow-x-auto"><table><thead><tr><th scope="col">Step</th><th scope="col">Time limit</th></tr></thead><tbody><tr><th scope="row">Your written notice</th><td>Within 60 days after the first statement with the error was sent</td></tr><tr><th scope="row">Issuer acknowledgement</th><td>Within 30 days of receiving it, unless already resolved</td></tr><tr><th scope="row">Issuer resolution</th><td>Within 90 days of receiving it</td></tr><tr><th scope="row">Unauthorized charges</th><td>Federal law limits your responsibility to $50</td></tr></tbody></table></div><p>Source: <a href="https://consumer.ftc.gov/articles/using-credit-cards-and-disputing-charges">FTC guide to disputing credit card charges</a>.</p><h2>What counts as a billing error?</h2>
         <p>Federal billing-error protections cover more than obvious card theft. Examples can include a charge you did not authorize, an incorrect amount or date, a duplicate transaction, a payment that was not credited, a credit that was not posted, or a charge for goods that were not delivered as agreed. A disagreement about quality is more complicated than a pure billing error, so document the merchant contact and read the special rules before withholding payment.</p>
         <p>Start by identifying exactly what is wrong. Write down the merchant name as it appears on the statement, transaction date, amount, order number and reason for the dispute. Some unfamiliar statement names belong to a legitimate parent company or payment processor. Confirm with household members and search your email receipts before labeling the transaction as fraud.</p>
 

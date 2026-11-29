@@ -4,8 +4,8 @@ import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import EditorialImage from '@/components/EditorialImage';
 
-const title = 'Closing Disclosure 3-Day Rule: When Can You Actually Close?';
-const description = 'Learn how the Closing Disclosure waiting period works, which days count, and which corrections restart it. Use a clear timeline and pre-closing checklist.';
+const title = 'Closing Disclosure 3-Day Rule: Which Days Count to Close?';
+const description = 'Count the Closing Disclosure 3-day wait: see example dates, whether Saturday counts, and which corrections restart the clock before you close.';
 const url = 'https://usfinnexus.com/blog/closing-disclosure-three-day-rule-2026';
 const image = 'https://usfinnexus.com/images/closing-disclosure-three-day-rule-2026.webp';
 const faqs = [
@@ -18,24 +18,24 @@ const faqs = [
 ];
 
 export const metadata: Metadata = {
-  title: 'Closing Disclosure 3-Day Rule 2026: Timeline & Corrections', description,
+  title, description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-20', modifiedTime: '2026-10-20', images: [{ url: image, width: 1200, height: 630, alt: 'Homebuyers reviewing plain mortgage documents with an adviser before signing' }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-20', modifiedTime: '2026-11-29', images: [{ url: image, width: 1200, height: 630, alt: 'Homebuyers reviewing plain mortgage documents with an adviser before signing' }] },
   twitter: { card: 'summary_large_image', title, description, images: [image] },
 };
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-20" dateModified="2026-10-20" authorName="USFinNexus Editorial Team" keywords={['Closing Disclosure 3 day rule', 'Closing Disclosure waiting period', 'corrected Closing Disclosure', 'does Saturday count for closing disclosure']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-20" dateModified="2026-11-29" authorName="USFinNexus Editorial Team" keywords={['Closing Disclosure 3 day rule', 'Closing Disclosure waiting period', 'corrected Closing Disclosure', 'does Saturday count for closing disclosure']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <main className="mx-auto max-w-4xl px-4 py-8"><Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/closing-disclosure-three-day-rule-2026' }]} />
       <article className="prose prose-slate max-w-none">
-        <p className="text-sm font-semibold text-blue-700">Homebuyer decisions · Published and reviewed October 20, 2026 · USFinNexus Editorial Team</p>
+        <p className="text-sm font-semibold text-blue-700">Homebuyer decisions · Updated November 29, 2026 · USFinNexus Editorial Team</p>
         <h1>{title}</h1>
         <p className="lead">For a typical mortgage covered by the Closing Disclosure rules, you must receive the form at least three business days before consummation. Saturdays generally count; Sundays and specified federal legal holidays do not. A correction does not automatically restart the wait. Confirm the receipt date, the type of change and the lender’s approved closing date.</p>
         <figure><EditorialImage src="/images/closing-disclosure-three-day-rule-2026.webp" width={1200} height={630} priority alt="Homebuyers reviewing plain mortgage documents with an adviser before signing" className="h-auto w-full rounded-2xl" /><figcaption>Original AI-generated editorial photograph; no real borrower or loan document is shown.</figcaption></figure>
 
-        <h2>A three-day wait is a review window, not a closing guarantee</h2>
+        <h2>When can you close after receiving the Closing Disclosure?</h2><p>Count three business days after the day you receive it. Saturdays generally count; Sundays and federal legal holidays do not. Examples for a week without a holiday:</p><div className="overflow-x-auto"><table><thead><tr><th scope="col">You receive it</th><th scope="col">Day 1, 2, 3</th><th scope="col">Earliest closing day</th></tr></thead><tbody><tr><th scope="row">Monday</th><td>Tue, Wed, Thu</td><td>Thursday</td></tr><tr><th scope="row">Wednesday</th><td>Thu, Fri, Sat</td><td>Saturday, if the closing office is open</td></tr><tr><th scope="row">Thursday</th><td>Fri, Sat, Mon</td><td>Monday</td></tr><tr><th scope="row">Friday</th><td>Sat, Mon, Tue</td><td>Tuesday</td></tr></tbody></table></div><h2>A three-day wait is a review window, not a closing guarantee</h2>
         <p>You have booked movers and arranged time off. Then the lender sends the Closing Disclosure, or a revised version, and someone says closing may need to move. Before changing every reservation, establish what actually happened. Was this the initial disclosure, a correction to costs, or a material change that requires another waiting period?</p>
         <p>The <a href="https://www.consumerfinance.gov/ask-cfpb/when-do-i-get-a-closing-disclosure-en-179/">CFPB’s consumer guidance</a> describes the advance review requirement. This October 2026 guide explains the timing of a standard covered home loan; it does not announce a new waiting-period rule. HELOCs, reverse mortgages and some other transactions use different disclosure arrangements, so confirm that your transaction is covered before applying a sample calendar.</p>
         <p>The waiting period also does not establish that your loan has cleared every condition. Title work, insurance, funds, final underwriting and the purchase contract can still affect the schedule. Treat the earliest legal day under this one rule as an input to planning, not a promise that the settlement office can close that day.</p>
