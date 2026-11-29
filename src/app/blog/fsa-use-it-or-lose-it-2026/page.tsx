@@ -21,17 +21,17 @@ export const metadata: Metadata = {
   title: 'FSA Use-It-or-Lose-It 2026: $680 Carryover Guide',
   description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-22', modifiedTime: '2026-10-22', images: [{ url: image, width: 1200, height: 630, alt: 'Employee organizing healthcare receipts, eyeglasses and benefit documents before a health FSA deadline' }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-22', modifiedTime: '2026-11-29', images: [{ url: image, width: 1200, height: 630, alt: 'Employee organizing healthcare receipts, eyeglasses and benefit documents before a health FSA deadline' }] },
   twitter: { card: 'summary_large_image', title, description, images: [image] },
 };
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-22" dateModified="2026-10-22" authorName="USFinNexus Editorial Team" keywords={['FSA use it or lose it 2026', 'FSA carryover 2026', 'FSA grace period', 'health FSA deadline']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-22" dateModified="2026-11-29" authorName="USFinNexus Editorial Team" keywords={['FSA use it or lose it 2026', 'FSA carryover 2026', 'FSA grace period', 'health FSA deadline']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <main className="mx-auto max-w-4xl px-4 py-8"><Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/fsa-use-it-or-lose-it-2026' }]} />
       <article className="prose prose-slate max-w-none">
-        <p className="text-sm font-semibold text-blue-700">Employee benefits · Published and reviewed October 22, 2026 · USFinNexus Editorial Team</p>
+        <p className="text-sm font-semibold text-blue-700">Employee benefits · Published October 22, 2026 · Updated November 29, 2026 · USFinNexus Editorial Team</p>
         <h1>{title}</h1>
         <p className="lead"><strong>Answer first:</strong> Unused health FSA money can be forfeited, but your employer may offer either a carryover or a grace period. For a 2026 plan year, the federal carryover ceiling is $680; your plan can allow less or nothing. A grace period can extend as long as two months and 15 days. Check the plan document now because a run-out period only gives extra time to file old claims—it does not extend the date for receiving care or buying eligible items.</p>
         <figure><EditorialImage src="/images/fsa-use-it-or-lose-it-2026.webp" width={1200} height={630} priority alt="Employee organizing healthcare receipts, eyeglasses and benefit documents before a health FSA deadline" className="h-auto w-full rounded-2xl" /><figcaption>Original AI-generated editorial photograph; no real patient, prescription, receipt or benefits company is shown.</figcaption></figure>
@@ -53,6 +53,12 @@ export default function Page() {
         <p>A permitted carryover generally does not reduce the next plan year&apos;s salary-reduction limit. For example, a participant with a full $680 carryover can still make a new election up to the separately applicable employee limit, assuming the plan permits it and the participant remains eligible. That does not mean electing the maximum is always sensible.</p>
         <p>Read our <Link href="/blog/fsa-contribution-limits-2026">2026 FSA contribution-limit guide</Link> for election basics. The limit is a tax-law ceiling, not a spending target. Estimate likely out-of-pocket costs rather than contributing extra merely to capture a tax benefit that may be lost through forfeiture.</p>
 
+        <h3>Estimate the amount at risk while a claim is pending</h3>
+        <p>Suppose your portal shows $950 remaining and a $200 claim has been submitted but has not yet reduced that balance. If the plan approves it in full against the 2026 balance, $750 remains. For a carryover design, subtract your plan’s cap from that projected balance, with a floor of zero. The table assumes no grace period, no other eligible claims and continued eligibility for any carryover.</p>
+        <div className="overflow-x-auto"><table><caption>Illustrative amount at risk after a $200 claim is approved</caption>
+        <thead><tr><th scope="col">Plan carryover</th><th scope="col">Projected unused balance</th><th scope="col">Amount at risk</th></tr></thead>
+        <tbody><tr><td>$680</td><td>$750</td><td>$70</td></tr><tr><td>$500</td><td>$750</td><td>$250</td></tr><tr><td>None</td><td>$750</td><td>$750</td></tr></tbody></table></div>
+        <p>If the claim is denied, the projected unused balance stays at $950 and the amount at risk in each row increases by $200. If your portal already debits pending claims, subtracting the $200 again would understate your balance. Ask the administrator which amounts are reflected, which year will fund the claim, and how long you have to correct missing documentation. If your plan uses a grace period instead, identify your last eligible service date rather than applying this carryover worksheet.</p>
         <h2>How the grace period works</h2>
         <p>A plan can provide a grace period of up to two months and 15 days after the plan year ends. For a calendar-year plan using the full period, that commonly reaches March 15 of the following year. But a shorter employer deadline controls when valid under the plan, and a non-calendar plan produces a different date.</p>
         <p>Eligible expenses incurred during the grace period can generally use the prior plan year&apos;s remaining balance, subject to plan procedures. Keep the date-of-service record and ask how the administrator applies funds when a new plan-year balance also exists. Do not assume the provider&apos;s invoice date controls.</p>
@@ -98,7 +104,7 @@ export default function Page() {
 
         <h2>Frequently asked questions</h2>{faqs.map(f => <section key={f.question}><h3>{f.question}</h3><p>{f.answer}</p></section>)}
         <h2>Sources and financial disclaimer</h2>
-        <p><a href="https://www.irs.gov/pub/irs-drop/rp-25-32.pdf">IRS Revenue Procedure 2025-32</a>, <a href="https://www.irs.gov/publications/p969">Publication 969</a>, <a href="https://www.irs.gov/publications/p502">Publication 502</a>, and <a href="https://www.irs.gov/pub/irs-drop/n-13-71.pdf">Notice 2013-71</a> were reviewed October 22, 2026. Employer plan terms can be more restrictive than federal maximums and deadlines. This article is general benefits and tax education, not medical, tax or legal advice. Confirm dates, eligible expenses, substantiation, carryover and appeals with your plan administrator before acting.</p>
+        <p><a href="https://www.irs.gov/pub/irs-drop/rp-25-32.pdf">IRS Revenue Procedure 2025-32</a>, <a href="https://www.irs.gov/publications/p969">Publication 969</a>, <a href="https://www.irs.gov/publications/p502">Publication 502</a>, and <a href="https://www.irs.gov/pub/irs-drop/n-13-71.pdf">Notice 2013-71</a> were reviewed November 29, 2026. Employer plan terms can be more restrictive than federal maximums and deadlines. This article is general benefits and tax education, not medical, tax or legal advice. Confirm dates, eligible expenses, substantiation, carryover and appeals with your plan administrator before acting.</p>
       </article>
     </main>
   </>;
