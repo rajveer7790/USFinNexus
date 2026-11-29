@@ -16,7 +16,7 @@ const faqs = [
   { question: 'Is selling my mortgage the same as changing my servicer?', answer: 'No. Ownership and servicing are different roles. A loan can change owners without changing the company that collects payments. Read each notice to identify exactly what is changing.' },
 ];
 export const metadata: Metadata = {
-  title: 'Mortgage Servicing Transfer Checklist 2026: Payments & Escrow', description,
+  title: 'Mortgage Servicing Transfer Checklist 2026: Payments &', description,
   alternates: { canonical: url },
   openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-17', modifiedTime: '2026-10-17', images: [{ url: image, width: 1200, height: 630, alt: 'Homeowner comparing mortgage transfer paperwork at a kitchen desk' }] },
   twitter: { card: 'summary_large_image', title, description, images: [image] },

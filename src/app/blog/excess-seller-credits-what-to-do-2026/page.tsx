@@ -9,6 +9,7 @@ import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 const URL = 'https://usfinnexus.com/blog/excess-seller-credits-what-to-do-2026';
 const IMAGE = 'https://usfinnexus.com/images/excess-seller-credits-what-to-do-2026.webp';
 const title = 'Excess Seller Credits: 7 Ways Homebuyers Can Use Them in 2026';
+const metadataTitle = 'Excess Seller Credits: 7 Ways to Use Them';
 const description = 'Learn how seller credits can cover eligible closing costs, points, buydowns and prepaids—and what happens when credits exceed allowable costs or loan limits.';
 const faqs = [
   { question: 'What happens to unused seller credits?', answer: 'A buyer generally cannot receive unused seller credits as unrestricted cash. If eligible costs are too low, the unused amount may be lost unless the contract and lender allow a timely renegotiation or another eligible use.' },
@@ -19,7 +20,7 @@ const faqs = [
   { question: 'Is a seller credit better than a price reduction?', answer: 'A credit can reduce cash needed now, while a price cut permanently reduces the price and usually the loan balance. Compare both with the same appraisal, loan structure, monthly payment and cash-to-close assumptions.' },
 ];
 
-export const metadata: Metadata = { title, description, alternates: { canonical: URL }, openGraph: { type: 'article', title, description, url: URL, siteName: 'USFinNexus', publishedTime: '2026-09-15', modifiedTime: '2026-09-15', images: [{ url: IMAGE, width: 1200, height: 630, alt: 'Homebuyer reviewing seller credits and closing documents with a real estate professional' }] }, twitter: { card: 'summary_large_image', title, description, images: [IMAGE] } };
+export const metadata: Metadata = { title: metadataTitle, description, alternates: { canonical: URL }, openGraph: { type: 'article', title: metadataTitle, description, url: URL, siteName: 'USFinNexus', publishedTime: '2026-09-15', modifiedTime: '2026-09-15', images: [{ url: IMAGE, width: 1200, height: 630, alt: 'Homebuyer reviewing seller credits and closing documents with a real estate professional' }] }, twitter: { card: 'summary_large_image', title: metadataTitle, description, images: [IMAGE] } };
 
 export default function ExcessSellerCreditsPage() {
   return <main id="main-content" className="mx-auto max-w-5xl px-4 py-8 sm:px-6">

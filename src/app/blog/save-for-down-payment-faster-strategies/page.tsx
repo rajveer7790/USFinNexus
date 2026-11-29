@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = {
-    title: "5 Proven Ways to Save for a Down Payment Faster in 2026 | Guide",
+    title: "5 Proven Ways to Save for a Down Payment Faster in 2026",
     description: 'Stop letting housing inflation outpace your savings. Here are 5 aggressive, mathematical strategies to save for a down payment faster in the 2026 real estate market.',
     alternates: { canonical: 'https://usfinnexus.com/blog/save-for-down-payment-faster-strategies' },
     openGraph: {
@@ -213,7 +213,17 @@ export default function BlogPost() {
                         </Link>
                     </div>
 
-                </article>
+
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.consumerfinance.gov/owning-a-home/" target="_blank" rel="noopener noreferrer">Consumer Financial Protection Bureau, owning a home</a></li>
+                    <li><a href="https://www.hud.gov/buying" target="_blank" rel="noopener noreferrer">HUD, buying a home</a></li>
+                    </ul>
+                </section>
+</article>
 
                 <div className="mt-16">
 

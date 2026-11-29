@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = completeEditorialMetadata({
-    title: "PMI Explained: What It Is, How Much It Costs, and When It Ends | Guide",
+    title: "PMI Explained: What It Is, How Much It Costs, and When It",
     description: 'Private Mortgage Insurance (PMI) explained for 2026. Learn exactly how much PMI costs, who it protects, and the strategies you can use to avoid paying it.',
     alternates: { canonical: 'https://usfinnexus.com/blog/pmi-explained-cost-removal-2026' },
     openGraph: {
@@ -116,7 +116,7 @@ export default function BlogPost() {
 
                     <div className="grid md:grid-cols-2 gap-6 my-8">
                         <div className="bg-blue-50 p-6 rounded-xl border border-blue-200">
-                            <h4 className="font-bold text-xl mb-3 text-blue-900">Conventional PMI</h4>
+                            <h3 className="font-bold text-xl mb-3 text-blue-900">Conventional PMI</h3>
                             <p className="text-blue-800 text-sm m-0">
                                 PMI applies to conventional loans backed by Fannie Mae or Freddie Mac. The biggest advantage of PMI is that it is <strong>temporary</strong>. By federal law (the HPA), it must be canceled once you reach 20% equity in the home.
                             </p>
@@ -202,7 +202,16 @@ export default function BlogPost() {
                     </div>
 
                 <ContextualInternalLinks currentSlug="pmi-explained-cost-removal-2026" />
-            </article>
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.consumerfinance.gov/owning-a-home/" target="_blank" rel="noopener noreferrer">Consumer Financial Protection Bureau, owning a home</a></li>
+                    <li><a href="https://www.hud.gov/buying" target="_blank" rel="noopener noreferrer">HUD, buying a home</a></li>
+                    </ul>
+                </section>
+</article>
 
                 <div className="mt-16">
 

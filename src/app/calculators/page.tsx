@@ -1,3 +1,4 @@
+import { DEFAULT_SOCIAL_IMAGE } from '@/lib/social-image';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import {
@@ -17,7 +18,7 @@ export const metadata: Metadata = {
         description: 'Browse free U.S. mortgage and financial calculators with clear assumptions and no signup.',
         url: 'https://usfinnexus.com/calculators',
         siteName: 'USFinNexus',
-    },
+    images: [DEFAULT_SOCIAL_IMAGE],},
 };
 
 const TOOLS = [
@@ -90,7 +91,7 @@ export default function CalculatorsPage() {
                         {TOOLS.map((t) => (
                             <Link key={t.href} href={t.href} className="fn-card fn-tool-card">
                                 <t.icon size={22} aria-hidden="true" />
-                                <h3>{t.title}</h3>
+                                <h2>{t.title}</h2>
                                 <p>{t.desc}</p>
                             </Link>
                         ))}

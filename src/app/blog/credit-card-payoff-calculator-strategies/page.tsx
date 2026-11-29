@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = {
-    title: 'Credit Card Payoff Calculator & Strategies: Avalanche vs Snowball',
+    title: 'Credit Card Payoff Calculator & Strategies: Avalanche vs',
     description: 'Stop falling for the minimum payment trap. Learn the three mathematical strategies to pay off credit card debt fast in 2026: Avalanche, Snowball, and Snowflake.',
     alternates: { canonical: 'https://usfinnexus.com/blog/credit-card-payoff-calculator-strategies' },
     openGraph: {
@@ -69,7 +69,7 @@ export default function BlogPost() {
                     <div className="flex gap-4">
                         <AlertTriangle className="w-6 h-6 shrink-0 text-red-600 mt-1" />
                         <div>
-                            <h3 className="font-bold mb-2">What Is the Minimum Payment Trap?</h3>
+                            <h2 className="font-bold mb-2">What Is the Minimum Payment Trap?</h2>
                             <p className="text-sm m-0 text-gray-700">
                                 Credit card companies are not your friends. They intentionally set your minimum monthly payment to roughly <strong>2% of your total balance</strong> (or $35, whichever is higher).
                                 <br/><br/>
@@ -185,7 +185,16 @@ export default function BlogPost() {
 
                 <AuthorBio author={USFinNexusEditorialTeam} updatedDate="May 26, 2026" />
             </div>
-            </article>
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.investor.gov/introduction-investing" target="_blank" rel="noopener noreferrer">Investor.gov, investing basics</a></li>
+                    <li><a href="https://www.irs.gov/forms-pubs/about-publication-550" target="_blank" rel="noopener noreferrer">IRS, investment income and expenses</a></li>
+                    </ul>
+                </section>
+</article>
         </div>
         <RelatedCalculators exclude={[]} limit={4} title="Related Calculators" />
         <RelatedArticles currentSlug="credit-card-payoff-calculator-strategies" category="Credit Cards" />

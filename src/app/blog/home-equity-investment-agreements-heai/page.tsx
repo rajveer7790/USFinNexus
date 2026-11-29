@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = {
-    title: "Home Equity Investment Agreements (HEAI) Explained: 2026 Guide | Guide",
+    title: "Home Equity Investment Agreements (HEAI) Explained: 2026",
     description: 'Companies like Hometap and Point will give you $100,000 today with zero monthly payments. Learn the hidden costs of selling a percentage of your home equity.',
     alternates: { canonical: 'https://usfinnexus.com/blog/home-equity-investment-agreements-heai' },
     openGraph: {
@@ -178,7 +178,16 @@ export default function BlogPost() {
 
                 <AuthorBio author={USFinNexusEditorialTeam} updatedDate="May 26, 2026" />
             </div>
-            </article>
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.consumerfinance.gov/owning-a-home/" target="_blank" rel="noopener noreferrer">Consumer Financial Protection Bureau, owning a home</a></li>
+                    <li><a href="https://www.hud.gov/buying" target="_blank" rel="noopener noreferrer">HUD, buying a home</a></li>
+                    </ul>
+                </section>
+</article>
         </div>
         <RelatedCalculators exclude={[]} limit={4} title="Related Calculators" />
         <RelatedArticles currentSlug="home-equity-investment-agreements-heai" category="Home Equity" />

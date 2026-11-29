@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = {
-    title: "Down Payment Strategies 2026: 3% vs. 20% Mathematical Breakdown | Guide",
+    title: "Down Payment Strategies 2026: 3% vs. 20% Mathematical",
     description: 'Should you drain your life savings to put 20% down, or put 3% down and invest the difference? We break down the mathematical opportunity cost of down payments in 2026.',
     alternates: { canonical: 'https://usfinnexus.com/blog/down-payment-strategies-comparison-2026' },
     openGraph: {
@@ -230,7 +230,17 @@ export default function BlogPost() {
                         </Link>
                     </div>
 
-                </article>
+
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.consumerfinance.gov/consumer-tools/" target="_blank" rel="noopener noreferrer">Consumer Financial Protection Bureau, financial resources</a></li>
+                    <li><a href="https://consumer.ftc.gov/" target="_blank" rel="noopener noreferrer">Federal Trade Commission, consumer advice</a></li>
+                    </ul>
+                </section>
+</article>
 
                 <div className="mt-16">
 

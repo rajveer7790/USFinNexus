@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = {
-    title: "High-Yield Savings vs. Index Funds: Where to Park Your Cash in 2026 | Guide",
+    title: "High-Yield Savings vs. Index Funds: Where to Park Your Cash",
     description: 'Interest rates are shifting in 2026. Should you keep your money in a safe 5% HYSA or invest in the S&P 500? We break down the math for modern investors.',
     openGraph: {
         title: 'High-Yield Savings vs. Index Funds in 2026',
@@ -203,7 +203,16 @@ export default function HighYieldVsIndexBlog() {
 
                 <AuthorBio author={USFinNexusEditorialTeam} updatedDate="May 3, 2026" />
             </div>
-            </article>
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.consumerfinance.gov/consumer-tools/bank-accounts/" target="_blank" rel="noopener noreferrer">Consumer Financial Protection Bureau, bank accounts</a></li>
+                    <li><a href="https://www.fdic.gov/resources/deposit-insurance/" target="_blank" rel="noopener noreferrer">FDIC, deposit insurance</a></li>
+                    </ul>
+                </section>
+</article>
         </div>
         <RelatedCalculators exclude={[]} limit={4} title="Personal Finance Tools" />
         <RelatedArticles currentSlug="high-yield-savings-vs-index-funds-2026" category="Personal Finance" />

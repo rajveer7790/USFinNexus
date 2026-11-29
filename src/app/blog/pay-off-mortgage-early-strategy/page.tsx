@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = completeEditorialMetadata({
-    title: "How to Pay Off Your Mortgage in 10 Years Without Refinancing | Guide",
+    title: "How to Pay Off Your Mortgage in 10 Years Without Refinancing",
     description: 'Learn the exact math and strategies to pay off a 30-year mortgage in 10 years or less. Accelerate your payoff with extra principal payments.',
     openGraph: {
         title: 'How to Pay Off Your Mortgage in 10 Years Without Refinancing',
@@ -125,9 +125,9 @@ export default function PostComponent() {
                     </p>
 
                     <div className="my-10 p-6 bg-gradient-to-r from-blue-900 to-indigo-900 rounded-xl text-white shadow-lg">
-                        <h4 className="text-xl font-bold mb-2 flex items-center gap-2">
+                        <h3 className="text-xl font-bold mb-2 flex items-center gap-2">
                             <Calculator className="w-5 h-5" /> Calculate Your Payoff Date
-                        </h4>
+                        </h3>
                         <p className="text-blue-100 mb-4 text-sm">
                             Want to see exactly what month and year you will be debt-free? Use our Extra Payments Calculator. Plug in your current balance and see how adding $100, $500, or a $5,000 lump sum changes your trajectory.
                         </p>
@@ -167,7 +167,16 @@ export default function PostComponent() {
                     </p>
 
                 <ContextualInternalLinks currentSlug="pay-off-mortgage-early-strategy" />
-            </article>
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.consumerfinance.gov/owning-a-home/" target="_blank" rel="noopener noreferrer">Consumer Financial Protection Bureau, owning a home</a></li>
+                    <li><a href="https://www.hud.gov/buying" target="_blank" rel="noopener noreferrer">HUD, buying a home</a></li>
+                    </ul>
+                </section>
+</article>
 
                 <div className="mt-16">
 

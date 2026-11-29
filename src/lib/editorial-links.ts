@@ -44,3 +44,87 @@ export const EDITORIAL_LINKS: Record<string, EditorialLink[]> = {
   { before: 'Buying in Ohio? Use the ', anchor: 'Ohio mortgage calculator', href: '/calculators/ohio', after: ' with a local tax bill and an insurance quote.' },
  ],
 };
+
+/**
+ * Audit follow-ups are kept beside the topic links so each destination gets a
+ * useful, intent-matched path in. These are rendered only on the named source
+ * page, which avoids adding the same sitewide link block to every article.
+ */
+export const AUDIT_INCOMING_LINKS: Record<string, EditorialLink[]> = {
+  mortgage: [
+    item('If a low appraisal changes the deal, review ', 'the appraisal-contingency options', 'appraisal-contingency-low-appraisal', '.'),
+    { before: 'For a state-specific payment scenario, open ', anchor: 'the Colorado mortgage calculator', href: '/calculators/colorado', after: '.' },
+    { before: 'If you prefer a no-contact-details workflow, use ', anchor: 'the privacy-focused mortgage calculator', href: '/privacy-focused-mortgage-calculator', after: '.' },
+  ],
+  colorado: [
+    { before: 'For another western-market scenario, open ', anchor: 'the Washington mortgage calculator', href: '/calculators/washington', after: '.' },
+  ],
+  affordability: [
+    { before: 'Before choosing a payment target, read ', anchor: 'the first-time homebuyer guide', href: '/guides/first-time-homebuyer-guide', after: '.' },
+    { before: 'Compare the result with ', anchor: 'state home-affordability data', href: '/data/home-affordability-by-state', after: '.' },
+    { before: 'For a different term, compare ', anchor: '15-year and 30-year mortgage costs', href: '/guides/15-vs-30-year-mortgage', after: '.' },
+  ],
+  'income-tax': [
+    { before: 'For a deduction-specific example, read ', anchor: 'the permanent QBI deduction update', href: '/articles/2026-tax-changes-20-percent-qbi-deduction-permanent', after: '.' },
+    item('If you work across state lines, review ', 'the SALT deduction limit', 'salt-deduction-limit-2026', '.'),
+    item('For a deadline checklist, see ', 'the tax-extension deadline guide', 'tax-extension-deadline-2026', '.'),
+  ],
+  retirement: [
+    item('For withdrawal planning, compare ', 'the 4% rule assumptions', '4-percent-rule-safe-withdrawal-rate', '.'),
+    item('For a correction scenario, read ', 'the IRA correction program guide', 'ira-correction-program-icrs', '.'),
+    item('When comparing health coverage in retirement, check ', 'Medicare Advantage star ratings', 'medicare-advantage-star-ratings-2027', '.'),
+    item('For benefit income planning, review ', 'VA disability pay rates', 'va-disability-pay-rates-2026', '.'),
+  ],
+  'auto-loan': [
+    item('If you are carrying negative equity, review ', 'the upside-down car-loan options', 'negative-equity-upside-down-car-loan', '.'),
+    item('Compare an early payoff with ', 'investing the extra cash', 'pay-off-car-loan-early-vs-invest', '.'),
+    item('For an EV purchase, check ', 'the current EV tax-credit rules', 'ev-tax-credit-2026', '.'),
+  ],
+  'student-loan': [
+    item('For repayment strategy, compare ', 'paying student loans with investing', 'pay-off-student-loans-vs-invest-decision', '.'),
+    item('If interest is deductible, read ', 'the student-loan interest deduction guide', 'student-loan-interest-deduction-2026', '.'),
+    item('For a servicer issue, review ', 'private student-loan complaint options', 'private-student-loan-complaints-2026', '.'),
+  ],
+  investment: [
+    item('For a simple growth projection, use ', 'the compound-interest guide', 'compound-interest-calculator-growth', '.'),
+    item('When markets move with policy, read ', 'the Fed-rate update', 'fed-rates-unchanged-april-2026', '.'),
+    item('For real-estate diversification, review ', 'the spring housing-market forecast', 'spring-2026-housing-market-forecast', '.'),
+  ],
+  'closing-costs': [
+    item('If financing a manufactured home, review ', 'chattel-mortgage financing', 'chattel-mortgages-mobile-homes-financing', '.'),
+    { before: 'For local buyer programs, see ', anchor: 'first-time-homebuyer programs and grants', href: '/guides/first-time-homebuyer-programs', after: '.' },
+    item('If a payment is deferred, compare ', 'forbearance, deferment and modification', 'forbearance-deferment-loan-modification-2026', '.'),
+  ],
+  refinance: [
+    item('For a cash-out decision, compare ', 'rate-and-term with cash-out refinancing', 'rate-and-term-vs-cashout-refinance', '.'),
+    item('If interest affects your tax plan, read ', 'the HELOC interest deduction guide', 'heloc-interest-tax-deductible-2026', '.'),
+    item('Compare lender estimates with ', 'the mortgage-calculator comparison', 'mortgage-calculator-comparison-2026', '.'),
+  ],
+  budget: [
+    item('For account-related tax questions, read ', 'the bank-account bonus tax guide', 'bank-account-bonus-taxes-2026', '.'),
+    item('If an app payment goes wrong, review ', 'payment-app scam refund rights', 'payment-app-scam-refund-rights', '.'),
+    item('For mileage records, check ', 'the IRS standard-mileage guide', 'irs-standard-mileage-rate-2026', '.'),
+    item('For a family tax-credit question, read ', 'the adoption tax-credit guide', 'adoption-tax-credit-2026', '.'),
+    item('If you are tracing unclaimed funds, review ', 'the people-search finance guide', 'usa-people-search-finance', '.'),
+  ],
+  california: [
+    { before: 'Compare another high-cost market with ', anchor: 'the New York mortgage calculator', href: '/calculators/new-york', after: '.' },
+    { before: 'For rural financing options, read ', anchor: 'the USDA loans guide', href: '/blog/usda-loans-rural-suburban-financing', after: '.' },
+  ],
+  texas: [
+    { before: 'Compare another no-income-tax state with ', anchor: 'the Georgia mortgage calculator', href: '/calculators/georgia', after: '.' },
+    { before: 'For a northeast tax comparison, open ', anchor: 'the Pennsylvania mortgage calculator', href: '/calculators/pennsylvania', after: '.' },
+  ],
+  florida: [
+    { before: 'For a Midwest tax comparison, open ', anchor: 'the Illinois mortgage calculator', href: '/calculators/illinois', after: '.' },
+    { before: 'For an additional coastal scenario, open ', anchor: 'the North Carolina mortgage calculator', href: '/calculators/north-carolina', after: '.' },
+  ],
+  ohio: [
+    { before: 'For another Midwest scenario, open ', anchor: 'the Virginia mortgage calculator', href: '/calculators/virginia', after: '.' },
+    { before: 'For a New England comparison, open ', anchor: 'the Massachusetts mortgage calculator', href: '/calculators/massachusetts', after: '.' },
+  ],
+  arizona: [
+    { before: 'For a nearby northeast market, open ', anchor: 'the New Jersey mortgage calculator', href: '/calculators/new-jersey', after: '.' },
+    { before: 'For a second New York-area scenario, review ', anchor: 'the New York mortgage calculator', href: '/calculators/new-york', after: '.' },
+  ],
+};

@@ -1,3 +1,4 @@
+import { DEFAULT_SOCIAL_IMAGE } from '@/lib/social-image';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumbs from '@/components/Breadcrumbs';
@@ -17,7 +18,7 @@ export const metadata: Metadata = {
         description: 'Estimate Canadian mortgage payments, default-insurance premium and stress-test payment.',
         url: 'https://usfinnexus.com/canada/mortgage-calculator',
         siteName: 'USFinNexus',
-    },
+    images: [DEFAULT_SOCIAL_IMAGE],},
 };
 
 const FAQS = [

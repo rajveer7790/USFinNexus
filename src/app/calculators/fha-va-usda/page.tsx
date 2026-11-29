@@ -15,7 +15,7 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: 'FHA vs VA vs USDA Loan Calculator 2026 — Compare Government Loans',
+    title: 'FHA vs VA vs USDA Loan Calculator 2026 — Compare Government',
     description: 'Side-by-side comparison of FHA, VA, and USDA loan programs. See which government mortgage fits your budget with the lowest down payment and total cost.',
     alternates: { canonical: 'https://usfinnexus.com/calculators/fha-va-usda' },
     openGraph: {

@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = {
-    title: "Fed Holds Rates Unchanged in April 2026: What It Means For You | Guide",
+    title: "Fed Holds Rates Unchanged in April 2026: What It Means For",
     description: 'The Federal Reserve shocked the market by holding interest rates flat in April 2026. Here is exactly what this means for your mortgage, savings account, and portfolio.',
     alternates: { canonical: 'https://usfinnexus.com/blog/fed-rates-unchanged-april-2026' },
     openGraph: {
@@ -163,7 +163,16 @@ export default function BlogPost() {
 
                 <AuthorBio author={USFinNexusEditorialTeam} updatedDate="May 26, 2026" />
             </div>
-            </article>
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.federalreserve.gov/monetarypolicy.htm" target="_blank" rel="noopener noreferrer">Federal Reserve, monetary policy</a></li>
+                    <li><a href="https://www.eia.gov/energyexplained/" target="_blank" rel="noopener noreferrer">U.S. Energy Information Administration</a></li>
+                    </ul>
+                </section>
+</article>
         </div>
         <RelatedCalculators exclude={[]} limit={4} title="Related Calculators" />
         <RelatedArticles currentSlug="fed-rates-unchanged-april-2026" category="Economics" />

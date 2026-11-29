@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = {
-    title: 'High-Yield Checking Accounts: Beating Inflation Without Locking Up Cash',
+    title: 'High-Yield Checking Accounts: Beating Inflation Without',
     description: 'Stop settling for 0.01% APY on your checking account. Discover the best high-yield checking accounts in 2026 that pay you to hold your money.',
     openGraph: {
         title: 'High-Yield Checking Accounts in 2026',
@@ -145,7 +145,16 @@ export default function CheckingBlog() {
 
                 <AuthorBio author={USFinNexusEditorialTeam} updatedDate="May 7, 2026" />
             </div>
-            </article>
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.consumerfinance.gov/consumer-tools/bank-accounts/" target="_blank" rel="noopener noreferrer">Consumer Financial Protection Bureau, bank accounts</a></li>
+                    <li><a href="https://www.fdic.gov/resources/deposit-insurance/" target="_blank" rel="noopener noreferrer">FDIC, deposit insurance</a></li>
+                    </ul>
+                </section>
+</article>
         </div>
         <RelatedCalculators exclude={[]} limit={4} title="Banking & Budgeting Tools" />
         <RelatedArticles currentSlug="high-yield-checking-accounts-2026" category="Banking" />

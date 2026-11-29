@@ -1,3 +1,4 @@
+import { DEFAULT_SOCIAL_IMAGE } from '@/lib/social-image';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Mail, MapPin } from 'lucide-react';
@@ -12,7 +13,7 @@ export const metadata: Metadata = {
         url: 'https://usfinnexus.com/contact',
         title: 'Contact USFinNexus | Feedback & Support',
         description: 'Get in touch with the USFinNexus team for feedback or support on our free mortgage and finance calculators.',
-    },
+    images: [DEFAULT_SOCIAL_IMAGE],},
     twitter: {
         card: 'summary',
         title: 'Contact USFinNexus',

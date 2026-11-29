@@ -73,6 +73,7 @@ export default function MortgagePage() {
             <Breadcrumbs items={[{ name: 'Calculators', item: '/calculators' }, { name: 'Mortgage Calculator', item: '/calculators/mortgage' }]} />
             <p className="text-xs text-gray-500 mt-1 mb-4">Reviewed August 9, 2026 &middot; 2026 FHFA and HUD loan limits referenced where applicable</p>
             <MortgageCalculatorClient />
+            <p className="mx-auto my-4 max-w-4xl text-sm">The loan-limit indicators use 2026 figures. If you expect to close in 2027, check the <Link className="underline" href="/blog/2027-conforming-loan-limits">2027 conforming loan limits and county rules</Link> with your lender.</p>
             <SemrushIntentSection slug="mortgage" />
             <MortgageSeoContentV2 />
             <section className="mx-auto my-10 max-w-4xl rounded-2xl border border-blue-100 bg-blue-50 p-6">

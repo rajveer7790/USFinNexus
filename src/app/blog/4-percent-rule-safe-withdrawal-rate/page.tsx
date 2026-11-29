@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = {
-    title: "The 4% Rule Explained: Is it Still a Safe Withdrawal Rate in 2026? | Guide",
+    title: "The 4% Rule Explained: Is it Still a Safe Withdrawal Rate in",
     description: 'The 4% rule has guided retirees for decades, but soaring inflation and sequence of returns risk in 2026 have many experts recommending a 3.5% or 3.2% safe withdrawal rate instead.',
     alternates: { canonical: 'https://usfinnexus.com/blog/4-percent-rule-safe-withdrawal-rate' },
     openGraph: {
@@ -99,7 +99,7 @@ export default function BlogPost() {
                 <div className="grid sm:grid-cols-2 gap-6 my-8 not-prose">
                     <div className="bg-white border border-gray-200 rounded-xl p-6 shadow-sm">
                         <TrendingDown className="w-8 h-8 text-red-500 mb-3" />
-                        <h4 className="font-bold text-lg mb-2">Lower Yields on Safe Assets</h4>
+                        <h3 className="font-bold text-lg mb-2">Lower Yields on Safe Assets</h3>
                         <p className="text-gray-600 text-sm">
                             The original 4% rule relied heavily on a 50/50 stock-to-bond portfolio generating significant, safe yield. While bond yields recovered slightly in the mid-2020s compared to the zero-percent era, the long-term forward projections for fixed-income yields remain historically low when adjusted for actual inflation.
                         </p>
@@ -203,7 +203,16 @@ export default function BlogPost() {
 
                 <AuthorBio author={USFinNexusEditorialTeam} updatedDate="May 26, 2026" />
             </div>
-            </article>
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.investor.gov/introduction-investing" target="_blank" rel="noopener noreferrer">Investor.gov, investing basics</a></li>
+                    <li><a href="https://www.irs.gov/forms-pubs/about-publication-550" target="_blank" rel="noopener noreferrer">IRS, investment income and expenses</a></li>
+                    </ul>
+                </section>
+</article>
         </div>
         <RelatedCalculators exclude={['/calculators/fire-planner']} limit={4} title="Related Retirement Tools" />
         <RelatedArticles currentSlug="4-percent-rule-safe-withdrawal-rate" category="Retirement" />

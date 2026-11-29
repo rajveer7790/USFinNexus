@@ -1,3 +1,4 @@
+import { DEFAULT_SOCIAL_IMAGE } from '@/lib/social-image';
 import CalculatorBenchmarks from '@/components/CalculatorBenchmarks';
 import type { Metadata } from 'next';
 import dynamic from 'next/dynamic';
@@ -20,7 +21,7 @@ export const metadata: Metadata = {
         url: 'https://usfinnexus.com/calculators/mortgage-payoff',
         title: 'Mortgage Payoff Calculator 2026: Extra Payment Savings',
         description: 'Estimate how extra principal payments change your mortgage payoff date and total interest.',
-    },
+    images: [DEFAULT_SOCIAL_IMAGE],},
     twitter: {
         card: 'summary_large_image',
         title: 'Mortgage Payoff Calculator 2026: Extra Payment Savings',

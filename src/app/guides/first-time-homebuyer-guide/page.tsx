@@ -1,9 +1,10 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = {
-    title: 'First-Time Homebuyer Guide 2026 — Complete Step-by-Step Walkthrough',
+    title: 'First-Time Homebuyer Guide 2026 — Complete Step-by-Step',
     description: 'The complete 2026 first-time homebuyer guide. Pre-approval, home search, making offers, inspection, closing costs, escrow timeline — everything you need to buy your first home.',
     alternates: { canonical: 'https://usfinnexus.com/guides/first-time-homebuyer-guide' },
     openGraph: {
@@ -11,18 +12,20 @@ export const metadata: Metadata = {
         title: 'First-Time Homebuyer Guide 2026 — Step-by-Step',
         description: 'Everything you need to buy your first home: pre-approval, offers, inspection, closing costs, and the escrow timeline.',
         url: 'https://usfinnexus.com/guides/first-time-homebuyer-guide',
-        images: [{ url: 'https://usfinnexus.com/icon-512.png', width: 512, height: 512, alt: 'First-Time Homebuyer Guide 2026 — USFinNexus' }],
+        images: [{ url: 'https://usfinnexus.com/images/home-sale-tax-exclusion-2026.webp', width: 1200, height: 630, alt: 'First-Time Homebuyer Guide 2026 — USFinNexus' }],
     },
     twitter: {
         card: 'summary_large_image',
         title: 'First-Time Homebuyer Guide 2026 | Step-by-Step',
         description: 'Everything you need to buy your first home in 2026. Pre-approval to closing — complete guide.',
-        images: ['https://usfinnexus.com/icon-512.png'],
+        images: ['https://usfinnexus.com/images/home-sale-tax-exclusion-2026.webp'],
     },
 };
 
 export default function FirstTimeHomebuyerGuidePage() {
     return (
+        <>
+            <ArticleSchema title="First-Time Homebuyer Guide 2026 — Complete Step-by-Step Walkthrough" description="A complete 2026 first-time homebuyer guide covering pre-approval, offers, inspection, closing costs, and escrow." url="https://usfinnexus.com/guides/first-time-homebuyer-guide" datePublished="2026-08-09" dateModified="2026-11-29" authorName="USFinNexus Editorial Team" image="https://usfinnexus.com/images/home-sale-tax-exclusion-2026.webp" keywords={['first-time homebuyer guide 2026', 'homebuying process', 'closing costs']} />
         <main className="bg-white min-h-screen py-8">
             <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
                 <Breadcrumbs items={[{ name: 'Guides', item: '/guides' }, { name: 'First-Time Homebuyer Guide', item: '/guides/first-time-homebuyer-guide' }]} />
@@ -42,7 +45,7 @@ export default function FirstTimeHomebuyerGuidePage() {
                     <div>
                         <h3 className="text-2xl font-bold text-navy-900 mt-0 mb-2">Check Your Credit & Stop Using It</h3>
                         <p className="mb-0">
-                            The very first thing you do before even looking at houses on Zillow is to freeze your credit activity. Do not open new credit cards. Do not finance a car. Do not co-sign a student loan. 
+                            The very first thing you do before even looking at houses on Zillow is to freeze your credit activity. Do not open new credit cards. Do not finance a car. Do not co-sign a student loan.
                             Mortgage lenders obsessively monitor your <Link href="/calculators/dti" className="text-blue-600 hover:underline">Debt-to-Income (DTI) ratio</Link>. Even a $250/mo auto lease will destroy your purchasing power by slashing the maximum mortgage payment you qualify for. Check your FICO scores (lenders use FICO 2, 4, and 5) and dispute any errors immediately.
                         </p>
                     </div>
@@ -121,7 +124,16 @@ export default function FirstTimeHomebuyerGuidePage() {
                 <p className="text-center font-bold text-lg text-navy-900 mt-12 pt-8 border-t border-gray-200">
                     Ready to do the math? Run your scenarios through our <Link href="/calculators/mortgage" className="text-blue-600 hover:underline">Comprehensive Mortgage Calculator</Link>.
                 </p>
-            </article>
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.consumerfinance.gov/owning-a-home/" target="_blank" rel="noopener noreferrer">Consumer Financial Protection Bureau, buying a house</a></li>
+                    <li><a href="https://www.hud.gov/buying" target="_blank" rel="noopener noreferrer">HUD, homebuying programs</a></li>
+                    </ul>
+                </section>
+</article>
         </main>
+        </>
     );
 }

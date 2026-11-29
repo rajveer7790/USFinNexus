@@ -10,7 +10,7 @@ const URL = 'https://usfinnexus.com/blog/estimated-tax-payment-dates-2026';
 const IMAGE = 'https://usfinnexus.com/images/estimated-tax-payment-dates-2026.webp';
 
 export const metadata: Metadata = {
-    title: '2026 Estimated Tax Payment Dates: IRS Deadlines & Safe Harbor',
+    title: '2026 Estimated Tax Payment Dates: IRS Deadlines & Safe',
     description: 'See every 2026 estimated tax due date, including September 15, plus IRS safe-harbor rules, payment methods and penalty-avoidance steps.',
     alternates: { canonical: URL },
     openGraph: {

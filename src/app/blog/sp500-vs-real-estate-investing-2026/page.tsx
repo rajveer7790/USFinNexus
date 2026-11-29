@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = completeEditorialMetadata({
-    title: "S&P 500 vs. Real Estate: The Ultimate 2026 Investing Showdown | Guide",
+    title: "S&P 500 vs. Real Estate: 2026 Investing Showdown",
     description: 'Should you buy an index fund or a rental property? Learn the mathematical difference between compound interest and real estate leverage in 2026.',
     alternates: { canonical: 'https://usfinnexus.com/blog/sp500-vs-real-estate-investing-2026' },
     openGraph: {
@@ -141,7 +141,16 @@ export default function BlogPost() {
                 <AuthorBio author={USFinNexusEditorialTeam} updatedDate="May 26, 2026" />
             </div>
             <ContextualInternalLinks currentSlug="sp500-vs-real-estate-investing-2026" />
-            </article>
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.investor.gov/introduction-investing" target="_blank" rel="noopener noreferrer">Investor.gov, investing basics</a></li>
+                    <li><a href="https://www.irs.gov/forms-pubs/about-publication-550" target="_blank" rel="noopener noreferrer">IRS, investment income and expenses</a></li>
+                    </ul>
+                </section>
+</article>
         </div>
 
 

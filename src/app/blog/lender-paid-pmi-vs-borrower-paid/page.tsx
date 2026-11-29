@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = completeEditorialMetadata({
-    title: "Lender-Paid PMI (LPMI) vs Borrower-Paid PMI (BPMI): Which Costs | Guide",
+    title: "LPMI vs. BPMI: Which PMI Option Costs Less?",
     description: 'Compare Lender-Paid PMI (LPMI) and Borrower-Paid PMI (BPMI) in 2026. Learn the math behind higher interest rates vs monthly insurance premiums to see which saves you money.',
     alternates: { canonical: 'https://usfinnexus.com/blog/lender-paid-pmi-vs-borrower-paid' },
     openGraph: {
@@ -132,7 +132,7 @@ export default function BlogPost() {
 
                     <div className="grid md:grid-cols-2 gap-6 my-8">
                         <div className="bg-slate-50 p-6 rounded-xl border border-slate-200 shadow-sm">
-                            <h4 className="font-bold text-xl mb-4 text-navy-900 border-b pb-2">Option A: Standard BPMI</h4>
+                            <h3 className="font-bold text-xl mb-4 text-navy-900 border-b pb-2">Option A: Standard BPMI</h3>
                             <ul className="space-y-2 text-slate-700">
                                 <li><strong>Interest Rate:</strong> 6.50%</li>
                                 <li><strong>Principal & Interest:</strong> $2,401</li>
@@ -224,7 +224,16 @@ export default function BlogPost() {
                     </div>
 
                 <ContextualInternalLinks currentSlug="lender-paid-pmi-vs-borrower-paid" />
-            </article>
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.consumerfinance.gov/owning-a-home/" target="_blank" rel="noopener noreferrer">Consumer Financial Protection Bureau, owning a home</a></li>
+                    <li><a href="https://www.hud.gov/buying" target="_blank" rel="noopener noreferrer">HUD, buying a home</a></li>
+                    </ul>
+                </section>
+</article>
 
                 <div className="mt-16">
 

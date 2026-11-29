@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = {
-    title: 'PMI Explained 2026: What It Is, How to Avoid It, and How to Cancel It',
+    title: 'PMI Explained 2026: Avoid and Cancel It',
     description: 'Everything about Private Mortgage Insurance (PMI) in 2026. How much it costs, 5 ways to avoid it, how to cancel at 80% LTV, and the automatic cancellation rule at 78% LTV.',
 
     alternates: { canonical: 'https://usfinnexus.com/blog/pmi-explained-cost-removal-2026' },

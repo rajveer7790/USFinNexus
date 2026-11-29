@@ -8,10 +8,10 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = {
-    title: "Mortgage Calculator Comparison: 5 Key Numbers You're Missing",
+    title: "Mortgage Calculator Comparison: 5 Key Numbers",
     description: 'Stop using basic mortgage calculators that lie to you. Learn the 5 hidden costs every calculator should include and compare the top tools for 2026 homebuyers.',
     openGraph: {
-        title: "Mortgage Calculator Comparison: 5 Key Numbers You're Missing",
+        title: "Mortgage Calculator Comparison: 5 Key Numbers",
         description: 'Stop using basic mortgage calculators that lie to you. Learn the 5 hidden costs every calculator should include and compare the top tools for 2026.',
         url: 'https://usfinnexus.com/blog/mortgage-calculator-comparison-2026',
         type: 'article',
@@ -25,7 +25,7 @@ export default function PostComponent() {
     return (
         <>
             <ArticleSchema
-                title="Mortgage Calculator Comparison: 5 Key Numbers You're Missing"
+                title="Mortgage Calculator Comparison: 5 Key Numbers"
                 description="Stop using basic mortgage calculators that lie to you. Learn the 5 hidden costs every calculator should include and compare the top tools for 2026."
                 url="https://usfinnexus.com/blog/mortgage-calculator-comparison-2026"
                 datePublished="2026-05-26"
@@ -156,7 +156,16 @@ export default function PostComponent() {
                     </ul>
 
                 <ContextualInternalLinks currentSlug="mortgage-calculator-comparison-2026" showBlogs showCalculators />
-                </article>
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.consumerfinance.gov/owning-a-home/" target="_blank" rel="noopener noreferrer">Consumer Financial Protection Bureau, owning a home</a></li>
+                    <li><a href="https://www.hud.gov/buying" target="_blank" rel="noopener noreferrer">HUD, buying a home</a></li>
+                    </ul>
+                </section>
+</article>
 
                 <div className="mt-16">
 

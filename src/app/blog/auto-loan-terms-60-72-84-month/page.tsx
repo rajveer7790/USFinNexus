@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = completeEditorialMetadata({
-    title: '60 vs 72 vs 84-Month Auto Loan: The Hidden Dangers of Long-Term Car Loans',
+    title: '60 vs 72 vs 84-Month Auto Loan: The Hidden Dangers of',
     description: 'Dealers are pushing 84-month auto loans to artificially lower your monthly payment. See the exact math on how long-term car loans destroy your wealth through depreciation and interest.',
     alternates: { canonical: 'https://usfinnexus.com/blog/auto-loan-terms-60-72-84-month' },
     openGraph: {
@@ -208,7 +208,16 @@ export default function BlogPost() {
                 <AuthorBio author={USFinNexusEditorialTeam} updatedDate="May 26, 2026" />
             </div>
             <ContextualInternalLinks currentSlug="auto-loan-terms-60-72-84-month" />
-            </article>
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.consumerfinance.gov/consumer-tools/auto-loans/" target="_blank" rel="noopener noreferrer">Consumer Financial Protection Bureau, auto loans</a></li>
+                    <li><a href="https://consumer.ftc.gov/articles/buying-car" target="_blank" rel="noopener noreferrer">Federal Trade Commission, buying a car</a></li>
+                    </ul>
+                </section>
+</article>
         </div>
 
 

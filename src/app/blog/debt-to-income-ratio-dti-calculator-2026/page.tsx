@@ -118,7 +118,7 @@ export default function BlogPost() {
                         <strong>FHA loans:</strong> Manual and automated underwriting are different paths. The <a href="https://www.hud.gov/sites/default/files/OCHCO/documents/40001-hsgh-Update-17.pdf">HUD Handbook 4000.1</a> provides ratio and compensating-factor requirements. Do not treat 50% or 56.9% as a universal FHA entitlement or a guarantee that changing programs solves a qualification problem.
                     </li>
                     <li>
-                        <strong>VA loans:</strong> The <a href="https://www.benefits.va.gov/warms/docs/admin26/m26-07/chapter_4_credit_underwriting.pdf">VA underwriting handbook</a> treats DTI as a guide alongside residual income and other credit factors. A ratio above 41% calls for closer review under its instructions, rather than automatic approval or rejection.
+                        <strong>VA loans:</strong> The <a href="https://www.govinfo.gov/content/pkg/CFR-2025-title38-vol2/pdf/CFR-2025-title38-vol2-sec36-4340.pdf">VA credit underwriting regulation</a> treats DTI as a guide alongside residual income and other credit factors. A ratio above 41% calls for closer review under its instructions, rather than automatic approval or rejection.
                     </li>
                 </ul>
 

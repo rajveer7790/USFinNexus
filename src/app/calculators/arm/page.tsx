@@ -14,7 +14,7 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: 'ARM Calculator 2026 - Adjustable Rate Mortgage Worst-Case Analysis',
+    title: 'ARM Calculator 2026 - Adjustable Rate Mortgage Worst-Case',
     description: 'Free ARM mortgage calculator. Instantly see your worst-case payment scenario, fully-indexed rate, and understand rate caps (5/6, 7/6 ARMs).',
 
     openGraph: {

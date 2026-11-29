@@ -10,7 +10,7 @@ const URL = 'https://usfinnexus.com/blog/fha-loan-limits-2026';
 const IMAGE = 'https://usfinnexus.com/images/fha-loan-limits-2026.webp';
 
 export const metadata: Metadata = {
-    title: 'FHA Loan Limits 2026: County Limits, High-Cost Areas & Eligibility',
+    title: 'FHA Loan Limits 2026: County Limits, High-Cost Areas &',
     description: 'Learn how FHA loan limits work in 2026, how to check your county maximum, what high-cost areas change, and how down payment, credit and debt affect approval.',
     alternates: { canonical: URL },
     openGraph: { type: 'article', title: 'FHA Loan Limits 2026: County Limits, High-Cost Areas & Eligibility', description: 'A practical HUD-based guide to 2026 FHA mortgage limits, county lookup, down payment and qualification.', url: URL, publishedTime: '2026-09-09', modifiedTime: '2026-09-09', images: [{ url: IMAGE, width: 1200, height: 630, alt: 'First-time homebuyers reviewing an FHA mortgage loan-limit worksheet' }] },

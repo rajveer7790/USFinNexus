@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = {
-    title: "Trade-In Value and Auto Loans: How Dealerships Hide Negative Equity | Guide",
+    title: "Trade-In Value and Auto Loans: How Dealerships Hide Negative",
     description: 'Never negotiate your trade-in at the same time as your new car purchase. Learn how dealerships use the "Trade-In Shell Game" to trap buyers in negative equity auto loans.',
     alternates: { canonical: 'https://usfinnexus.com/blog/car-trade-in-value-auto-loan' },
     openGraph: {
@@ -179,7 +179,16 @@ export default function BlogPost() {
 
                 <AuthorBio author={USFinNexusEditorialTeam} updatedDate="May 26, 2026" />
             </div>
-            </article>
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.consumerfinance.gov/consumer-tools/auto-loans/" target="_blank" rel="noopener noreferrer">Consumer Financial Protection Bureau, auto loans</a></li>
+                    <li><a href="https://consumer.ftc.gov/articles/buying-car" target="_blank" rel="noopener noreferrer">Federal Trade Commission, buying a car</a></li>
+                    </ul>
+                </section>
+</article>
         </div>
         <RelatedCalculators exclude={[]} limit={4} title="Related Calculators" />
         <RelatedArticles currentSlug="car-trade-in-value-auto-loan" category="Auto Loans" />

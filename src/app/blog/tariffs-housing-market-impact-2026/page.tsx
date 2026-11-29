@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = {
-    title: 'How Tariffs Are Raising Home Prices in 2026 — $10,000+ Per New Home',
+    title: 'How Tariffs Are Raising Home Prices in 2026 — $10,000+ Per',
     description: 'Steel, lumber, and aluminum tariffs are adding $9,200–$10,900 to new construction costs in 2026. How trade policy affects mortgage rates, new home supply, and your buying power.',
     alternates: { canonical: 'https://usfinnexus.com/blog/tariffs-housing-market-impact-2026' },
     openGraph: { type: 'article', title: 'How Tariffs Are Raising Home Prices in 2026', description: 'Tariffs are adding $10,000+ to new home costs. How trade policy is worsening housing affordability in 2026.', url: 'https://usfinnexus.com/blog/tariffs-housing-market-impact-2026', siteName: 'USFinNexus', images: [{ url: 'https://usfinnexus.com/icon-512.png', width: 512, height: 512, alt: 'Tariffs Housing Market Impact 2026' }] },
@@ -56,7 +56,7 @@ export default function TariffsHousingMarketBlog() {
                     <div className="flex gap-4">
                         <AlertTriangle className="w-6 h-6 shrink-0 mt-1" style={{ color: '#ff6b35' }} />
                         <div>
-                            <h3 className="font-bold mb-1 text-base">Key Takeaway</h3>
+                            <h2 className="font-bold mb-1 text-base">Key Takeaway</h2>
                             <p className="text-sm m-0">
                                 Tariffs on imported building materials are pushing up new-home prices, slowing housing starts, and contributing to mortgage rate volatility. Even if you are buying an existing home, reduced new supply puts upward pressure on prices across the board.
                             </p>

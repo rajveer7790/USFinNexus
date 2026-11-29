@@ -6,7 +6,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = {
-    title: 'FinCEN BOI Exemption for US Companies: What LLC Owners Must Know 2026',
+    title: 'FinCEN BOI Exemption for US Companies',
     description: 'The regulatory landscape has shifted dramatically in 2026. Find out how the new FinCEN domestic exemption kills BOI reporting for the vast majority of US businesses.',
     openGraph: {
         title: 'FinCEN BOI Exemption for US Companies: What LLC Owners Must Know 2026',

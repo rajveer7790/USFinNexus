@@ -1,3 +1,4 @@
+import { DEFAULT_SOCIAL_IMAGE } from '@/lib/social-image';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumbs from '@/components/Breadcrumbs';
@@ -7,15 +8,15 @@ import { calcMonthlyPI } from '@/lib/formulas';
 const SOURCE_DATE = PMMS.label;
 
 export const metadata: Metadata = {
-    title: 'Current Mortgage Rates: October 2026 Data & Context',
-    description: 'Freddie Mac weekly mortgage-rate averages for October 2026, with clear methodology, trend context and links to payment, affordability and refinance calculators.',
+    title: 'Current U.S. Mortgage Rates | Freddie Mac PMMS',
+    description: 'Freddie Mac weekly mortgage-rate averages for 30-year and 15-year fixed loans, with clear methodology, trend context and links to payment, affordability and refinance calculators.',
     alternates: { canonical: '/mortgage-rates' },
     openGraph: {
         type: 'article',
         url: 'https://usfinnexus.com/mortgage-rates',
-        title: 'Current Mortgage Rates: October 2026',
+        title: 'Current U.S. Mortgage Rates',
         description: 'Freddie Mac PMMS weekly averages, methodology and calculator links.',
-    },
+    images: [DEFAULT_SOCIAL_IMAGE],},
 };
 
 export default function MortgageRatesPage() {
@@ -25,7 +26,7 @@ export default function MortgageRatesPage() {
             <article className="prose prose-slate max-w-none">
                 <header className="fn-inner-intro not-prose mt-5">
                     <span className="fn-card-topic">Freddie Mac snapshot · {SOURCE_DATE}</span>
-                    <h1 className="text-4xl font-black text-navy-900 mt-2">Current Mortgage Rates: October 2026</h1>
+                    <h1 className="text-4xl font-black text-navy-900 mt-2">Current U.S. Mortgage Rates</h1>
                     <p className="text-lg text-gray-600 mt-3">National weekly averages are context, not a personalized lender quote.</p>
                 </header>
 

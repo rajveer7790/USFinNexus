@@ -5,7 +5,7 @@ import { completeEditorialMetadata } from '@/lib/editorial-metadata';
 const title = '2026 QBI Deduction: Permanent 20% Rule and Income Limits';
 const description = 'Understand the permanent QBI deduction, verified 2026 threshold and phase-in ranges, taxable-income limits and why an LLC does not guarantee a tax deduction.';
 const url = 'https://usfinnexus.com/articles/2026-tax-changes-20-percent-qbi-deduction-permanent';
-const image = '/images/tax_deduction_hero_1772351400720.png';
+const image = '/images/tax-deduction-hero.webp';
 export const metadata: Metadata = completeEditorialMetadata({ title, description, alternates: { canonical: url }, openGraph: { title, description, url, type: 'article', publishedTime: '2026-02-25', modifiedTime: '2026-11-17', images: [{ url: image, width: 1200, height: 630, alt: title }] } });
 export default function Page() {
 const faqs: [string, string][] = [

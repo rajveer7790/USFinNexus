@@ -1,3 +1,4 @@
+import { DEFAULT_SOCIAL_IMAGE } from '@/lib/social-image';
 import CalculatorBenchmarks from '@/components/CalculatorBenchmarks';
 import type { Metadata } from 'next';
 import Link from 'next/link';
@@ -14,7 +15,7 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 export const metadata: Metadata = {
  title, description, alternates: { canonical: url },
- openGraph: { type: 'website', title, description, url, siteName: 'USFinNexus' },
+ openGraph: { type: 'website', title, description, url, siteName: 'USFinNexus', images: [DEFAULT_SOCIAL_IMAGE],},
  twitter: { card: 'summary', title, description },
 };
 const faqs = [

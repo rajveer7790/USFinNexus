@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = {
-    title: "Dividend vs. Growth Investing: Which Strategy Wins in 2026? | Guide",
+    title: "Dividend vs. Growth Investing: Which Strategy Wins in 2026?",
     description: 'Should you invest for immediate cash flow or long-term stock appreciation? We break down the mathematical differences between Dividend and Growth investing strategies.',
     alternates: { canonical: 'https://usfinnexus.com/blog/dividend-vs-growth-investing-2026' },
     openGraph: {
@@ -196,7 +196,16 @@ export default function BlogPost() {
 
                 <AuthorBio author={USFinNexusEditorialTeam} updatedDate="May 26, 2026" />
             </div>
-            </article>
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.investor.gov/introduction-investing" target="_blank" rel="noopener noreferrer">Investor.gov, investing basics</a></li>
+                    <li><a href="https://www.irs.gov/forms-pubs/about-publication-550" target="_blank" rel="noopener noreferrer">IRS, investment income and expenses</a></li>
+                    </ul>
+                </section>
+</article>
         </div>
         <RelatedCalculators exclude={[]} limit={4} title="Related Calculators" />
         <RelatedArticles currentSlug="dividend-vs-growth-investing-2026" category="Investing" />

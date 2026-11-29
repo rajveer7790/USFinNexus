@@ -13,7 +13,7 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: 'Florida Mortgage Calculator 2026 — Hurricane Insurance & Property Taxes',
+    title: 'Florida Mortgage Calculator 2026 — Hurricane Insurance &',
     description: 'Free Florida mortgage calculator. Factors in rapidly rising FL homeowners and flood insurance, no state income tax benefit, and 2026 Florida property tax rates.',
     alternates: { canonical: 'https://usfinnexus.com/calculators/florida' },
     openGraph: {

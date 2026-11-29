@@ -1,3 +1,4 @@
+import { DEFAULT_SOCIAL_IMAGE } from '@/lib/social-image';
 import CalculatorBenchmarks from '@/components/CalculatorBenchmarks';
 import type { Metadata } from 'next';
 import Link from 'next/link';
@@ -13,7 +14,7 @@ export const metadata: Metadata = {
   title: 'Extra Payment Mortgage Calculator 2026',
   description: 'See how extra monthly mortgage payments can shorten payoff time and reduce interest. Free private calculator with amortization and scenario comparisons.',
   alternates: { canonical: 'https://usfinnexus.com/calculators/extra-payment' },
-  openGraph: { type: 'website', title: 'Extra Payment Mortgage Calculator 2026', description: 'Model extra principal payments and mortgage interest savings.', url: 'https://usfinnexus.com/calculators/extra-payment', siteName: 'USFinNexus' },
+  openGraph: { type: 'website', title: 'Extra Payment Mortgage Calculator 2026', description: 'Model extra principal payments and mortgage interest savings.', url: 'https://usfinnexus.com/calculators/extra-payment', siteName: 'USFinNexus', images: [DEFAULT_SOCIAL_IMAGE],},
   twitter: { card: 'summary_large_image', title: 'Extra Payment Mortgage Calculator 2026', description: 'Model payoff and interest savings from extra mortgage payments.' },
 };
 const faqs = [

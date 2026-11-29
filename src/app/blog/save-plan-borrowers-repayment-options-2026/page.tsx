@@ -1,3 +1,4 @@
+import { DEFAULT_SOCIAL_IMAGE } from '@/lib/social-image';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
@@ -18,7 +19,7 @@ export const metadata: Metadata = {
   title: 'SAVE Plan Borrowers: Repayment Options to Check in 2026',
   description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', title: 'SAVE Plan Borrowers: Repayment Options in 2026', description, url, siteName: 'USFinNexus', publishedTime: '2026-10-11', modifiedTime: '2026-11-29' },
+  openGraph: { type: 'article', title: 'SAVE Plan Borrowers: Repayment Options in 2026', description, url, siteName: 'USFinNexus', publishedTime: '2026-10-11', modifiedTime: '2026-11-29', images: [DEFAULT_SOCIAL_IMAGE],},
   twitter: { card: 'summary_large_image', title: 'SAVE Plan Borrowers: Repayment Options in 2026', description },
 };
 

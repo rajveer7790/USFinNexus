@@ -13,7 +13,7 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: 'Texas Mortgage Calculator 2026 — Property Taxes & No Income Tax',
+    title: 'Texas Mortgage Calculator 2026 — Property Taxes & No Income',
     description: 'Free Texas mortgage calculator. Accounts for high TX property taxes (1.6%–2.5%), no state income tax savings, and homestead exemption. Built for Texas homebuyers.',
     alternates: { canonical: 'https://usfinnexus.com/calculators/texas' },
     openGraph: {

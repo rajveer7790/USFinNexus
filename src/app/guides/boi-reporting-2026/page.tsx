@@ -14,7 +14,7 @@ export const metadata: Metadata = completeEditorialMetadata({
   title: 'BOI Reporting 2026 | FinCEN Exemptions Guide',
   description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, siteName: 'USFinNexus', images: [{ url: '/images/state_rules_hero_1772351467101.png', alt: 'Illustration of state business filing documents' }] },
+  openGraph: { type: 'article', title, description, url, siteName: 'USFinNexus', images: [{ url: '/images/state-rules-hero.webp', width: 1200, height: 630, alt: 'Illustration of state business filing documents' }] },
   twitter: { card: 'summary_large_image', title, description },
 });
 
@@ -28,7 +28,7 @@ const faq = [
 export default function BoiReporting2026Page() {
   const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([name, text]) => ({ '@type': 'Question', name, acceptedAnswer: { '@type': 'Answer', text } })) };
   return <>
-    <ArticleSchema title={title} description={description} url={url} datePublished="2026-09-05" dateModified="2026-09-05" authorName={USFinNexusEditorialTeam.name} keywords={['BOI reporting 2026', 'FinCEN exemption', 'foreign entity']}/>
+    <ArticleSchema title={title} description={description} url={url} datePublished="2026-09-05" dateModified="2026-09-05" authorName={USFinNexusEditorialTeam.name} image="https://usfinnexus.com/images/state-rules-hero.webp" keywords={['BOI reporting 2026', 'FinCEN exemption', 'foreign entity']}/>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
     <main className="max-w-4xl mx-auto px-4 py-8">
       <Breadcrumbs items={[{ name: 'Guides', item: '/guides' }, { name: 'BOI Reporting 2026', item: '/guides/boi-reporting-2026' }]} />

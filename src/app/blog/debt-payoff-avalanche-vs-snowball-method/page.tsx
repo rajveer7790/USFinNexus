@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = completeEditorialMetadata({
-    title: "Debt Payoff Methods: The Math vs. The Psychology of Avalanche & | Guide",
+    title: "Debt Payoff: Avalanche vs. Snowball Method",
     description: 'Are you trying to pay off student loans, car notes, and credit cards? Understand the exact mathematical difference between the Debt Avalanche and Debt Snowball methods.',
     alternates: { canonical: 'https://usfinnexus.com/blog/debt-payoff-avalanche-vs-snowball-method' },
     openGraph: {
@@ -187,7 +187,16 @@ export default function BlogPost() {
                 <AuthorBio author={USFinNexusEditorialTeam} updatedDate="May 26, 2026" />
             </div>
             <ContextualInternalLinks currentSlug="debt-payoff-avalanche-vs-snowball-method" />
-            </article>
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.consumerfinance.gov/consumer-tools/" target="_blank" rel="noopener noreferrer">Consumer Financial Protection Bureau, financial resources</a></li>
+                    <li><a href="https://consumer.ftc.gov/" target="_blank" rel="noopener noreferrer">Federal Trade Commission, consumer advice</a></li>
+                    </ul>
+                </section>
+</article>
         </div>
 
 

@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = completeEditorialMetadata({
-    title: "Portfolio Loans & Non-QM Mortgages: The 2026 Freelancer Guide | Guide",
+    title: "Portfolio Loans & Non-QM Mortgages: The 2026 Freelancer",
     description: 'If you are self-employed or a freelancer, traditional banks will deny your mortgage. Learn how to use Bank Statement Loans and Non-QM mortgages to buy a house without a W-2.',
     alternates: { canonical: 'https://usfinnexus.com/blog/portfolio-loans-non-qm-mortgages-2026' },
     openGraph: {
@@ -130,7 +130,16 @@ export default function BlogPost() {
                 <AuthorBio author={USFinNexusEditorialTeam} updatedDate="May 26, 2026" />
             </div>
             <ContextualInternalLinks currentSlug="portfolio-loans-non-qm-mortgages-2026" />
-            </article>
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.consumerfinance.gov/owning-a-home/" target="_blank" rel="noopener noreferrer">Consumer Financial Protection Bureau, owning a home</a></li>
+                    <li><a href="https://www.hud.gov/buying" target="_blank" rel="noopener noreferrer">HUD, buying a home</a></li>
+                    </ul>
+                </section>
+</article>
         </div>
 
 

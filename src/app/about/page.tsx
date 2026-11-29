@@ -1,3 +1,4 @@
+import { DEFAULT_SOCIAL_IMAGE } from '@/lib/social-image';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Shield, CheckCircle2, BookOpen, Database, Lock } from 'lucide-react';
@@ -12,7 +13,7 @@ export const metadata: Metadata = {
         title: 'About USFinNexus: Mission & Editorial Standards',
         description: 'Learn about USFinNexus calculator methodology, primary data sources, privacy approach and editorial standards.',
         url: 'https://usfinnexus.com/about',
-    },
+    images: [DEFAULT_SOCIAL_IMAGE],},
     twitter: {
         card: 'summary',
         title: 'About USFinNexus: Mission & Editorial Standards',

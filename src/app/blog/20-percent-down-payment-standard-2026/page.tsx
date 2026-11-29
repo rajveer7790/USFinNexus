@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = completeEditorialMetadata({
-    title: "Is 20% Down Still the Golden Standard in 2026? The PMI Myth | Guide",
+    title: "Is 20% Down Still the Golden Standard in 2026? The PMI Myth",
     description: 'The 20% down payment rule is outdated. Discover why the average first-time buyer in 2026 puts down just 6%, the real cost of PMI, and how waiting to save 20% can cost you thousands in lost equity.',
     alternates: { canonical: 'https://usfinnexus.com/blog/20-percent-down-payment-standard-2026' },
     openGraph: {
@@ -92,7 +92,7 @@ export default function BlogPost() {
                     <div className="grid sm:grid-cols-2 gap-6 my-8 not-prose">
                         <div className="bg-white border border-gray-200 rounded-xl p-6 shadow-sm hover:border-blue-300 transition-colors">
                             <Home className="w-8 h-8 text-blue-600 mb-3" />
-                            <h4 className="font-bold text-lg mb-1 text-navy-900">Conventional 97 Loan</h4>
+                            <h3 className="font-bold text-lg mb-1 text-navy-900">Conventional 97 Loan</h3>
                             <span className="inline-block px-2 py-1 bg-blue-100 text-blue-800 text-xs font-bold rounded mb-3">3.0% Minimum Down</span>
                             <p className="text-gray-600 text-sm">
                                 Backed by Fannie Mae and Freddie Mac, these loans require just 3% down for first-time buyers. They require higher credit scores (typically 620+) but offer better long-term PMI cancellation rules.
@@ -248,7 +248,16 @@ export default function BlogPost() {
                     </div>
 
                 <ContextualInternalLinks currentSlug="20-percent-down-payment-standard-2026" />
-            </article>
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.consumerfinance.gov/owning-a-home/" target="_blank" rel="noopener noreferrer">Consumer Financial Protection Bureau, owning a home</a></li>
+                    <li><a href="https://www.hud.gov/buying" target="_blank" rel="noopener noreferrer">HUD, buying a home</a></li>
+                    </ul>
+                </section>
+</article>
 
                 <div className="mt-16">
 

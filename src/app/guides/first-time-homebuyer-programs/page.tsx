@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import Link from 'next/link';
+import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = {
     title: 'First-Time Homebuyer Programs 2026',
@@ -11,18 +12,20 @@ export const metadata: Metadata = {
         title: 'First-Time Homebuyer Programs 2026 | Down Payment Assistance',
         description: 'Every grant, loan, and assistance program available to first-time buyers in 2026. Federal, state, and local options.',
         url: 'https://usfinnexus.com/guides/first-time-homebuyer-programs',
-        images: [{ url: 'https://usfinnexus.com/icon-512.png', width: 512, height: 512, alt: 'First-Time Homebuyer Programs 2026 — USFinNexus' }],
+        images: [{ url: 'https://usfinnexus.com/images/2027-conforming-loan-limits.webp', width: 1200, height: 630, alt: 'First-Time Homebuyer Programs 2026 — USFinNexus' }],
     },
     twitter: {
         card: 'summary_large_image',
         title: 'First-Time Homebuyer Programs 2026 | Down Payment Help',
         description: 'Grants, down payment assistance, and loan programs for first-time buyers in 2026. Full guide.',
-        images: ['https://usfinnexus.com/icon-512.png'],
+        images: ['https://usfinnexus.com/images/2027-conforming-loan-limits.webp'],
     },
 };
 
 export default function FirstTimeProgramsPage() {
     return (
+        <>
+            <ArticleSchema title="First-Time Homebuyer Programs 2026" description="A guide to federal, state, and local first-time homebuyer grants, down-payment assistance, and loan programs." url="https://usfinnexus.com/guides/first-time-homebuyer-programs" datePublished="2026-08-09" dateModified="2026-11-29" authorName="USFinNexus Editorial Team" image="https://usfinnexus.com/images/2027-conforming-loan-limits.webp" keywords={['first-time homebuyer programs 2026', 'down payment assistance', 'homebuyer grants']} />
         <main className="bg-white min-h-screen py-8">
             <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
                 <Breadcrumbs items={[{ name: 'Guides', item: '/guides' }, { name: 'First-Time Homebuyer Programs', item: '/guides/first-time-homebuyer-programs' }]} />
@@ -45,7 +48,7 @@ export default function FirstTimeProgramsPage() {
                 </div>
 
                 <h2>1. Federal Loan Programs (Low or No Down Payment)</h2>
-                
+
                 <h3>FHA Loans (3.5% Down)</h3>
                 <p>
                     Backed by the Federal Housing Administration, this is the most popular program in America. It allows you to buy a home with just 3.5% down and is incredibly forgiving on credit scores (accepting scores as low as 580). The downside is mandatory Mortgage Insurance Premium (MIP). Calculate your payments on our <Link href="/calculators/fha" className="text-blue-600 hover:underline">FHA Calculator</Link>.
@@ -101,7 +104,16 @@ export default function FirstTimeProgramsPage() {
                 <p>
                     To find the exact grants available to you, search Google for &quot;[Your State] Housing Finance Agency&quot; (e.g., &quot;Texas State Affordable Housing Corporation&quot;). Before applying, map out your budget using our <Link href="/calculators/affordability" className="text-blue-600 hover:underline">CFPB Affordability Calculator</Link> to ensure you don&apos;t overextend yourself.
                 </p>
-            </article>
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.hud.gov/housing-counseling" target="_blank" rel="noopener noreferrer">HUD, homeownership assistance</a></li>
+                    <li><a href="https://www.irs.gov/publications/p590b" target="_blank" rel="noopener noreferrer">IRS, Publication 590-B on distributions</a></li>
+                    </ul>
+                </section>
+</article>
         </main>
+        </>
     );
 }

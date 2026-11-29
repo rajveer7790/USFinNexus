@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = {
-    title: "How to Buy a House with Bad Credit in 2026: FHA & Manual | Guide",
+    title: "Buy a House with Bad Credit: FHA & Manual Underwriting",
     description: 'You do not need a 700 credit score to buy a home. Learn the exact government loan loopholes and rapid rescore strategies designed for buyers with bad credit.',
     alternates: { canonical: 'https://usfinnexus.com/blog/how-to-buy-a-house-with-bad-credit' },
     openGraph: {
@@ -176,7 +176,16 @@ export default function BlogPost() {
 
                 <AuthorBio author={USFinNexusEditorialTeam} updatedDate="May 26, 2026" />
             </div>
-            </article>
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.consumerfinance.gov/consumer-tools/" target="_blank" rel="noopener noreferrer">Consumer Financial Protection Bureau, financial resources</a></li>
+                    <li><a href="https://consumer.ftc.gov/" target="_blank" rel="noopener noreferrer">Federal Trade Commission, consumer advice</a></li>
+                    </ul>
+                </section>
+</article>
             <div className="mt-16">
                 <RelatedCalculators exclude={['/calculators/mortgage']} limit={4} title="Related Calculators" />
                 <RelatedArticles currentSlug="how-to-buy-a-house-with-bad-credit" category="Credit & Financing" />

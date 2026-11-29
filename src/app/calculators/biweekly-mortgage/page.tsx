@@ -1,3 +1,4 @@
+import { DEFAULT_SOCIAL_IMAGE } from '@/lib/social-image';
 import CalculatorBenchmarks from '@/components/CalculatorBenchmarks';
 import type { Metadata } from 'next';
 import Link from 'next/link';
@@ -13,7 +14,7 @@ export const metadata: Metadata = {
   title: 'Biweekly Mortgage Calculator 2026',
   description: 'Compare monthly and biweekly mortgage payments, extra principal and estimated interest savings with a free no-signup calculator.',
   alternates: { canonical: 'https://usfinnexus.com/calculators/biweekly-mortgage' },
-  openGraph: { type: 'website', title: 'Biweekly Mortgage Calculator 2026', description: 'Compare biweekly payment schedules and mortgage payoff timing.', url: 'https://usfinnexus.com/calculators/biweekly-mortgage', siteName: 'USFinNexus' },
+  openGraph: { type: 'website', title: 'Biweekly Mortgage Calculator 2026', description: 'Compare biweekly payment schedules and mortgage payoff timing.', url: 'https://usfinnexus.com/calculators/biweekly-mortgage', siteName: 'USFinNexus', images: [DEFAULT_SOCIAL_IMAGE],},
   twitter: { card: 'summary_large_image', title: 'Biweekly Mortgage Calculator 2026', description: 'Model biweekly mortgage payments and payoff savings.' },
 };
 const faqs = [

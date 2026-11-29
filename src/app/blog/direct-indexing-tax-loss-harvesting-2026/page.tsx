@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = {
-    title: "Direct Indexing & Tax-Loss Harvesting: The 2026 Guide | Guide",
+    title: "Direct Indexing & Tax-Loss Harvesting: The 2026 Guide",
     description: 'Why are wealthy investors abandoning traditional ETFs? Learn how Direct Indexing algorithms use micro-losses to generate massive tax deductions on your portfolio.',
     alternates: { canonical: 'https://usfinnexus.com/blog/direct-indexing-tax-loss-harvesting-2026' },
     openGraph: {
@@ -203,7 +203,16 @@ export default function BlogPost() {
 
                 <AuthorBio author={USFinNexusEditorialTeam} updatedDate="May 26, 2026" />
             </div>
-            </article>
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.investor.gov/introduction-investing" target="_blank" rel="noopener noreferrer">Investor.gov, investing basics</a></li>
+                    <li><a href="https://www.irs.gov/forms-pubs/about-publication-550" target="_blank" rel="noopener noreferrer">IRS, investment income and expenses</a></li>
+                    </ul>
+                </section>
+</article>
         </div>
         <RelatedCalculators exclude={[]} limit={4} title="Related Calculators" />
         <RelatedArticles currentSlug="direct-indexing-tax-loss-harvesting-2026" category="Advanced Investing" />

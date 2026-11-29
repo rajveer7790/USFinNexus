@@ -1,3 +1,4 @@
+import { DEFAULT_SOCIAL_IMAGE } from '@/lib/social-image';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 
@@ -9,7 +10,7 @@ export const metadata: Metadata = {
         title: 'Income Needed to Buy a House by State',
         description: 'See the exact salary required to buy a home in California vs Texas vs Florida.',
         url: 'https://usfinnexus.com/data/home-affordability-by-state',
-    },
+    images: [DEFAULT_SOCIAL_IMAGE],},
 };
 
 export default function AffordabilityByStatePage() {

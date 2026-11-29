@@ -7,6 +7,7 @@ import CalculatorFAQ from '@/components/CalculatorFAQ';
 const url = 'https://usfinnexus.com/blog/credit-card-dispute-chargeback-2026';
 const image = 'https://usfinnexus.com/images/credit-card-dispute-chargeback-2026.webp';
 const title = 'Credit Card Dispute 2026: Chargeback Steps, 60-Day Rule and Evidence';
+const metadataTitle = 'Credit Card Dispute 2026: Chargeback Steps and Evidence';
 const description = 'Learn how to dispute a credit card charge in 2026, protect Fair Credit Billing Act rights, organize evidence and handle merchant or issuer responses.';
 const faqs = [
   { question: 'How long do I have to dispute a credit card billing error?', answer: 'For Fair Credit Billing Act protections, send a written billing-error notice so the issuer receives it within 60 days after the first statement containing the error. Network and issuer policies may offer other windows, but do not rely on them instead of the statutory process.' },
@@ -18,11 +19,11 @@ const faqs = [
 ];
 
 export const metadata: Metadata = {
-  title,
+  title: metadataTitle,
   description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, siteName: 'USFinNexus', images: [{ url: image, width: 1200, height: 630, alt: 'Credit card statement, magnifying glass and secure dispute checklist' }] },
-  twitter: { card: 'summary_large_image', title, description, images: [image] }
+  openGraph: { type: 'article', title: metadataTitle, description, url, siteName: 'USFinNexus', images: [{ url: image, width: 1200, height: 630, alt: 'Credit card statement, magnifying glass and secure dispute checklist' }] },
+  twitter: { card: 'summary_large_image', title: metadataTitle, description, images: [image] }
 };
 
 export default function Page() {

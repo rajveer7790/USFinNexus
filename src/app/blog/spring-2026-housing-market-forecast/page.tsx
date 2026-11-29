@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = completeEditorialMetadata({
-    title: 'Spring 2026 Housing Market Forecast: Rates, Prices & Buyer Strategy',
+    title: 'Spring 2026 Housing Market Forecast: Rates, Prices & Buyer',
     description: 'Spring 2026 housing market analysis: mortgage rate outlook, home price trends, inventory data by region, and expert strategy for buyers and sellers navigating this market.',
     alternates: { canonical: 'https://usfinnexus.com/blog/spring-2026-housing-market-forecast' },
     openGraph: { type: 'article', title: 'Spring 2026 Housing Market Forecast', description: 'Mortgage rates, home prices, inventory, and the best buyer/seller strategy for spring 2026.', url: 'https://usfinnexus.com/blog/spring-2026-housing-market-forecast', siteName: 'USFinNexus', images: [{ url: 'https://usfinnexus.com/icon-512.png', width: 512, height: 512, alt: 'Spring 2026 Housing Market Forecast' }] },
@@ -56,7 +56,7 @@ export default function SpringHousingMarketBlog() {
                     <div className="flex gap-4">
                         <TrendingUp className="w-6 h-6 shrink-0 mt-1" style={{ color: '#0da6f2' }} />
                         <div>
-                            <h3 className="font-bold mb-1 text-base">Spring 2026 Market Snapshot</h3>
+                            <h2 className="font-bold mb-1 text-base">Spring 2026 Market Snapshot</h2>
                             <div className="grid grid-cols-2 gap-2 text-sm mt-2">
                                 <div><strong>30-yr Rate:</strong> 6.45%</div>
                                 <div><strong>15-yr Rate:</strong> 5.60%</div>

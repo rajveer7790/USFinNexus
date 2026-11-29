@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = {
-    title: "Short-Term Rental Regulations in 2026: Is the Airbnb Arbitrage | Guide",
+    title: "Short-Term Rental Rules 2026: Is Airbnb Arbitrage Dead?",
     description: 'Cities across the USA are cracking down on short-term rentals in 2026. We analyze the new laws, the death of Airbnb arbitrage, and the pivot to mid-term rentals.',
     alternates: { canonical: 'https://usfinnexus.com/blog/short-term-rental-regulations-2026' },
     openGraph: {
@@ -17,13 +17,13 @@ export const metadata: Metadata = {
         url: 'https://usfinnexus.com/blog/short-term-rental-regulations-2026',
         type: 'article',
         siteName: 'USFinNexus',
-        images: [{ url: 'https://usfinnexus.com/images/short_term_rental_2026.png', width: 1200, height: 630, alt: 'Short Term Rentals 2026' }],
+        images: [{ url: 'https://usfinnexus.com/images/short-term-rental-regulations-2026.webp', width: 1200, height: 630, alt: 'Short Term Rentals 2026' }],
     },
     twitter: {
         card: 'summary_large_image',
         title: 'Short-Term Rental Laws 2026: Is Airbnb Arbitrage Dead?',
         description: 'With massive crackdowns across the US, what is the future for short-term real estate investors?',
-        images: ['https://usfinnexus.com/images/short_term_rental_2026.png'],
+        images: ['https://usfinnexus.com/images/short-term-rental-regulations-2026.webp'],
     },
 };
 
@@ -250,7 +250,16 @@ export default function STRRegulationsBlog() {
 
                 <AuthorBio author={USFinNexusEditorialTeam} updatedDate="May 16, 2026" />
                 </div>
-            </article>
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.consumerfinance.gov/owning-a-home/" target="_blank" rel="noopener noreferrer">Consumer Financial Protection Bureau, owning a home</a></li>
+                    <li><a href="https://www.hud.gov/buying" target="_blank" rel="noopener noreferrer">HUD, buying a home</a></li>
+                    </ul>
+                </section>
+</article>
 
             <div className="mt-16">
                 <RelatedCalculators exclude={[]} limit={4} title="Real Estate Investment Tools" />

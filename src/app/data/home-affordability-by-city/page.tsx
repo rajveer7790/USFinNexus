@@ -1,3 +1,4 @@
+import { DEFAULT_SOCIAL_IMAGE } from '@/lib/social-image';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 
@@ -9,7 +10,7 @@ export const metadata: Metadata = {
         title: 'Home Affordability Index by City',
         description: 'Discover the most and least affordable cities in America based on localized income data.',
         url: 'https://usfinnexus.com/data/home-affordability-by-city',
-    },
+    images: [DEFAULT_SOCIAL_IMAGE],},
 };
 
 export default function AffordabilityByCityPage() {

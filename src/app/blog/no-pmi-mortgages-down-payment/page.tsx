@@ -9,7 +9,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = completeEditorialMetadata({
-    title: "No PMI Mortgages: How to Buy a House Without 20% Down | Guide",
+    title: "No PMI Mortgages: How to Buy a House Without 20% Down",
     description: 'Avoid Private Mortgage Insurance without draining your savings. Explore Lender-Paid PMI, Piggyback loans, VA loans, and specialized physician programs for 2026.',
     openGraph: {
         title: 'No PMI Mortgages: How to Buy a House Without 20% Down',
@@ -121,9 +121,9 @@ export default function PostComponent() {
                     </p>
 
                     <div className="my-10 p-6 bg-gradient-to-r from-blue-900 to-indigo-900 rounded-xl text-white shadow-lg">
-                        <h4 className="text-xl font-bold mb-2 flex items-center gap-2">
+                        <h3 className="text-xl font-bold mb-2 flex items-center gap-2">
                             <Calculator className="w-5 h-5" /> Calculate Your PMI Costs
-                        </h4>
+                        </h3>
                         <p className="text-blue-100 mb-4 text-sm">
                             Want to know exactly how much PMI will cost you over the next 5 years? Use our PMI Calculator to model your exact down payment percentage and see the financial impact.
                         </p>
@@ -151,7 +151,16 @@ export default function PostComponent() {
                     </p>
 
                 <ContextualInternalLinks currentSlug="no-pmi-mortgages-down-payment" showBlogs showCalculators />
-                </article>
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.consumerfinance.gov/owning-a-home/" target="_blank" rel="noopener noreferrer">Consumer Financial Protection Bureau, owning a home</a></li>
+                    <li><a href="https://www.hud.gov/buying" target="_blank" rel="noopener noreferrer">HUD, buying a home</a></li>
+                    </ul>
+                </section>
+</article>
 
                 <div className="mt-16">
 

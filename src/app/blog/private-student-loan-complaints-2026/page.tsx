@@ -7,6 +7,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import EditorialImage from '@/components/EditorialImage';
 
 const title = 'Private Student Loan Complaints: What the 2026 CFPB Report Found';
+const metadataTitle = 'Private Student Loan Complaints: 2026 CFPB Report';
 const description = 'The CFPB’s November 19 report logged about 4,500 private student loan complaints. See the response delays, risks and borrower action steps.';
 const url = 'https://usfinnexus.com/blog/private-student-loan-complaints-2026';
 const image = 'https://usfinnexus.com/images/private-student-loan-complaints-2026.webp';
@@ -22,9 +23,9 @@ const faqs = [
 ];
 
 export const metadata: Metadata = completeEditorialMetadata({
-  title, description, alternates: { canonical: url },
-  openGraph: { type: 'article', locale: 'en_US', title, description, url, siteName: 'USFinNexus', publishedTime: date, modifiedTime: date, images: [{ url: image, width: 1200, height: 630, alt }] },
-  twitter: { card: 'summary_large_image', title, description, images: [{ url: image, alt }] },
+  title: metadataTitle, description, alternates: { canonical: url },
+  openGraph: { type: 'article', locale: 'en_US', title: metadataTitle, description, url, siteName: 'USFinNexus', publishedTime: date, modifiedTime: date, images: [{ url: image, width: 1200, height: 630, alt }] },
+  twitter: { card: 'summary_large_image', title: metadataTitle, description, images: [{ url: image, alt }] },
 });
 
 export default function PrivateStudentLoanComplaintsPage() {

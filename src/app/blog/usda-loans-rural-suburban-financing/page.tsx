@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = {
-    title: "USDA Loans 2026: The Secret 100% Financing Zero Down Mortgage | Guide",
+    title: "USDA Loans 2026: The Secret 100% Financing Zero Down",
     description: 'You do not have to buy a farm to get a USDA loan. Learn how to secure a 0% down mortgage in suburban areas in 2026. Explore income limits and map eligibility.',
     openGraph: {
         title: 'USDA Loans 2026: The Secret 100% Financing Zero Down Mortgage',
@@ -169,7 +169,16 @@ export default function PostComponent() {
                     </p>
 
                 <ContextualInternalLinks currentSlug="usda-loans-rural-suburban-financing" showBlogs showCalculators />
-                </article>
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-guaranteed-loan-program" target="_blank" rel="noopener noreferrer">USDA Rural Development, guaranteed home loans</a></li>
+                    <li><a href="https://www.rd.usda.gov/programs-services/single-family-housing-programs" target="_blank" rel="noopener noreferrer">USDA Rural Development, housing programs</a></li>
+                    </ul>
+                </section>
+</article>
 
                 <div className="mt-16">
 

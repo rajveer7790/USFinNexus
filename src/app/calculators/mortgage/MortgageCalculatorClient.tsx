@@ -578,9 +578,9 @@ export default function MortgageCalculator({
                                     <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
                                         {/* FHA Badge */}
                                         <div className={`p-3 rounded-xl border ${summary.loanAmount <= US_MORTGAGE_CONSTANTS.FHA_FLOOR && summary.downPaymentPercent >= 3.5 ? 'border-green-300 bg-green-50' : 'border-gray-200 bg-gray-50'}`}>
-                                            <h4 className="text-xs font-bold mb-1 flex items-center gap-1">
+                                            <h3 className="text-xs font-bold mb-1 flex items-center gap-1">
                                                 {summary.loanAmount <= US_MORTGAGE_CONSTANTS.FHA_FLOOR && summary.downPaymentPercent >= 3.5 ? <span className="text-green-600 font-bold">Compare FHA costs</span> : <span className="text-gray-500 font-bold">Check county limits</span>}
-                                            </h4>
+                                            </h3>
                                             <p className="text-xs text-gray-500">
                                                 FHA loans require 3.5% down and loan amounts under the floor. {summary.downPaymentPercent < 3.5 ? 'Increase down payment to 3.5%.' : ''}
                                             </p>
@@ -588,9 +588,9 @@ export default function MortgageCalculator({
 
                                         {/* VA Badge */}
                                         <div className={`p-3 rounded-xl border ${summary.loanAmount <= US_MORTGAGE_CONSTANTS.VA_BASELINE ? 'border-blue-300 bg-blue-50' : 'border-gray-200 bg-gray-50'}`}>
-                                            <h4 className="text-xs font-bold mb-1 flex items-center gap-1">
+                                            <h3 className="text-xs font-bold mb-1 flex items-center gap-1">
                                                 {summary.loanAmount <= US_MORTGAGE_CONSTANTS.VA_BASELINE ? <span className="text-blue-600 font-bold">🎖️ VA Loan Eligible</span> : <span className="text-gray-500 font-bold">❌ VA Loan Ineligible</span>}
-                                            </h4>
+                                            </h3>
                                             <p className="text-xs text-gray-500">
                                                 For eligible veterans, 0% down is allowed up to baseline.
                                             </p>

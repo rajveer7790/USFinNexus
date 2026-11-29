@@ -173,7 +173,16 @@ export default function BlogPost() {
                 <AuthorBio author={USFinNexusEditorialTeam} updatedDate="March 12, 2026" />
                 <div className="mt-8 text-sm text-slate-600 border-t pt-6"><p><strong>Sources and disclaimer:</strong> Your servicer’s statement controls the exact allocation of payments, fees and escrow. Use the <Link href="/calculators/amortization" className="text-blue-700 underline">amortization calculator</Link> for planning; results are illustrative and not a payoff quote or financial advice.</p></div>
             </div>
-            </article>
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.consumerfinance.gov/owning-a-home/" target="_blank" rel="noopener noreferrer">Consumer Financial Protection Bureau, owning a home</a></li>
+                    <li><a href="https://www.hud.gov/buying" target="_blank" rel="noopener noreferrer">HUD, buying a home</a></li>
+                    </ul>
+                </section>
+</article>
         </div>
         <RelatedCalculators exclude={['/calculators/mortgage']} limit={4} title="Related Calculators" />
         <RelatedArticles currentSlug="mortgage-amortization-schedule-guide" category="Education" />

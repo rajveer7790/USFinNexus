@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = completeEditorialMetadata({
-    title: "The 2026 Crypto Tax Guide: What the IRS New Rules Mean for You | Guide",
+    title: "Crypto Tax Guide 2026: IRS Rules",
     description: 'The Wild West is officially over. Learn how the new IRS Form 1099-DA changes crypto taxes in 2026, and how staking, mining, and airdrops are taxed.',
     alternates: { canonical: 'https://usfinnexus.com/blog/crypto-tax-guide-2026' },
     openGraph: {
@@ -189,7 +189,16 @@ export default function BlogPost() {
                 <AuthorBio author={USFinNexusEditorialTeam} updatedDate="May 26, 2026" />
             </div>
             <ContextualInternalLinks currentSlug="crypto-tax-guide-2026" />
-            </article>
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.irs.gov/businesses/small-businesses-self-employed/digital-assets" target="_blank" rel="noopener noreferrer">IRS, digital assets</a></li>
+                    <li><a href="https://www.irs.gov/forms-pubs/about-form-1099-da" target="_blank" rel="noopener noreferrer">IRS, Form 1099-DA</a></li>
+                    </ul>
+                </section>
+</article>
         </div>
 
 

@@ -14,7 +14,7 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: 'Options Profit & Loss Calculator — Call & Put Payoff Visualizer',
+    title: 'Options Profit & Loss Calculator — Call & Put Payoff',
     description: 'Visualize your options trade before placing it. Calculate max profit, max loss, and break-even prices for calls, puts, and spreads. Free options profit calculator.',
     alternates: { canonical: 'https://usfinnexus.com/calculators/options-profit' },
     openGraph: {

@@ -2,10 +2,11 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ReviewedGuide from '@/components/ReviewedGuide';
 const title = "Social Security COLA 2027: Confirmed 3.6% Increase and Payment Planning";
+const metadataTitle = "Social Security COLA 2027: 3.6% Increase";
 const description = "SSA confirms a 3.6% Social Security COLA for 2027. Compare gross benefit and estimated bank deposit changes after the standard Medicare Part B premium.";
 const url = 'https://usfinnexus.com/blog/social-security-cola-2027';
 const image = '/images/social-security-cola-2027.webp';
-export const metadata: Metadata = { title, description, alternates: { canonical: url }, openGraph: { title, description, url, type: 'article', publishedTime: '2026-09-12', modifiedTime: '2026-11-28', images: [{ url: image, width: 1200, height: 630 }] }, twitter: { card: 'summary_large_image', title, description, images: [image] } };
+export const metadata: Metadata = { title: metadataTitle, description, alternates: { canonical: url }, openGraph: { title: metadataTitle, description, url, type: 'article', publishedTime: '2026-09-12', modifiedTime: '2026-11-28', images: [{ url: image, width: 1200, height: 630 }] }, twitter: { card: 'summary_large_image', title: metadataTitle, description, images: [image] } };
 export default function Page() {
  const faqs: [string,string][] = [
  ['What is the official Social Security COLA for 2027?', 'SSA has confirmed a 3.6% cost-of-living adjustment for 2027. Earlier forecasts and this article’s original pre-announcement discussion have been superseded by the official announcement.'],

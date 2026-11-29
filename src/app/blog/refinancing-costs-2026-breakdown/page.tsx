@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = {
-    title: "Refinancing Costs 2026: Itemized Breakdown of Hidden Fees | Guide",
+    title: "Refinancing Costs 2026: Itemized Breakdown of Hidden Fees",
     description: 'Do not get scammed by hidden mortgage fees. Learn exactly what refinancing costs in 2026, which fees are negotiable, and how to spot predatory lending.',
     openGraph: {
         title: 'Refinancing Costs 2026: Itemized Breakdown of Hidden Fees',
@@ -183,7 +183,16 @@ export default function PostComponent() {
                     </p>
 
                 <ContextualInternalLinks currentSlug="refinancing-costs-2026-breakdown" showBlogs showCalculators />
-                </article>
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.consumerfinance.gov/owning-a-home/" target="_blank" rel="noopener noreferrer">Consumer Financial Protection Bureau, owning a home</a></li>
+                    <li><a href="https://www.hud.gov/buying" target="_blank" rel="noopener noreferrer">HUD, buying a home</a></li>
+                    </ul>
+                </section>
+</article>
 
                 <div className="mt-16">
 

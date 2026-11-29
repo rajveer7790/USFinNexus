@@ -9,7 +9,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = completeEditorialMetadata({
-    title: "Streamline Refinance 2026: Fast Track for FHA, VA, & USDA Loans | Guide",
+    title: "Streamline Refinance 2026: Fast Track for FHA, VA, & USDA",
     description: 'Learn how to bypass appraisals, skip income verification, and secure a lower mortgage rate in weeks using a government Streamline Refinance program.',
     openGraph: {
         title: 'Streamline Refinance 2026: Fast Track for FHA, VA, & USDA Loans',
@@ -186,7 +186,16 @@ export default function PostComponent() {
                     </p>
 
                 <ContextualInternalLinks currentSlug="streamline-refinance-fha-va-usda" showBlogs showCalculators />
-                </article>
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.consumerfinance.gov/owning-a-home/" target="_blank" rel="noopener noreferrer">Consumer Financial Protection Bureau, owning a home</a></li>
+                    <li><a href="https://www.hud.gov/buying" target="_blank" rel="noopener noreferrer">HUD, buying a home</a></li>
+                    </ul>
+                </section>
+</article>
 
                 <div className="mt-16">
 

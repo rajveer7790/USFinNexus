@@ -1,3 +1,4 @@
+import { DEFAULT_SOCIAL_IMAGE } from '@/lib/social-image';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import PaycheckClient from './PaycheckClient';
@@ -5,7 +6,7 @@ import PaycheckClient from './PaycheckClient';
 const url = 'https://usfinnexus.com/calculators/paycheck';
 const title = '2026 Paycheck Calculator: Salary & Hourly Take-Home Pay';
 const description = 'Estimate weekly, biweekly, semimonthly or monthly take-home pay from salary or hourly wages using 2026 federal withholding and payroll deductions.';
-export const metadata: Metadata = { title, description, alternates: { canonical: url }, openGraph: { title, description, url } };
+export const metadata: Metadata = { title, description, alternates: { canonical: url }, openGraph: { title, description, url, images: [DEFAULT_SOCIAL_IMAGE],} };
 
 export default function PaycheckPage() {
     return <div className="max-w-6xl mx-auto px-4 py-10">

@@ -1,3 +1,4 @@
+import { DEFAULT_SOCIAL_IMAGE } from '@/lib/social-image';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
@@ -17,7 +18,7 @@ export const metadata: Metadata = {
   title: 'Mortgage Rates in October 2026: Latest Published Averages',
   description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', title: 'Mortgage Rates in October 2026', description, url, siteName: 'USFinNexus' },
+  openGraph: { type: 'article', title: 'Mortgage Rates in October 2026', description, url, siteName: 'USFinNexus', images: [DEFAULT_SOCIAL_IMAGE],},
   twitter: { card: 'summary_large_image', title: 'Mortgage Rates in October 2026', description },
 };
 

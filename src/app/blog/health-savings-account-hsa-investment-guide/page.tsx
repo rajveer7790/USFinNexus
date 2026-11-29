@@ -121,7 +121,16 @@ export default function BlogPost() {
 
                 <AuthorBio author={USFinNexusEditorialTeam} updatedDate="July 7, 2026" />
             </div>
-            </article>
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.irs.gov/publications/p969" target="_blank" rel="noopener noreferrer">IRS, Publication 969 on HSAs</a></li>
+                    <li><a href="https://www.irs.gov/newsroom/2026-hsa-and-high-deductible-health-plan-amounts" target="_blank" rel="noopener noreferrer">IRS, HSA contribution limits</a></li>
+                    </ul>
+                </section>
+</article>
         </div>
         <RelatedCalculators exclude={[]} limit={4} title="Related Calculators" />
         <RelatedArticles currentSlug="health-savings-account-hsa-investment-guide" category="Personal Finance" />

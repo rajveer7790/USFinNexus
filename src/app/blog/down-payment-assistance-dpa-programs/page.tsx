@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = completeEditorialMetadata({
-    title: "Down Payment Assistance (DPA) Programs: The 2026 Guide | Guide",
+    title: "Down Payment Assistance (DPA) Programs: The 2026 Guide",
     description: 'Stop waiting years to save 20%. Learn how state and federal Down Payment Assistance (DPA) programs can give you free grants or forgivable loans to buy a house in 2026.',
     alternates: { canonical: 'https://usfinnexus.com/blog/down-payment-assistance-dpa-programs' },
     openGraph: {
@@ -185,7 +185,16 @@ export default function BlogPost() {
                 <AuthorBio author={USFinNexusEditorialTeam} updatedDate="May 26, 2026" />
             </div>
             <ContextualInternalLinks currentSlug="down-payment-assistance-dpa-programs" />
-            </article>
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.hud.gov/buying/loans" target="_blank" rel="noopener noreferrer">HUD, homebuying programs</a></li>
+                    <li><a href="https://www.consumerfinance.gov/owning-a-home/" target="_blank" rel="noopener noreferrer">Consumer Financial Protection Bureau, buying a house</a></li>
+                    </ul>
+                </section>
+</article>
         </div>
 
 

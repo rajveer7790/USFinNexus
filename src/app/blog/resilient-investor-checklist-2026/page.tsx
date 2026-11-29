@@ -1,3 +1,4 @@
+import { DEFAULT_SOCIAL_IMAGE } from '@/lib/social-image';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
@@ -17,7 +18,7 @@ export const metadata: Metadata = {
   title: 'Resilient Investor Checklist for 2026: A Practical Plan',
   description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', title: 'Resilient Investor Checklist for 2026', description, url, siteName: 'USFinNexus' },
+  openGraph: { type: 'article', title: 'Resilient Investor Checklist for 2026', description, url, siteName: 'USFinNexus', images: [DEFAULT_SOCIAL_IMAGE],},
   twitter: { card: 'summary_large_image', title: 'Resilient Investor Checklist for 2026', description },
 };
 
@@ -50,7 +51,16 @@ export default function Page() {
         <CalculatorFAQ faqs={faqs} title="Investor Checklist FAQs" />
         <h2>Disclaimer</h2>
         <p>This checklist is general financial education, not individualized investment, legal or tax advice. Investing involves risk, including loss of principal. Review your circumstances with a qualified professional before making decisions that could materially affect your financial security.</p>
-      </article>
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.investor.gov/introduction-investing" target="_blank" rel="noopener noreferrer">Investor.gov, investing basics</a></li>
+                    <li><a href="https://www.irs.gov/forms-pubs/about-publication-550" target="_blank" rel="noopener noreferrer">IRS, investment income and expenses</a></li>
+                    </ul>
+                </section>
+</article>
     </main>
   </>;
 }

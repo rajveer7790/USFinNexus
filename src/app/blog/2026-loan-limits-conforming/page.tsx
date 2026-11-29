@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = completeEditorialMetadata({
-    title: "2026 Conforming Loan Limits: Conventional, FHA, and VA Guide | Guide",
+    title: "2026 Conforming Loan Limits: Conventional, FHA, and VA Guide",
     description: 'The Federal Housing Finance Agency (FHFA) has officially announced the 2026 conforming loan limits. See how much you can borrow before needing a Jumbo loan.',
     alternates: { canonical: 'https://usfinnexus.com/blog/2026-loan-limits-conforming' },
     openGraph: {
@@ -148,7 +148,7 @@ export default function BlogPost() {
                 <div className="grid sm:grid-cols-2 gap-6 my-8 not-prose">
                     <div className="bg-white border border-gray-200 rounded-xl p-6 shadow-sm">
                         <CheckCircle2 className="w-8 h-8 text-green-500 mb-3" />
-                        <h4 className="font-bold text-lg mb-2">First-Time VA Buyers</h4>
+                        <h3 className="font-bold text-lg mb-2">First-Time VA Buyers</h3>
                         <p className="text-gray-600 text-sm">
                             If you have never used your VA loan benefit, or if you have fully paid off a previous VA loan and sold the property, you have "full entitlement." You can borrow $2 million, $3 million, or more with <strong>0% down payment</strong>, provided your income and credit support the monthly payments.
                         </p>
@@ -228,7 +228,16 @@ export default function BlogPost() {
                 <AuthorBio author={USFinNexusEditorialTeam} updatedDate="May 26, 2026" />
             </div>
             <ContextualInternalLinks currentSlug="2026-loan-limits-conforming" />
-            </article>
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-values-for-2026" target="_blank" rel="noopener noreferrer">FHFA, 2026 conforming loan limits</a></li>
+                    <li><a href="https://www.fhfa.gov/data/conforming-loan-limit-clcl-in-high-cost-areas" target="_blank" rel="noopener noreferrer">FHFA, high-cost-area loan limits</a></li>
+                    </ul>
+                </section>
+</article>
         </div>
 
 

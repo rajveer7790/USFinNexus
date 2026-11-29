@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = completeEditorialMetadata({
-    title: 'How to Calculate a Monthly Mortgage Payment - Formula & Guide 2026',
+    title: 'How to Calculate a Monthly Mortgage Payment - Formula &',
     description: 'Stop relying on black-box calculators. Learn the exact mathematical formula to calculate your monthly mortgage payment by hand, and see what the banks hide in PITI.',
     openGraph: {
         title: 'How to Calculate a Monthly Mortgage Payment (Step-by-Step)',
@@ -66,33 +66,6 @@ export default function PostComponent() {
                                     }
                                 }
                             ]
-                        },
-                        {
-                            "@type": "HowTo",
-                            "name": "How to Calculate a Monthly Mortgage Payment by Hand",
-                            "description": "Step-by-step mathematical guide to calculating your mortgage payment.",
-                            "step": [
-                                {
-                                    "@type": "HowToStep",
-                                    "name": "Define the Variables",
-                                    "text": "Identify your Principal (P), monthly interest rate (i), and total number of payments (n)."
-                                },
-                                {
-                                    "@type": "HowToStep",
-                                    "name": "Calculate the Numerator",
-                                    "text": "Calculate the numerator using the formula: i(1 + i)^n"
-                                },
-                                {
-                                    "@type": "HowToStep",
-                                    "name": "Calculate the Denominator",
-                                    "text": "Calculate the denominator using the formula: (1 + i)^n - 1"
-                                },
-                                {
-                                    "@type": "HowToStep",
-                                    "name": "Solve for Monthly Payment",
-                                    "text": "Divide the numerator by the denominator, and multiply by the principal (P)."
-                                }
-                            ]
                         }
                     ]
                 })
@@ -122,7 +95,7 @@ export default function PostComponent() {
                     </header>
 
                     <p className="lead text-2xl text-gray-700 mb-10 font-light leading-relaxed">
-                        Every real estate website has a mortgage calculator. You type in a price, it spits out a monthly payment, and you assume it's accurate. 
+                        Every real estate website has a mortgage calculator. You type in a price, it spits out a monthly payment, and you assume it's accurate.
                     </p>
 
                     <p>
@@ -167,7 +140,7 @@ export default function PostComponent() {
                     </p>
 
                     <div className="bg-emerald-50 p-8 rounded-xl border border-emerald-200 my-8">
-                        <h4 className="text-xl font-bold mb-4 text-emerald-900 border-b border-emerald-200 pb-2">Step 1: Define the Variables</h4>
+                        <h3 className="text-xl font-bold mb-4 text-emerald-900 border-b border-emerald-200 pb-2">Step 1: Define the Variables</h3>
                         <ul className="space-y-2 mb-6 text-emerald-800">
                             <li><strong>P:</strong> $500,000 - $100,000 = <strong>$400,000</strong></li>
                             <li><strong>i:</strong> 6.5% / 12 = 0.5416% per month. Convert to decimal = <strong>0.005416</strong></li>
@@ -214,7 +187,7 @@ export default function PostComponent() {
                     </h2>
 
                     <p>
-                        The math formula only calculates <strong>P&I</strong> (Principal & Interest). But when you get a mortgage, the lender forces you to pay for <strong>PITI</strong> (Principal, Interest, Taxes, and Insurance). 
+                        The math formula only calculates <strong>P&I</strong> (Principal & Interest). But when you get a mortgage, the lender forces you to pay for <strong>PITI</strong> (Principal, Interest, Taxes, and Insurance).
                     </p>
                     <p>
                         The bank does not trust you to pay your property taxes and homeowners insurance once a year. If you default on your taxes, the county seizes the house, and the bank loses its collateral. Therefore, the bank takes your annual tax and insurance bills, divides them by 12, and forcibly adds them to your monthly payment. They hold this money in an <Link href="/blog/how-does-mortgage-escrow-work" className="text-blue-600 underline">Escrow Account</Link>.
@@ -243,7 +216,7 @@ export default function PostComponent() {
                     </div>
 
                     <p>
-                        The true cost of the house is nearly $800 higher than what the core mathematical formula suggested. 
+                        The true cost of the house is nearly $800 higher than what the core mathematical formula suggested.
                     </p>
 
                     <div className="my-10 p-6 bg-gradient-to-r from-blue-900 to-indigo-900 rounded-xl text-white shadow-lg">
@@ -274,12 +247,21 @@ export default function PostComponent() {
                     </p>
 
                 <ContextualInternalLinks currentSlug="how-to-calculate-monthly-mortgage-payment" />
-            </article>
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.consumerfinance.gov/owning-a-home/" target="_blank" rel="noopener noreferrer">Consumer Financial Protection Bureau, owning a home</a></li>
+                    <li><a href="https://www.hud.gov/buying" target="_blank" rel="noopener noreferrer">HUD, buying a home</a></li>
+                    </ul>
+                </section>
+</article>
 
                 <div className="mt-16">
-                    
+
                 <hr className="my-12 border-gray-200" />
-                
+
                 <div className="bg-slate-50 p-8 rounded-3xl border border-slate-200 my-10">
                     <h2 className="text-3xl font-black mb-6 text-slate-900">What Are the Advanced Strategies for Mastering Mortgage Mathematics?</h2>
                     <p className="text-lg text-slate-700 mb-6">
@@ -288,7 +270,7 @@ export default function PostComponent() {
 
                     <h3 className="text-2xl font-bold mt-8 mb-4 text-slate-800">What Is Private Mortgage Insurance (PMI)?</h3>
                     <p className="text-slate-700 mb-4">
-                        In 2026, average PMI rates range from 0.5% to 1.5% of your total loan amount annually, depending heavily on your FICO credit score. On a $400,000 loan, a 1% PMI premium adds an agonizing <strong>$333 per month</strong> to your PITI. 
+                        In 2026, average PMI rates range from 0.5% to 1.5% of your total loan amount annually, depending heavily on your FICO credit score. On a $400,000 loan, a 1% PMI premium adds an agonizing <strong>$333 per month</strong> to your PITI.
                     </p>
                     <p className="text-slate-700 mb-4">
                         The key to PMI is understanding exactly how to eliminate it. By federal law (the Homeowners Protection Act), your lender must automatically cancel your PMI when your loan-to-value (LTV) ratio reaches 78% of the original purchase price. However, you have the legal right to request manual cancellation when your LTV hits 80%. If your home has appreciated significantly since you purchased it, you can often pay for a new appraisal (typically $500) to prove to the lender that your equity now exceeds 20%, allowing you to drop the PMI years ahead of schedule.

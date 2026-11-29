@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = completeEditorialMetadata({
-    title: "VA Loan Benefits 2026: The Ultimate Military Housing Guide | Guide",
+    title: "VA Loan Benefits 2026: Military Housing Guide",
     description: 'The VA Loan is the most powerful mortgage in America. Learn how veterans can buy a $500,000 house with $0 down and absolutely no Private Mortgage Insurance (PMI).',
     alternates: { canonical: 'https://usfinnexus.com/blog/va-loan-benefits-2026-military-guide' },
     openGraph: {
@@ -137,7 +137,16 @@ export default function BlogPost() {
                 <AuthorBio author={USFinNexusEditorialTeam} updatedDate="May 26, 2026" />
             </div>
             <ContextualInternalLinks currentSlug="va-loan-benefits-2026-military-guide" />
-            </article>
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.va.gov/housing-assistance/home-loans/" target="_blank" rel="noopener noreferrer">VA, home loan assistance</a></li>
+                    <li><a href="https://www.va.gov/housing-assistance/home-loans/loan-types/" target="_blank" rel="noopener noreferrer">VA, loan types</a></li>
+                    </ul>
+                </section>
+</article>
         </div>
 
 

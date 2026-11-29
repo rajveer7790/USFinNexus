@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = completeEditorialMetadata({
-    title: "0% APR Auto Loans in 2026: The Hidden Cost of Dealer Financing | Guide",
+    title: "0% APR Auto Loans in 2026: The Hidden Cost of Dealer",
     description: 'Is a 0% APR auto loan actually a good deal? Learn the hidden math behind captive dealer financing vs. traditional bank auto loans in 2026, and how taking the cash rebate often saves you more money.',
     alternates: { canonical: 'https://usfinnexus.com/blog/0-percent-apr-auto-loan-dealer-vs-bank' },
     openGraph: {
@@ -201,7 +201,7 @@ export default function BlogPost() {
                 <div className="grid sm:grid-cols-2 gap-6 my-8 not-prose">
                     <div className="bg-white border border-gray-200 rounded-xl p-6 shadow-sm">
                         <CheckCircle2 className="w-8 h-8 text-green-500 mb-3" />
-                        <h4 className="font-bold text-lg mb-2">Super Prime (750 - 850)</h4>
+                        <h3 className="font-bold text-lg mb-2">Super Prime (750 - 850)</h3>
                         <p className="text-gray-600 text-sm">
                             This is the target demographic for 0% APR. Borrowers in this tier have exceptional credit histories, long-standing accounts, and low debt-to-income ratios. They pose virtually zero default risk to the captive lender.
                         </p>
@@ -311,7 +311,16 @@ export default function BlogPost() {
                 <AuthorBio author={USFinNexusEditorialTeam} updatedDate="May 26, 2026" />
             </div>
             <ContextualInternalLinks currentSlug="0-percent-apr-auto-loan-dealer-vs-bank" />
-            </article>
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.consumerfinance.gov/consumer-tools/auto-loans/" target="_blank" rel="noopener noreferrer">Consumer Financial Protection Bureau, auto loans</a></li>
+                    <li><a href="https://consumer.ftc.gov/articles/buying-car" target="_blank" rel="noopener noreferrer">Federal Trade Commission, buying a car</a></li>
+                    </ul>
+                </section>
+</article>
         </div>
 
 

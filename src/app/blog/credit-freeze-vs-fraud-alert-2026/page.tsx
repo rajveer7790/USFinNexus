@@ -9,6 +9,7 @@ import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 const URL = 'https://usfinnexus.com/blog/credit-freeze-vs-fraud-alert-2026';
 const IMAGE = 'https://usfinnexus.com/images/credit-freeze-vs-fraud-alert-2026.webp';
 const title = 'Credit Freeze vs. Fraud Alert: Which Protects You Better in 2026?';
+const metadataTitle = 'Credit Freeze vs. Fraud Alert: Which Is Better?';
 const description = 'Compare a credit freeze, initial fraud alert, extended alert and credit monitoring. Learn what each blocks, how long it lasts and how to place it free.';
 const faqs = [
   { question: 'Is a credit freeze free?', answer: 'Yes. Under federal law, freezing and unfreezing your credit records is free at Equifax, Experian and TransUnion. You must contact each nationwide credit reporting company separately.' },
@@ -19,7 +20,7 @@ const faqs = [
   { question: 'What should I do after confirmed identity theft?', answer: 'Report it at IdentityTheft.gov for a recovery plan, contact affected companies, review all three reports, consider freezes, dispute fraudulent information and keep records. An extended fraud alert may be available with an identity theft report.' },
 ];
 
-export const metadata: Metadata = { title, description, alternates: { canonical: URL }, openGraph: { type: 'article', title, description, url: URL, siteName: 'USFinNexus', publishedTime: '2026-09-16', modifiedTime: '2026-09-16', images: [{ url: IMAGE, width: 1200, height: 630, alt: 'Consumer securing credit records online with a laptop and lock symbol' }] }, twitter: { card: 'summary_large_image', title, description, images: [IMAGE] } };
+export const metadata: Metadata = { title: metadataTitle, description, alternates: { canonical: URL }, openGraph: { type: 'article', title: metadataTitle, description, url: URL, siteName: 'USFinNexus', publishedTime: '2026-09-16', modifiedTime: '2026-09-16', images: [{ url: IMAGE, width: 1200, height: 630, alt: 'Consumer securing credit records online with a laptop and lock symbol' }] }, twitter: { card: 'summary_large_image', title: metadataTitle, description, images: [IMAGE] } };
 
 export default function CreditFreezeVsFraudAlertPage() {
   return <main id="main-content" className="mx-auto max-w-5xl px-4 py-8 sm:px-6">

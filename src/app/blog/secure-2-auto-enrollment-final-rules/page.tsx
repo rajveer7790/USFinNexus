@@ -7,6 +7,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import EditorialImage from '@/components/EditorialImage';
 
 const title = 'SECURE 2.0 Auto-Enrollment Final Rules: What Workers Need to Know';
+const metadataTitle = 'SECURE 2.0 Auto-Enrollment Rules for Workers';
 const description = 'Treasury and IRS finalized SECURE 2.0 automatic-enrollment rules on November 17, 2026. See default rates, exceptions, dates and employee choices.';
 const url = 'https://usfinnexus.com/blog/secure-2-auto-enrollment-final-rules';
 const image = 'https://usfinnexus.com/images/secure-2-auto-enrollment-final-rules.webp';
@@ -22,9 +23,9 @@ const faqs = [
 ];
 
 export const metadata: Metadata = completeEditorialMetadata({
-  title, description, alternates: { canonical: url },
-  openGraph: { type: 'article', locale: 'en_US', title, description, url, siteName: 'USFinNexus', publishedTime: date, modifiedTime: date, images: [{ url: image, width: 1200, height: 630, alt }] },
-  twitter: { card: 'summary_large_image', title, description, images: [{ url: image, alt }] },
+  title: metadataTitle, description, alternates: { canonical: url },
+  openGraph: { type: 'article', locale: 'en_US', title: metadataTitle, description, url, siteName: 'USFinNexus', publishedTime: date, modifiedTime: date, images: [{ url: image, width: 1200, height: 630, alt }] },
+  twitter: { card: 'summary_large_image', title: metadataTitle, description, images: [{ url: image, alt }] },
 });
 
 export default function Secure2AutoEnrollmentFinalRulesPage() {

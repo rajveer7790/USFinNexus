@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { getRelatedBlogPosts, type BlogPostEntry } from '@/lib/blogs';
-import { EDITORIAL_LINKS } from '@/lib/editorial-links';
+import { AUDIT_INCOMING_LINKS, EDITORIAL_LINKS } from '@/lib/editorial-links';
 import { editorialTopic, TOPIC_CALCULATORS } from '@/lib/editorial-topics';
 
 interface ContextualInternalLinksProps {
@@ -80,7 +80,10 @@ function getCalculatorSuggestions(currentSlug: string): CalculatorLink[] {
 export default function ContextualInternalLinks({ currentSlug, showBlogs = true, showCalculators = true }: ContextualInternalLinksProps) {
     const blogs = showBlogs ? getBlogSuggestions(currentSlug) : [];
     const calculators = showCalculators ? getCalculatorSuggestions(currentSlug) : [];
-    const nextSteps = EDITORIAL_LINKS[currentSlug] || [];
+    const nextSteps = [...new Map(
+        [...(AUDIT_INCOMING_LINKS[currentSlug] ?? []), ...(EDITORIAL_LINKS[currentSlug] ?? [])]
+            .map(link => [link.href, link] as const),
+    ).values()];
     if (blogs.length === 0 && calculators.length === 0) return null;
 
     return (

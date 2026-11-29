@@ -9,7 +9,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = completeEditorialMetadata({
-    title: "Why Your Lender's Quote is Higher Than the Online Calculator",
+    title: "Why Lender Quotes Exceed Online Calculator Results",
     description: 'Frustrated that your official Loan Estimate is hundreds of dollars higher than what the online calculator promised? Learn the 4 hidden costs lenders legally have to include.',
     openGraph: {
         title: "Why Your Lender's Quote Differs from Online Calculators",
@@ -154,9 +154,9 @@ export default function PostComponent() {
                     </p>
 
                     <div className="my-10 p-6 bg-gradient-to-r from-blue-900 to-indigo-900 rounded-xl text-white shadow-lg">
-                        <h4 className="text-xl font-bold mb-2 flex items-center gap-2">
+                        <h3 className="text-xl font-bold mb-2 flex items-center gap-2">
                             <Calculator className="w-5 h-5" /> How to Get an Accurate Number Online
-                        </h4>
+                        </h3>
                         <p className="text-blue-100 mb-4 text-sm">
                             You can get an accurate estimate online, but you have to use a professional-grade tool. The USFinNexus Mortgage Calculator allows you to input exact property taxes, insurance, and PMI, giving you a number that will actually match your lender's official estimate.
                         </p>
@@ -166,7 +166,16 @@ export default function PostComponent() {
                     </div>
 
                 <ContextualInternalLinks currentSlug="lender-quote-vs-online-calculator" showBlogs showCalculators />
-                </article>
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.consumerfinance.gov/consumer-tools/" target="_blank" rel="noopener noreferrer">Consumer Financial Protection Bureau, financial resources</a></li>
+                    <li><a href="https://consumer.ftc.gov/" target="_blank" rel="noopener noreferrer">Federal Trade Commission, consumer advice</a></li>
+                    </ul>
+                </section>
+</article>
 
                 <div className="mt-16">
 

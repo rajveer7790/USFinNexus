@@ -91,7 +91,7 @@ export default function Page() {
         <p>For now, treat the announced amount and start date as a planning framework rather than permission to send money to any organization. Recheck official guidance close to the contribution date and again when preparing the 2027 return.</p>
 
         <h2>Official sources</h2>
-        <p>Read the <a href="https://www.irs.gov/newsroom/treasury-irs-issue-proposed-regulations-for-new-federal-tax-credit-for-contributions-to-scholarship-granting-organizations" target="_blank" rel="noopener noreferrer">IRS announcement of the proposed regulations</a> and the <a href="https://www.irs.gov/credits-deductions/individuals/federal-tax-credit-for-scholarship-granting-organizations" target="_blank" rel="noopener noreferrer">IRS scholarship tax credit resource page</a>. Final regulations and official forms control over this summary.</p>
+        <p>Read the <a href="https://www.irs.gov/newsroom/the-trump-administration-advances-the-establishment-of-americas-first-nationwide-school-choice-program" target="_blank" rel="noopener noreferrer">IRS announcement of the proposed regulations</a> and the <a href="https://www.irs.gov/charities-non-profits/federal-scholarship-tax-credit-fstc-scholarship-granting-organizations" target="_blank" rel="noopener noreferrer">IRS scholarship tax credit resource page</a>. Final regulations and official forms control over this summary.</p>
 
         <h2>Frequently asked questions</h2>
         <CalculatorFAQ faqs={faqs} title="Federal Scholarship Tax Credit 2027 FAQs" />

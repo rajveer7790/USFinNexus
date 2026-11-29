@@ -1,9 +1,10 @@
 import type { Metadata } from 'next';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import Link from 'next/link';
+import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = {
-    title: 'Credit Score Needed to Buy a House in 2026 — FHA, VA, Conventional',
+    title: 'Credit Score Needed to Buy a House in 2026 — FHA, VA',
     description: 'Exact credit score requirements for every mortgage type in 2026: FHA (580+), VA (620+), USDA (640+), Conventional (620+). See how your score affects your rate.',
     alternates: { canonical: 'https://usfinnexus.com/guides/mortgage-credit-score-requirements' },
     openGraph: {
@@ -11,18 +12,20 @@ export const metadata: Metadata = {
         title: 'Credit Score Requirements for a Mortgage 2026',
         description: 'FHA, VA, USDA, and conventional mortgage credit score minimums for 2026. How your score affects your rate.',
         url: 'https://usfinnexus.com/guides/mortgage-credit-score-requirements',
-        images: [{ url: 'https://usfinnexus.com/icon-512.png', width: 512, height: 512, alt: 'Mortgage Credit Score Requirements 2026 — USFinNexus' }],
+        images: [{ url: 'https://usfinnexus.com/images/fha-alternative-credit-scores-2027.webp', width: 1200, height: 630, alt: 'Mortgage Credit Score Requirements 2026 — USFinNexus' }],
     },
     twitter: {
         card: 'summary_large_image',
         title: 'Credit Score to Buy a House 2026 | FHA, VA, Conventional',
         description: 'What credit score do you need for a mortgage? See requirements for every loan type in 2026.',
-        images: ['https://usfinnexus.com/icon-512.png'],
+        images: ['https://usfinnexus.com/images/fha-alternative-credit-scores-2027.webp'],
     },
 };
 
 export default function CreditScoreRequirementsPage() {
     return (
+        <>
+            <ArticleSchema title="Credit Score Needed to Buy a House in 2026 — FHA, VA, Conventional" description="Mortgage credit score requirements for FHA, VA, USDA, and conventional loans, including how scores affect rates and eligibility." url="https://usfinnexus.com/guides/mortgage-credit-score-requirements" datePublished="2026-08-09" dateModified="2026-11-29" authorName="USFinNexus Editorial Team" image="https://usfinnexus.com/images/fha-alternative-credit-scores-2027.webp" keywords={['mortgage credit score requirements', 'FHA credit score', 'VA loan credit score', 'USDA credit score']} />
         <main className="bg-white min-h-screen py-8">
             <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
                 <Breadcrumbs items={[{ name: 'Guides', item: '/guides' }, { name: 'Mortgage Credit Scores', item: '/guides/mortgage-credit-score-requirements' }]} />
@@ -33,15 +36,15 @@ export default function CreditScoreRequirementsPage() {
                         What Credit Score Do You Really Need to Buy a House?
                     </h1>
                     <p className="text-xl text-gray-500">
-                        The absolute minimum credit score required to buy a house in 2026 is 500 (with a 10% down FHA loan). 
+                        The absolute minimum credit score required to buy a house in 2026 is 500 (with a 10% down FHA loan).
                         However, the reality of what score you need for the &quot;best&quot; rates requires a much deeper dive into how lenders pull your credit.
                     </p>
                 </header>
 
                 <div className="bg-red-50 p-6 rounded-xl border border-red-100 my-8">
-                    <h3 className="text-xl font-bold text-red-800 mt-0 mb-2">WARNING: Credit Karma is Lying to You</h3>
+                    <h2 className="text-xl font-bold text-red-800 mt-0 mb-2">WARNING: Credit Karma is Lying to You</h2>
                     <p className="mb-0 text-red-900">
-                        The credit score you see for free on Credit Karma or your banking app is almost always a <strong>VantageScore 3.0</strong>. 
+                        The credit score you see for free on Credit Karma or your banking app is almost always a <strong>VantageScore 3.0</strong>.
                         Mortgage lenders absolutely <strong>do not care</strong> about your VantageScore. When you apply for a mortgage, the lender pulls your <strong>FICO 2, 4, and 5</strong> scores. These older FICO models are significantly stricter and are often 20 to 40 points lower than what you see on Credit Karma.
                     </p>
                 </div>
@@ -83,7 +86,7 @@ export default function CreditScoreRequirementsPage() {
 
                 <h3>3. VA Loan Minimums</h3>
                 <p>
-                    Legally, the Department of Veterans Affairs does <strong>not</strong> set a minimum credit score requirement. 
+                    Legally, the Department of Veterans Affairs does <strong>not</strong> set a minimum credit score requirement.
                 </p>
                 <ul>
                     <li>However, the private banks actually funding the loan institute their own &quot;Overlays.&quot;</li>
@@ -124,7 +127,16 @@ export default function CreditScoreRequirementsPage() {
                         </p>
                     </div>
                 </div>
-            </article>
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.consumerfinance.gov/consumer-tools/credit-reports-and-scores/" target="_blank" rel="noopener noreferrer">Consumer Financial Protection Bureau, credit reports and scores</a></li>
+                    <li><a href="https://www.hud.gov/program_offices/housing/sfh/handbook_4000-1" target="_blank" rel="noopener noreferrer">HUD, FHA Single Family Housing Policy Handbook</a></li>
+                    </ul>
+                </section>
+</article>
         </main>
+        </>
     );
 }

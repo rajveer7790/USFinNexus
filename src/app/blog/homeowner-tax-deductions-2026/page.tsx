@@ -63,9 +63,9 @@ export default function HomeownerTaxDeductionsBlog() {
                     <hr className="my-10" />
 
                     <div className="bg-emerald-50 p-8 rounded-2xl border border-emerald-200 my-8 shadow-sm">
-                        <h3 className="text-xl font-bold mb-4 text-emerald-900 border-b border-emerald-200 pb-2 flex items-center gap-2">
+                        <h2 className="text-xl font-bold mb-4 text-emerald-900 border-b border-emerald-200 pb-2 flex items-center gap-2">
                             <DollarSign className="w-6 h-6" /> When Is the April 15 Tax Deadline?
-                        </h3>
+                        </h2>
                         <p className="text-emerald-900 mb-0">
                             The federal tax filing deadline for the 2025 tax year is <strong>April 15, 2026</strong>. If you need more time to gather your mortgage documents or energy credit receipts, you can easily file Form 4868 for an automatic six-month extension. However, any actual taxes owed must still be paid by April 15 to avoid steep IRS penalties and compounding interest.
                         </p>

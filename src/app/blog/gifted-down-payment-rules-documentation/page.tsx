@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = {
-    title: 'Gifted Down Payment Rules: The 2026 Guide to IRS & Underwriting',
+    title: 'Gifted Down Payment Rules: The 2026 Guide to IRS &',
     description: 'If your parents give you $20,000 to buy a house, the bank might reject your mortgage. Learn the strict IRS gift tax rules and how to write a legal Gift Letter.',
     alternates: { canonical: 'https://usfinnexus.com/blog/gifted-down-payment-rules-documentation' },
     openGraph: {
@@ -122,7 +122,7 @@ export default function BlogPost() {
                     <div className="grid sm:grid-cols-2 gap-6 my-8 not-prose">
                         <div className="bg-white border border-gray-200 rounded-xl p-6 shadow-sm hover:border-emerald-300 transition-colors">
                             <CheckCircle className="w-8 h-8 text-emerald-600 mb-3" />
-                            <h4 className="font-bold text-lg mb-1 text-navy-900">Allowed (Immediate Family)</h4>
+                            <h3 className="font-bold text-lg mb-1 text-navy-900">Allowed (Immediate Family)</h3>
                             <p className="text-gray-600 text-sm">
                                 Parents, grandparents, children, siblings, spouses, and domestic partners. The bank views these as natural familial gifts and rarely questions the relationship as long as the Gift Letter is signed.
                             </p>
@@ -243,7 +243,17 @@ export default function BlogPost() {
                         </Link>
                     </div>
 
-                </article>
+
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.hud.gov/buying/loans" target="_blank" rel="noopener noreferrer">HUD, homebuying programs</a></li>
+                    <li><a href="https://www.consumerfinance.gov/owning-a-home/" target="_blank" rel="noopener noreferrer">Consumer Financial Protection Bureau, buying a house</a></li>
+                    </ul>
+                </section>
+</article>
 
                 <div className="mt-16">
 

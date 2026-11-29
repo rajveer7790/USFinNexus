@@ -1,17 +1,19 @@
+import { DEFAULT_SOCIAL_IMAGE } from '@/lib/social-image';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumbs from '@/components/Breadcrumbs';
 
 export const metadata: Metadata = {
     title: 'Website Terms, Calculator Use & Disclaimers',
-    description: 'USFinNexus terms of service. Free mortgage and finance calculators provided for educational and informational purposes only.',
+    description: 'USFinNexus terms of service. Free mortgage and finance calculators provided for educational and informational purposes only.',
+
     alternates: { canonical: 'https://usfinnexus.com/terms' },
     openGraph: {
         type: 'website',
         url: 'https://usfinnexus.com/terms',
         title: 'Terms of Service',
         description: 'USFinNexus terms of service for free mortgage and finance calculators.',
-    },
+    images: [DEFAULT_SOCIAL_IMAGE],},
     twitter: {
         card: 'summary',
         title: 'Terms of Service',

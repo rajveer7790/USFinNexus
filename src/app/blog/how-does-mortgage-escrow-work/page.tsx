@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = {
-    title: 'How Does Mortgage Escrow Work? Escrow Shortages Explained 2026',
+    title: 'How Does Mortgage Escrow Work? Escrow Shortages Explained',
     description: 'Why did your fixed-rate mortgage payment go up? Learn exactly how mortgage escrow accounts work, how to calculate escrow shortages, and how to get an overage refund.',
     alternates: { canonical: 'https://usfinnexus.com/blog/how-does-mortgage-escrow-work' },
     openGraph: {
@@ -206,9 +206,9 @@ export default function BlogPost() {
                     </p>
 
                     <div className="my-10 p-6 bg-gradient-to-r from-blue-900 to-indigo-900 rounded-xl text-white shadow-lg">
-                        <h4 className="text-xl font-bold mb-2 flex items-center gap-2">
+                        <h3 className="text-xl font-bold mb-2 flex items-center gap-2">
                             <Calculator className="w-5 h-5" /> Calculate Your True Escrow Needs
-                        </h4>
+                        </h3>
                         <p className="text-blue-100 mb-4 text-sm">
                             Do not let an escrow shortage blindside you. Use our Advanced Mortgage Calculator to input your exact local property tax millage rate and see precisely how much cash the bank will demand for your monthly escrow bucket.
                         </p>
@@ -217,7 +217,17 @@ export default function BlogPost() {
                         </Link>
                     </div>
 
-                </article>
+
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.consumerfinance.gov/owning-a-home/" target="_blank" rel="noopener noreferrer">Consumer Financial Protection Bureau, owning a home</a></li>
+                    <li><a href="https://www.hud.gov/buying" target="_blank" rel="noopener noreferrer">HUD, buying a home</a></li>
+                    </ul>
+                </section>
+</article>
 
                 <div className="mt-16">
                                    <hr className="my-12 border-gray-200" />

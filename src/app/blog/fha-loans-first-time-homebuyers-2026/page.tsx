@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = {
-    title: "FHA Loans: The Ultimate 2026 Guide for First-Time Homebuyers | Guide",
+    title: "FHA Loans: 2026 Guide for First-Time Homebuyers",
     description: 'A 580 credit score and a 3.5% down payment are all you need to buy a house in 2026. Learn how the FHA loan program bypasses strict bank requirements.',
     alternates: { canonical: 'https://usfinnexus.com/blog/fha-loans-first-time-homebuyers-2026' },
     openGraph: {
@@ -167,7 +167,16 @@ export default function BlogPost() {
 
                 <AuthorBio author={USFinNexusEditorialTeam} updatedDate="May 26, 2026" />
             </div>
-            </article>
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.hud.gov/federal-housing-administration" target="_blank" rel="noopener noreferrer">HUD, Federal Housing Administration</a></li>
+                    <li><a href="https://www.hud.gov/buying/loans" target="_blank" rel="noopener noreferrer">HUD, FHA loans</a></li>
+                    </ul>
+                </section>
+</article>
         </div>
         <RelatedCalculators exclude={['/calculators/mortgage']} limit={4} title="Related Calculators" />
         <RelatedArticles currentSlug="fha-loans-first-time-homebuyers-2026" category="Home Buying" />

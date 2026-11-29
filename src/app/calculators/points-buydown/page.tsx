@@ -14,7 +14,7 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: 'Mortgage Points Buy-Down Calculator 2026 - Break-Even Analysis',
+    title: 'Mortgage Points Buy-Down Calculator 2026 - Break-Even',
     description: 'Free mortgage points calculator for 2026. Calculate if paying discount points upfront is worth it. See monthly savings and find your break-even point.',
     openGraph: {
         type: 'website',

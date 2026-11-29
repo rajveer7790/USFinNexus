@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = completeEditorialMetadata({
-    title: "Tax-Loss Harvesting in 2026: IRS Wash-Sale Rules & Examples | Guide",
+    title: "Tax-Loss Harvesting in 2026: IRS Wash-Sale Rules & Examples",
     description: 'Learn how tax-loss harvesting offsets capital gains, the IRS wash-sale rule, the $3,000 net-loss limit, and why no tax result is guaranteed.',
     alternates: { canonical: 'https://usfinnexus.com/blog/tax-loss-harvesting-calculator-strategy' },
     openGraph: {
@@ -135,7 +135,16 @@ export default function BlogPost() {
                 <AuthorBio author={USFinNexusEditorialTeam} updatedDate="May 26, 2026" />
             </div>
             <ContextualInternalLinks currentSlug="tax-loss-harvesting-calculator-strategy" />
-            </article>
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.investor.gov/introduction-investing" target="_blank" rel="noopener noreferrer">Investor.gov, investing basics</a></li>
+                    <li><a href="https://www.irs.gov/forms-pubs/about-publication-550" target="_blank" rel="noopener noreferrer">IRS, investment income and expenses</a></li>
+                    </ul>
+                </section>
+</article>
         </div>
 
 

@@ -1,3 +1,4 @@
+import { PMMS } from '@/lib/market-data';
 import { MetadataRoute } from 'next';
 import { ALL_ARTICLES } from '@/lib/articles';
 import { ALL_GUIDES } from '@/lib/guides';
@@ -6,7 +7,6 @@ import path from 'path';
 import { canonicalPath } from '@/lib/canonical-routes';
 
 export const dynamic = 'force-static';
-// October 6, 2026 batch: ten current posts with expanded SEO copy and source links.
 
 const CALC_PRIORITY: Record<string, number> = {
     '/calculators/mortgage': 0.95,
@@ -101,9 +101,13 @@ function getBlogEntries(): Array<{ slug: string; lastModified?: Date }> {
             .filter((entry) => entry.isDirectory() && !canonicalizedAliases.has(entry.name) && fs.existsSync(path.join(blogDir, entry.name, 'page.tsx')))
             .map((entry) => {
                 const source = fs.readFileSync(path.join(blogDir, entry.name, 'page.tsx'), 'utf8');
-                const modified = source.match(/(?:dateModified|modified)=["'](\d{4}-\d{2}-\d{2})["']/)?.[1] || (source.includes('<ReviewedGuide') ? '2026-10-17' : undefined);
-                const published = source.match(/(?:datePublished|published)=["'](\d{4}-\d{2}-\d{2})["']/)?.[1];
-                return { slug: entry.name, lastModified: safeDate(modified || published) };
+                const modified = source.match(/(?:dateModified|modified(?:Time)?)[=:]\s*["'](\d{4}-\d{2}-\d{2})["']/)?.[1];
+                const published = source.match(/(?:datePublished|published)[=:]\s*["'](\d{4}-\d{2}-\d{2})["']/)?.[1];
+                const dateVariable = source.match(/date(?:Modified|Published)=\{date\}/)
+                    ? source.match(/const date\s*=\s*["'](\d{4}-\d{2}-\d{2})["']/)?.[1]
+                    : undefined;
+                const supportGuideDate = source.includes('<MortgageSupportGuide') ? '2026-11-29' : undefined;
+                return { slug: entry.name, lastModified: safeDate(modified || supportGuideDate || published || dateVariable) };
             });
     } catch (error) {
         console.error('Error reading blog directory for sitemap:', error);
@@ -128,8 +132,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
         { url: `${baseUrl}/canada`, changeFrequency: 'weekly', priority: 0.80 },
         { url: `${baseUrl}/blog`, lastModified: new Date('2026-11-17'), changeFrequency: 'weekly', priority: 0.80 },
         { url: `${baseUrl}/guides`, changeFrequency: 'monthly', priority: 0.75 },
-        { url: `${baseUrl}/articles`, changeFrequency: 'monthly', priority: 0.75 },
-        { url: `${baseUrl}/mortgage-rates`, lastModified: new Date('2026-10-24'), changeFrequency: 'weekly', priority: 0.85 },
+        { url: `${baseUrl}/articles`, lastModified: new Date('2026-11-29'), changeFrequency: 'monthly', priority: 0.75 },
+        { url: `${baseUrl}/mortgage-rates`, lastModified: new Date(PMMS.date), changeFrequency: 'weekly', priority: 0.85 },
         { url: `${baseUrl}/about`, lastModified: new Date('2026-08-07'), changeFrequency: 'monthly', priority: 0.65 },
         { url: `${baseUrl}/methodology`, changeFrequency: 'monthly', priority: 0.65 },
         { url: `${baseUrl}/contact`, changeFrequency: 'yearly', priority: 0.50 },
@@ -148,7 +152,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
             ? { lastModified: new Date('2026-11-17') }
             : ['/calculators/refinance', '/calculators/amortization', '/calculators/rent-vs-buy'].includes(route)
             ? { lastModified: new Date('2026-11-13') }
-            : route === '/calculators/income-tax' ? { lastModified: new Date('2026-08-07') } : {}),
+            : ['/calculators/income-tax', '/calculators/mortgage', '/calculators/affordability/by-salary'].includes(route)
+                || /^\/calculators\/affordability\/salary-/.test(route)
+                ? { lastModified: new Date('2026-11-29') } : {}),
         changeFrequency: 'monthly' as const,
         priority,
     }));
@@ -160,19 +166,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
         priority: 0.70,
     }));
 
-    const guides: MetadataRoute.Sitemap = ALL_GUIDES.map((guide) => ({
-        url: `${baseUrl}/guides/${guide.slug}`,
-        changeFrequency: 'monthly' as const,
-        priority: 0.70,
-    }));
-
-    const requiredNewPosts: MetadataRoute.Sitemap = [
-        { url: `${baseUrl}/blog/estimated-tax-payment-january-15-2027`, lastModified: new Date('2026-10-06'), changeFrequency: 'weekly', priority: 0.80 },
-        { url: `${baseUrl}/blog/senior-tax-deduction-6000-2026-schedule-1a`, lastModified: new Date('2026-10-06'), changeFrequency: 'weekly', priority: 0.80 },
-
-        { url: `${baseUrl}/blog/hsa-contribution-limits-2027`, lastModified: new Date('2026-09-25'), changeFrequency: 'weekly', priority: 0.80 },
-        { url: `${baseUrl}/blog/medicare-part-d-costs-2027`, lastModified: new Date('2026-09-25'), changeFrequency: 'weekly', priority: 0.80 },
-    ];
+    const guides: MetadataRoute.Sitemap = ALL_GUIDES.map((guide) => {
+        const page = path.join(process.cwd(), 'src', 'app', 'guides', guide.slug, 'page.tsx');
+        const source = fs.existsSync(page) ? fs.readFileSync(page, 'utf8') : '';
+        const modified = safeDate(source.match(/dateModified=["'](\d{4}-\d{2}-\d{2})["']/)?.[1]);
+        return {
+            url: `${baseUrl}/guides/${guide.slug}`,
+            ...(modified ? { lastModified: modified } : {}),
+            changeFrequency: 'monthly',
+            priority: 0.70,
+        };
+    });
 
     const blogPosts: MetadataRoute.Sitemap = getBlogEntries().map(({ slug, lastModified }) => ({
         url: `${baseUrl}/blog/${slug}`,
@@ -181,6 +185,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
         priority: 0.70,
     }));
 
-    const allEntries = [...corePages, ...calculators, ...articles, ...guides, ...requiredNewPosts, ...blogPosts];
+    const allEntries = [...corePages, ...calculators, ...articles, ...guides, ...blogPosts];
     return Array.from(new Map(allEntries.filter(entry => canonicalPath(new URL(entry.url).pathname) === new URL(entry.url).pathname).map((entry) => [entry.url, entry])).values());
 }

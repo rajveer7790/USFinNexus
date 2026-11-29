@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = {
-    title: "First-Time Homebuyer Grants 2026: How to Find Free Money | Guide",
+    title: "First-Time Homebuyer Grants 2026: How to Find Free Money",
     description: 'A mortgage is a loan you have to pay back. A grant is free money. Learn how to locate municipal block grants and FHLB funds to buy your house in 2026.',
     alternates: { canonical: 'https://usfinnexus.com/blog/first-time-homebuyer-programs-grants-2026' },
     openGraph: {
@@ -182,7 +182,16 @@ export default function BlogPost() {
 
                 <AuthorBio author={USFinNexusEditorialTeam} updatedDate="May 26, 2026" />
             </div>
-            </article>
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.hud.gov/buying/loans" target="_blank" rel="noopener noreferrer">HUD, homebuying programs</a></li>
+                    <li><a href="https://www.consumerfinance.gov/owning-a-home/" target="_blank" rel="noopener noreferrer">Consumer Financial Protection Bureau, buying a house</a></li>
+                    </ul>
+                </section>
+</article>
         </div>
         <RelatedCalculators exclude={['/calculators/mortgage']} limit={4} title="Related Calculators" />
         <RelatedArticles currentSlug="first-time-homebuyer-programs-grants-2026" category="Home Buying" />

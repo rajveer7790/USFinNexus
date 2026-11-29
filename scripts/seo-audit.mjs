@@ -55,13 +55,18 @@ const findings = {
   missingTitle: [],
   emptyHtml: [],
   longTitles: [],
+  titleLikelyClipped: [],
   missingDescription: [],
+  missingOpenGraphImage: [],
+  brokenOpenGraphImages: [],
   h1NotOne: [],
   missingCanonical: [],
   canonicalMismatch: [],
   duplicateH1Title: [],
   matchingTitleAndH1: [],
   lowTextHtmlRatio: [],
+  thinBody: [],
+  missingSourceLink: [],
   brokenInternalLinks: [],
   brokenInternalImages: [],
   invalidApplicationSchema: [],
@@ -79,6 +84,16 @@ const findings = {
 const pageInfo = new Map();
 const headingRoutes = new Map();
 const titleRoutes = new Map();
+const editorialRoute = (route) => /^\/(?:blog|articles|guides)\//.test(route);
+const htmlText = (value) => decodeEntities(value
+  .replace(/<script[\s\S]*?<\/script>/gi, ' ')
+  .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+  .replace(/<[^>]+>/g, ' ')
+  .replace(/\s+/g, ' ')
+  .trim());
+const wordCount = (value) => htmlText(value).split(/\s+/).filter(Boolean).length;
+const metaContent = (html, key, attribute) => html.match(new RegExp(`<meta[^>]+${attribute}=["']${key}["'][^>]+content=["']([^"']+)`, 'i'))?.[1]
+  || html.match(new RegExp(`<meta[^>]+content=["']([^"']+)["'][^>]+${attribute}=["']${key}["']`, 'i'))?.[1];
 
 for (const file of routeFiles.values()) {
   const html = fs.readFileSync(file, 'utf8');
@@ -90,6 +105,7 @@ for (const file of routeFiles.values()) {
   const title = html.match(/<title>([\s\S]*?)<\/title>/i)?.[1]?.replace(/<[^>]+>/g, '').trim();
   if (!title) findings.missingTitle.push(route);
   else if (decodeEntities(title).length > 75) findings.longTitles.push({ route, length: decodeEntities(title).length, title: decodeEntities(title) });
+  if (title && decodeEntities(title).length > 60) findings.titleLikelyClipped.push({ route, length: decodeEntities(title).length, title: decodeEntities(title) });
   if (!/<meta[^>]+name=["']description["'][^>]+content=["'][^"']+/i.test(html) &&
       !/<meta[^>]+content=["'][^"']+["'][^>]+name=["']description["']/i.test(html)) {
     findings.missingDescription.push(route);
@@ -108,9 +124,25 @@ for (const file of routeFiles.values()) {
     if (value && route !== '/404') map.set(normalizeText(value), [...(map.get(normalizeText(value)) || []), route]);
   }
   const body = html.match(/<body\b[^>]*>([\s\S]*?)<\/body>/i)?.[1] || html;
-  const textChars = decodeEntities(body.replace(/<script[\s\S]*?<\/script>/gi, ' ').replace(/<style[\s\S]*?<\/style>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim()).length;
+  const textChars = htmlText(body).length;
   const ratio = html.length ? Math.round((textChars / html.length) * 10000) / 100 : 0;
   if (ratio < 10) findings.lowTextHtmlRatio.push({ route, ratio, textChars, htmlBytes: html.length });
+
+  const mainContent = html.match(/<main\b[^>]*\bid=["']main-content["'][^>]*>([\s\S]*?)<\/main>/i)?.[1] || '';
+  const mainWords = wordCount(mainContent);
+  if (editorialRoute(route) && mainWords < 500) findings.thinBody.push({ route, words: mainWords });
+
+  const ogImage = metaContent(html, 'og:image', 'property');
+  if (!ogImage) findings.missingOpenGraphImage.push(route);
+  else if (!/^https?:\/\//i.test(ogImage) && !fs.existsSync(path.join(outDir, ogImage.replace(/^\//, '').split(/[?#]/)[0]))) {
+    findings.brokenOpenGraphImages.push({ route, image: ogImage });
+  } else if (/^https?:\/\/usfinnexus\.com\//i.test(ogImage)) {
+    const asset = new URL(ogImage).pathname.replace(/^\//, '');
+    if (!fs.existsSync(path.join(outDir, asset))) findings.brokenOpenGraphImages.push({ route, image: ogImage });
+  }
+  if (editorialRoute(route) && ![...html.matchAll(/<a\b[^>]*href=["']([^"']+)["']/gi)].some(([, href]) => /^https:\/\/(?!usfinnexus\.com)/i.test(href))) {
+    findings.missingSourceLink.push(route);
+  }
 
   const targets = new Set();
   const mainTargets = new Set();
@@ -227,8 +259,29 @@ for (const key of Object.keys(findings)) {
 }
 
 const counts = Object.fromEntries(Object.entries(findings).map(([key, value]) => [key, Array.isArray(value) ? value.length : value]));
+const baselineArg = process.argv.find((arg) => arg.startsWith('--baseline='))?.slice('--baseline='.length) || process.env.SEO_AUDIT_BASELINE
+  || (fs.existsSync('reports/seo-audit-baseline.json') ? 'reports/seo-audit-baseline.json' : undefined);
+let baseline;
+if (baselineArg) {
+  try {
+    const baselineReport = JSON.parse(fs.readFileSync(path.resolve(baselineArg), 'utf8'));
+    const baselineFindings = baselineReport.findings || {};
+    baseline = { path: baselineArg, newFindings: {} };
+    for (const [key, current] of Object.entries(findings)) {
+      if (!Array.isArray(current)) continue;
+      const prior = new Set((baselineFindings[key] || []).map((item) => JSON.stringify(item)));
+      const added = current.filter((item) => !prior.has(JSON.stringify(item)));
+      if (added.length) baseline.newFindings[key] = added;
+    }
+  } catch (error) {
+    console.error(`Could not read audit baseline ${baselineArg}: ${error.message}`);
+    process.exitCode = 2;
+  }
+}
 fs.mkdirSync('reports', { recursive: true });
-fs.writeFileSync('reports/seo-audit.json', `${JSON.stringify({ counts, findings }, null, 2)}\n`);
+fs.writeFileSync('reports/seo-audit.json', `${JSON.stringify({ counts, findings, ...(baseline ? { baseline } : {}) }, null, 2)}\n`);
 console.log(JSON.stringify(counts, null, 2));
 const blocking = ['emptyHtml', 'missingTitle', 'missingDescription', 'h1NotOne', 'missingCanonical', 'canonicalMismatch', 'duplicateH1Title', 'brokenInternalLinks', 'brokenInternalImages', 'invalidApplicationSchema', 'duplicateFaqSchema', 'sitemapBadUrls', 'sitemapCanonicalMismatches', 'sitemapNoindex', 'redirectedInternalLinks', 'missingPriorityLinks', 'depthOver3', 'missingHstsRule'];
-if (blocking.some((key) => findings[key].length)) process.exitCode = 1;
+if (baseline) blocking.push('titleLikelyClipped', 'missingOpenGraphImage', 'brokenOpenGraphImages', 'thinBody', 'missingSourceLink');
+const blockingFindings = baseline ? baseline.newFindings : findings;
+if (blocking.some((key) => blockingFindings[key]?.length)) process.exitCode = 1;

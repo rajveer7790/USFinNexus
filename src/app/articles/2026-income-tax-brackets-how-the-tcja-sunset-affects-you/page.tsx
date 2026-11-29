@@ -5,7 +5,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = {
-    title: "2026 Federal Income Tax Brackets & Standard Deduction | Key Facts",
+    title: "2026 Federal Tax Brackets and Deduction",
     description: 'Official 2026 federal income tax brackets and standard deductions, plus what actually happened to the expected TCJA sunset. Based on IRS 2026 guidance.',
     alternates: { canonical: '/articles/2026-income-tax-brackets-how-the-tcja-sunset-affects-you' },
     openGraph: {
@@ -14,13 +14,13 @@ export const metadata: Metadata = {
         url: 'https://usfinnexus.com/articles/2026-income-tax-brackets-how-the-tcja-sunset-affects-you',
         type: 'article',
         siteName: 'USFinNexus',
-        images: [{ url: 'https://usfinnexus.com/images/tax_deduction_hero_1772351400720.png', width: 1200, height: 630, alt: '2026 federal income tax brackets and standard deduction' }],
+        images: [{ url: 'https://usfinnexus.com/images/tax-deduction-hero.webp', width: 1200, height: 630, alt: '2026 federal income tax brackets and standard deduction' }],
     },
     twitter: {
         card: 'summary_large_image',
         title: '2026 Federal Income Tax Brackets',
         description: 'Official 2026 federal brackets and standard deductions based on IRS guidance.',
-        images: ['https://usfinnexus.com/images/tax_deduction_hero_1772351400720.png'],
+        images: ['https://usfinnexus.com/images/tax-deduction-hero.webp'],
     },
 };
 

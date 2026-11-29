@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = {
-    title: "Debt Consolidation Loans: When Are They Actually Worthwhile? | Guide",
+    title: "Debt Consolidation Loans: When Are They Actually Worthwhile?",
     description: 'A debt consolidation loan can lower your monthly payments and save you thousands in interest—but only if you avoid the massive psychological trap that bankrupts most borrowers.',
     alternates: { canonical: 'https://usfinnexus.com/blog/debt-consolidation-loan-when-worthwhile' },
     openGraph: {
@@ -189,7 +189,16 @@ export default function BlogPost() {
 
                 <AuthorBio author={USFinNexusEditorialTeam} updatedDate="May 26, 2026" />
             </div>
-            </article>
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.consumerfinance.gov/consumer-tools/" target="_blank" rel="noopener noreferrer">Consumer Financial Protection Bureau, financial resources</a></li>
+                    <li><a href="https://consumer.ftc.gov/" target="_blank" rel="noopener noreferrer">Federal Trade Commission, consumer advice</a></li>
+                    </ul>
+                </section>
+</article>
         </div>
         <RelatedCalculators exclude={[]} limit={4} title="Related Calculators" />
         <RelatedArticles currentSlug="debt-consolidation-loan-when-worthwhile" category="Personal Finance" />

@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = {
-    title: "Auto Loan Calculator Guide: How Much Car Can You Really Afford in | Guide",
+    title: "Auto Loan Affordability Calculator: How Much Car?",
     description: 'Stop negotiating the monthly payment at the dealership. Learn the 20/4/10 rule of car affordability and how to calculate your true auto loan budget in 2026.',
     alternates: { canonical: 'https://usfinnexus.com/blog/auto-loan-calculator-car-affordability' },
     openGraph: {
@@ -73,7 +73,7 @@ export default function BlogPost() {
                 <div className="grid sm:grid-cols-3 gap-6 my-8 not-prose">
                     <div className="bg-white border border-gray-200 rounded-xl p-6 shadow-sm text-center">
                         <div className="text-4xl font-black text-orange-600 mb-2">20%</div>
-                        <h4 className="font-bold text-lg mb-2">Down Payment</h4>
+                        <h3 className="font-bold text-lg mb-2">Down Payment</h3>
                         <p className="text-gray-600 text-sm">
                             Put at least 20% down. Cars depreciate rapidly the moment you drive them off the lot. A 20% down payment ensures you are never "underwater" (owing more than the car is worth).
                         </p>
@@ -206,7 +206,16 @@ export default function BlogPost() {
 
                 <AuthorBio author={USFinNexusEditorialTeam} updatedDate="May 26, 2026" />
             </div>
-            </article>
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.consumerfinance.gov/consumer-tools/auto-loans/" target="_blank" rel="noopener noreferrer">Consumer Financial Protection Bureau, auto loans</a></li>
+                    <li><a href="https://consumer.ftc.gov/articles/buying-car" target="_blank" rel="noopener noreferrer">Federal Trade Commission, buying a car</a></li>
+                    </ul>
+                </section>
+</article>
         </div>
         <RelatedCalculators exclude={[]} limit={4} title="Related Calculators" />
         <RelatedArticles currentSlug="auto-loan-calculator-car-affordability" category="Auto Loans" />

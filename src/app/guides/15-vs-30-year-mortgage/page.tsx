@@ -1,28 +1,32 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = {
-    title: '15-Year vs 30-Year Mortgage 2026 — Full Payment & Interest Comparison',
-    description: 'Compare 15-year vs 30-year mortgage with exact math on monthly payments, total interest saved, and opportunity cost of the extra cash flow. Updated for 2026 rates.',
+    title: '15-Year vs 30-Year Mortgage 2026 — Full Payment & Interest',
+    description: 'Compare 15-year vs 30-year mortgage with exact math on monthly payments, total interest saved, and opportunity cost of the extra cash flow. Updated for 2026 rates.',
+
     alternates: { canonical: 'https://usfinnexus.com/guides/15-vs-30-year-mortgage' },
     openGraph: {
         type: 'article',
         title: '15-Year vs 30-Year Mortgage 2026 | Full Comparison',
         description: 'Exact math on monthly payments, total interest, and opportunity cost. Which mortgage term wins in 2026?',
         url: 'https://usfinnexus.com/guides/15-vs-30-year-mortgage',
-        images: [{ url: 'https://usfinnexus.com/icon-512.png', width: 512, height: 512, alt: '15 vs 30 Year Mortgage Comparison — USFinNexus' }],
+        images: [{ url: 'https://usfinnexus.com/images/2027-conforming-loan-limits.webp', width: 1200, height: 630, alt: '15 vs 30 Year Mortgage Comparison — USFinNexus' }],
     },
     twitter: {
         card: 'summary_large_image',
         title: '15-Year vs 30-Year Mortgage 2026 | Which Is Better?',
         description: 'How much do you really save with a 15-year mortgage? Full payment and interest comparison.',
-        images: ['https://usfinnexus.com/icon-512.png'],
+        images: ['https://usfinnexus.com/images/2027-conforming-loan-limits.webp'],
     },
 };
 
 export default function FifteenVsThirtyPage() {
     return (
+        <>
+        <ArticleSchema title="15-Year vs 30-Year Mortgage 2026 — Full Payment and Interest Comparison" description="Compare 15-year and 30-year mortgages with payment, total-interest, and opportunity-cost examples." url="https://usfinnexus.com/guides/15-vs-30-year-mortgage" datePublished="2026-08-09" dateModified="2026-11-29" authorName="USFinNexus Editorial Team" image="https://usfinnexus.com/images/2027-conforming-loan-limits.webp" keywords={['15-year vs 30-year mortgage', 'mortgage payment comparison', 'mortgage interest savings']} />
         <main className="bg-white min-h-screen py-8">
             <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
                 <Breadcrumbs items={[{ name: 'Guides', item: '/guides' }, { name: '15 vs 30 Year Mortgage', item: '/guides/15-vs-30-year-mortgage' }]} />
@@ -55,7 +59,7 @@ export default function FifteenVsThirtyPage() {
 
                 <h2>The 15-Year Mortgage: The Interest Killer</h2>
                 <p>
-                    A 15-year mortgage forces you to pay double the principal every month compared to a 30-year loan. 
+                    A 15-year mortgage requires a much higher principal-and-interest payment each month than a 30-year loan.
                 </p>
                 <ul>
                     <li><strong>Pros:</strong> You get a lower interest rate (usually 0.5% to 0.75% lower than the 30-year rate). Because the term is cut in half and the rate is lower, you save hundreds of thousands of dollars in lifetime interest. You build massive equity instantly.</li>
@@ -116,7 +120,7 @@ export default function FifteenVsThirtyPage() {
 
                 <h2>The &quot;Hack&quot;: A 30-Year Loan Paid Like a 15-Year</h2>
                 <p>
-                    If you are torn between the two, the best compromise is to <strong>take the 30-year mortgage, but pay it like a 15-year mortgage</strong>. 
+                    If you are torn between the two, the best compromise is to <strong>take the 30-year mortgage, but pay it like a 15-year mortgage</strong>.
                 </p>
                 <p>
                     You take the higher 30-year interest rate, but you artificially double your principal payments. This pays the house off in ~15 years, saving you hundreds of thousands in interest. The massive benefit? <strong>Flexibility.</strong> If you ever lose your job or face a medical emergency, you can immediately drop your payments back down to the cheap 30-year mandatory minimum. You maintain control of your cash flow.
@@ -124,7 +128,16 @@ export default function FifteenVsThirtyPage() {
                 <p>
                     Run your own custom scenarios using our <Link href="/calculators/mortgage" className="text-blue-600 hover:underline">Mortgage Amortization Calculator</Link> to see exactly how extra payments affect your timeline.
                 </p>
-            </article>
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.consumerfinance.gov/ask-cfpb/what-is-a-fixed-rate-mortgage-en-140/" target="_blank" rel="noopener noreferrer">Consumer Financial Protection Bureau, fixed-rate mortgages</a></li>
+                    <li><a href="https://www.consumerfinance.gov/owning-a-home/" target="_blank" rel="noopener noreferrer">Consumer Financial Protection Bureau, owning a home</a></li>
+                    </ul>
+                </section>
+</article>
         </main>
+        </>
     );
 }

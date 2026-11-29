@@ -16,7 +16,7 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: "Home Affordability Calculator 2026: How Much House Can I Afford?",
+    title: "Home Affordability Calculator 2026: How Much House Can I",
     description: 'Estimate how much house you can afford using income, recurring debt, down payment, mortgage rate, term and property-tax assumptions. Compare 28% and 43% planning scenarios.',
     alternates: { canonical: '/calculators/affordability' },
     openGraph: {

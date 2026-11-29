@@ -1,3 +1,4 @@
+import { DEFAULT_SOCIAL_IMAGE } from '@/lib/social-image';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -17,7 +18,7 @@ export const metadata: Metadata = {
         url: 'https://usfinnexus.com/articles',
         type: 'website',
         siteName: 'USFinNexus',
-    },
+    images: [DEFAULT_SOCIAL_IMAGE],},
 };
 
 const ABOVE_FOLD = 3; // first row of 3-col grid gets priority preload

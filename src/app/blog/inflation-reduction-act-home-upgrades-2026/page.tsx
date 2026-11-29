@@ -2,10 +2,11 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ReviewedGuide from '@/components/ReviewedGuide';
 const title = "Home Energy Rebates in 2026: Check Eligibility Before You Buy";
+const metadataTitle = "Home Energy Rebates 2026: Check Eligibility";
 const description = "Separate state-administered energy rebates from expired federal installation credits. Check program availability, approval timing and your net project cost.";
 const url = 'https://usfinnexus.com/blog/inflation-reduction-act-home-upgrades-2026';
 const image = '/images/home-sale-tax-exclusion-2026.webp';
-export const metadata: Metadata = { title, description, alternates: { canonical: url }, openGraph: { title, description, url, type: 'article', images: [{ url: image, width: 1200, height: 630 }] }, twitter: { card: 'summary_large_image', title, description, images: [image] } };
+export const metadata: Metadata = { title: metadataTitle, description, alternates: { canonical: url }, openGraph: { title: metadataTitle, description, url, type: 'article', images: [{ url: image, width: 1200, height: 630 }] }, twitter: { card: 'summary_large_image', title: metadataTitle, description, images: [image] } };
 export default function Page() {
  const faqs: [string,string][] = [
  ['Is a $14,000 home-upgrade rebate guaranteed in 2026?', 'No. A headline maximum is not an individual award. Local program availability, household eligibility, eligible equipment, project costs and approval rules determine whether assistance is available.'],

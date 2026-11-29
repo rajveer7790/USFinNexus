@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import CalculatorBenchmarks from '@/components/CalculatorBenchmarks';
 import type { Metadata } from 'next';
 import ContextualInternalLinks from '@/components/ContextualInternalLinks';
@@ -66,6 +67,7 @@ export default function IncomeTaxPage() {
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/calculators' }, { name: 'Income Tax Calculator', item: '/calculators/income-tax' }]} />
             <IncomeTaxClient />
+            <p className="mx-auto my-4 max-w-4xl text-sm">This calculator uses tax year 2026. For income earned in 2027, see the <Link className="underline" href="/blog/federal-tax-brackets-standard-deduction-2027">2027 federal brackets and standard deduction guide</Link>.</p>
             <IncomeTaxSeoContent />
             <SemrushIntentSection slug="income-tax" />
             <CalculatorFAQ faqs={INCOME_TAX_FAQS} title="2026 Federal Income Tax Calculator FAQs" />

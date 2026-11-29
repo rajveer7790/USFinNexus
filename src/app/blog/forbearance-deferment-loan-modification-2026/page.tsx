@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = {
-    title: "Mortgage Forbearance vs. Deferment vs. Modification (2026 Guide) | Guide",
+    title: "Mortgage Forbearance vs. Deferment vs. Modification 2026",
     description: 'If you lose your job and cannot pay your mortgage, do not panic. Learn the exact difference between Forbearance, Deferment, and Loan Modification to save your home from foreclosure.',
     alternates: { canonical: 'https://usfinnexus.com/blog/forbearance-deferment-loan-modification-2026' },
     openGraph: {
@@ -191,7 +191,16 @@ export default function BlogPost() {
 
                 <AuthorBio author={USFinNexusEditorialTeam} updatedDate="May 26, 2026" />
             </div>
-            </article>
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://studentaid.gov/manage-loans" target="_blank" rel="noopener noreferrer">Federal Student Aid, manage loans</a></li>
+                    <li><a href="https://www.consumerfinance.gov/consumer-tools/student-loans/" target="_blank" rel="noopener noreferrer">Consumer Financial Protection Bureau, student loans</a></li>
+                    </ul>
+                </section>
+</article>
         </div>
         <RelatedCalculators exclude={['/calculators/mortgage']} limit={4} title="Related Calculators" />
         <RelatedArticles currentSlug="forbearance-deferment-loan-modification-2026" category="Debt Management" />

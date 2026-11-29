@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = completeEditorialMetadata({
-    title: "The 28/36 Rule Explained: How Lenders Size Your Mortgage in 2026 | Guide",
+    title: "The 28/36 Rule Explained: How Lenders Size Your Mortgage in",
     description: 'Learn exactly how mortgage lenders use the 28/36 rule to determine your borrowing limit in 2026. Calculate your front-end and back-end DTI to guarantee approval.',
     alternates: { canonical: 'https://usfinnexus.com/blog/28-36-rule-explained-lender-standards' },
     openGraph: {
@@ -71,7 +71,7 @@ export default function BlogPost() {
                     <div className="bg-white border border-gray-200 rounded-xl p-6 shadow-sm">
                         <div className="flex items-center gap-3 mb-4">
                             <div className="bg-blue-100 p-2 rounded-lg text-blue-700 font-black text-xl">28%</div>
-                            <h4 className="font-bold text-lg m-0">The Front-End Ratio</h4>
+                            <h3 className="font-bold text-lg m-0">The Front-End Ratio</h3>
                         </div>
                         <p className="text-gray-600 text-sm">
                             Also known as the "Housing Ratio." Lenders stipulate that your proposed monthly housing payment should not exceed 28% of your gross monthly income. This includes Principal, Interest, Taxes, Insurance, and HOA dues (PITI).
@@ -231,7 +231,16 @@ export default function BlogPost() {
                 <AuthorBio author={USFinNexusEditorialTeam} updatedDate="May 26, 2026" />
             </div>
             <ContextualInternalLinks currentSlug="28-36-rule-explained-lender-standards" />
-            </article>
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.consumerfinance.gov/owning-a-home/" target="_blank" rel="noopener noreferrer">Consumer Financial Protection Bureau, owning a home</a></li>
+                    <li><a href="https://www.hud.gov/buying" target="_blank" rel="noopener noreferrer">HUD, buying a home</a></li>
+                    </ul>
+                </section>
+</article>
         </div>
 
 

@@ -1,3 +1,4 @@
+import { DEFAULT_SOCIAL_IMAGE } from '@/lib/social-image';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Shield } from 'lucide-react';
@@ -5,14 +6,15 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 
 export const metadata: Metadata = {
     title: 'Disclaimer — Calculator Results Are Estimates Only',
-    description: 'Important disclaimer: USFinNexus calculator results are estimates for educational purposes only and do not constitute financial, mortgage, tax, or legal advice.',
+    description: 'Important disclaimer: USFinNexus calculator results are estimates for educational purposes only and do not constitute financial, mortgage, tax, or legal advice.',
+
     alternates: { canonical: 'https://usfinnexus.com/disclaimer' },
     openGraph: {
         type: 'website',
         url: 'https://usfinnexus.com/disclaimer',
         title: 'Disclaimer',
         description: 'Calculator results are estimates only. Not financial, mortgage, tax, or legal advice.',
-    },
+    images: [DEFAULT_SOCIAL_IMAGE],},
     twitter: {
         card: 'summary',
         title: 'Disclaimer',
@@ -49,6 +51,7 @@ export default function DisclaimerPage() {
                         <p className="text-sm leading-relaxed" style={{ color: 'var(--color-text-muted)' }}>{body}</p>
                     </section>
                 ))}
+                <p>For the conditions that apply when using the calculators, read the <Link href="/terms">USFinNexus terms of use</Link>.</p>
             </div>
             <div className="mt-8 pt-6 border-t" style={{ borderColor: 'var(--color-border)' }}>
                 <Link href="/" className="text-sm font-semibold" style={{ color: '#00C853' }}>← Back to Calculators</Link>

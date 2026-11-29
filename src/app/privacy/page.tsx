@@ -1,3 +1,4 @@
+import { DEFAULT_SOCIAL_IMAGE } from '@/lib/social-image';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumbs from '@/components/Breadcrumbs';
@@ -11,7 +12,7 @@ export const metadata: Metadata = {
         url: 'https://usfinnexus.com/privacy',
         title: 'Privacy Policy',
         description: 'How USFinNexus handles calculator inputs, browser storage, advertising and third-party services.',
-    },
+    images: [DEFAULT_SOCIAL_IMAGE],},
     twitter: {
         card: 'summary',
         title: 'Privacy Policy',
@@ -68,6 +69,7 @@ export default function PrivacyPage() {
                         <p className="text-sm leading-relaxed" style={{ color: 'var(--color-text-muted)' }}>{section.body}</p>
                     </section>
                 ))}
+                <p>See our <Link href="/why-we-dont-collect-data">explanation of how calculator inputs are handled</Link> and the <Link href="/terms">website terms of use</Link>.</p>
             </div>
 
             <div className="mt-8 pt-6 border-t" style={{ borderColor: 'var(--color-border)' }}>

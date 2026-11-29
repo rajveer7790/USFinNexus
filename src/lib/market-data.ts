@@ -1,7 +1,7 @@
 /** Official, source-dated context. Calculator inputs remain editable scenarios. */
 export const PMMS = {
-    date: '2026-11-05', label: 'November 5, 2026',
-    thirtyYear: 7.18, fifteenYear: 6.57,
+    date: '2026-11-25', label: 'November 25, 2026',
+    thirtyYear: 7.21, fifteenYear: 6.54,
     source: 'https://www.freddiemac.com/pmms',
 } as const;
 

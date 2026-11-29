@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = completeEditorialMetadata({
-    title: 'How to Find Unclaimed Money in the USA 2026 — Free Government Databases',
+    title: 'How to Find Unclaimed Money in the USA 2026 — Free',
     description: 'Step-by-step guide to finding unclaimed money using free government databases. Includes forgotten 401(k) accounts, FHA mortgage refunds, uncashed tax refunds, and state unclaimed property.',
     alternates: { canonical: 'https://usfinnexus.com/blog/usa-people-search-finance' },
     openGraph: { type: 'article', title: 'How to Find Unclaimed Money in the USA 2026 | Free Guide', description: 'Free government databases for finding unclaimed money, forgotten 401(k)s, FHA refunds, and uncashed tax refunds.', url: 'https://usfinnexus.com/blog/usa-people-search-finance', siteName: 'USFinNexus', images: [{ url: 'https://usfinnexus.com/icon-512.png', width: 512, height: 512, alt: 'Find Unclaimed Money USA 2026' }] },
@@ -62,7 +62,7 @@ export default function UnclaimedMoneyGuideBlog() {
                     <div className="flex gap-4">
                         <DollarSign className="w-6 h-6 shrink-0 mt-1" style={{ color: '#00C853' }} />
                         <div>
-                            <h3 className="font-bold mb-1 text-base">Quick Start: Search Right Now</h3>
+                            <h2 className="font-bold mb-1 text-base">Quick Start: Search Right Now</h2>
                             <p className="text-sm m-0">
                                 Go to <strong>MissingMoney.com</strong> (official NAUPA database) and enter your full name
                                 and every state you have ever lived in. It searches most states simultaneously - takes

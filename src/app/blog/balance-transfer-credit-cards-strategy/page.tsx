@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = {
-    title: "Balance Transfer Credit Cards: The 0% APR Strategy Guide for 2026 | Guide",
+    title: "Balance Transfer Credit Cards: The 0% APR Strategy Guide for",
     description: 'A 0% APR balance transfer credit card can save you thousands in interest and help you escape debt—but only if you avoid the three massive traps built into the fine print.',
     alternates: { canonical: 'https://usfinnexus.com/blog/balance-transfer-credit-cards-strategy' },
     openGraph: {
@@ -118,7 +118,7 @@ export default function BlogPost() {
                     <div className="bg-white border border-gray-200 rounded-xl p-6 shadow-sm">
                         <div className="flex items-center gap-3 mb-4">
                             <div className="bg-red-100 p-2 rounded-lg text-red-700 font-black text-xl">1</div>
-                            <h4 className="font-bold text-lg m-0">The Transfer Fee</h4>
+                            <h3 className="font-bold text-lg m-0">The Transfer Fee</h3>
                         </div>
                         <p className="text-gray-600 text-sm">
                             Balance transfers are never truly "free." Almost all cards charge an upfront fee of 3% to 5% of the total amount transferred. If you transfer $10,000, a $300 fee is immediately added to your balance. You must ensure the interest you save over the next 15 months outweighs the upfront fee.
@@ -202,7 +202,16 @@ export default function BlogPost() {
 
                 <AuthorBio author={USFinNexusEditorialTeam} updatedDate="May 26, 2026" />
             </div>
-            </article>
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.investor.gov/introduction-investing" target="_blank" rel="noopener noreferrer">Investor.gov, investing basics</a></li>
+                    <li><a href="https://www.irs.gov/forms-pubs/about-publication-550" target="_blank" rel="noopener noreferrer">IRS, investment income and expenses</a></li>
+                    </ul>
+                </section>
+</article>
         </div>
         <RelatedCalculators exclude={[]} limit={4} title="Related Calculators" />
         <RelatedArticles currentSlug="balance-transfer-credit-cards-strategy" category="Credit Cards" />

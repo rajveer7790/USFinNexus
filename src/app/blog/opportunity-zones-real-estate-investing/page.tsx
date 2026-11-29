@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = {
-    title: "Opportunity Zones Explained: How Real Estate Investors Avoid Taxes | Guide",
+    title: "Opportunity Zones Explained: How Real Estate Investors Avoid",
     description: 'Billionaires do not pay capital gains taxes. Learn how the 2026 Opportunity Zone program allows you to legally shelter your real estate profits from the IRS.',
     alternates: { canonical: 'https://usfinnexus.com/blog/opportunity-zones-real-estate-investing' },
     openGraph: {
@@ -132,7 +132,16 @@ export default function BlogPost() {
 
                 <AuthorBio author={USFinNexusEditorialTeam} updatedDate="May 26, 2026" />
             </div>
-            </article>
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.irs.gov/credits-deductions/opportunity-zones" target="_blank" rel="noopener noreferrer">IRS, Opportunity Zones</a></li>
+                    <li><a href="https://home.treasury.gov/policy-issues/tax-policy/opportunity-zones" target="_blank" rel="noopener noreferrer">U.S. Treasury, Opportunity Zones</a></li>
+                    </ul>
+                </section>
+</article>
         </div>
         <RelatedCalculators exclude={[]} limit={4} title="Related Calculators" />
         <RelatedArticles currentSlug="opportunity-zones-real-estate-investing" category="Advanced Investing" />

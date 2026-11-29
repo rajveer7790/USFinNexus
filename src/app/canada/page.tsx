@@ -1,3 +1,4 @@
+import { DEFAULT_SOCIAL_IMAGE } from '@/lib/social-image';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowRight, Calculator, Home, ShieldCheck } from 'lucide-react';
@@ -13,7 +14,7 @@ export const metadata: Metadata = {
         description: 'Canada-focused mortgage tools with CAD results and official-source methodology.',
         url: 'https://usfinnexus.com/canada',
         siteName: 'USFinNexus',
-    },
+    images: [DEFAULT_SOCIAL_IMAGE],},
 };
 
 const upcoming = [

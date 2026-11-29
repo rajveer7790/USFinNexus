@@ -1,3 +1,4 @@
+import { DEFAULT_SOCIAL_IMAGE } from '@/lib/social-image';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
@@ -17,7 +18,7 @@ export const metadata:Metadata={
  title:'$6,000 Senior Tax Deduction 2026: Schedule 1-A Guide',
  description:'Learn who qualifies for the new $6,000 senior tax deduction in 2026, the $75k/$150k phaseout, Schedule 1-A steps and why it is not “no tax on Social Security.”',
  alternates:{canonical:url},
- openGraph:{type:'article',title:'$6,000 Senior Tax Deduction 2026',description:'IRS rules for the enhanced senior deduction, income phaseouts and Schedule 1-A.',url,siteName:'USFinNexus'},
+ openGraph:{type:'article',title:'$6,000 Senior Tax Deduction 2026',description:'IRS rules for the enhanced senior deduction, income phaseouts and Schedule 1-A.',url,siteName:'USFinNexus',images: [DEFAULT_SOCIAL_IMAGE],},
  twitter:{card:'summary_large_image',title:'$6,000 Senior Tax Deduction 2026',description:'Who qualifies, how the phaseout works and how to claim it.'}
 };
 export default function Page(){

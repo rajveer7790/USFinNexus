@@ -1,3 +1,4 @@
+import { DEFAULT_SOCIAL_IMAGE } from '@/lib/social-image';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
@@ -17,7 +18,7 @@ export const metadata: Metadata = {
   title: '2027 Medicare Advantage Star Ratings: How to Compare Plans',
   description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', title: '2027 Medicare Advantage Star Ratings', description, url, siteName: 'USFinNexus' },
+  openGraph: { type: 'article', title: '2027 Medicare Advantage Star Ratings', description, url, siteName: 'USFinNexus', images: [DEFAULT_SOCIAL_IMAGE],},
   twitter: { card: 'summary_large_image', title: '2027 Medicare Advantage Star Ratings', description },
 };
 

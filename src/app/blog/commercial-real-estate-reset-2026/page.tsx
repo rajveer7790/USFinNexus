@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = {
-    title: "Navigating the 2026 Commercial Real Estate Reset | Guide",
+    title: "Navigating the 2026 Commercial Real Estate Reset",
     description: 'The 2026 commercial real estate crash is not what you think. While office spaces collapse under the "extend and pretend" crisis, data centers and industrial logistics are booming.',
     alternates: { canonical: 'https://usfinnexus.com/blog/commercial-real-estate-reset-2026' },
     openGraph: {
@@ -169,7 +169,16 @@ export default function BlogPost() {
 
                 <AuthorBio author={USFinNexusEditorialTeam} updatedDate="May 26, 2026" />
             </div>
-            </article>
+
+
+                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
+                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-sm">
+                    <li><a href="https://www.consumerfinance.gov/owning-a-home/" target="_blank" rel="noopener noreferrer">Consumer Financial Protection Bureau, owning a home</a></li>
+                    <li><a href="https://www.hud.gov/buying" target="_blank" rel="noopener noreferrer">HUD, buying a home</a></li>
+                    </ul>
+                </section>
+</article>
         </div>
         <RelatedCalculators exclude={[]} limit={4} title="Related Calculators" />
         <RelatedArticles currentSlug="commercial-real-estate-reset-2026" category="Real Estate Investment" />
