@@ -20,24 +20,24 @@ const faqs = [
 export const metadata: Metadata = {
   title: 'Deferred Interest vs. 0% APR: Store Card Guide 2026', description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-19', modifiedTime: '2026-10-19', images: [{ url: image, width: 1200, height: 630, alt: 'Shopper reviewing a receipt and plain credit card before financing a household purchase' }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-19', modifiedTime: '2026-11-30', images: [{ url: image, width: 1200, height: 630, alt: 'Shopper reviewing a receipt and plain credit card before financing a household purchase' }] },
   twitter: { card: 'summary_large_image', title, description, images: [image] },
 };
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-19" dateModified="2026-10-19" authorName="USFinNexus Editorial Team" keywords={['deferred interest vs 0 APR', 'store card deferred interest', 'no interest if paid in full', 'promotional balance payoff']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-19" dateModified="2026-11-30" authorName="USFinNexus Editorial Team" keywords={['deferred interest vs 0 APR', 'store card deferred interest', 'no interest if paid in full', 'promotional balance payoff']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <main className="mx-auto max-w-4xl px-4 py-8"><Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/deferred-interest-vs-zero-apr-store-cards-2026' }]} />
       <article className="prose prose-slate max-w-none">
-        <p className="text-sm font-semibold text-blue-700">Consumer credit · Published and reviewed October 19, 2026 · USFinNexus Editorial Team</p>
+        <p className="text-sm font-semibold text-blue-700">Consumer credit · Published October 19, 2026 · Updated November 30, 2026 · USFinNexus Editorial Team</p>
         <h1>{title}</h1>
         <p className="lead">Deferred interest is conditional: leaving part of a promotional purchase unpaid can trigger interest accumulated during the offer. A true 0% APR promotion works differently. Before accepting either, check the agreement, expiration date, payment allocation and amount needed to finish repayment early.</p>
         <figure><EditorialImage src="/images/deferred-interest-vs-zero-apr-store-cards-2026.webp" width={1200} height={630} priority alt="Shopper reviewing a receipt and plain credit card before financing a household purchase" className="h-auto w-full rounded-2xl" /><figcaption>Original AI-generated editorial photograph; the shopper and account documents are illustrative.</figcaption></figure>
 
         <h2>The small word that changes a financing offer</h2>
         <p>You are buying an appliance, furniture or gifts. At checkout, a salesperson offers a store card and several months without interest. The monthly minimum sounds manageable. The important question is what the written offer promises: a temporary interest rate of zero, or interest waived only if you meet a full-payoff condition?</p>
-        <p>As holiday shopping approaches in October 2026, that distinction deserves attention before the purchase, while you can still choose how to pay. This guide does not rank card offers or claim that a new law has changed them. It explains how to read a promotion and build a usable repayment plan. For moving existing debt between cards, see our separate <Link href="/blog/balance-transfer-credit-cards-strategy">balance-transfer strategy guide</Link>.</p>
+        <p>If you are comparing holiday checkout offers, identify the exact payoff date while you can still choose how to pay. It explains how to read a promotion and build a usable repayment plan. For moving existing debt between cards, see our separate <Link href="/blog/balance-transfer-credit-cards-strategy">balance-transfer strategy guide</Link>.</p>
 
         <h2>Deferred interest and 0% APR: a practical comparison</h2>
         <p>The <a href="https://www.consumerfinance.gov/archive/blog/how-understand-special-promotional-financing-offers-credit-cards/">CFPB’s promotional-financing explainer</a> distinguishes a genuine zero-interest period from an offer that defers interest subject to repayment conditions. Read the agreement rather than interpreting a large zero on an advertisement as the entire contract.</p>
@@ -71,6 +71,11 @@ export default function Page() {
         <p>Under <a href="https://www.consumerfinance.gov/rules-policy/regulations/1026/53/">Regulation Z, section 1026.53</a>, amounts above the required minimum generally go to higher-APR balances first. Deferred-interest balances receive special treatment near expiration; the rule addresses the two billing cycles immediately preceding expiration and permits issuers to honor certain requested allocations. It does not make every requested allocation mandatory.</p>
         <p>Ask the issuer a specific question: “If I pay this amount on this date, how much will reduce this promotional purchase?” Save the answer and then check the posted result. Do not assume that an extra $120 sent to a mixed-balance card automatically reduces the promotion by $120. If you have several promotions, track each balance and expiration independently.</p>
 
+        <h3>When the expiration falls before the regular due date</h3>
+        <p>Put the issuer’s billing-cycle dates, regular due date and promotion expiration on the same calendar. Suppose statements cover calendar months and your payment is due on the 25th. Under the official commentary to Regulation Z, if your deferred-interest offer expires on August 15, the special allocation rule covers the June and July billing cycles and payments made before expiration in August. If the same offer instead expires August 31, the relevant billing cycles are July and August. A difference of 16 calendar days changes which early payments get priority.</p>
+        <p>In either case, the rule applies to money paid above the required minimum. If you send $250 and the minimum is $50, the excess is $200. Suppose $440 remains on the promotion and the entire excess is applied to that balance. You would have $240 left before counting any part of the minimum that the issuer also applied. Check the posted promotional balance before scheduling the next payment. If time is short, confirm the issuer’s cutoff and how quickly it credits the payment method you intend to use.</p>
+        <p>For a final-month check, ask the issuer to show both the promotional principal remaining and any deferred interest tracked separately. Compare the principal with your planned payment, then check once the payment posts. Keep the statement and confirmation together so you can identify which purchase and deadline the payment addressed.</p>
+
         <h2>New purchases can complicate the plan</h2>
         <p>The <a href="https://www.consumerfinance.gov/archive/blog/you-could-still-end-up-paying-interest-on-a-zero-percent-interest-credit-card-offer/">CFPB also cautions that carrying a promotional balance can affect the grace period for other purchases</a>. A card used to finance one appliance may be a poor place to put ordinary groceries if those transactions receive different interest treatment.</p>
         <p>As a practical recordkeeping choice, keep the promotional account simple while repaying it. Review the transaction list for accidental subscriptions, returns and adjustments. If a purchase is returned, confirm that the credit reached the correct promotional balance and ask whether any remaining obligation exists. A store’s return receipt and a card issuer’s updated balance are different records; retain both.</p>
@@ -86,7 +91,7 @@ export default function Page() {
 
         <h2>Frequently asked questions</h2>{faqs.map(f => <section key={f.question}><h3>{f.question}</h3><p>{f.answer}</p></section>)}
         <h2>Sources, review and financial disclaimer</h2>
-        <p>Primary CFPB guidance and the current payment-allocation regulation linked above were checked October 19, 2026. The source documents include earlier publications; this review does not imply a new October rule or new market-wide APR statistic. Tables and dollar examples are original arithmetic with stated assumptions. This article is general financial education, not individualized credit, legal or financial advice. The account agreement, transaction details and applicable law control. Confirm a payoff amount and deadline with the actual issuer.</p>
+        <p>Primary CFPB guidance and the current payment-allocation regulation linked above support the regulatory and consumer guidance in this article. Tables and dollar examples are original arithmetic with stated assumptions. This article is general financial education, not individualized credit, legal or financial advice. The account agreement, transaction details and applicable law control. Confirm a payoff amount and deadline with the actual issuer.</p>
       </article>
     </main>
   </>;
