@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     openGraph: {
         type: 'article', title: 'Medicare Open Enrollment 2027: Dates, Choices and Checklist',
         description: 'A practical guide to comparing Medicare Advantage, Part D and Original Medicare coverage for 2027 before the December 7 deadline.',
-        url: URL, publishedTime: '2026-09-04', modifiedTime: '2026-09-04',
+        url: URL, publishedTime: '2026-09-04', modifiedTime: '2026-12-01',
         images: [{ url: IMAGE, width: 1200, height: 630, alt: 'Older couple comparing health plan documents and household costs for 2027 Medicare Open Enrollment' }],
     },
     twitter: { card: 'summary_large_image', title: 'Medicare Open Enrollment 2027: Complete Checklist', description: 'Official dates and a plan-comparison checklist for Medicare coverage effective January 1, 2027.', images: [IMAGE] },
@@ -34,7 +34,7 @@ const faqs = [
 export default function MedicareOpenEnrollment2027Page() {
     return (
         <main id="main-content" className="mx-auto max-w-5xl px-4 py-8 sm:px-6">
-            <ArticleSchema title="Medicare Open Enrollment 2027: Dates, Choices and Complete Checklist" description="Official 2027 Medicare Open Enrollment dates, coverage choices and a practical checklist for comparing costs, formularies, pharmacies and provider networks." url={URL} datePublished="2026-09-04" dateModified="2026-09-04" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['Medicare Open Enrollment 2027', 'Medicare enrollment dates 2026', 'Medicare Advantage 2027', 'Medicare Part D 2027', 'Medicare plan comparison', 'Medicare Annual Notice of Change']} />
+            <ArticleSchema title="Medicare Open Enrollment 2027: Dates, Choices and Complete Checklist" description="Official 2027 Medicare Open Enrollment dates, coverage choices and a practical checklist for comparing costs, formularies, pharmacies and provider networks." url={URL} datePublished="2026-09-04" dateModified="2026-12-01" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['Medicare Open Enrollment 2027', 'Medicare enrollment dates 2026', 'Medicare Advantage 2027', 'Medicare Part D 2027', 'Medicare plan comparison', 'Medicare Annual Notice of Change']} />
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((faq) => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) }) }} />
             <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: 'Medicare Open Enrollment 2027', item: '/blog/medicare-open-enrollment-2027' }]} />
             <article>
@@ -104,11 +104,27 @@ export default function MedicareOpenEnrollment2027Page() {
 
                     <h2>IRMAA and financial planning</h2>
                     <p>Higher-income beneficiaries may owe an income-related monthly adjustment amount for Part B and Part D. The surcharge is separate from a plan&apos;s premium. Social Security normally determines IRMAA using federal tax-return data, often from two years earlier. Large retirement-account distributions, Roth conversions or realized gains can therefore affect later Medicare costs.</p>
-                    <p>The <Link href="/blog/medicare-irmaa-brackets-2026">2026 Medicare IRMAA guide</Link> explains the current tiers and life-changing-event appeal process. Do not assume those thresholds are the 2027 thresholds; use the new official notice when issued. The <Link href="/calculators/retirement">Retirement Calculator</Link> can help model medical inflation and recurring premiums, but it does not determine Medicare eligibility or coverage.</p>
+                    <p>The <Link href="/blog/medicare-irmaa-brackets-2026">2026 Medicare IRMAA guide</Link> explains the current tiers and life-changing-event appeal process. For 2027, use the filing-status tables in the November 17 CMS release linked below. The <Link href="/calculators/retirement">Retirement Calculator</Link> can help model medical inflation and recurring premiums, but it does not determine Medicare eligibility or coverage.</p>
 
                     <h2>Free help and cost-assistance programs</h2>
                     <p>Medicare Plan Compare is the official comparison tool. Beneficiaries can also call 1-800-MEDICARE. State Health Insurance Assistance Programs, or SHIPs, offer free, personalized counseling and are not insurance companies. A counselor can help organize choices but cannot guarantee that a provider or drug will remain covered.</p>
                     <p>People with limited income or resources should check Extra Help for Part D and state Medicare Savings Programs. Depending on eligibility, these programs can help with premiums or cost sharing and may create Special Enrollment Period rights. State rules can differ, so apply through official channels even if income appears near a published limit.</p>
+
+                    <h2>Compare 2027 costs in dollars before December 7</h2>
+                    <p>Start with the premium you expect to pay in either option. On November 17, <a href="https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles">CMS announced the standard Part B premium for 2027</a> is $209.40 a month, up from $202.90 in 2026. For someone who pays the standard premium for all 12 months, that is $2,512.80 for 2027, an increase of $78 for the year. Use your own figure if you pay an income adjustment or have help paying the premium.</p>
+                    <h3>Find the premium break-even point</h3>
+                    <p>Suppose two Medicare Advantage options have the same net Part B cost, and both cover the care and medicines you checked. Plan A has no additional plan premium. Plan B charges $30 a month, or $360 a year. Plan B needs to save more than $360 in other costs to come out ahead in this example.</p>
+                    <table>
+                        <caption>Hypothetical annual additional plan premiums and combined medical and drug cost sharing in dollars</caption>
+                        <thead><tr><th scope="col">Use scenario</th><th scope="col">Plan A total</th><th scope="col">Plan B total</th><th scope="col">Difference</th></tr></thead>
+                        <tbody>
+                            <tr><th scope="row">Light use</th><td>$220</td><td>$530</td><td>Plan A costs $310 less</td></tr>
+                            <tr><th scope="row">Regular use</th><td>$840</td><td>$840</td><td>Same total</td></tr>
+                            <tr><th scope="row">Higher use</th><td>$1,650</td><td>$1,460</td><td>Plan B costs $190 less</td></tr>
+                        </tbody>
+                    </table>
+                    <p>The table assumes Plan B cost sharing of $170, $480 and $1,100 before adding its $360 premium. The common Part B bill is omitted from both columns. The figures are scenarios, rather than plan quotes or spending limits. Build your own rows with the same visits and prescriptions for each plan. If a plan has a different net Part B cost, include that difference before deciding where the two options break even.</p>
+                    <p>Check the health plan’s medical out-of-pocket limit separately from drug costs. For an annual comparison, start with the official results and use the <Link href="/blog/medicare-plan-compare-2027-open-enrollment">2027 Plan Compare worksheet</Link> to verify the prescriptions and pharmacies behind the estimate. Then use the <Link href="/calculators/budget">household budget calculator</Link> to plan for the monthly premiums and the months when larger bills may arrive.</p>
 
                     <h2>After you submit a plan change</h2>
                     <ol>
@@ -151,7 +167,7 @@ export default function MedicareOpenEnrollment2027Page() {
                     <h2>Frequently asked questions</h2>
                     {faqs.map((faq) => <section key={faq.question}><h3>{faq.question}</h3><p>{faq.answer}</p></section>)}
                 </div>
-                <div className="mx-auto mt-12 max-w-3xl"><AuthorBio updatedDate="September 4, 2026" /></div>
+                <div className="mx-auto mt-12 max-w-3xl"><AuthorBio updatedDate="December 1, 2026" /></div>
             <ContextualInternalLinks currentSlug="medicare-open-enrollment-2027" showBlogs showCalculators />
             </article>
         </main>
