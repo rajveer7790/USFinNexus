@@ -21,17 +21,17 @@ export const metadata: Metadata = {
   title: 'FSA Use-It-or-Lose-It 2026: $680 Carryover Guide',
   description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-22', modifiedTime: '2026-11-29', images: [{ url: image, width: 1200, height: 630, alt: 'Employee organizing healthcare receipts, eyeglasses and benefit documents before a health FSA deadline' }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-22', modifiedTime: '2026-11-30', images: [{ url: image, width: 1200, height: 630, alt: 'Employee organizing healthcare receipts, eyeglasses and benefit documents before a health FSA deadline' }] },
   twitter: { card: 'summary_large_image', title, description, images: [image] },
 };
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-22" dateModified="2026-11-29" authorName="USFinNexus Editorial Team" keywords={['FSA use it or lose it 2026', 'FSA carryover 2026', 'FSA grace period', 'health FSA deadline']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-22" dateModified="2026-11-30" authorName="USFinNexus Editorial Team" keywords={['FSA use it or lose it 2026', 'FSA carryover 2026', 'FSA grace period', 'health FSA deadline']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <main className="mx-auto max-w-4xl px-4 py-8"><Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/fsa-use-it-or-lose-it-2026' }]} />
       <article className="prose prose-slate max-w-none">
-        <p className="text-sm font-semibold text-blue-700">Employee benefits · Published October 22, 2026 · Updated November 29, 2026 · USFinNexus Editorial Team</p>
+        <p className="text-sm font-semibold text-blue-700">Employee benefits · Published October 22, 2026 · Updated November 30, 2026 · USFinNexus Editorial Team</p>
         <h1>{title}</h1>
         <p className="lead"><strong>Answer first:</strong> Unused health FSA money can be forfeited, but your employer may offer either a carryover or a grace period. For a 2026 plan year, the federal carryover ceiling is $680; your plan can allow less or nothing. A grace period can extend as long as two months and 15 days. Check the plan document now because a run-out period only gives extra time to file old claims—it does not extend the date for receiving care or buying eligible items.</p>
         <figure><EditorialImage src="/images/fsa-use-it-or-lose-it-2026.webp" width={1200} height={630} priority alt="Employee organizing healthcare receipts, eyeglasses and benefit documents before a health FSA deadline" className="h-auto w-full rounded-2xl" /><figcaption>Original AI-generated editorial photograph; no real patient, prescription, receipt or benefits company is shown.</figcaption></figure>
@@ -84,6 +84,16 @@ export default function Page() {
 
         <h2>Use date of service, not the bill date</h2>
         <p>For many healthcare services, an expense is incurred when the care is provided. A dentist may perform treatment in December, issue a statement in January and receive payment in February; the December service date is the central fact for the plan-year claim. Conversely, prepaying in December for care that will occur next year may not make the later service a current-year expense.</p>
+        <h3>Can you file a December claim in January?</h3>
+        <p>Yes, if the expense was incurred while eligible and the claim reaches the administrator before your plan’s submission deadline. For the examples below, assume a calendar-year health FSA with a December 31, 2026 expense deadline, no grace period or carryover, and a hypothetical March 31, 2027 run-out deadline. Check eligibility, your plan’s actual dates and its rules for complete claims.</p>
+        <div className="overflow-x-auto"><table><caption>Illustrative 2026 health FSA claim timing</caption>
+          <thead><tr><th scope="col">Date of service</th><th scope="col">Date filed</th><th scope="col">Result under these example deadlines</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">December 21, 2026</th><td>January 19, 2027</td><td>Both dates fit the 2026 claim window.</td></tr>
+            <tr><th scope="row">January 7, 2027</th><td>January 19, 2027</td><td>The expense is too late for the 2026 balance.</td></tr>
+            <tr><th scope="row">December 21, 2026</th><td>April 2, 2027</td><td>The expense date fits, but the claim is late.</td></tr>
+          </tbody></table></div>
+        <p>Keep a dated provider statement and the administrator’s submission confirmation. If a claim is marked incomplete, check the correction deadline and the administrator’s instructions promptly. A claim submitted on time can still require more documentation. Federal employees should use the <a href="https://www.fsafeds.gov/support/faq/calendar/500">FSAFEDS calendar</a> for their program, which lists December 14, 2026 as the end of Open Season for 2027 elections. The deadline to elect next year’s coverage is a separate date from the deadlines for using this year’s balance.</p>
         <p>Multi-stage dental or orthodontic treatment can be especially plan-specific. Ask the administrator how it treats the contract, payment schedule and service dates before relying on a large year-end payment. Keep the treatment plan and provider ledger with the claim file.</p>
 
         <h2>What happens when a claim is denied?</h2>
@@ -104,7 +114,7 @@ export default function Page() {
 
         <h2>Frequently asked questions</h2>{faqs.map(f => <section key={f.question}><h3>{f.question}</h3><p>{f.answer}</p></section>)}
         <h2>Sources and financial disclaimer</h2>
-        <p><a href="https://www.irs.gov/pub/irs-drop/rp-25-32.pdf">IRS Revenue Procedure 2025-32</a>, <a href="https://www.irs.gov/publications/p969">Publication 969</a>, <a href="https://www.irs.gov/publications/p502">Publication 502</a>, and <a href="https://www.irs.gov/pub/irs-drop/n-13-71.pdf">Notice 2013-71</a> were reviewed November 29, 2026. Employer plan terms can be more restrictive than federal maximums and deadlines. This article is general benefits and tax education, not medical, tax or legal advice. Confirm dates, eligible expenses, substantiation, carryover and appeals with your plan administrator before acting.</p>
+        <p><a href="https://www.irs.gov/pub/irs-drop/rp-25-32.pdf">IRS Revenue Procedure 2025-32</a>, <a href="https://www.irs.gov/publications/p969">Publication 969</a>, <a href="https://www.irs.gov/publications/p502">Publication 502</a>, and <a href="https://www.irs.gov/pub/irs-drop/n-13-71.pdf">Notice 2013-71</a> were reviewed November 30, 2026. Employer plan terms can be more restrictive than federal maximums and deadlines. This article is general benefits and tax education, not medical, tax or legal advice. Confirm dates, eligible expenses, substantiation, carryover and appeals with your plan administrator before acting.</p>
       </article>
     </main>
   </>;
