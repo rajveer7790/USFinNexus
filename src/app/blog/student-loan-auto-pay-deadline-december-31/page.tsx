@@ -32,7 +32,7 @@ export default function Page() {
       description={description}
       path={path}
       published="2026-11-29"
-      modified="2026-11-29"
+      modified="2026-11-30"
       image={image}
       alt={alt}
       answer={<>To get the temporary <strong>1% interest rate reduction</strong> on eligible federal Direct Loans, enroll in auto pay with your loan servicer by <strong>December 31, 2026</strong>. The Department of Education says the benefit lasts through <strong>June 30, 2028</strong> while you stay in auto pay and remain eligible.</>}
@@ -64,6 +64,18 @@ export default function Page() {
         <li>Keep paying manually until the servicer confirms auto pay has started.</li>
       </ol>
 
+      <h2>What if your auto pay request is still pending?</h2>
+      <p>Check the payment due date in your servicer account and look for a confirmed withdrawal on the same bill. If the enrollment status is pending and a payment is due, ask the servicer whether you need to pay manually and whether a debit is already scheduled. Keep the current bill covered while the request is being processed.</p>
+      <p>The <a href="https://www.ed.gov/about/news/press-release/us-department-of-education-extends-enrollment-period-student-loan-interest-rate-reduction">Department’s September 29 announcement</a> gives December 31 as the enrollment deadline. It does not explain how a servicer handles a request that is still pending at year-end. For example, <a href="https://edfinancial.studentaid.gov/e-correspondence">Edfinancial says its eligible borrowers can apply by 11:59 p.m. Eastern on December 31</a>. Check your own servicer’s instructions, confirm which loan groups are covered and save your submission confirmation.</p>
+      <h3>Check three dates and two amounts</h3>
+      <ol>
+        <li><strong>Current bill:</strong> Write down the due date and the amount owed from the latest statement. If you make a manual payment, save the confirmation and check whether the account still shows a scheduled debit.</li>
+        <li><strong>Enrollment:</strong> Save the date you submitted the request and the effective date the servicer confirms. If they differ, ask which date the servicer uses for the December 31 deadline.</li>
+        <li><strong>First debit:</strong> Confirm the date and amount of the first scheduled withdrawal. Compare it with what your bank account can cover after rent and other scheduled bills.</li>
+      </ol>
+      <p>For example, suppose your servicer shows a December 18 payment due and a January 18 first auto pay debit. Ask whether December 18 still requires manual payment and whether your enrollment takes effect by December 31. The first withdrawal date helps you budget. The enrollment effective date answers a different question about the discount.</p>
+      <p>If your loan servicer changes around the same time, use <a href="https://studentaid.gov/">Federal Student Aid</a> to identify your current servicer. Keep the transfer notice and verify which company should receive your next payment, whether a debit is set up, and how the rate benefit will appear for each eligible loan.</p>
+
       <h2>How much could 1% save?</h2>
       <div className="overflow-x-auto">
         <table>
@@ -77,8 +89,25 @@ export default function Page() {
       </div>
       <p>These are simple estimates: balance multiplied by the rate difference. Real savings are lower as the balance falls, and depend on your plan, any interest subsidy and how long you stay in auto pay. Model your payment with the <Link href="/calculators/student-loan">student loan calculator</Link>.</p>
 
+      <h3>Compare three rates over the same 30 days</h3>
+      <p>Say an eligible Direct Loan has $30,000 in outstanding principal and a 6% annual rate before any discount. Hold the principal fixed for 30 days to isolate the effect of the rate. <a href="https://studentaid.gov/understand-aid/types/loans/interest-rates">Federal Student Aid’s daily interest formula</a> multiplies principal by the annual rate divided by 365.25, then multiplies by the number of days.</p>
+      <div className="overflow-x-auto">
+        <table>
+          <caption>Illustrative interest over 30 days on unchanged principal, rounded to cents</caption>
+          <thead><tr><th scope="col">Scenario</th><th scope="col">Annual rate</th><th scope="col">30-day interest</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">No discount</th><td>6.00%</td><td>$147.84</td></tr>
+            <tr><th scope="row">Previous 0.25-point discount</th><td>5.75%</td><td>$141.68</td></tr>
+            <tr><th scope="row">Temporary 1-point discount</th><td>5.00%</td><td>$123.20</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The temporary rate saves about $24.64 over 30 days compared with the undiscounted rate, or $18.48 compared with the previous auto pay discount. The 5.75% row shows the earlier benefit for comparison. Your statement can cover a different number of days or reflect a payment that changed principal during the period.</p>
+      <p>Use outstanding principal for this check. If the total balance includes unpaid interest, the two amounts can differ. If you have several loan groups, check the balance and effective rate for each group before adding the estimates. Ask your servicer where to see the effective rate if the account displays a fixed contractual rate in one place and an auto pay adjustment elsewhere.</p>
+
       <h2>What should you check before turning auto pay on?</h2>
       <p>Make sure the account will have enough money on the withdrawal date, because overdraft fees can erase the benefit. If you are changing repayment plans, confirm the new payment amount first. Compare plans in our <Link href="/blog/student-loan-rap-vs-tiered-standard-2026">RAP and Tiered Standard guide</Link>.</p>
+      <p>This guide provides general educational information. Your servicer can confirm your enrollment, payment instructions and loan-specific rate.</p>
     </ReviewedGuide>
   );
 }
