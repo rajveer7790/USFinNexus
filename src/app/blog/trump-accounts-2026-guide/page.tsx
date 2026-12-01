@@ -16,7 +16,7 @@ export const metadata: Metadata = {
         description: 'Understand the new child investment accounts, $1,000 federal seed and 2026 contribution rules.',
         url: 'https://usfinnexus.com/blog/trump-accounts-2026-guide',
         publishedTime: '2026-07-26',
-        modifiedTime: '2026-07-26',
+        modifiedTime: '2026-12-01',
         images: [{ url: 'https://usfinnexus.com/images/trump-accounts-2026.webp', width: 1200, height: 630, alt: 'Family planning a Trump Account for a child' }],
     },
     twitter: { card: 'summary_large_image', images: ['https://usfinnexus.com/images/trump-accounts-2026.webp'] },
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
 const faqs = [
     { question: 'When did Trump Account contributions begin?', answer: 'Treasury says contributions began on July 4, 2026. Earlier contributions were not permitted under IRS guidance.' },
     { question: 'Does every child receive $1,000?', answer: 'No. The pilot contribution has specific birth-date, citizenship and Social Security number requirements. Generally, eligible U.S. citizen children born from January 1, 2025 through December 31, 2028 may qualify.' },
-    { question: 'How do parents elect a Trump Account?', answer: 'The IRS created Form 4547, Trump Account Election(s), for making the election. Families should use the current form instructions and official IRS portal.' },
+    { question: 'How do parents elect a Trump Account?', answer: 'If Treasury already opened the account, claim and activate it through the official app or website. Use Form 4547 to request the federal pilot contribution for an eligible child or to request an account for a child who does not already have one.' },
     { question: 'Is the $5,000 limit the same as the $1,000 federal seed?', answer: 'No. IRS guidance says the $1,000 pilot contribution and certain other contribution categories are excluded when applying the regular $5,000 annual contribution limit.' },
     { question: 'Can a Trump Account lose money?', answer: 'Yes. It is an investment account, not an insured savings promise. Account value can rise or fall with its permitted investments, fees and market conditions.' },
 ];
@@ -38,7 +38,7 @@ export default function TrumpAccountsGuide() {
                 description="A plain-English guide to Trump Account eligibility, contribution limits, Form 4547 and family planning decisions in 2026."
                 url="https://usfinnexus.com/blog/trump-accounts-2026-guide"
                 datePublished="2026-07-26"
-                dateModified="2026-07-26"
+                dateModified="2026-12-01"
                 authorName="USFinNexus Editorial Team"
                 image="https://usfinnexus.com/images/trump-accounts-2026.webp"
                 keywords={['Trump Accounts 2026', '$1,000 Trump Account', 'Form 4547', 'child investment account', 'Trump Account contribution limit']}
@@ -52,7 +52,7 @@ export default function TrumpAccountsGuide() {
             <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: 'Trump Accounts 2026', item: '/blog/trump-accounts-2026-guide' }]} />
             <article>
                 <header className="mx-auto mb-8 max-w-4xl">
-                    <p className="text-sm font-black uppercase tracking-[0.2em] text-blue-700">Family investing • Updated July 26, 2026</p>
+                    <p className="text-sm font-black uppercase tracking-[0.2em] text-blue-700">Family investing • Updated December 1, 2026</p>
                     <h1 className="mt-3 text-4xl font-black tracking-tight text-slate-950 sm:text-5xl">Trump Accounts 2026: $1,000 Seed, Eligibility, Contribution Rules and How to Start</h1>
                     <p className="mt-5 text-xl leading-relaxed text-slate-600">Trump Accounts are now live. Here is what families should know about the federal pilot contribution, who can add money, the annual limit, investment risk and the practical steps to take.</p>
                 </header>
@@ -76,14 +76,29 @@ export default function TrumpAccountsGuide() {
                     <p>The IRS describes a pilot program for qualifying children born during the four-year window from January 1, 2025 through December 31, 2028. The child generally must be a U.S. citizen and have a valid Social Security number. A parent or guardian must make the required election; eligibility is not established merely because a child falls within the age range.</p>
                     <p>Children outside that birth window may still be able to have a Trump Account if they meet the broader account rules, but they would not qualify for the same $1,000 pilot contribution. That is why families should separate two questions: “Can this child have an account?” and “Does this child qualify for the federal seed?”</p>
 
-                    <h2>How to open or elect an account</h2>
+                    <h2>How to claim an account Treasury already opened</h2>
+                    <p>Treasury began automatically enrolling eligible children on October 1, 2026. If your child already has an account, an authorized adult can claim and activate it through the official app or website without submitting Form 4547 to open it. An eligible child&apos;s $1,000 federal pilot contribution still requires a separate election on Form 4547.</p>
+                    <h3>Check account status before filing another election</h3>
                     <ol>
-                        <li><strong>Confirm the child&apos;s information.</strong> Check citizenship, date of birth and Social Security number requirements.</li>
-                        <li><strong>Review Form 4547.</strong> The IRS uses Form 4547, Trump Account Election(s), for the election process. Use the current instructions rather than an unofficial form.</li>
-                        <li><strong>Choose contribution amounts carefully.</strong> Decide whether family or employer contributions fit your wider emergency-fund, debt and education-savings plan.</li>
-                        <li><strong>Keep records.</strong> Track who contributed, how each contribution is categorized, and any employer documentation. Contribution categories can affect limits and tax treatment.</li>
+                        <li>Start at the <a href="https://www.irs.gov/trumpaccounts">IRS Trump Accounts page</a> and follow its link to the official claim service. Use the account lookup to see whether Treasury established one for your child.</li>
+                        <li>Verify your identity and authority to manage the account. The <a href="https://www.irs.gov/faqs/trump-accounts-frequently-asked-questions">IRS account FAQs</a> advise checking names, birth dates and Social Security details against official records when verification stalls.</li>
+                        <li>If a qualifying child lacks an account, follow the IRS instructions for opening one. If you already elected the federal pilot contribution for an eligible child, the IRS says you do not need to repeat that election. Follow any correction instructions in an official notice.</li>
                     </ol>
-                    <p>The official starting point is the <a href="https://www.irs.gov/trumpaccounts" target="_blank" rel="noopener noreferrer">IRS Trump Accounts page</a>. The IRS also maintains the current <a href="https://www.irs.gov/forms-pubs/about-form-4547" target="_blank" rel="noopener noreferrer">Form 4547 page</a>.</p>
+                    <p>Once you gain access, check the transaction history. An account can exist before the parent or guardian activates it, and an account with no visible pilot deposit may still need an election. Write down which step is missing before contacting support. Use contact details from the IRS rather than relying on a link in a message asking for a child&apos;s information.</p>
+
+                    <h2>How to check the separate Dell contribution</h2>
+                    <p>According to the <a href="https://investamerica.org/check-dell-250-eligibility/">Invest America Dell eligibility checker</a>, the private $250 contribution covered eligible children born from January 1, 2016 through December 31, 2024 in included ZIP codes. The organization used area median family income and Treasury address data available on September 29, 2026. If you moved, check the address Treasury had on file at that point. A current ZIP lookup alone cannot confirm your child&apos;s deposit.</p>
+                    <h3>What to check in three common situations</h3>
+                    <div className="overflow-x-auto"><table>
+                      <caption>Examples of which account or contribution step to check</caption>
+                      <thead><tr><th scope="col">Family situation</th><th scope="col">Where to start</th></tr></thead>
+                      <tbody>
+                        <tr><th scope="row">Eligible child born in 2019, with an included ZIP code</th><td>Claim the account and check its history for the private $250 contribution. The birth year falls outside the federal pilot window.</td></tr>
+                        <tr><th scope="row">U.S. citizen child born in 2026 with a valid Social Security number</th><td>Check federal pilot eligibility and whether Form 4547 was already submitted. The birth year falls outside the Dell ZIP-code program&apos;s published cohort.</td></tr>
+                        <tr><th scope="row">Eligible child born in 2019, with a ZIP code outside the Dell program</th><td>Check whether Treasury opened an account anyway. Broader account eligibility can apply even without either contribution described here.</td></tr>
+                      </tbody>
+                    </table></div>
+                    <p>Confirm a deposit before including it in your savings plan. Use the <Link href="/calculators/trump-account">Trump Account calculator</Link> to model the balance with and without a starting contribution. If college is your main goal, compare withdrawal flexibility in the <Link href="/blog/trump-account-vs-529-plan">Trump Account versus 529 guide</Link> before deciding where to add your own money.</p>
 
                     <h2>2026 contribution rules in plain English</h2>
                     <p>During the account&apos;s growth period, IRS guidance sets a $5,000 aggregate annual limit for regular contributions. That limit applies across contributors, so a parent, grandparent and employer cannot each assume they receive a separate $5,000 bucket. Certain amounts—such as the federal pilot contribution, qualified general contributions and permitted rollovers—are excluded from the regular annual limit.</p>
