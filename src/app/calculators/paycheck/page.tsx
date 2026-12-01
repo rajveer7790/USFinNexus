@@ -4,16 +4,36 @@ import Link from 'next/link';
 import PaycheckClient from './PaycheckClient';
 
 const url = 'https://usfinnexus.com/calculators/paycheck';
-const title = '2026 Paycheck Calculator: Salary & Hourly Take-Home Pay';
-const description = 'Estimate weekly, biweekly, semimonthly or monthly take-home pay from salary or hourly wages using 2026 federal withholding and payroll deductions.';
+const title = 'Salary Paycheck Calculator 2026: Take-Home Pay';
+const usd = (n: number) => '$' + Math.round(n).toLocaleString('en-US');
+const description = 'Estimate 2026 take-home pay from salary or hourly wages: weekly, biweekly, semimonthly or monthly, after federal tax, Social Security and Medicare.';
 export const metadata: Metadata = { title, description, alternates: { canonical: url }, openGraph: { title, description, url, images: [DEFAULT_SOCIAL_IMAGE],} };
 
 export default function PaycheckPage() {
     return <div className="max-w-6xl mx-auto px-4 py-10">
         <p className="text-sm font-semibold text-sky-700">2026 U.S. W-2 payroll estimator</p>
-        <h1 className="mt-2 text-3xl sm:text-5xl font-black">Paycheck Take-Home Pay Calculator</h1>
+        <h1 className="mt-2 text-3xl sm:text-5xl font-black">Salary Paycheck Calculator: Take-Home Pay</h1>
         <p className="mt-4 mb-8 max-w-3xl">Estimate what a regular paycheck leaves after federal withholding, Social Security, Medicare, payroll deductions and the state and local withholding you enter.</p>
         <PaycheckClient />
+        <section className="mt-10 space-y-3 max-w-3xl">
+            <h2 className="text-2xl font-bold">What is your gross pay per paycheck?</h2>
+            <p><strong>Gross pay</strong> is pay before deductions: divide an annual salary by the number of paychecks in a year. <strong>Take-home pay</strong> is what remains after federal income tax withholding, Social Security, Medicare, state and local withholding and your payroll deductions.</p>
+            <div className="overflow-x-auto rounded-xl border border-slate-200 bg-white">
+                <table className="w-full text-xs sm:text-sm [&_th]:p-1.5 [&_td]:p-1.5 [&_th]:text-left [&_tr]:border-b [&_th]:whitespace-nowrap [&_td]:whitespace-nowrap [&_th]:![word-break:normal] [&_th]:![overflow-wrap:normal]">
+                    <thead><tr><th scope="col">Salary</th><th scope="col">Weekly</th><th scope="col">Biweekly</th><th scope="col">2x/month</th><th scope="col">Monthly</th></tr></thead>
+                    <tbody>{[40000, 50000, 60000, 80000, 100000].map(s => <tr key={s}><th scope="row">{usd(s)}</th>{[52, 26, 24, 12].map(n => <td key={n}>{usd(s / n)}</td>)}</tr>)}</tbody>
+                </table>
+            </div>
+            <h2 className="text-2xl font-bold">How much are Social Security and Medicare?</h2>
+            <p>In 2026 the employee share is <strong>6.2% for Social Security</strong> on wages up to $184,500 and <strong>1.45% for Medicare</strong> on all wages, or 7.65% together below that limit. Employers also withhold an extra 0.9% Medicare tax on wages above $200,000. Source: <a className="underline" href="https://www.ssa.gov/news/en/cola/factsheets/2027.html">SSA 2026 and 2027 figures</a> and <a className="underline" href="https://www.irs.gov/publications/p15">IRS Publication 15</a>.</p>
+            <div className="overflow-x-auto rounded-xl border border-slate-200 bg-white">
+                <table className="w-full text-xs sm:text-sm [&_th]:p-1.5 [&_td]:p-1.5 [&_th]:text-left [&_tr]:border-b [&_th]:whitespace-nowrap [&_td]:whitespace-nowrap [&_th]:![word-break:normal] [&_th]:![overflow-wrap:normal]">
+                    <thead><tr><th scope="col">Salary</th><th scope="col">Biweekly</th><th scope="col">FICA</th><th scope="col">After FICA</th></tr></thead>
+                    <tbody>{[40000, 50000, 60000, 80000, 100000].map(s => <tr key={s}><th scope="row">{usd(s)}</th><td>{usd(s / 26)}</td><td>{usd(s / 26 * 0.0765)}</td><td>{usd(s / 26 * 0.9235)}</td></tr>)}</tbody>
+                </table>
+            </div>
+            <p className="text-sm text-slate-600">Biweekly columns show gross pay, 7.65% FICA and the remainder. &quot;After FICA&quot; is not take-home pay: federal income tax, state and local tax and other deductions still come out. It assumes no pre-tax health, HSA or FSA deductions. Use the calculator above for your own estimate.</p>
+        </section>
         <section className="mt-10 space-y-3 max-w-3xl">
             <h2 className="text-2xl font-bold">How is take-home pay calculated?</h2>
             <p>Subtract withholding and payroll deductions from gross pay. This tool applies IRS Publication 15-T Worksheet 1A to regular wages and uses same-employer year-to-date FICA wages for Social Security and Additional Medicare thresholds.</p>

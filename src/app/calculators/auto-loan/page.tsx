@@ -11,24 +11,27 @@ import SemrushIntentSection from '@/components/seo/SemrushIntentSection';
 import Link from 'next/link';
 
 import AutoLoanClient from './AutoLoanClient';
+import { calcMonthlyPI } from '@/lib/formulas';
+
+const usd = (n: number) => '$' + Math.round(n).toLocaleString('en-US');
 
 export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: 'Auto Loan Calculator',
-    description: 'Estimate a monthly car payment, total interest and loan amortization using vehicle price, down payment, trade-in, taxes, fees, APR and loan term.',
+    title: 'Auto Loan Calculator: Monthly Car Payment & Interest',
+    description: 'Calculate your monthly auto loan payment and total interest. Enter price, down payment, trade-in, tax, APR and term, or check the payment table.',
     alternates: { canonical: '/calculators/auto-loan' },
     openGraph: {
         type: 'website',
-        title: 'Auto Loan Calculator',
+        title: 'Auto Loan Calculator: Monthly Car Payment & Interest',
         description: 'Estimate monthly car payments, total interest and amortization from your own auto-loan assumptions.',
         url: 'https://usfinnexus.com/calculators/auto-loan',
         images: [{ url: 'https://usfinnexus.com/icon-512.png', width: 512, height: 512, alt: 'Auto Loan Calculator' }],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Auto Loan Calculator',
+        title: 'Auto Loan Calculator: Monthly Car Payment & Interest',
         description: 'Estimate a monthly car payment and total interest.',
         images: ['https://usfinnexus.com/icon-512.png'],
     },
@@ -60,10 +63,24 @@ export default function AutoLoanPage() {
                 name="Auto Loan Calculator"
                 description="Estimate monthly car payments, total interest and amortization using vehicle and loan assumptions."
                 url="https://usfinnexus.com/calculators/auto-loan"
-                dateModified="2026-08-07"
+                dateModified="2026-12-01"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/calculators' }, { name: 'Auto Loan Calculator', item: '/calculators/auto-loan' }]} />
             <AutoLoanClient />
+
+            <section className="mx-auto mt-8 max-w-4xl space-y-4 text-slate-800">
+                <h2 className="text-2xl font-bold">How do you calculate an auto loan payment?</h2>
+                <p><strong>Amount financed</strong> is the vehicle price plus taxes and fees you roll into the loan, minus your down payment and trade-in equity. The monthly payment is <strong>P &times; r &divide; (1 &minus; (1 + r)<sup>&minus;n</sup>)</strong>, where P is the amount financed, r is the APR divided by 12 and n is the number of months.</p>
+                <p>For example, $30,000 financed at 8% APR for 60 months is about <strong>{usd(calcMonthlyPI(30000, 8, 5))} a month</strong>, with about {usd(calcMonthlyPI(30000, 8, 5) * 60 - 30000)} of interest over the full term.</p>
+                <h3 className="text-xl font-bold">Car payment table: 60-month loan</h3>
+                <div className="overflow-x-auto rounded-xl border border-slate-200 bg-white">
+                    <table className="w-full text-sm [&_th]:p-2 [&_td]:p-2 [&_th]:text-left [&_tr]:border-b [&_td]:whitespace-nowrap">
+                        <thead><tr><th scope="col">Financed</th>{[6, 8, 10, 12].map(a => <th scope="col" key={a}>{a}% APR</th>)}</tr></thead>
+                        <tbody>{[20000, 25000, 30000, 35000, 40000, 50000].map(p => <tr key={p}><th scope="row">{usd(p)}</th>{[6, 8, 10, 12].map(a => <td key={a}>{usd(calcMonthlyPI(p, a, 5))}</td>)}</tr>)}</tbody>
+                    </table>
+                </div>
+                <p className="text-sm text-slate-600">Illustrative fixed-rate payments rounded to the nearest dollar. The rates are examples, not offers. Sales tax rules and trade-in treatment vary by state, so enter your own figures above.</p>
+            </section>
 
             <p className="mx-auto mt-6 max-w-4xl rounded-xl border border-slate-200 bg-white p-4 text-sm text-slate-700">
                 Already financing a vehicle? Compare the <Link className="font-bold text-blue-700 underline" href="/blog/auto-loan-extra-payment">$50, $100 and $200 auto-loan extra-payment examples</Link>, then confirm how your servicer applies additional principal.
