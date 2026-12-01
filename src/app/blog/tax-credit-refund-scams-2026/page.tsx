@@ -20,23 +20,33 @@ const faqs = [
 
 export const metadata: Metadata = completeEditorialMetadata({
   title, description, alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-11-04', modifiedTime: '2026-11-04', siteName: 'USFinNexus', images: [{ url: image, width: 1200, height: 630, alt: 'Phone warning, security shield and tax documents representing refund scams' }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-11-04', modifiedTime: '2026-12-01', siteName: 'USFinNexus', images: [{ url: image, width: 1200, height: 630, alt: 'Phone warning, security shield and tax documents representing refund scams' }] },
   twitter: { card: 'summary_large_image', title, description, images: [image] },
 });
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-11-04" dateModified="2026-11-04" authorName="USFinNexus Editorial Team" keywords={['tax credit scams 2026', 'fake tax refund scam', 'self employment tax credit scam', 'fuel tax credit scam', 'ghost tax preparer']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-11-04" dateModified="2026-12-01" authorName="USFinNexus Editorial Team" keywords={['tax credit scams 2026', 'fake tax refund scam', 'self employment tax credit scam', 'fuel tax credit scam', 'ghost tax preparer']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <main className="mx-auto max-w-4xl px-4 py-8">
       <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/tax-credit-refund-scams-2026' }]} />
       <article className="prose prose-slate max-w-none">
-        <p className="text-sm font-semibold text-blue-700">Tax safety · Published and reviewed November 4, 2026 · USFinNexus Editorial Team</p>
+        <p className="text-sm font-semibold text-blue-700">Tax safety · Published November 4, 2026 · Updated December 1, 2026 · USFinNexus Editorial Team</p>
         <h1>{title}</h1>
         <p className="lead"><strong>Answer first:</strong> Treat a tax-credit or refund pitch as unsafe when it promises a secret credit, asks you to invent income or withholding, sells a credit for far less than its claimed value, or guarantees a large refund before reviewing your records. The IRS specifically warns about fake “Tribal” or “Native American” credits, a nonexistent broad “self-employment tax credit,” misuse of the Fuel Tax Credit and preparers who refuse to sign returns. Verify the law, form and eligibility before anything is filed in your name.</p>
         <figure><img src="/images/tax-credit-refund-scams-2026.webp" width="1200" height="630" alt="Phone warning, security shield and tax documents representing refund scams" className="h-auto w-full rounded-2xl" /><figcaption>Original editorial image illustrating digital refund pitches and account-security checks.</figcaption></figure>
 
         <aside className="not-prose my-8 rounded-2xl border border-red-200 bg-red-50 p-5 text-sm leading-6 text-red-950"><strong>Do not rely on “the promoter said it was legal.”</strong> The taxpayer signs the return under penalties of perjury and remains responsible for false income, withholding, deductions or credits entered by a promoter or preparer.</aside>
+
+        <h2>How to respond to a surprise IRS refund message</h2>
+        <p>Leave the message unopened if possible and check the claim through a separate, trusted channel. On November 30, 2026, the <a href="https://www.irs.gov/newsroom/irs-security-summit-urge-taxpayers-tax-pros-to-pause-verify-report">IRS and its Security Summit partners</a> launched Tax Security Awareness Week, which runs through December 4. Their guidance applies before the 2027 filing season, including to unexpected refund offers, requests for tax documents and calls that sound like someone you know.</p>
+        <h3>Choose the verification step that fits the request</h3>
+        <ul>
+          <li><strong>A text offers a refund or credit:</strong> Leave its link alone. If you filed and expect a federal refund, navigate to <a href="https://www.irs.gov/refunds">IRS.gov’s refund tools</a> yourself. If the message claims you qualify for a new credit, look up the credit on IRS.gov before sharing information or paying anyone.</li>
+          <li><strong>A message asks you to verify a filed return:</strong> Check your <a href="https://www.irs.gov/payments/online-account-for-individuals">IRS Individual Online Account</a> or look up the notice using IRS.gov. Call a number obtained independently if you cannot confirm the request. The absence of a notice in your online account does not, by itself, prove a letter is fake.</li>
+          <li><strong>A caller sounds like your preparer and wants documents:</strong> End the call and use the number on your existing engagement letter or another trusted record. Ask the office to confirm what it requested and where to upload it. If you use an Identity Protection PIN, see our <Link href="/blog/irs-ip-pin-2027">IRS IP PIN guide for the 2027 filing season</Link> for when to provide it to a trusted preparer.</li>
+        </ul>
+        <p>Use the <a href="https://www.irs.gov/help/report-fraud/report-fake-irs-treasury-or-tax-related-emails-and-messages">IRS reporting instructions for the type of contact you received</a>. If you already disclosed information or lost money, follow the recovery steps linked there as well as reporting the message. If your concern started with a refund estimate, use the <Link href="/calculators/income-tax">federal income-tax calculator</Link> to review your assumptions, then check any unfamiliar credit against IRS eligibility guidance.</p>
 
         <h2>Why fake-credit pitches are persuasive</h2>
         <p>A scam often mixes one real tax concept with an invented conclusion. A legitimate fuel credit exists, for example, but it generally applies to specific nontaxable fuel uses—not an ordinary commute. A real sick-leave credit existed under time-limited pandemic law, but that does not create a permanent universal “self-employment credit.” The promoter shows a real form or legal citation, then hides the eligibility test.</p>
