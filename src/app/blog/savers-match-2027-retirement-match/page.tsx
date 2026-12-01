@@ -30,17 +30,17 @@ export const metadata: Metadata = {
   title: "Saver's Match 2027: Income Limits and $1,000 Match",
   description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-22', modifiedTime: '2026-11-28', images: [{ url: image, width: 1200, height: 630, alt: "Couple reviewing retirement savings beside two equal stacks of coins representing the 2027 Saver's Match" }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-22', modifiedTime: '2026-12-01', images: [{ url: image, width: 1200, height: 630, alt: "Couple reviewing retirement savings beside two equal stacks of coins representing the 2027 Saver's Match" }] },
   twitter: { card: 'summary_large_image', title, description, images: [image] },
 };
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-22" dateModified="2026-11-28" authorName="USFinNexus Editorial Team" keywords={["Saver's Match 2027", "2027 retirement match", "Saver's Match income limits", "government retirement match"]} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-22" dateModified="2026-12-01" authorName="USFinNexus Editorial Team" keywords={["Saver's Match 2027", "2027 retirement match", "Saver's Match income limits", "government retirement match"]} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <main className="mx-auto max-w-4xl px-4 py-8"><Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/savers-match-2027-retirement-match' }]} />
       <article className="prose prose-slate max-w-none">
-        <p className="text-sm font-semibold text-blue-700">Retirement savings · Published October 22, 2026 · Updated November 28, 2026 · USFinNexus Editorial Team</p>
+        <p className="text-sm font-semibold text-blue-700">Retirement savings · Published October 22, 2026 · Updated December 1, 2026 · USFinNexus Editorial Team</p>
         <h1>{title}</h1>
         <p className="lead"><strong>Answer first:</strong> Starting with 2027 contributions, an eligible saver can receive a federal match of up to 50% of the first $2,000 saved—up to $1,000 per person. The percentage phases down as modified adjusted gross income rises. You claim it on the 2027 return filed in 2028, and the money generally goes into a designated retirement account rather than your checking account.</p>
         <figure><EditorialImage src="/images/savers-match-2027-retirement-match.webp" width={1200} height={630} priority alt="Couple reviewing retirement savings beside two equal stacks of coins representing the 2027 Saver's Match" className="h-auto w-full rounded-2xl" /><figcaption>Original AI-generated editorial photograph; no real taxpayer, account statement or financial company is shown.</figcaption></figure>
@@ -83,6 +83,22 @@ export default function Page() {
         <p>Notice 2026-48 describes qualified contributions that can include traditional or Roth IRA contributions and employee contributions to qualifying workplace plans, such as a 401(k), 403(b), governmental 457(b), SIMPLE IRA or certain other arrangements. The contribution must be for the applicable tax year and must satisfy the normal rules for that account.</p>
         <p>A workplace contribution can be convenient because payroll records establish the amount, but an IRA can provide access for a worker without an employer plan. A contribution made after December 31, 2026 and by the unextended 2026 tax-return deadline may require a careful year designation: the notice explains that an eligible IRA contribution could be designated for 2026 and potentially support the old Saver&apos;s Credit, or for 2027 and potentially support the new match. The custodian&apos;s coding and your tax records need to agree.</p>
         <p>Do not count an employer match as though it were your own qualified contribution. Also remember that recent retirement-plan or IRA distributions received by you or, in some cases, your spouse can reduce the contributions used in the calculation. A withdrawal-and-redeposit strategy is not a reliable way to manufacture a match.</p>
+
+        <h2>Can an earlier retirement withdrawal reduce the 2027 match?</h2>
+        <p>Yes. Certain distributions reduce the qualified contribution amount used for the match. For a calendar-year taxpayer claiming a match for 2027, the testing period covers 2025, 2026, 2027 and the portion of 2028 before the 2027 return due date, including applicable extensions. Review earlier statements even if your first eligible contribution will be in 2027.</p>
+        <h3>Subtract counted distributions before applying the contribution cap</h3>
+        <p><a href="https://www.irs.gov/pub/irs-drop/n-26-48.pdf">IRS Notice 2026-48, section II</a> summarizes the statutory rules and exceptions. Start with otherwise qualifying contributions and subtract distributions that count, with a floor of zero. Apply the $2,000 cap to that net amount and multiply by your match rate. These examples assume each saver is otherwise eligible, the illustrated distribution counts, and the stated rate already reflects the saver&apos;s filing status and final MAGI.</p>
+        <div className="overflow-x-auto"><table>
+          <caption>Illustrative 2027 Saver&apos;s Match amounts in U.S. dollars after a counted $600 distribution</caption>
+          <thead><tr><th scope="col">2027 contributions</th><th scope="col">Net eligible amount</th><th scope="col">Match rate</th><th scope="col">Estimated match</th></tr></thead>
+          <tbody>
+            <tr><td>$2,000</td><td>$1,400</td><td>50%</td><td>$700</td></tr>
+            <tr><td>$2,600</td><td>$2,000</td><td>50%</td><td>$1,000</td></tr>
+            <tr><td>$2,000</td><td>$1,400</td><td>25%</td><td>$350</td></tr>
+          </tbody>
+        </table></div>
+        <h3>Sort withdrawals, rollovers and joint-return records</h3>
+        <p>Gather account statements and any Forms 1099-R for the testing period. Keep records showing what happened to a distribution, including any qualifying rollover. Some transfers and corrective distributions are excluded under the statutory rules. A spouse&apos;s distribution can count toward your reduction if you file jointly both for the year of the distribution and for the year you claim the match. Check final IRS instructions for classification before using the table. If you are deciding whether payroll contributions fit your budget, use the <Link href="/blog/401k-contribution-per-paycheck">guide to calculating 401(k) contributions per paycheck</Link> to compare a regular schedule with your cash needs.</p>
 
         <h2>Where does the matching money go?</h2>
         <p>The standard result is a Treasury payment into an applicable retirement savings vehicle you designate. Eligible receiving vehicles generally involve the non-Roth portion of a qualifying workplace account or a non-Roth IRA. That receiving-account rule is different from the rule allowing a Roth contribution to help calculate the match.</p>
