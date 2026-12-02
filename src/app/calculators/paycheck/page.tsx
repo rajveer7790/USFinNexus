@@ -1,19 +1,22 @@
-import { DEFAULT_SOCIAL_IMAGE } from '@/lib/social-image';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import PaycheckClient from './PaycheckClient';
+import Breadcrumbs from '@/components/Breadcrumbs';
+import WebApplicationSchema from '@/components/WebApplicationSchema';
 
 const url = 'https://usfinnexus.com/calculators/paycheck';
 const title = 'Salary Paycheck Calculator 2026: Take-Home Pay';
 const usd = (n: number) => '$' + Math.round(n).toLocaleString('en-US');
 const description = 'Estimate 2026 take-home pay from salary or hourly wages: weekly, biweekly, semimonthly or monthly, after federal tax, Social Security and Medicare.';
-export const metadata: Metadata = { title, description, alternates: { canonical: url }, openGraph: { title, description, url, images: [DEFAULT_SOCIAL_IMAGE],} };
+export const metadata: Metadata = { title, description, alternates: { canonical: url }, openGraph: { type: 'website', title, description, url, images: [{ url: 'https://usfinnexus.com/images/og/paycheck.webp', width: 1200, height: 630, alt: 'Salary Paycheck Calculator' }] }, twitter: { card: 'summary_large_image', title, description, images: ['https://usfinnexus.com/images/og/paycheck.webp'] } };
 
 export default function PaycheckPage() {
     return <div className="max-w-6xl mx-auto px-4 py-10">
+        <WebApplicationSchema name="Salary Paycheck Calculator" description={description} url={url} dateModified="2026-12-01" />
+        <Breadcrumbs items={[{ name: 'Calculators', item: '/calculators' }, { name: 'Paycheck Calculator', item: '/calculators/paycheck' }]} />
         <p className="text-sm font-semibold text-sky-700">2026 U.S. W-2 payroll estimator</p>
         <h1 className="mt-2 text-3xl sm:text-5xl font-black">Salary Paycheck Calculator: Take-Home Pay</h1>
-        <p className="mt-4 mb-8 max-w-3xl">Estimate what a regular paycheck leaves after federal withholding, Social Security, Medicare, payroll deductions and the state and local withholding you enter.</p>
+        <p className="mt-4 mb-8 max-w-3xl">Use this payroll calculator for employees to estimate what a regular paycheck leaves after federal withholding, Social Security, Medicare, payroll deductions and the state and local withholding you enter.</p>
         <PaycheckClient />
         <section className="mt-10 space-y-3 max-w-3xl">
             <h2 className="text-2xl font-bold">What is your gross pay per paycheck?</h2>

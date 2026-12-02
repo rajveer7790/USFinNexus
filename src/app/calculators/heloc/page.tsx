@@ -1,3 +1,4 @@
+import CalculatorGuide from '@/components/seo/CalculatorGuide';
 import CalculatorBenchmarks from '@/components/CalculatorBenchmarks';
 import type { Metadata } from 'next';
 import Link from 'next/link';
@@ -16,22 +17,22 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: 'HELOC & Home Equity Loan Calculator',
+    title: 'HELOC & Home Equity Loan Payment Calculator',
     description:
-        'Compare HELOC draw and repayment payments against a fixed home equity loan. Estimate available borrowing at your lender’s combined loan-to-value limit.',
+        'Calculate HELOC and home equity loan payments, with a 5 to 20 year payment table and how much equity you may be able to borrow.',
     openGraph: {
         type: 'website',
-        title: 'HELOC & Home Equity Loan Calculator',
+        title: 'HELOC & Home Equity Loan Payment Calculator',
         description: 'Calculate your HELOC payments, available equity, and total interest. Compare draw-period interest-only payments vs full repayment period costs. Free, no signup.',
         url: 'https://usfinnexus.com/calculators/heloc',
-        images: [{ url: 'https://usfinnexus.com/images/home-hero-v2.png', width: 1200, height: 630, alt: 'HELOC Home Equity Line of Credit Calculator 2026 - USFinNexus' }],
+        images: [{ url: 'https://usfinnexus.com/images/og/heloc.webp', width: 1200, height: 630, alt: 'HELOC and Home Equity Loan Calculator' }],
     },
     alternates: { canonical: 'https://usfinnexus.com/calculators/heloc' },
     twitter: {
         card: 'summary_large_image',
-        title: 'HELOC & Home Equity Loan Calculator',
+        title: 'HELOC & Home Equity Loan Payment Calculator',
         description: 'Calculate your HELOC available equity, draw-period payments, and repayment-period costs. Free, no signup.',
-        images: ['https://usfinnexus.com/icon-512.png'],
+        images: ['https://usfinnexus.com/images/og/heloc.webp'],
     },
 };
 
@@ -60,6 +61,7 @@ export default function HELOCPage() {
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/#calculators' }, { name: 'HELOC Calculator', item: '/calculators/heloc' }]} />
             <HELOCClient />
+            <CalculatorGuide slug="heloc" />
             <SemrushIntentSection slug="heloc" />
 
             <p className="mx-auto mt-6 max-w-4xl text-sm text-slate-600">Compare HELOCs with other second-lien options in our <Link className="font-semibold text-blue-700 hover:underline" href="/blog/second-mortgage-guide">second-mortgage guide</Link>.</p>

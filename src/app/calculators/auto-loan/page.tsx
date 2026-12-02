@@ -27,13 +27,13 @@ export const metadata: Metadata = {
         title: 'Auto Loan Calculator: Monthly Car Payment & Interest',
         description: 'Estimate monthly car payments, total interest and amortization from your own auto-loan assumptions.',
         url: 'https://usfinnexus.com/calculators/auto-loan',
-        images: [{ url: 'https://usfinnexus.com/icon-512.png', width: 512, height: 512, alt: 'Auto Loan Calculator' }],
+        images: [{ url: 'https://usfinnexus.com/images/og/auto-loan.webp', width: 1200, height: 630, alt: 'Auto Loan Calculator' }],
     },
     twitter: {
         card: 'summary_large_image',
         title: 'Auto Loan Calculator: Monthly Car Payment & Interest',
         description: 'Estimate a monthly car payment and total interest.',
-        images: ['https://usfinnexus.com/icon-512.png'],
+        images: ['https://usfinnexus.com/images/og/auto-loan.webp'],
     },
 };
 

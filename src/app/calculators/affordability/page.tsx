@@ -1,3 +1,4 @@
+import CalculatorGuide from '@/components/seo/CalculatorGuide';
 import CalculatorBenchmarks from '@/components/CalculatorBenchmarks';
 import type { Metadata } from 'next';
 import Link from 'next/link';
@@ -16,21 +17,21 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: "Home Affordability Calculator 2026: How Much House Can I",
-    description: 'Estimate how much house you can afford using income, recurring debt, down payment, mortgage rate, term and property-tax assumptions. Compare 28% and 43% planning scenarios.',
+    title: 'Home Affordability Calculator: How Much House Can I Afford?',
+    description: 'Estimate how much house you can afford from income, debts, down payment, rate and taxes, with a monthly housing budget table and examples.',
     alternates: { canonical: '/calculators/affordability' },
     openGraph: {
         type: 'website',
-        title: 'Home Affordability Calculator 2026: How Much House Can I Afford?',
+        title: 'Home Affordability Calculator: How Much House Can I Afford?',
         description: 'Estimate a home-price range from income, debt, down payment, mortgage rate and property-tax assumptions.',
         url: 'https://usfinnexus.com/calculators/affordability',
-        images: [{ url: 'https://usfinnexus.com/icon-512.png', width: 512, height: 512, alt: 'Home Affordability Calculator' }],
+        images: [{ url: 'https://usfinnexus.com/images/og/affordability.webp', width: 1200, height: 630, alt: 'Home Affordability Calculator' }],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Home Affordability Calculator 2026: How Much House Can I Afford?',
+        title: 'Home Affordability Calculator: How Much House Can I Afford?',
         description: 'Estimate how much house you can afford and compare planning scenarios.',
-        images: ['https://usfinnexus.com/icon-512.png'],
+        images: ['https://usfinnexus.com/images/og/affordability.webp'],
     },
 };
 
@@ -64,7 +65,7 @@ export default function AffordabilityPage() {
                 name="Home Affordability Calculator"
                 description="Estimate a home-price range using income, recurring debt, down payment, mortgage rate and housing-cost assumptions."
                 url="https://usfinnexus.com/calculators/affordability"
-                dateModified="2026-08-09"
+                dateModified="2026-12-01"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/calculators' }, { name: 'Home Affordability Calculator', item: '/calculators/affordability' }]} />
             <p className="text-xs text-gray-500 mt-1 mb-4">Reviewed August 9, 2026 &middot; 28% and 43% are planning scenarios, not universal approval limits</p>
@@ -82,6 +83,7 @@ export default function AffordabilityPage() {
                 </ul>
                 <p className="mt-3 text-sm text-slate-600">See all examples in the <Link href="/calculators/affordability/by-salary" className="text-blue-700 underline">affordability by salary hub</Link>.</p>
             </section>
+            <CalculatorGuide slug="affordability" />
             <SemrushIntentSection slug="affordability" />
             <AffordabilitySeoContentV2 />
             <CalculatorFAQ faqs={AFFORDABILITY_FAQS} title="Home Affordability Calculator FAQs" />

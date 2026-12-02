@@ -1,3 +1,4 @@
+import CalculatorGuide from '@/components/seo/CalculatorGuide';
 import CalculatorBenchmarks from '@/components/CalculatorBenchmarks';
 import type { Metadata } from 'next';
 import ContextualInternalLinks from '@/components/ContextualInternalLinks';
@@ -16,21 +17,21 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: 'Student Loan Payment Calculator 2026: Repayment & Payoff',
-    description: 'Use this student loan payment calculator to estimate monthly payments, repayment term, payoff date, total interest and extra-payment scenarios.',
+    title: 'Student Loan Calculator: Monthly Payment & Interest',
+    description: 'Student loan calculator for monthly payment, total interest and payoff date, with a 10-year payment table and daily interest examples.',
     alternates: { canonical: 'https://usfinnexus.com/calculators/student-loan' },
     openGraph: {
         type: 'website',
-        title: 'Student Loan Payment Calculator 2026: Repayment & Payoff',
+        title: 'Student Loan Calculator: Monthly Payment & Interest',
         description: 'See your exact student loan payoff date and how much extra payments save. Free calculator with PDF export.',
         url: 'https://usfinnexus.com/calculators/student-loan',
-        images: [{ url: 'https://usfinnexus.com/icon-512.png', width: 512, height: 512, alt: 'Student Loan Calculator 2026 — USFinNexus' }],
+        images: [{ url: 'https://usfinnexus.com/images/og/student-loan.webp', width: 1200, height: 630, alt: 'Student Loan Calculator' }],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Student Loan Payment Calculator 2026: Repayment & Payoff',
+        title: 'Student Loan Calculator: Monthly Payment & Interest',
         description: 'When will your student loans be paid off? See how extra payments cut years off your debt.',
-        images: ['https://usfinnexus.com/icon-512.png'],
+        images: ['https://usfinnexus.com/images/og/student-loan.webp'],
     },
 };
 
@@ -59,6 +60,7 @@ export default function StudentLoanPage() {
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/#tools' }, { name: 'Student Loan', item: '/calculators/student-loan' }]} />
             <StudentLoanClient />
+            <CalculatorGuide slug="student-loan" />
             <SemrushIntentSection slug="student-loan" />
             <p className="mx-auto mt-6 max-w-4xl rounded-xl border border-slate-200 bg-white p-4 text-sm text-slate-700">
                 Having a servicing problem? Review the <Link className="font-bold text-blue-700 underline" href="/blog/private-student-loan-complaints-2026">2026 CFPB private student loan complaint findings and documentation checklist</Link> before escalating the issue.

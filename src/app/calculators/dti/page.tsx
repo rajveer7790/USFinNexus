@@ -1,3 +1,4 @@
+import CalculatorGuide from '@/components/seo/CalculatorGuide';
 import CalculatorBenchmarks from '@/components/CalculatorBenchmarks';
 import type { Metadata } from 'next';
 import ContextualInternalLinks from '@/components/ContextualInternalLinks';
@@ -15,21 +16,21 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: "Debt-to-Income Ratio Calculator | Free Tool",
-    description: 'Calculate your debt-to-income ratio from recurring monthly debt and gross monthly income. Compare planning benchmarks without treating 43% as a universal mortgage approval limit.',
+    title: 'Debt-to-Income Ratio Calculator (DTI) for Mortgages',
+    description: 'Calculate your debt-to-income ratio for a mortgage. See the DTI formula, front-end vs back-end ratios and monthly debt at 28%, 36% and 43%.',
     alternates: { canonical: '/calculators/dti' },
     openGraph: {
         type: 'website',
-        title: 'Debt-to-Income Ratio Calculator',
+        title: 'Debt-to-Income Ratio Calculator (DTI) for Mortgages',
         description: 'Calculate DTI and understand how lenders may use debt-to-income ratios in mortgage underwriting.',
         url: 'https://usfinnexus.com/calculators/dti',
-        images: [{ url: 'https://usfinnexus.com/icon-512.png', width: 512, height: 512, alt: 'Debt-to-Income Ratio Calculator' }],
+        images: [{ url: 'https://usfinnexus.com/images/og/dti.webp', width: 1200, height: 630, alt: 'Debt-to-Income Ratio Calculator' }],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Debt-to-Income Ratio Calculator',
+        title: 'Debt-to-Income Ratio Calculator (DTI) for Mortgages',
         description: 'Calculate your debt-to-income ratio and compare planning benchmarks.',
-        images: ['https://usfinnexus.com/icon-512.png'],
+        images: ['https://usfinnexus.com/images/og/dti.webp'],
     },
 };
 
@@ -63,11 +64,12 @@ export default function DtiPage() {
                 name="Debt-to-Income Ratio Calculator"
                 description="Calculate recurring monthly debt as a percentage of gross monthly income."
                 url="https://usfinnexus.com/calculators/dti"
-                dateModified="2026-08-09"
+                dateModified="2026-12-01"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/calculators' }, { name: 'Debt-to-Income Ratio Calculator', item: '/calculators/dti' }]} />
             <p className="text-xs text-gray-500 mt-1 mb-4">Reviewed August 9, 2026 &middot; Current CFPB General Qualified Mortgage rule reflected</p>
             <div className="pt-8"><DtiClient /></div>
+            <CalculatorGuide slug="dti" />
             <SemrushIntentSection slug="dti" />
             <DtiSeoContentV2 />
             <CalculatorFAQ faqs={DTI_FAQS} title="Debt-to-Income Ratio Calculator FAQs" />

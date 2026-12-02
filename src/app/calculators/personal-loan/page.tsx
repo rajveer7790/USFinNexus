@@ -1,3 +1,4 @@
+import CalculatorGuide from '@/components/seo/CalculatorGuide';
 import CalculatorBenchmarks from '@/components/CalculatorBenchmarks';
 import type { Metadata } from 'next';
 import ContextualInternalLinks from '@/components/ContextualInternalLinks';
@@ -15,21 +16,21 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: 'Personal Loan Calculator 2026 - Payment & Interest Estimator',
-    description: 'Free personal loan calculator for 2026. Estimate monthly payments, total interest, APR and payoff schedules for debt consolidation or other borrowing.',
+    title: 'Personal Loan Calculator: Monthly Payment & Interest',
+    description: 'Personal loan calculator for monthly payment, total interest and payoff schedule, with a payment table and how APR differs from the rate.',
     openGraph: {
         type: 'website',
-        title: 'Personal Loan Calculator 2026 - Payment & Interest',
+        title: 'Personal Loan Calculator: Monthly Payment & Interest',
         description: 'Calculate your monthly personal loan payment, total interest cost, and full payoff schedule. Works for debt consolidation and general loans. Free, no signup.',
         url: 'https://usfinnexus.com/calculators/personal-loan',
-        images: [{ url: 'https://usfinnexus.com/images/home-hero-v2.png', width: 1200, height: 630, alt: 'Personal Loan Calculator 2026 - USFinNexus' }],
+        images: [{ url: 'https://usfinnexus.com/images/og/personal-loan.webp', width: 1200, height: 630, alt: 'Personal Loan Calculator' }],
     },
     alternates: { canonical: 'https://usfinnexus.com/calculators/personal-loan' },
     twitter: {
         card: 'summary_large_image',
-        title: 'Personal Loan Calculator 2026 - Payment & Interest Estimator',
+        title: 'Personal Loan Calculator: Monthly Payment & Interest',
         description: 'Calculate personal loan monthly payments, total interest, and compare APRs. Free personal loan estimator.',
-        images: ['https://usfinnexus.com/icon-512.png'],
+        images: ['https://usfinnexus.com/images/og/personal-loan.webp'],
     },
 };
 
@@ -59,6 +60,7 @@ export default function PersonalLoanPage() {
             <Breadcrumbs items={[{ name: 'Calculators', item: '/#calculators' }, { name: 'Personal Loan Calculator', item: '/calculators/personal-loan' }]} />
             <PersonalLoanClient />
 
+            <CalculatorGuide slug="personal-loan" />
             <SemrushIntentSection slug="personal-loan" />
             <CalculatorFAQ faqs={PERSONAL_LOAN_FAQS} title="Personal Loans — Frequently Asked Questions" />
         <ContextualInternalLinks currentSlug="personal-loan" showBlogs showCalculators />
