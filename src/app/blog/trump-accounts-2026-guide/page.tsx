@@ -16,7 +16,7 @@ export const metadata: Metadata = {
         description: 'Understand the new child investment accounts, $1,000 federal seed and 2026 contribution rules.',
         url: 'https://usfinnexus.com/blog/trump-accounts-2026-guide',
         publishedTime: '2026-07-26',
-        modifiedTime: '2026-12-01',
+        modifiedTime: '2026-12-03',
         images: [{ url: 'https://usfinnexus.com/images/trump-accounts-2026.webp', width: 1200, height: 630, alt: 'Family planning a Trump Account for a child' }],
     },
     twitter: { card: 'summary_large_image', images: ['https://usfinnexus.com/images/trump-accounts-2026.webp'] },
@@ -38,7 +38,7 @@ export default function TrumpAccountsGuide() {
                 description="A plain-English guide to Trump Account eligibility, contribution limits, Form 4547 and family planning decisions in 2026."
                 url="https://usfinnexus.com/blog/trump-accounts-2026-guide"
                 datePublished="2026-07-26"
-                dateModified="2026-12-01"
+                dateModified="2026-12-03"
                 authorName="USFinNexus Editorial Team"
                 image="https://usfinnexus.com/images/trump-accounts-2026.webp"
                 keywords={['Trump Accounts 2026', '$1,000 Trump Account', 'Form 4547', 'child investment account', 'Trump Account contribution limit']}
@@ -52,7 +52,7 @@ export default function TrumpAccountsGuide() {
             <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: 'Trump Accounts 2026', item: '/blog/trump-accounts-2026-guide' }]} />
             <article>
                 <header className="mx-auto mb-8 max-w-4xl">
-                    <p className="text-sm font-black uppercase tracking-[0.2em] text-blue-700">Family investing • Updated December 1, 2026</p>
+                    <p className="text-sm font-black uppercase tracking-[0.2em] text-blue-700">Family investing • Updated December 3, 2026</p>
                     <h1 className="mt-3 text-4xl font-black tracking-tight text-slate-950 sm:text-5xl">Trump Accounts 2026: $1,000 Seed, Eligibility, Contribution Rules and How to Start</h1>
                     <p className="mt-5 text-xl leading-relaxed text-slate-600">Trump Accounts are now live. Here is what families should know about the federal pilot contribution, who can add money, the annual limit, investment risk and the practical steps to take.</p>
                 </header>
@@ -119,6 +119,10 @@ export default function TrumpAccountsGuide() {
                     <h2>What parents should decide before contributing</h2>
                     <p>First, protect the household. An emergency fund, essential insurance and expensive credit-card debt may deserve priority because a restricted child account cannot solve an immediate family cash crisis. Second, identify the goal. If the main objective is qualified education spending, a 529 plan may offer clearer education-specific tax benefits and more established rules. If the goal is long-term wealth for the child, the Trump Account&apos;s structure may be attractive.</p>
                     <p>Third, consider flexibility. A parent retains substantial control over a 529 and can often change beneficiaries. A child-focused account may eventually place more control with the beneficiary and may have different withdrawal consequences. Read our <Link href="/blog/trump-account-vs-529-plan">Trump Account vs. 529 comparison</Link> before deciding which account to fund first.</p>
+
+                    <h2>New CFPB activities for families</h2>
+                    <p>On December 2, 2026, the <a href="https://www.consumerfinance.gov/about-us/newsroom/cfpb-expands-financial-education-resources-to-support-families-use-of-trump-accounts/">CFPB announced five Money as You Grow activities</a> to help parents and caregivers talk with children about saving goals, investing and planning for expenses such as college. The announcement covers educational resources. Use the Treasury and IRS guidance above for account eligibility and contributions.</p>
+                    <p>Try the activities with two goals your child can name. Pick one short-term purchase and one longer-term goal, then talk about when you would need the money and whether you could accept a change in its value along the way. If you are comparing education savings options, use the <Link href="/blog/trump-account-vs-529-plan">Trump Account versus 529 plan guide</Link> to see how the accounts differ.</p>
 
                     <h2>Common mistakes to avoid</h2>
                     <ul>
