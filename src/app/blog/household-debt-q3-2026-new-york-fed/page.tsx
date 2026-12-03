@@ -192,6 +192,7 @@ export default function Page() {
 
       <h2>How does this fit with the December Fed meeting?</h2>
       <p>The Federal Open Market Committee is <a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm">scheduled to meet December 8 and 9</a>. The debt report describes borrowing through September and does not say what the Committee will decide. If you carry variable-rate debt, you can still prepare for different outcomes with our <Link href="/blog/fed-december-2026-decision-heloc-cards-cds">December 9 Fed decision guide</Link>.</p>
+      <p>For a longer view, the Fed&apos;s 2025 Survey of Consumer Finances found 19.6% of families late on a loan payment; see our <Link href="/blog/fed-survey-consumer-finances-2025-late-payments">Survey of Consumer Finances guide</Link>.</p>
     </ReviewedGuide>
   );
 }
