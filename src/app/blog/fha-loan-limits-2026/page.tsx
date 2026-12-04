@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     title: 'FHA Loan Limits 2026: County Limits, High-Cost Areas &',
     description: 'Learn how FHA loan limits work in 2026, how to check your county maximum, what high-cost areas change, and how down payment, credit and debt affect approval.',
     alternates: { canonical: URL },
-    openGraph: { type: 'article', title: 'FHA Loan Limits 2026: County Limits, High-Cost Areas & Eligibility', description: 'A practical HUD-based guide to 2026 FHA mortgage limits, county lookup, down payment and qualification.', url: URL, publishedTime: '2026-09-09', modifiedTime: '2026-09-09', images: [{ url: IMAGE, width: 1200, height: 630, alt: 'First-time homebuyers reviewing an FHA mortgage loan-limit worksheet' }] },
+    openGraph: { type: 'article', title: 'FHA Loan Limits 2026: County Limits, High-Cost Areas & Eligibility', description: 'A practical HUD-based guide to 2026 FHA mortgage limits, county lookup, down payment and qualification.', url: URL, publishedTime: '2026-09-09', modifiedTime: '2026-12-05', images: [{ url: IMAGE, width: 1200, height: 630, alt: 'First-time homebuyers reviewing an FHA mortgage loan-limit worksheet' }] },
     twitter: { card: 'summary_large_image', title: 'FHA Loan Limits 2026', description: 'Check your county FHA maximum and understand how the limit affects your purchase budget.', images: [IMAGE] },
 };
 
@@ -28,7 +28,7 @@ const faqs = [
 
 export default function FhaLoanLimits2026Page() {
     return <main id="main-content" className="mx-auto max-w-5xl px-4 py-8 sm:px-6">
-        <ArticleSchema title="FHA Loan Limits 2026: County Limits, High-Cost Areas & Eligibility" description="A HUD-based guide to 2026 FHA mortgage limits, county lookup, down payment, property size and qualification." url={URL} datePublished="2026-09-09" dateModified="2026-09-09" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['FHA loan limits 2026', 'FHA county limits', 'FHA high cost limit', 'FHA mortgage amount', 'FHA loan calculator']} />
+        <ArticleSchema title="FHA Loan Limits 2026: County Limits, High-Cost Areas & Eligibility" description="A HUD-based guide to 2026 FHA mortgage limits, county lookup, down payment, property size and qualification." url={URL} datePublished="2026-09-09" dateModified="2026-12-05" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['FHA loan limits 2026', 'FHA county limits', 'FHA high cost limit', 'FHA mortgage amount', 'FHA loan calculator']} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((faq) => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) }) }} />
         <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: 'FHA Loan Limits 2026', item: '/blog/fha-loan-limits-2026' }]} />
         <article>
@@ -43,6 +43,8 @@ export default function FhaLoanLimits2026Page() {
                 <h2>Why the limit changes by county and unit count</h2>
                 <p>Housing prices vary widely across the United States, so HUD uses county-level limits rather than applying one number everywhere. The calculation also recognizes that a four-unit property costs more than a comparable one-unit property. As a result, a county can have a different FHA maximum for a single-family home, duplex, triplex and fourplex.</p>
                 <p>High-cost counties receive higher ceilings under the statutory FHA formula. That does not mean every expensive home qualifies for FHA financing: the loan must still fit the county maximum, the borrower must occupy the property as required, and the lender must approve the file. A high-cost designation is a limit adjustment, not a reduced underwriting standard.</p>
+                <p>Buying around year-end? Ask your lender when the FHA case number was assigned. <a href="https://www.hud.gov/news/hud-no-26-103">HUD applies the new limits</a> to case numbers assigned on or after January 1, 2027. Use the <Link href="/blog/fha-loan-limits-2027">2027 FHA county limits and case-number guide</Link> if your file falls under the new limits.</p>
+
                 <h2>How to check the 2026 FHA limit for your address</h2>
                 <ol><li>Identify the county where the property is located, not simply the city or mailing address.</li><li>Use HUD&apos;s <a href="https://entp.hud.gov/idapp/html/hicostlook.cfm" target="_blank" rel="noopener noreferrer">official FHA Mortgage Limits lookup</a>.</li><li>Select the correct property size: one, two, three or four units.</li><li>Confirm whether the property is in a special high-cost area or another location with a different ceiling.</li><li>Ask the lender to show the base loan amount, upfront mortgage insurance treatment and total cash required.</li></ol>
                 <p>Keep a copy of the lookup result with your preapproval file. County boundaries and program-year data are easy to confuse when a property sits near a city or metropolitan area. The lender should independently verify the limit before underwriting and again if the transaction changes.</p>
