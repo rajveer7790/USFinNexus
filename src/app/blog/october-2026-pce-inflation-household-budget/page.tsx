@@ -25,11 +25,11 @@ const story: Story = {
 ],
 };
 
-export const metadata = storyMetadata(story, '2026-11-26');
+export const metadata = storyMetadata(story, '2026-11-26', '2026-12-04');
 
 export default function Page() {
   return (
-    <StoryPage story={story} datePublished="2026-11-26">
+    <StoryPage story={story} datePublished="2026-11-26" dateModified="2026-12-04">
       <p><strong>Quick answer.</strong> The Bureau of Economic Analysis reported on November 25 that the PCE price index rose 3.8% from October 2025 and 0.3% from September 2026. The most direct budget check is to compare your latest take-home income and recurring bills with the amounts you paid before. The national price index provides context for that review.</p>
       <h2>What the November 25 report showed</h2>
       <p>The <a href="https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026">October Personal Income and Outlays release</a> measures October activity and was published the following month. Headline PCE prices rose 0.3% for the month, slower than September’s 0.5% increase shown in the same release. Core PCE prices, which exclude food and energy, rose 0.3% in both months. The year-over-year October readings were 3.8% for headline prices and 3.3% for core prices.</p>
@@ -49,6 +49,10 @@ export default function Page() {
       <p>For variable purchases, use a few recent weeks and account for holidays or travel. Move the average into the monthly plan and update it at the next statement. If your work hours or withholding changed, compare full pay periods using the <Link href="/calculators/paycheck">paycheck calculator</Link>. Compare that estimate with the amount actually reaching your account before adding any expected raise to recurring spending.</p>
       <h3>Use a cash buffer for a specific bill</h3>
       <p>Suppose a car insurance premium is expected to increase in two months. Write down the low and high estimates, check when the first larger bill could hit and decide how much extra cash to have available by then. Apply the same approach to a lease renewal before you sign. The <Link href="/blog/emergency-fund-how-much-2026">emergency fund guide</Link> helps distinguish that planned reserve from money kept available for a genuine surprise.</p>
+      <h2>December 4 update on inflation expectations</h2>
+      <p>In the University of Michigan’s preliminary December survey, the consumer sentiment index rose to 55.7 from November’s 51.5. The median expectation for inflation over the next year fell to 3.5% from 3.7%. The survey interviewed consumers from November 17 through December 1. These are preliminary survey readings about how people feel and what they expect. The October PCE figures above measure price changes that already occurred. <a href="https://www.sca.isr.umich.edu/?ICID=ref_fark">University of Michigan preliminary December results</a></p>
+      <p>For your budget, keep the latest actual bill, any confirmed renewal quote, and your own planning estimate on separate lines. Lower survey expectations can coexist with a higher bill for your household, especially when a contract renews. Use the actual quote to update the expense scenario above, and revisit your remaining cash once the change has a firm start date.</p>
+
       <h2>What to watch after this release</h2>
       <p>When the next report arrives, compare the newly reported month with the updated prior month in the same release. Economic estimates can be revised. For your own planning, keep the household worksheet current between releases. A reliable monthly routine is to check cash deposits, upcoming contract changes, and the amount left after required payments. That creates a clear basis for decisions when a headline and your own expenses move in different directions.</p>
       <p>If a headline prompts you to make a bigger decision, write down the choice it would affect. A rent renewal needs local comparisons and a moving budget. A decision to replace a car needs insurance and financing quotes. A change in savings contributions needs a view of available cash and near-term bills. The October report can help you recognize pressure across the economy, while the documents for your decision will tell you how much cash to plan for.</p>
