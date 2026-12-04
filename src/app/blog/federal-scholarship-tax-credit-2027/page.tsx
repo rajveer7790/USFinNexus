@@ -8,35 +8,38 @@ const url = 'https://usfinnexus.com/blog/federal-scholarship-tax-credit-2027';
 const image = 'https://usfinnexus.com/images/federal-scholarship-tax-credit-2027.webp';
 const title = 'Federal Scholarship Tax Credit 2027: $1,700 SGO Donation Rules';
 const metaTitle = 'Federal Scholarship Tax Credit 2027: $1,700 SGO Rules';
-const description = 'IRS proposed rules explain a new 2027 federal tax credit of up to $1,700 for qualified cash donations to eligible scholarship-granting organizations.';
+const description = 'See who can claim the 2027 federal scholarship tax credit and what the IRS’s December portal launch means for donors and employers.';
 const faqs = [
   { question: 'What is the federal scholarship tax credit for 2027?', answer: 'It is a new nonrefundable federal income-tax credit for qualified cash contributions to eligible Scholarship Granting Organizations in participating states. The credit begins for contributions made from January 1, 2027, subject to final IRS rules.' },
   { question: 'How much is the scholarship tax credit?', answer: 'The proposed regulations generally allow an individual credit of up to $1,700. The IRS says married couples filing jointly may claim up to $3,400 when both spouses make qualified contributions, subject to the final rules and tax liability.' },
   { question: 'Can unused scholarship tax credit carry forward?', answer: 'Under the proposed rules, an excess eligible credit generally may carry forward for up to five years. A nonrefundable credit cannot reduce federal income tax below zero.' },
   { question: 'Does every donation to a school qualify?', answer: 'No. The contribution must be cash and must go to an eligible Scholarship Granting Organization on a participating state or District of Columbia list submitted under the federal program.' },
   { question: 'Can I claim both a charitable deduction and the new credit?', answer: 'The same payment cannot produce an unrestricted double federal tax benefit. The proposed rules coordinate the credit with charitable-contribution deductions and state tax benefits, so keep the receipt and follow final IRS instructions.' },
-  { question: 'Are the October 2026 IRS rules final?', answer: 'No. The IRS issued proposed regulations and temporary procedures. Taxpayers and organizations should watch for final regulations, participating-state lists and official 2027 forms before relying on a contribution.' }
+  { question: 'Does the December IRS portal let me claim the credit now?', answer: 'No. The portal supports organizations preparing to participate. Qualified contributions start January 1, 2027. Verify the organization’s eligibility for the contribution year and follow the applicable IRS filing instructions.' }
 ];
 
 export const metadata: Metadata = {
   title: metaTitle,
   description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', title: metaTitle, description, url, siteName: 'USFinNexus', images: [{ url: image, width: 1200, height: 630, alt: 'Family reviewing scholarship documents, a tax form and education savings' }] },
+  openGraph: { type: 'article', publishedTime: '2026-10-09', modifiedTime: '2026-12-04', title: metaTitle, description, url, siteName: 'USFinNexus', images: [{ url: image, width: 1200, height: 630, alt: 'Family reviewing scholarship documents, a tax form and education savings' }] },
   twitter: { card: 'summary_large_image', title: metaTitle, description, images: [image] }
 };
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} datePublished="2026-10-09" dateModified="2026-10-09" authorName="USFinNexus Editorial Team" image={image} keywords={['federal scholarship tax credit 2027', '$1700 scholarship tax credit', 'Scholarship Granting Organization donation', 'SGO tax credit 2027']} />
+    <ArticleSchema title={title} description={description} url={url} datePublished="2026-10-09" dateModified="2026-12-04" authorName="USFinNexus Editorial Team" image={image} keywords={['federal scholarship tax credit 2027', '$1700 scholarship tax credit', 'Scholarship Granting Organization donation', 'SGO tax credit 2027']} />
     <main className="max-w-4xl mx-auto px-4 py-8">
       <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/federal-scholarship-tax-credit-2027' }]} />
       <article className="prose prose-slate max-w-none">
-        <p className="text-sm font-bold uppercase tracking-wider text-blue-700">Taxes and education · Reviewed October 9, 2026</p>
+        <p className="text-sm font-bold uppercase tracking-wider text-blue-700">Taxes and education · Updated December 4, 2026</p>
         <h1>{title}</h1>
-        <p className="lead"><strong>Answer first:</strong> Starting January 1, 2027, an individual may qualify for a nonrefundable federal tax credit of up to $1,700 for a qualified cash contribution to an eligible Scholarship Granting Organization, or SGO, in a participating state. The IRS says qualifying married couples filing jointly may reach $3,400 when both spouses contribute. October 2026 guidance is proposed, so verify the final rules and approved organization list before donating.</p>
+        <p className="lead"><strong>Answer first:</strong> Starting January 1, 2027, an individual may qualify for a nonrefundable federal tax credit of up to $1,700 for a qualified cash contribution to an eligible Scholarship Granting Organization, or SGO, in a participating state. The IRS says qualifying married couples filing jointly may reach $3,400 when both spouses contribute. The IRS opened an organization portal on December 2, 2026. Donors should verify a recipient’s eligibility for the year of the contribution before giving.</p>
         <div className="not-prose my-8 overflow-hidden rounded-2xl border border-slate-200 bg-slate-100"><img src="/images/federal-scholarship-tax-credit-2027.webp" alt="Family reviewing scholarship documents, a tax form and education savings" width="1200" height="630" className="h-auto w-full" /></div>
-        <aside className="not-prose my-8 rounded-2xl border border-amber-200 bg-amber-50 p-5 text-sm leading-6 text-amber-950">Important: The IRS released proposed regulations and temporary procedures on October 1, 2026. Details may change in final guidance. A donation made to an unapproved organization or before the federal start date may not qualify.</aside>
+        <h2>What the IRS announced on December 2</h2>
+        <p>The IRS launched a portal for public charities seeking to become scholarship-granting organizations and released employer FAQs. Temporary regulations for state and organization procedures took effect December 1, 2026. The start date for qualified contributions remains January 1, 2027. Read the <a href="https://www.irs.gov/newsroom/irs-announces-new-resources-for-the-federal-scholarship-tax-credit">December 2 IRS announcement</a> and the <a href="https://www.irs.gov/irb/2026-48_irb">temporary regulations in Internal Revenue Bulletin 2026-48</a>.</p>
+        <h3>What to verify before you give</h3>
+        <p>A charity’s portal registration is an initial step. For a planned contribution, verify the organization’s listing for the applicable year and ask what receipt and donor information it will provide. If your employer offers payroll giving, ask which organization receives the funds, when it receives them, and whose contribution will be documented. An enrollment form alone does not establish that a qualified contribution was made. See our <Link href="/blog/tax-withholding-w4-2026">guide to checking federal payroll withholding</Link> to keep your paycheck planning separate from the contribution decision.</p>
 
         <h2>What the new scholarship credit does</h2>
         <p>The federal program is designed to encourage cash gifts to nonprofit organizations that award scholarships for eligible elementary and secondary education expenses. Rather than giving the tax benefit directly for tuition paid by a family, the credit is connected to a qualified contribution made to an eligible SGO. The organization, state participation and contribution documentation therefore matter as much as the dollar amount.</p>
@@ -96,7 +99,7 @@ export default function Page() {
         <h2>Frequently asked questions</h2>
         <CalculatorFAQ faqs={faqs} title="Federal Scholarship Tax Credit 2027 FAQs" />
         <h2>Disclaimer</h2>
-        <p>This article is for general education and is not individualized tax, legal or education advice. The rules were proposed as of October 9, 2026. Consult current IRS guidance and a qualified professional before claiming a credit.</p>
+        <p>This article is for general education and is not individualized tax, legal or education advice. The December 1 temporary regulations cover certain state and organization procedures. Check current guidance for donor filing and documentation requirements. Consult current IRS guidance and a qualified professional before claiming a credit.</p>
       </article>
     </main>
   </>;
