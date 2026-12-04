@@ -30,17 +30,17 @@ export const metadata: Metadata = {
   title: "Saver's Match 2027: Income Limits and $1,000 Match",
   description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-22', modifiedTime: '2026-12-01', images: [{ url: image, width: 1200, height: 630, alt: "Couple reviewing retirement savings beside two equal stacks of coins representing the 2027 Saver's Match" }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-22', modifiedTime: '2026-12-04', images: [{ url: image, width: 1200, height: 630, alt: "Couple reviewing retirement savings beside two equal stacks of coins representing the 2027 Saver's Match" }] },
   twitter: { card: 'summary_large_image', title, description, images: [image] },
 };
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-22" dateModified="2026-12-01" authorName="USFinNexus Editorial Team" keywords={["Saver's Match 2027", "2027 retirement match", "Saver's Match income limits", "government retirement match"]} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-22" dateModified="2026-12-04" authorName="USFinNexus Editorial Team" keywords={["Saver's Match 2027", "2027 retirement match", "Saver's Match income limits", "government retirement match"]} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <main className="mx-auto max-w-4xl px-4 py-8"><Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/savers-match-2027-retirement-match' }]} />
       <article className="prose prose-slate max-w-none">
-        <p className="text-sm font-semibold text-blue-700">Retirement savings · Published October 22, 2026 · Updated December 1, 2026 · USFinNexus Editorial Team</p>
+        <p className="text-sm font-semibold text-blue-700">Retirement savings · Published October 22, 2026 · Updated December 4, 2026 · USFinNexus Editorial Team</p>
         <h1>{title}</h1>
         <p className="lead"><strong>Answer first:</strong> Starting with 2027 contributions, an eligible saver can receive a federal match of up to 50% of the first $2,000 saved—up to $1,000 per person. The percentage phases down as modified adjusted gross income rises. You claim it on the 2027 return filed in 2028, and the money generally goes into a designated retirement account rather than your checking account.</p>
         <figure><EditorialImage src="/images/savers-match-2027-retirement-match.webp" width={1200} height={630} priority alt="Couple reviewing retirement savings beside two equal stacks of coins representing the 2027 Saver's Match" className="h-auto w-full rounded-2xl" /><figcaption>Original AI-generated editorial photograph; no real taxpayer, account statement or financial company is shown.</figcaption></figure>
@@ -102,6 +102,8 @@ export default function Page() {
 
         <h2>Where does the matching money go?</h2>
         <p>The standard result is a Treasury payment into an applicable retirement savings vehicle you designate. Eligible receiving vehicles generally involve the non-Roth portion of a qualifying workplace account or a non-Roth IRA. That receiving-account rule is different from the rule allowing a Roth contribution to help calculate the match.</p>
+        <p>In its <a href="https://www.irs.gov/newsroom/irs-reminder-savers-match-begins-in-2027">December 3, 2026 reminder</a>, the IRS said a directory of providers offering eligible IRAs that accept the Saver&apos;s Match is planned for 2027. If you already contribute through payroll or an IRA, check the plan or custodian&apos;s receiving rules before relying on it for your 2028 claim. Keep the contribution records from the account you use to save, even if the match later goes into a different eligible account.</p>
+        <p>The reminder also says there is no minimum contribution amount to qualify. The separate rule for a calculated match below $100 determines how that amount can be received. For example, an eligible saver at the full 50% rate with $150 in net qualifying contributions would calculate a $75 match, assuming no other adjustments. The election described below applies to the calculated $75.</p>
         <p>Account providers and plan administrators still have implementation work to do. Before filing, verify that the receiving account accepts Saver&apos;s Match deposits and that the account information is correct. The IRS says the claim will use a new Form 8880-A, which had not yet been published when this guide was reviewed on October 22, 2026.</p>
         <p>If the calculated match is greater than zero but less than $100, current law provides an election to treat it as a refundable credit instead of a retirement-account deposit. That narrow exception should not be generalized into “the match is a tax refund.” For matches of $100 or more, plan on a retirement-account payment under the program rules.</p>
 
