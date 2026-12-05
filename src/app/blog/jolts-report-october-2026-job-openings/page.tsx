@@ -188,7 +188,7 @@ export default function Page() {
         <table className={tableClass}>
           <thead><tr><th scope="col">Date</th><th scope="col">Scheduled event</th></tr></thead>
           <tbody>
-            <tr><th scope="row">Dec. 4</th><td>November jobs report</td></tr>
+            <tr><th scope="row">Dec. 4</th><td><Link href="/blog/november-2026-jobs-report-fed-december">November jobs report</Link></td></tr>
             <tr><th scope="row">Dec. 8-9</th><td><a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm">Fed meeting</a>, with new economic projections</td></tr>
             <tr><th scope="row">Dec. 10</th><td><a href="https://www.bls.gov/schedule/news_release/cpi.htm">November consumer prices</a>, after the decision</td></tr>
             <tr><th scope="row">Jan. 5, 2027</th><td>November JOLTS report</td></tr>
