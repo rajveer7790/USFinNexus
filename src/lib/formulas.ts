@@ -39,7 +39,6 @@ export interface MortgageSummary extends MonthlyPayment {
     totalInterest: number;
     payoffDate: Date;
     ltv: number;               // loan-to-value ratio (percent)
-    loanType: 'conforming' | 'jumbo' | 'fha_floor' | 'fha_ceiling';
 }
 
 export interface AmortizationRow {
@@ -225,8 +224,6 @@ export const US_MORTGAGE_CONSTANTS = {
     // 2026 FHA Loan Limits
     FHA_FLOOR: 541287,
     FHA_CEILING: 1249125,
-    // 2026 VA Baseline
-    VA_BASELINE: 832750,
     // CFPB Standard DTI Guidelines
     FRONT_END_DTI_MAX: 0.28,    // 28% of gross income for housing (CFPB recommended)
     BACK_END_DTI_MAX: 0.43,     // 43% total debt (Qualified Mortgage standard)
@@ -311,12 +308,6 @@ export function calcMortgageSummary(inputs: MortgageInputs): MortgageSummary {
     const payoffDate = new Date(inputs.startDate);
     payoffDate.setMonth(payoffDate.getMonth() + n);
 
-    // Loan type classification
-    let loanType: MortgageSummary['loanType'] = 'conforming';
-    if (loanAmount > US_MORTGAGE_CONSTANTS.CONFORMING_HIGH_COST_LIMIT) loanType = 'jumbo';
-    else if (loanAmount <= US_MORTGAGE_CONSTANTS.FHA_FLOOR) loanType = 'fha_floor';
-    else if (loanAmount <= US_MORTGAGE_CONSTANTS.FHA_CEILING) loanType = 'fha_ceiling';
-
     return {
         ...payment,
         loanAmount,
@@ -326,7 +317,6 @@ export function calcMortgageSummary(inputs: MortgageInputs): MortgageSummary {
         totalInterest,
         payoffDate,
         ltv: ltv * 100,
-        loanType,
     };
 }
 

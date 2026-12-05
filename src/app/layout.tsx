@@ -45,9 +45,9 @@ export const metadata: Metadata = {
         images: ['https://usfinnexus.com/icon-512.png'],
     },
     robots: {
-        index: true,
-        follow: true,
-        googleBot: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1, 'max-video-preview': -1 },
+        // Index and follow are defaults. Explicit global directives conflict with
+        // the noindex tag that Next.js generates for its not-found page.
+        googleBot: { 'max-image-preview': 'large', 'max-snippet': -1, 'max-video-preview': -1 },
     },
 };
 

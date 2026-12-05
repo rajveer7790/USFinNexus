@@ -9,7 +9,8 @@
     "lint": "ESLINT_USE_FLAT_CONFIG=false eslint src",
     "preview": "npm run build && npx wrangler pages dev out",
     "seo:audit": "node scripts/seo-audit.mjs",
-    "verify": "npm run build && npm run seo:audit"
+    "verify": "npm run seo:test && npm run build && npm run seo:audit",
+    "seo:test": "node --test scripts/discovery-audit.test.mjs"
   },
   "dependencies": {
     "class-variance-authority": "^0.7.1",
