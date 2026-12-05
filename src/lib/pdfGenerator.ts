@@ -123,7 +123,7 @@ export async function generateMortgagePDF(
             ['Home Price', formatCurrency(summary.loanAmount + summary.downPaymentAmount), 'Loan Amount', formatCurrency(summary.loanAmount)],
             ['Down Payment', `${formatCurrency(summary.downPaymentAmount)} (${formatPercent(summary.downPaymentPercent, 1)})`, 'Loan-to-Value (LTV)', formatPercent(summary.ltv, 1)],
             ['Total Interest Paid', formatCurrency(summary.totalInterest), 'Total Payments', formatCurrency(summary.totalPayments)],
-            ['Payoff Date', formatMonthYear(summary.payoffDate), 'Loan Category', summary.loanType.replace('_', ' ').toUpperCase()],
+            ['Payoff Date', formatMonthYear(summary.payoffDate), 'Loan eligibility', 'Not assessed'],
         ],
         headStyles: { fillColor: [navyR, navyG, navyB] },
         bodyStyles: { fontSize: 9 },
