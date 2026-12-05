@@ -1,3 +1,4 @@
+import CalculatorGuide from '@/components/seo/CalculatorGuide';
 import CalculatorBenchmarks from '@/components/CalculatorBenchmarks';
 import type { Metadata } from 'next';
 import nextDynamic from 'next/dynamic';
@@ -15,22 +16,22 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: 'Rental Property ROI & Cash Flow Calculator 2026',
-    description: 'Analyze rental property investments instantly. Calculate cash flow, cap rate, cash-on-cash return, and NOI for any US rental property. Free real estate investment calculator.',
+    title: 'Rental Property Calculator: Cash Flow, Cap Rate & ROI',
+    description: 'Estimate rental property cash flow, cap rate, cash-on-cash return and NOI from price, rent, expenses and loan terms, with the formulas explained.',
 
     alternates: { canonical: 'https://usfinnexus.com/calculators/rental-property' },
     openGraph: {
         type: 'website',
-        title: 'Rental Property ROI & Cash Flow Calculator 2026',
+        title: 'Rental Property Calculator: Cash Flow, Cap Rate & ROI',
         description: 'Calculate cash flow, cap rate, and cash-on-cash return for any rental property instantly. Free real estate investment analyzer.',
         url: 'https://usfinnexus.com/calculators/rental-property',
-        images: [{ url: 'https://usfinnexus.com/icon-512.png', width: 512, height: 512, alt: 'Rental Property ROI Calculator 2026 — USFinNexus' }],
+        images: [{ url: 'https://usfinnexus.com/images/og/rental-property.webp', width: 1200, height: 630, alt: 'Rental Property Calculator' }],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Rental Property ROI & Cash Flow Calculator 2026',
+        title: 'Rental Property Calculator: Cash Flow, Cap Rate & ROI',
         description: 'Cash flow, cap rate, and cash-on-cash return for any rental property. Free real estate investment calculator.',
-        images: ['https://usfinnexus.com/icon-512.png'],
+        images: ['https://usfinnexus.com/images/og/rental-property.webp'],
     },
 };
 
@@ -60,13 +61,14 @@ export default function RentalPropertyPage() {
                 name="Rental Property ROI & Cash Flow Calculator"
                 description="Analyze rental property investments instantly. Calculate Cash Flow, Cap Rate, Cash-on-Cash Return, and NOI."
                 url="https://usfinnexus.com/calculators/rental-property"
-                dateModified="2026-03-01"
+                dateModified="2026-12-05"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/#calculators' }, { name: 'Rental Property Calculator', item: '/calculators/rental-property' }]} />
             <h1 className="sr-only">Rental Property Calculator</h1>
             <p className="text-xs text-gray-500 mt-1 mb-4">Last updated: March 2026</p>
             <RentalPropertyClient />
 
+            <CalculatorGuide slug="rental-property" />
             <SemrushIntentSection slug="rental-property" />
             <ContextualInternalLinks currentSlug="rental-property" showBlogs showCalculators />
             <CalculatorFAQ faqs={RENTAL_FAQS} title="Rental Property Investment — Frequently Asked Questions" />

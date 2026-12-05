@@ -1,3 +1,4 @@
+import CalculatorGuide from '@/components/seo/CalculatorGuide';
 import CalculatorBenchmarks from '@/components/CalculatorBenchmarks';
 import type { Metadata } from 'next';
 import ContextualInternalLinks from '@/components/ContextualInternalLinks';
@@ -14,21 +15,21 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: 'FIRE Calculator 2026 — Financial Independence Retire Early',
-    description: 'Calculate your FIRE number and early retirement timeline. Free financial independence calculator with safe withdrawal rate modeling and Coast FIRE analysis.',
+    title: 'FIRE Number Calculator by Age: Retire Early Planner',
+    description: 'Calculate your FIRE number from annual spending and see how much you need invested by age. Includes 4% and 3.5% targets and a Coast FIRE table.',
     alternates: { canonical: 'https://usfinnexus.com/calculators/fire-planner' },
     openGraph: {
         type: 'website',
-        title: 'FIRE Calculator 2026 — Financial Independence Retire Early',
+        title: 'FIRE Number Calculator by Age: Retire Early Planner',
         description: 'Calculate your FIRE number and how many years to early retirement. Free financial independence planner.',
         url: 'https://usfinnexus.com/calculators/fire-planner',
-        images: [{ url: 'https://usfinnexus.com/icon-512.png', width: 512, height: 512, alt: 'FIRE Calculator 2026 — USFinNexus' }],
+        images: [{ url: 'https://usfinnexus.com/images/og/fire-planner.webp', width: 1200, height: 630, alt: 'FIRE Number Calculator by Age' }],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'FIRE Calculator 2026 | Financial Independence',
+        title: 'FIRE Number Calculator by Age: Retire Early Planner',
         description: 'What is your FIRE number? Calculate how many years to financial independence and early retirement.',
-        images: ['https://usfinnexus.com/icon-512.png'],
+        images: ['https://usfinnexus.com/images/og/fire-planner.webp'],
     },
 };
 
@@ -58,7 +59,7 @@ export default function FirePlannerPage() {
                 name="FIRE Timeline Planner Calculator"
                 description="Calculate your FIRE number and early retirement timeline. Free advanced financial independence calculator."
                 url="https://usfinnexus.com/calculators/fire-planner"
-                dateModified="2026-03-01"
+                dateModified="2026-12-05"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/#calculators' }, { name: 'FIRE Planner', item: '/calculators/fire-planner' }]} />
             <h1 className="sr-only">FIRE Retirement Planner</h1>
@@ -67,6 +68,7 @@ export default function FirePlannerPage() {
             <FirePlannerSeoContent />
             <CalculatorFAQ faqs={FIRE_FAQS} title="FIRE Movement — Frequently Asked Questions" />
         <ContextualInternalLinks currentSlug="fire-planner" showBlogs showCalculators />
-        <CalculatorBenchmarks slug="fire-planner" /></div>
+        <CalculatorGuide slug="fire-planner" />
+            <CalculatorBenchmarks slug="fire-planner" /></div>
     );
 }

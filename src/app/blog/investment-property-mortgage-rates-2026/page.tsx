@@ -91,7 +91,7 @@ export default function BlogPost() {
                     </div>
                 </div>
 
-                <h2 className="text-2xl font-bold mt-12 mb-4">What Is the Scaling Problem with Debt-to-Income (DTI)?</h2>
+                <p>Before comparing loans, check whether the property earns more than the loan costs with our <Link href="/blog/rental-property-cap-rate-cash-on-cash-return">cap rate vs cash-on-cash return examples</Link>.</p><h2 className="text-2xl font-bold mt-12 mb-4">What Is the Scaling Problem with Debt-to-Income (DTI)?</h2>
                 <p>
                     Let's assume you successfully buy your first rental property. Three years later, you find a fantastic deal on a second property. You go back to the bank to get another mortgage.
                 </p>

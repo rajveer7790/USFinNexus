@@ -112,7 +112,79 @@ function StudentLoan() {
     </>;
 }
 
-const GUIDES = { amortization: Amortization, affordability: Affordability, dti: Dti, 'personal-loan': PersonalLoan, heloc: Heloc, 'student-loan': StudentLoan };
+function payoff(principal: number, apr: number, months: number, extra: number, lump = 0) {
+    const pmt = pay(principal, apr, months);
+    const r = apr / 1200;
+    let b = principal - lump, n = 0, interest = 0;
+    while (b > 0.005 && n < months + 1) { const i = b * r; interest += i; b = b + i - (pmt + extra); n++; }
+    return { months: n, interest };
+}
+const yrs = (m: number) => `${Math.floor(m / 12)} yr ${m % 12} mo`;
+
+function MortgagePayoff() {
+    const base = pay(300000, 7, 360);
+    const baseInterest = base * 360 - 300000;
+    const rows = [100, 200, 300, 500].map(e => { const x = payoff(300000, 7, 360, e); return [`$${e}/month`, yrs(x.months), usd(baseInterest - x.interest)]; });
+    const thirteenth = payoff(300000, 7, 360, base / 12);
+    const lump = payoff(300000, 7, 360, 0, 10000);
+    return <>
+        <H>How much does an extra mortgage payment save?</H>
+        <p>Extra money sent as <strong>principal</strong> lowers the balance that interest is charged on, so the loan ends sooner and total interest falls. For example, a $300,000 loan at 7% for 30 years has a principal and interest payment of about <strong>{usd(base)}</strong> and about {usd(baseInterest)} of interest if paid as scheduled.</p>
+        <Table head={['Extra payment', 'Paid off in', 'Interest saved']} rows={rows} />
+        <H>What happens if you make one extra payment a year?</H>
+        <p>Adding one-twelfth of the monthly payment each month ({usd(base / 12)}) equals a 13th payment a year. In this example the loan is paid off in about <strong>{yrs(thirteenth.months)}</strong> and saves about <strong>{usd(baseInterest - thirteenth.interest)}</strong> of interest. Two extra payments a year roughly doubles that monthly amount.</p>
+        <H>Is a lump sum better than monthly extra payments?</H>
+        <p>Money paid earlier saves more interest because it removes balance sooner. A one-time $10,000 principal payment at the start of this loan shortens it to about {yrs(lump.months)} and saves about {usd(baseInterest - lump.interest)}. Run your own balance, rate and timing in the calculator above.</p>
+        <H>What to check before paying extra</H>
+        <ul className="list-disc space-y-1 pl-5">
+            <li>Ask your servicer to apply the money to principal, not to next month&apos;s payment.</li>
+            <li>Check your note for any prepayment penalty.</li>
+            <li>Keep an emergency fund and pay down higher-rate debt first.</li>
+        </ul>
+        <Note>Illustrative fixed-rate loan; taxes, insurance and escrow excluded. Compare with the <A href="/calculators/amortization">amortization calculator</A> and our guide to <A href="/blog/biweekly-mortgage-payments-savings">biweekly mortgage payments</A>.</Note>
+    </>;
+}
+
+function RentalProperty() {
+    return <>
+        <H>What numbers does a rental property calculator use?</H>
+        <Table head={['Metric', 'Formula']} rows={[
+            ['NOI', 'Rent after vacancy minus operating costs'],
+            ['Cash flow', 'NOI minus loan payments'],
+            ['Cap rate', 'NOI ÷ price'],
+            ['Cash-on-cash', 'Cash flow ÷ cash invested'],
+            ['1% rule', 'Monthly rent ≥ 1% of price'],
+        ]} />
+        <p><strong>Net operating income (NOI)</strong> leaves out the mortgage, so <strong>cap rate</strong> compares properties as if bought with cash. <strong>Cash-on-cash return</strong> includes your loan and the cash you put in, such as the down payment, closing costs and repairs. The 1% and 50% rules are quick screens, not a substitute for real expense estimates.</p>
+        <Note>See worked examples, including why a mortgage rate above the cap rate can lower your return, in <A href="/blog/rental-property-cap-rate-cash-on-cash-return">cap rate vs cash-on-cash return</A>. Compare loan options in <A href="/blog/investment-property-mortgage-rates-2026">investment property mortgage rates</A>.</Note>
+    </>;
+}
+
+function FirePlanner() {
+    const ages = [25, 30, 35, 40, 45, 50];
+    return <>
+        <H>How do you calculate your FIRE number?</H>
+        <p>Your <strong>FIRE number</strong> is annual spending in retirement divided by your withdrawal rate. At a 4% withdrawal rate that is <strong>25 times</strong> annual spending; at 3.5%, which some early retirees use for a longer retirement, it is about 28.6 times.</p>
+        <Table head={['Annual spending', 'At 4%', 'At 3.5%']} rows={[40000, 60000, 80000, 100000].map(s => [usd(s), usd(s / 0.04), usd(s / 0.035)])} />
+        <H>FIRE number by age: how much do you need invested now?</H>
+        <p>Age changes how long your money has to grow, not the FIRE number itself. The <strong>Coast FIRE</strong> amount is what you would need invested today to reach the target by a set age without adding more. The table assumes a $1,500,000 target at age 60 and a 5% yearly return after inflation.</p>
+        <Table head={['Age now', 'Years to 60', 'Invested now']} rows={ages.map(a => [a, 60 - a, usd(1500000 / Math.pow(1.05, 60 - a))])} />
+        <Note>Returns are assumptions, not guarantees, and taxes, fees and health costs change the result. Read about the <A href="/blog/4-percent-rule-safe-withdrawal-rate">4% rule</A> and <A href="/blog/coast-fire-vs-barista-fire-2026">Coast FIRE vs Barista FIRE</A>.</Note>
+    </>;
+}
+
+function Investment() {
+    const fv = (m: number, r: number, y: number) => m * ((Math.pow(1 + r / 1200, y * 12) - 1) / (r / 1200));
+    return <>
+        <H>How does an investment calculator estimate growth?</H>
+        <p>With regular monthly deposits, the future value is <strong>deposit &times; ((1 + r)<sup>n</sup> &minus; 1) &divide; r</strong>, where r is the yearly return divided by 12 and n is the number of months. For example, $500 a month for 20 years at 6% grows to about <strong>{usd(fv(500, 6, 20))}</strong>, from {usd(500 * 240)} of deposits.</p>
+        <H>How much could $500 a month grow?</H>
+        <Table head={['Years', '4%', '6%', '8%']} rows={[10, 20, 30].map(y => [y, ...[4, 6, 8].map(r => usd(fv(500, r, y)))])} />
+        <Note>Assumed returns compound monthly and are not guaranteed; fees, taxes and inflation are excluded. Compare <A href="/blog/dividend-vs-growth-investing-2026">dividend and growth investing</A> or see the <A href="/calculators/retirement">retirement calculator</A>.</Note>
+    </>;
+}
+
+const GUIDES = { amortization: Amortization, affordability: Affordability, dti: Dti, 'personal-loan': PersonalLoan, heloc: Heloc, 'student-loan': StudentLoan, 'mortgage-payoff': MortgagePayoff, 'rental-property': RentalProperty, 'fire-planner': FirePlanner, investment: Investment };
 
 /** Server-rendered, answer-first explanations with worked examples under each calculator. */
 export default function CalculatorGuide({ slug }: { slug: keyof typeof GUIDES }) {

@@ -1,3 +1,4 @@
+import CalculatorGuide from '@/components/seo/CalculatorGuide';
 import { DEFAULT_SOCIAL_IMAGE } from '@/lib/social-image';
 import CalculatorBenchmarks from '@/components/CalculatorBenchmarks';
 import type { Metadata } from 'next';
@@ -13,20 +14,20 @@ import PayoffClient from './PayoffClient';
 import CalculatorFAQ from '@/components/CalculatorFAQ';
 
 export const metadata: Metadata = {
-    title: "Mortgage Payoff Calculator 2026: Extra Payment Savings",
-    description: 'Model extra monthly principal and compare your original mortgage schedule with an accelerated payoff plan, including estimated time and interest saved.',
+    title: 'Extra Mortgage Payment Calculator: Payoff & Interest Saved',
+    description: 'See how extra mortgage payments, a 13th payment a year or a lump sum shorten your loan and cut interest, with a payoff table for $100 to $500 a month.',
     alternates: { canonical: '/calculators/mortgage-payoff' },
     openGraph: {
         type: 'website',
         url: 'https://usfinnexus.com/calculators/mortgage-payoff',
-        title: 'Mortgage Payoff Calculator 2026: Extra Payment Savings',
+        title: 'Extra Mortgage Payment Calculator: Payoff & Interest Saved',
         description: 'Estimate how extra principal payments change your mortgage payoff date and total interest.',
-    images: [DEFAULT_SOCIAL_IMAGE],},
+    images: [{ url: 'https://usfinnexus.com/images/og/mortgage-payoff.webp', width: 1200, height: 630, alt: 'Extra Mortgage Payment Calculator' }],},
     twitter: {
         card: 'summary_large_image',
-        title: 'Mortgage Payoff Calculator 2026: Extra Payment Savings',
+        title: 'Extra Mortgage Payment Calculator: Payoff & Interest Saved',
         description: 'Estimate how extra principal changes your payoff date and total interest.',
-        images: ['https://usfinnexus.com/icon-512.png'],
+        images: ['https://usfinnexus.com/images/og/mortgage-payoff.webp'],
     },
 };
 
@@ -37,10 +38,11 @@ export default function MortgagePayoffPage() {
                 name="Mortgage Payoff Calculator"
                 description="Model extra mortgage principal payments, payoff timing and estimated interest savings."
                 url="https://usfinnexus.com/calculators/mortgage-payoff"
-                dateModified="2026-08-09"
+                dateModified="2026-12-05"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/calculators' }, { name: 'Mortgage Payoff', item: '/calculators/mortgage-payoff' }]} />
             <PayoffClient />
+            <CalculatorGuide slug="mortgage-payoff" />
             <SemrushIntentSection slug="mortgage-payoff" />
 
             <article className="prose prose-slate max-w-4xl mx-auto mt-12">
