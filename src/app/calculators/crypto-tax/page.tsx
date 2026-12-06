@@ -35,19 +35,19 @@ export const metadata: Metadata = {
 const CRYPTO_FAQS = [
     {
         question: 'Do I have to pay taxes if I trade one crypto for another?',
-        answer: 'Yes. In the US, trading one cryptocurrency for another (e.g., trading Bitcoin for Ethereum) is considered a taxable event. You must calculate the fair market value in USD at the time of the trade, and you will owe capital gains tax on the profit made on the coin you gave up.',
+        answer: 'An exchange of one digital asset for a materially different digital asset generally triggers a reportable disposition. For a capital asset, compare the U.S. dollar value received at the time of the exchange with the adjusted basis to determine a gain or loss; tax is not automatic on every exchange.',
     },
     {
         question: 'What if I just buy and hold crypto?',
-        answer: 'If you only buy cryptocurrency with USD and hold it in your wallet or exchange account, you do not owe any taxes. Taxes are only triggered when you sell, trade, or use the crypto.',
+        answer: 'Buying a digital asset with U.S. dollars and holding it generally does not create a taxable disposition. Receiving digital assets as compensation or rewards can raise separate tax questions.',
     },
     {
         question: 'Is it better to hold crypto for over a year?',
-        answer: 'Yes, from a tax perspective. Holding a cryptocurrency for more than 365 days qualifies you for Long-Term Capital Gains tax rates (0%, 15%, or 20%), which are significantly lower than Short-Term rates (your ordinary income tax bracket).',
+        answer: 'A capital asset held for more than one year generally produces a long-term gain or loss. How much federal tax is due depends on filing status, taxable income and the nature of the asset; the ordinary long-term rates are generally 0%, 15% or 20%.',
     },
     {
         question: 'How do crypto losses work?',
-        answer: 'Crypto losses can offset your crypto gains. If you have a net loss for the year, you can use up to $3,000 of it to reduce your ordinary income (like your W-2 salary). Any losses beyond $3,000 roll over to the next tax year indefinitely.',
+        answer: 'Capital losses can offset capital gains. If total losses exceed total gains, the federal annual deduction is generally the smaller of the net loss or $3,000 ($1,500 if married filing separately). Unused losses may carry forward under IRS rules. This tool does not calculate that deduction.',
     }
 ];
 
@@ -58,11 +58,11 @@ export default function CryptoTaxPage() {
                 name="Crypto Capital Gains Tax Estimator"
                 description="Estimate your cryptocurrency taxes instantly. Free US federal capital gains tax calculator."
                 url="https://usfinnexus.com/calculators/crypto-tax"
-                dateModified="2026-09-17"
+                dateModified="2026-12-06"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/#calculators' }, { name: 'Crypto Tax Estimator', item: '/calculators/crypto-tax' }]} />
             <h1 className="sr-only">Crypto Tax Calculator</h1>
-            <p className="text-xs text-gray-500 mt-1 mb-4">Last updated: September 17, 2026</p>
+            <p className="text-xs text-gray-500 mt-1 mb-4">Last updated: December 6, 2026</p>
             <CryptoTaxClient />
             <CryptoTaxSeoContent />
             <CalculatorFAQ faqs={CRYPTO_FAQS} title="Cryptocurrency Taxes — Frequently Asked Questions" />

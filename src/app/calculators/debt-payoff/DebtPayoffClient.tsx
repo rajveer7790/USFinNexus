@@ -22,7 +22,7 @@ export default function DebtPayoffClient() {
     const updateDebt = (i: number, field: keyof DebtItem, value: string | number) => {
         const updated = [...debts];
         if (field === 'name') updated[i] = { ...updated[i], name: value as string };
-        else updated[i] = { ...updated[i], [field]: +value };
+        else updated[i] = { ...updated[i], [field]: Number.isFinite(+value) ? Math.max(0, +value) : 0 };
         setDebts(updated);
     };
 

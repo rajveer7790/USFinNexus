@@ -37,7 +37,7 @@ export default function CaliforniaSeoContent() {
                     <div>
                         <h4 className="text-lg font-bold text-navy-900 mb-2">How much is earthquake insurance?</h4>
                         <p className="text-gray-600">
-                            Standard California homeowners insurance <strong>does not cover earthquake damage</strong>. You must buy a separate policy (often through the California Earthquake Authority). The premiums vary wildly based on proximity to fault lines and the age/construction of the home, but expect it to add $50 to $200+ to your monthly housing costs if you choose to buy it.
+                            Most homeowners policies do not cover earthquake damage. If you want coverage, get a separate quote and compare the premium, deductible and exclusions. The <a href="https://www.insurance.ca.gov/01-consumers/105-type/95-guides/03-res/eq-ins.cfm">California Department of Insurance earthquake guide</a> explains how coverage and cost can vary.
                         </p>
                     </div>
                 </div>

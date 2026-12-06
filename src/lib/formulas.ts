@@ -424,7 +424,9 @@ export function calcRefinance(inputs: RefinanceInputs): RefinanceResult {
     const newPayment = calcMonthlyPI(currentBalance, newRate, newTermYears);
     const oldPayment = inputs.currentMonthlyPayment;
     const monthlySavings = oldPayment - newPayment;
-    const breakEvenMonths = monthlySavings > 0 ? Math.ceil(closingCosts / monthlySavings) : Infinity;
+    const simplePayback = monthlySavings > 0 ? Math.ceil(closingCosts / monthlySavings) : Infinity;
+    const overlappingMonths = Math.min(currentMonthsRemaining, newTermYears * 12);
+    const breakEvenMonths = simplePayback <= overlappingMonths ? simplePayback : Infinity;
 
     const breakEvenDate = new Date();
     if (breakEvenMonths !== Infinity) {

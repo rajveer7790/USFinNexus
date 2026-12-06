@@ -137,7 +137,7 @@ export default function RentVsBuyClient() {
                                     {[
                                         { label: 'Net Buy Cost', value: formatCurrency(result.netBuyCost), color: 'text-[#0da6f2]' },
                                         { label: 'Net Rent Cost', value: formatCurrency(result.netRentCost), color: 'text-purple-400' },
-                                        { label: 'Home Equity Built', value: formatCurrency(result.homeEquity), color: 'text-emerald-500' },
+                                        { label: 'Estimated Net Sale Equity', value: formatCurrency(result.homeEquity), color: 'text-emerald-500' },
                                         { label: 'First Year Buying Is No Costlier', value: result.breakEvenYear ? "Year " + result.breakEvenYear : "Not reached", color: 'text-amber-600' },
                                         { label: 'Renter’s Upfront Cash, Invested', value: formatCurrency(result.renterInitialInvestmentValue), color: 'text-purple-600' },
                                     ].map(s => (

@@ -139,7 +139,7 @@ export default function CryptoTaxClient() {
                             </div>
                             {netShortTerm + netLongTerm < 0 && (
                                 <div className="mt-4 p-3 bg-green-50 border border-green-200 rounded text-sm text-green-800">
-                                    You have a net capital loss. You can deduct up to $3,000 of this loss against your ordinary income, and carry the rest forward to future years.
+                                    The entries produce a net capital loss. This tool does not estimate the deduction. The general federal annual cap is {filingStatus === 'separate' ? '$1,500 for married filing separately' : '$3,000'}, subject to capital gains and losses elsewhere on your return.
                                 </div>
                             )}
                         </div>

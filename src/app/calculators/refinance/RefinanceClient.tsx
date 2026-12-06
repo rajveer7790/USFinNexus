@@ -1,7 +1,7 @@
 'use client';
 
 import { useId, useState, useMemo } from 'react';
-import { calcRefinance, formatCurrency, formatMonthYear } from '@/lib/formulas';
+import { calcRefinance, calcMonthlyPI, formatCurrency, formatMonthYear } from '@/lib/formulas';
 import DisclaimerBanner from '@/components/DisclaimerBanner';
 import { Info, TrendingDown, TrendingUp, CheckCircle, AlertCircle } from 'lucide-react';
 
@@ -9,14 +9,14 @@ export default function RefinanceClient() {
     const id = useId();
     const [currentBalance, setCurrentBalance] = useState(320000);
     const [currentRate, setCurrentRate] = useState(7.5);
-    const [currentMonthlyPayment, setCurrentMonthlyPayment] = useState(2240);
+    const [currentMonthlyPayment, setCurrentMonthlyPayment] = useState(2364.77);
     const [monthsRemaining, setMonthsRemaining] = useState(300);
     const [newRate, setNewRate] = useState(6.25);
     const [newTerm, setNewTerm] = useState(30);
     const [closingCosts, setClosingCosts] = useState(4500);
 
     const result = useMemo(() => {
-        if (currentBalance <= 0) return null;
+        if (![currentBalance, currentRate, currentMonthlyPayment, monthsRemaining, newRate, newTerm, closingCosts].every(Number.isFinite) || currentBalance <= 0 || currentMonthlyPayment <= 0 || !Number.isInteger(monthsRemaining) || monthsRemaining <= 0 || Math.min(currentRate, newRate, closingCosts) < 0) return null;
         try {
             return calcRefinance({
                 currentBalance, currentRate, currentMonthlyPayment,
@@ -54,6 +54,10 @@ export default function RefinanceClient() {
                                 <h2 className="text-xs font-black uppercase tracking-[0.3em] text-gray-500">Current Mortgage</h2>
                                 <TrendingUp size={16} className="text-rose-400" />
                             </div>
+                            <p className="mb-3 text-sm text-slate-600">The comparison uses the current principal-and-interest payment you enter, not your full payment with escrow.</p>
+                            {currentBalance > 0 && currentRate >= 0 && monthsRemaining > 0 && Math.abs(currentMonthlyPayment - calcMonthlyPI(currentBalance, currentRate, monthsRemaining / 12)) > 2 && (
+                                <p className="mb-3 text-sm text-amber-800">These balance, rate and term inputs imply about {formatCurrency(calcMonthlyPI(currentBalance, currentRate, monthsRemaining / 12), 2)} per month on a standard amortizing loan. Check that your entered payment excludes escrow.</p>
+                            )}
                             <div className="space-y-6">
                                 {[
                                     { label: 'Remaining Balance', value: currentBalance, set: setCurrentBalance, prefix: '$', step: 1000 },
@@ -121,7 +125,7 @@ export default function RefinanceClient() {
                                         <input id={id + '-costs'} aria-describedby={id + '-costs-note'} type="number" inputMode="decimal" className="glass-input pl-8" value={closingCosts} onChange={e => setClosingCosts(+e.target.value)} step={500} min={0} />
                                     </div>
                                     <p id={id + '-costs-note'} className="text-xs mt-2 font-bold text-slate-600 uppercase tracking-tighter italic">
-                                        Enter the loan costs from your actual quote; sample inputs are not a market average.
+                                        Enter costs paid upfront; this tool does not add them to the new loan balance.
                                     </p>
                                 </div>
                             </div>
@@ -144,7 +148,9 @@ export default function RefinanceClient() {
                                             </p>
                                             <p className="text-sm font-medium text-gray-500">
                                                 {result.monthlySavings > 0
-                                                    ? `Simple payment payback is ${result.breakEvenMonths} months. A longer term or different remaining balance can still make refinancing cost more overall.`
+                                                    ? Number.isFinite(result.breakEvenMonths)
+                                                        ? `Simple payment payback is ${result.breakEvenMonths} months. A longer term or different remaining balance can still make refinancing cost more overall.`
+                                                        : 'The lower payment does not recover upfront costs before the shorter remaining loan term ends.'
                                                     : 'There is no monthly payment reduction in this scenario. Compare the term, total modeled cost and your reason for refinancing.'}
                                             </p>
                                         </div>
@@ -159,16 +165,16 @@ export default function RefinanceClient() {
                                             {formatCurrency(Math.abs(result.monthlySavings))}
                                         </div>
                                         <p className="text-xs mt-3 font-bold uppercase tracking-widest text-gray-500 border-t border-white/5 pt-3">
-                                            {result.monthlySavings > 0 ? 'Saved every month' : 'Additional cost/mo'}
+                                            {result.monthlySavings > 0 ? 'Lower starting payment' : 'Additional cost/mo'}
                                         </p>
                                     </div>
                                     <div className="glass-card p-4 sm:p-6 text-center group">
                                         <p className="text-xs font-black uppercase tracking-[0.2em] text-sky-800 mb-4">Break-Even</p>
                                         <div className="text-3xl sm:text-4xl font-black tracking-tighter tabular-nums transition-all group-hover:scale-105 duration-500">
-                                            {result.breakEvenMonths === Infinity ? '∞' : result.breakEvenMonths}
+                                            {result.breakEvenMonths === Infinity ? '—' : result.breakEvenMonths}
                                         </div>
                                         <p className="text-xs mt-3 font-bold uppercase tracking-widest text-gray-500 border-t border-white/5 pt-3">
-                                            {result.breakEvenMonths === Infinity ? 'Never breaks even' : `Months to recover closing costs`}
+                                            {result.breakEvenMonths === Infinity ? 'Not recovered in both terms' : `Months to recover closing costs`}
                                         </p>
                                     </div>
                                 </div>
@@ -186,7 +192,7 @@ export default function RefinanceClient() {
                                         {[
                                             { label: 'Monthly Payment', current: formatCurrency(currentMonthlyPayment), newVal: formatCurrency(result.newMonthlyPayment) },
                                             { label: 'Total Cost', current: formatCurrency(result.totalCurrentCost), newVal: formatCurrency(result.totalNewCost) },
-                                            { label: 'Break-Even Date', current: '-', newVal: result.breakEvenMonths !== Infinity ? formatMonthYear(result.breakEvenDate) : 'Never' },
+                                            { label: 'Break-Even Date', current: '-', newVal: result.breakEvenMonths !== Infinity ? formatMonthYear(result.breakEvenDate) : 'Not recovered' },
                                             { label: 'Net Savings (lifetime)', current: '-', newVal: formatCurrency(result.netSavings) },
                                         ].map(row => (
                                             <div key={row.label} className="grid grid-cols-3 gap-2 sm:gap-4 py-2 sm:py-3 border-b border-white/5 last:border-0 hover:bg-white/5 px-2 rounded-lg transition-colors group">

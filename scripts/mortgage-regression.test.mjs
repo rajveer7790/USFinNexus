@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { calcMortgageSummary, calcPMIRate } from '../src/lib/formulas.ts';
+import { calcMortgageSummary, calcPMIRate, calcAmortization, calcMonthlyPI, calcRefinance } from '../src/lib/formulas.ts';
 import { readMortgageShare } from '../src/app/calculators/mortgage/mortgageShare.ts';
 
 test('default and high-cost payment estimates are unchanged and do not classify eligibility', () => {
@@ -40,4 +40,24 @@ test('invalid sharing inputs cannot create invalid loans or unbounded term lengt
     assert.equal(shared.pt, undefined);
     assert.equal(shared.ins, undefined);
     assert.equal(shared.pmi, undefined);
+});
+
+test('zero-percent mortgage produces a full schedule and round-trips share assumptions', () => {
+    const assumptions = { homePrice: 400000, downPayment: 100000, annualInterestRate: 0, loanTermYears: 30, annualPropertyTax: 0, annualInsurance: 0, monthlyHOA: 0, pmiRate: 0, startDate: new Date(2026, 11, 5) };
+    const rows = calcAmortization(assumptions);
+    assert.equal(rows.length, 360);
+    assert.equal(rows[0].payment.toFixed(2), '833.33');
+    assert.equal(rows.at(-1).balance, 0);
+    assert.equal(rows.at(-1).cumulativeInterest, 0);
+    assert.equal(readMortgageShare(new URLSearchParams('hp=400000&dd=100000&r=0&t=30')).r, 0);
+});
+
+test('refinance payment payback must fall within both remaining terms', () => {
+    const currentBalance = 300000;
+    const inputs = { currentBalance, currentRate: 6.5, currentMonthlyPayment: calcMonthlyPI(currentBalance, 6.5, 25), currentMonthsRemaining: 300, newRate: 7.1, newTermYears: 30, closingCosts: 5000 };
+    const result = calcRefinance(inputs);
+    assert.ok(result.monthlySavings > 0);
+    assert.equal(result.breakEvenMonths, Infinity);
+    assert.ok(result.netSavings < 0);
+    assert.ok(Number.isFinite(calcRefinance({...inputs, newRate: 5.5}).breakEvenMonths));
 });

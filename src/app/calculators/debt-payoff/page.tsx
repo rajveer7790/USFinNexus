@@ -39,7 +39,7 @@ const DEBT_PAYOFF_FAQS = [
     },
     {
         question: 'What is the Debt Avalanche method?',
-        answer: 'The Debt Avalanche method is the mathematically superior approach. You list your debts from highest interest rate to lowest interest rate, regardless of the balance. You attack the highest interest rate first, which saves you the most money and gets you out of debt the fastest.',
+        answer: 'Keep making every required minimum, then put extra money toward the debt with the highest interest rate. This can reduce interest, but payment schedules, promotional rates and fees can affect both cost and payoff timing. Compare interest and months separately using the same monthly budget.',
     },
     {
         question: 'Should I use Snowball or Avalanche?',

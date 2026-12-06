@@ -40,6 +40,7 @@ export default function CaliforniaPage() {
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/calculators' }, { name: 'California Mortgage', item: '/calculators/california' }]} />
                 <MortgageCalculator initialState="CA" heading="California Mortgage Calculator" intro="Model a California mortgage using your own tax and insurance assumptions." />
+            <p className="mx-auto my-4 max-w-4xl text-sm">The starting tax input models a 1% general levy on an illustrative purchase assessment: $4,000 a year on $400,000, before voter-approved debt and other parcel charges. It is not the seller’s bill or a parcel quote. Check the county assessor and the <a className="underline" href="https://www.boe.ca.gov/proptaxes/supplemental-assessment/">California BOE guidance on supplemental assessments</a>.</p>
             <CaliforniaSeoContent />
             <SemrushIntentSection slug="california" />
         <ContextualInternalLinks currentSlug="california" showBlogs showCalculators />

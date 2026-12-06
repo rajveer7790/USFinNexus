@@ -9,7 +9,7 @@ export function readMortgageShare(params: URLSearchParams) {
 
     const hp = number('hp', 1, 10_000_000);
     const dd = number('dd', 0);
-    const r = number('r', 0.1, 20);
+    const r = number('r', 0, 20);
     const t = number('t', 1, 50);
     if (hp === undefined || dd === undefined || dd >= hp ||
         r === undefined || t === undefined || !Number.isInteger(t)) return null;

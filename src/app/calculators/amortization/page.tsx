@@ -44,6 +44,10 @@ export default function AmortizationPage() {
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/calculators' }, { name: 'Mortgage Amortization Calculator', item: '/calculators/amortization' }]} />
             <MortgageCalculator initialTab="amortization" heading="Mortgage Amortization Calculator" intro="Calculate a mortgage payment and view the complete principal, interest and remaining-balance schedule." />
+            <section className="prose prose-slate mx-auto my-8 max-w-3xl">
+                <h2>What does a 0% amortization schedule look like?</h2>
+                <p>A hypothetical $300,000 principal balance over 30 years at 0% has 360 installments of about $833.33 in principal and no interest. The calculator now accepts 0% for this example. Any property taxes, insurance or HOA amounts you enter are separate from the loan schedule. See the <a href="https://www.consumerfinance.gov/ask-cfpb/how-does-paying-down-a-mortgage-work-en-1943/">CFPB explanation of principal and interest</a>.</p>
+            </section>
             <CalculatorGuide slug="amortization" />
             <SemrushIntentSection slug="amortization" />
             <AmortizationSeoContent />

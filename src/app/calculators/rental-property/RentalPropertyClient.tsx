@@ -6,7 +6,7 @@ export default function RentalPropertyClient() {
     const [purchasePrice, setPurchasePrice] = useState<number>(300000);
     const [downPaymentPercent, setDownPaymentPercent] = useState<number>(25);
     const [interestRate, setInterestRate] = useState<number>(6.5);
-    const [loanTerm] = useState<number>(30);
+    const [loanTerm, setLoanTerm] = useState<number>(30);
 
     const [monthlyRent, setMonthlyRent] = useState<number>(2600);
     const [vacancyRate, setVacancyRate] = useState<number>(5);
@@ -96,7 +96,8 @@ export default function RentalPropertyClient() {
             <div className="p-6 grid grid-cols-1 lg:grid-cols-3 gap-8">
                 <div className="lg:col-span-1 space-y-6">
                     <div className="space-y-4">
-                        <h3 className="text-lg font-semibold text-gray-800 border-b pb-2">Property & Loan</h3><div><label htmlFor="rental-closing" className="block text-sm font-medium">Purchase closing costs ($)</label><input id="rental-closing" type="number" min={0} value={closingCosts} onChange={e => setClosingCosts(Math.max(0,+e.target.value))} className="w-full border rounded-md p-2" /><p className="text-xs">Upfront cash includes down payment, closing costs and initial repairs. NOI-based DSCR: {dscr === null ? "No debt" : dscr.toFixed(2) + "x"}. This is not a lender rent/PITIA qualification ratio. Replacement reserves are included in this conservative operating estimate.</p></div>
+                        <h3 className="text-lg font-semibold text-gray-800 border-b pb-2">Property & Loan</h3>
+                        <div><label htmlFor="rental-loan-term" className="block text-sm font-medium">Loan term (years)</label><select id="rental-loan-term" value={loanTerm} onChange={e => setLoanTerm(Number(e.target.value))} className="w-full border rounded-md p-2">{[15,20,25,30].map(years => <option key={years} value={years}>{years} years</option>)}</select></div><div><label htmlFor="rental-closing" className="block text-sm font-medium">Purchase closing costs ($)</label><input id="rental-closing" type="number" min={0} value={closingCosts} onChange={e => setClosingCosts(Math.max(0,+e.target.value))} className="w-full border rounded-md p-2" /><p className="text-xs">Upfront cash includes down payment, closing costs and initial repairs. Coverage after replacement reserve: {dscr === null ? "No debt" : dscr.toFixed(2) + "x"}. This is not a lender rent/PITIA qualification ratio. Replacement reserves are included in this conservative operating estimate.</p></div>
                         <div>
                             <label htmlFor="rentalproperty-purchase-price" className="block text-sm font-medium text-gray-700 mb-1">Purchase Price ($)</label>
                             <input id="rentalproperty-purchase-price" type="number" value={purchasePrice} onChange={(e) => setPurchasePrice(Number(e.target.value))} className="w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500" />
@@ -169,11 +170,11 @@ export default function RentalPropertyClient() {
                             <p className="text-2xl font-bold text-blue-700">{cashOnCashReturn.toFixed(2)}%</p>
                         </div>
                         <div className="p-4 bg-gray-50 rounded-lg border border-gray-200 shadow-sm">
-                            <p className="text-sm font-medium text-gray-600 mb-1">Cap Rate</p>
+                            <p className="text-sm font-medium text-gray-600 mb-1">Cap Rate After Reserve</p>
                             <p className="text-2xl font-bold text-gray-900">{capRate.toFixed(2)}%</p>
                         </div>
                         <div className="p-4 bg-gray-50 rounded-lg border border-gray-200 shadow-sm">
-                            <p className="text-sm font-medium text-gray-600 mb-1">Monthly NOI</p>
+                            <p className="text-sm font-medium text-gray-600 mb-1">Monthly Operating Income After Reserve</p>
                             <p className="text-2xl font-bold text-gray-900">${netOperatingIncome.toFixed(2)}</p>
                         </div>
                     </div>

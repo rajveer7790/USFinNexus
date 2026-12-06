@@ -79,8 +79,9 @@ export default function MortgageCalculator({
     const [term, setTerm] = useState(DEFAULT.loanTerm);
     const [customTerm, setCustomTerm] = useState('');
     const [zip, setZip] = useState('');
-    const [zipTaxRate, setZipTaxRate] = useState<number | null>(null);
-    const [propTax, setPropTax] = useState(initialState ? Math.round(DEFAULT.homePrice * getTaxEstimate("", initialState).rate / 100) : DEFAULT.propertyTax);
+    const californiaPurchase = initialState === "CA";
+    const [zipTaxRate, setZipTaxRate] = useState<number | null>(californiaPurchase ? 1 : null);
+    const [propTax, setPropTax] = useState(californiaPurchase ? Math.round(DEFAULT.homePrice / 100) : initialState ? Math.round(DEFAULT.homePrice * getTaxEstimate("", initialState).rate / 100) : DEFAULT.propertyTax);
     const [insurance, setInsurance] = useState(initialState ? getTaxEstimate("", initialState).insurance : DEFAULT.insurance);
     const [hoa, setHoa] = useState(0);
     const [extraMonthly, setExtraMonthly] = useState(0);
@@ -107,13 +108,14 @@ export default function MortgageCalculator({
         } else {
             setCustomTerm(String(shared.t));
         }
-        if (shared.pt !== undefined) setPropTax(shared.pt);
+        if (shared.pt !== undefined) { setPropTax(shared.pt); setZipTaxRate(null); }
+        else if (californiaPurchase) setPropTax(Math.round(shared.hp / 100));
         if (shared.ins !== undefined) setInsurance(shared.ins);
         if (shared.hoa !== undefined) setHoa(shared.hoa);
         if (shared.em !== undefined) setExtraMonthly(shared.em);
         if (shared.pmi !== undefined) setPmiOverride(shared.pmi);
         setBiWeekly(shared.bw);
-    }, []);
+    }, [californiaPurchase]);
 
     // Sync down payment ↔ percent
     const syncFromDollar = (val: number) => {
@@ -135,6 +137,10 @@ export default function MortgageCalculator({
     const handleZipChange = (z: string) => {
         setZip(z);
         const est = lookupMortgageZip(z);
+        if (californiaPurchase) {
+            if (est) setInsurance(est.insurance);
+            return;
+        }
         setZipTaxRate(est?.rate ?? null);
         if (est) {
             setPropTax(Math.round(homePrice * est.rate / 100));
@@ -168,7 +174,7 @@ export default function MortgageCalculator({
     const isCalculating = deferredInputs !== inputs;
 
     const summary = useMemo<MortgageSummary | null>(() => {
-        if (deferredInputs.homePrice <= 0 || deferredInputs.downPayment >= deferredInputs.homePrice || deferredInputs.annualInterestRate <= 0) return null;
+        if (deferredInputs.homePrice <= 0 || deferredInputs.downPayment >= deferredInputs.homePrice || (!Number.isFinite(deferredInputs.annualInterestRate) || deferredInputs.annualInterestRate < 0)) return null;
         try {
             const base = calcMortgageSummary(deferredInputs);
             if (!deferredInputs.biWeekly && !deferredInputs.extraMonthly) return base;
@@ -179,7 +185,7 @@ export default function MortgageCalculator({
     }, [deferredInputs]);
 
     const amortization = useMemo<AmortizationRow[]>(() => {
-        if (deferredInputs.homePrice <= 0 || deferredInputs.downPayment >= deferredInputs.homePrice || deferredInputs.annualInterestRate <= 0) return [];
+        if (deferredInputs.homePrice <= 0 || deferredInputs.downPayment >= deferredInputs.homePrice || (!Number.isFinite(deferredInputs.annualInterestRate) || deferredInputs.annualInterestRate < 0)) return [];
         try { return calcAmortization(deferredInputs); } catch { return []; }
     }, [deferredInputs]);
 
@@ -326,20 +332,20 @@ export default function MortgageCalculator({
                                     className="glass-input pr-8"
                                     value={rate}
                                     onChange={e => setRate(parseFloat(e.target.value) || 0)}
-                                    min={0.1} max={20} step={0.125}
+                                    min={0} max={20} step={0.125}
                                     aria-label="Annual interest rate in percent"
                                 />
                                 <span className="absolute right-4 top-1/2 -translate-y-1/2 z-10 text-base font-semibold text-gray-500 group-focus-within:text-[#0da6f2] transition-colors">%</span>
                             </div>
                             <input aria-label="Annual Interest Rate slider"
-                                type="range" min={1} max={15} step={0.125}
+                                type="range" min={0} max={15} step={0.125}
                                 value={rate}
                                 onChange={e => setRate(parseFloat(e.target.value))}
                                 className="glass-slider w-full mt-4"
-                                style={{ '--value': `${((rate - 1) / (15 - 1)) * 100}%` } as React.CSSProperties}
+                                style={{ '--value': `${(rate / 15) * 100}%` } as React.CSSProperties}
                             />
                             <div className="flex justify-between text-xs mt-2 text-gray-400 font-medium">
-                                <span>1%</span><span>15%</span>
+                                <span>0%</span><span>15%</span>
                             </div>
                             <div className="mt-3 flex flex-wrap gap-2">
                                 {([15, 30] as const).map(years => <button key={years} type="button" className="btn-outline text-xs" onClick={() => { setRate(years === 15 ? PMMS.fifteenYear : PMMS.thirtyYear); setTerm(years); setCustomTerm(''); }}>Use {years}-year average · {years === 15 ? PMMS.fifteenYear : PMMS.thirtyYear}%</button>)}
@@ -393,7 +399,7 @@ export default function MortgageCalculator({
                                 maxLength={5}
                                 aria-label="ZIP code for property tax estimate"
                             />
-                            <p className="mt-2 text-xs text-slate-600" aria-live="polite">{zipEstimate
+                            <p className="mt-2 text-xs text-slate-600" aria-live="polite">{californiaPurchase ? (zipTaxRate === null ? 'Manual annual property tax entry is active.' : 'California purchase estimate: 1% base only. Enter parcel-specific charges below.') : zipEstimate
                                 ? `${zipEstimate.label}. ${zipTaxRate === null ? 'Manual tax entry active.' : `Tax preset: ${zipEstimate.rate.toFixed(2)}%.`} Insurance is a rough state-level placeholder, not a ZIP quote.`
                                 : zip.length === 5 ? 'No estimate for this ZIP. Existing values are unchanged; enter taxes and insurance manually.'
                                 : 'Auto-fills available estimates after five digits. You can edit both costs below.'}</p>

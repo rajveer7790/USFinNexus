@@ -44,7 +44,7 @@ const INTEREST_ONLY_FAQS = [
     },
     {
         question: 'Are interest-only loans a good idea?',
-        answer: 'For the average homebuyer, they are a terrible idea. They are highly risky and rely on the hope that your income will dramatically increase or the home will rapidly appreciate. They are best used strategically by wealthy investors or individuals with variable, bonus-heavy compensation structures.',
+        answer: 'Compare the full repayment payment and any rate changes or balloon before deciding. Do not assume that future income, appreciation, a sale or a refinance will cover the higher payment.',
     },
 ];
 
