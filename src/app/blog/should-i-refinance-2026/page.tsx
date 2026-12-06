@@ -25,7 +25,7 @@ return <ReviewedGuide title={title} description={description} path="/blog/should
 <p>Read the lender-credit and origination sections rather than judging the offer by a marketing label. Ask how long the rate is locked, which costs can change and how cash-to-close was calculated. The <a href="https://www.consumerfinance.gov/owning-a-home/loan-estimate/">CFPB Loan Estimate explainer</a> helps locate those fields.</p>
 <h2>Program eligibility and household budget matter</h2>
 <p>FHA, VA and USDA refinance programs have different eligibility, seasoning, payment-history, benefit-test and documentation rules. Some transactions may not require an appraisal, but that is not a universal promise for every streamline or lender. Confirm the applicable program and any lender requirements before assuming approval.</p>
-<p>Also compare refinancing with keeping the existing loan, making extra principal payments or asking about a recast where available. See our <Link href="/blog/mortgage-recast-vs-refinance-2026">recast-versus-refinance comparison</Link>. Preserve enough cash for repairs, essential bills and emergencies. A lower monthly payment is useful only when the broader loan and household trade-offs make sense.</p>
+<p>Also compare refinancing with keeping the existing loan, making extra principal payments or asking about a recast where available. See our <Link href="/blog/mortgage-recast-vs-refinance">recast-versus-refinance comparison</Link>. Preserve enough cash for repairs, essential bills and emergencies. A lower monthly payment is useful only when the broader loan and household trade-offs make sense.</p>
 
 </ReviewedGuide>;
 }

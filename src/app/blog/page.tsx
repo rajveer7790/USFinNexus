@@ -7,7 +7,7 @@ import BlogDirectory from '@/components/BlogDirectory';
 
 export const metadata: Metadata = {
     title: 'Mortgage, Housing Market & Finance Blog',
-    description: 'Free guides on mortgage rates, housing market trends, homeowner tax deductions, home buying programs, and personal finance - written for everyday Americans in 2026.',
+    description: 'U.S. guides on mortgages, housing, taxes and personal finance. Find 2027 loan limits, tax brackets and retirement contribution limits.',
     alternates: { canonical: 'https://usfinnexus.com/blog' },
     openGraph: { title: 'Mortgage, Housing Market & Finance Blog', description: 'Free guides on mortgage rates, housing market trends, and personal finance for everyday Americans.', url: 'https://usfinnexus.com/blog', type: 'website', siteName: 'USFinNexus', images: [DEFAULT_SOCIAL_IMAGE],},
 };
@@ -21,10 +21,19 @@ export default function BlogPage() {
                 <span className="fn-card-topic">News &amp; guides</span>
                 <h1 className="text-3xl sm:text-5xl font-black mb-4" style={{ color: 'var(--color-text)' }}>Mortgage & Finance Resources</h1>
                 <p className="text-base sm:text-xl max-w-3xl" style={{ color: 'var(--color-text-muted)' }}>
-                    Practical guides on home buying, mortgage calculations, refinancing, and personal finance—designed for everyday Americans in 2026.
+                    Practical U.S. guides on home buying, refinancing, taxes, retirement, and everyday money decisions.
                 </p>
             </div>
 
+            <section className="fn-news-utility mb-6 p-5 sm:p-7" aria-labelledby="planning-2027">
+                <h2 id="planning-2027" className="text-2xl font-black mb-3">2027 U.S. Finance Guides</h2>
+                <ul className="grid gap-3 sm:grid-cols-2">
+                    <li><Link href="/blog/federal-tax-brackets-standard-deduction-2027">2027 federal tax brackets and standard deduction</Link></li>
+                    <li><Link href="/blog/401k-contribution-limits-2027">2027 401(k) contribution and catch-up limits</Link></li>
+                    <li><Link href="/blog/2027-conforming-loan-limits">2027 conforming mortgage loan limits</Link></li>
+                    <li><Link href="/blog/fha-loan-limits-2027">2027 FHA loan limits and case numbers</Link></li>
+                </ul>
+            </section>
             <BlogDirectory posts={POSTS} />
 
             {/* SEO-rich calculator links */}
