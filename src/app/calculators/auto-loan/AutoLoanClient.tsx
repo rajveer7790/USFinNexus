@@ -41,7 +41,7 @@ export default function AutoLoanClient() {
     return (
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 animate-fade-in">
             <div className="mb-8">
-                <h1 className="text-2xl sm:text-3xl md:text-5xl font-black text-navy-900 mb-4">Auto Loan Calculator 2026</h1>
+                <h1 className="text-2xl sm:text-3xl md:text-5xl font-black text-navy-900 mb-4">Auto Loan Calculator with Taxes and Trade-In</h1>
                 <p className="text-gray-600 max-w-2xl font-medium text-lg">
                     Estimate your monthly car payments including estimated sales tax, net trade-in equity, and interest. Download an amortization schedule for your estimate.
                 </p>

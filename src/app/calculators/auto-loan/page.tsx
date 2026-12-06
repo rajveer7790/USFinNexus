@@ -19,19 +19,19 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: 'Auto Loan Calculator: Monthly Car Payment & Interest',
-    description: 'Calculate your monthly auto loan payment and total interest. Enter price, down payment, trade-in value and payoff, tax, rate and term, or check the payment table.',
+    title: 'Auto Loan Calculator with Taxes and Trade-In',
+    description: 'Estimate your U.S. car payment with sales tax, trade-in value and any remaining payoff. Compare monthly payment, amount financed and total interest.',
     alternates: { canonical: '/calculators/auto-loan' },
     openGraph: {
         type: 'website',
-        title: 'Auto Loan Calculator: Monthly Car Payment & Interest',
+        title: 'Auto Loan Calculator with Taxes and Trade-In',
         description: 'Estimate monthly car payments, total interest and amortization from your own auto-loan assumptions.',
         url: 'https://usfinnexus.com/calculators/auto-loan',
         images: [{ url: 'https://usfinnexus.com/images/og/auto-loan.webp', width: 1200, height: 630, alt: 'Auto Loan Calculator' }],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Auto Loan Calculator: Monthly Car Payment & Interest',
+        title: 'Auto Loan Calculator with Taxes and Trade-In',
         description: 'Estimate a monthly car payment and total interest.',
         images: ['https://usfinnexus.com/images/og/auto-loan.webp'],
     },
