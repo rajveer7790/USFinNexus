@@ -53,7 +53,7 @@ export default function InvestmentClient() {
                     prefix="$"
                     type="number"
                     value={initialDeposit}
-                    onChange={(e) => setInitialDeposit(Number(e.target.value))}
+                    onChange={(e) => setInitialDeposit(Math.max(0, Number(e.target.value) || 0))}
                 />
             </div>
 
@@ -63,7 +63,7 @@ export default function InvestmentClient() {
                     prefix="$"
                     type="number"
                     value={monthlyDeposit}
-                    onChange={(e) => setMonthlyDeposit(Number(e.target.value))}
+                    onChange={(e) => setMonthlyDeposit(Math.max(0, Number(e.target.value) || 0))}
                 />
             </div>
 

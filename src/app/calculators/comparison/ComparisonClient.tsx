@@ -51,7 +51,7 @@ export default function ComparisonClient() {
         ['Monthly PITI', (_: Scenario, r: typeof results[0]) => r ? formatCurrency(r.totalMonthly) : '-'],
         ['Loan Amount', (_: Scenario, r: typeof results[0]) => r ? formatCurrency(r.loanAmount) : '-'],
         ['Total Interest', (_: Scenario, r: typeof results[0]) => r ? formatCurrency(r.totalInterest) : '-'],
-        ['Total Payments', (_: Scenario, r: typeof results[0]) => r ? formatCurrency(r.totalPayments) : '-'],
+        ['Scheduled Principal and Interest', (_: Scenario, r: typeof results[0]) => r ? formatCurrency(r.totalPayments) : '-'],
     ] as [string, (s: Scenario, r: typeof results[0]) => string][];
 
     const bestPayment = results.reduce((best, r, i) => {

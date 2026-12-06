@@ -28,6 +28,8 @@ export default function IncomeTaxSeoContent() {
                     The calculator subtracts the selected standard deduction from gross income before applying the progressive federal brackets. If you choose the itemized option, it instead uses the amount you enter. Whether itemizing is appropriate depends on your individual tax situation.
                 </p>
 
+                <h3 className="text-2xl font-bold mt-10 mb-4 text-navy-800">2026 example: $100,000 in wages, single filer</h3>
+                <p>With the $16,100 standard deduction and no other adjustments, taxable income is $83,900. Applying the progressive rates produces an estimated $13,170 in federal income tax. Employee Social Security and Medicare are another $7,650 on these wages, leaving $79,180 before state taxes, benefits or other deductions. Compare the <a href="https://www.irs.gov/pub/irs-drop/rp-25-32.pdf">official IRS bracket and standard deduction tables</a>; this estimate is not a withholding calculation.</p>
                 <h3 className="text-2xl font-bold mt-10 mb-4 text-navy-800">Marginal vs. Effective Tax Rate</h3>
                 <ul>
                     <li><strong>Marginal tax rate:</strong> the rate applied to the highest portion of taxable income in this estimate.</li>

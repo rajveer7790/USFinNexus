@@ -28,7 +28,7 @@ export default function TexasSeoContent() {
                     <div>
                         <h4 className="text-lg font-bold text-navy-900 mb-2">Why are Texas closing costs slightly different?</h4>
                         <p className="text-gray-600">
-                            Texas is one of the few states that does strictly regulate title insurance premiums. Meaning, you cannot &quot;shop around&quot; for a cheaper title insurance rate-the state sets the exact price algorithmically based on the purchase price of the home.
+                            Texas regulates the basic title insurance premium by the amount of coverage. Who pays can be negotiated, and other settlement fees can differ. Review the <a href="https://www.tdi.texas.gov/title/titlefaqs.html">Texas Department of Insurance guide</a> before comparing quotes.
                         </p>
                     </div>
                 </div>

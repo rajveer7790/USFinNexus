@@ -26,17 +26,17 @@ export default function ArmSeoContent() {
                     Understanding the &quot;Worst-Case Scenario&quot; Caps
                 </h3>
                 <p>
-                    By law, lenders must protect borrowers from infinite rate hikes. They do this through three specific rate caps (e.g., 2/1/5 or 2/2/5).
+                    Many contracts show separate first-adjustment, subsequent-adjustment and lifetime caps. See the <a href="https://www.consumerfinance.gov/ask-cfpb/what-are-rate-caps-with-an-adjustable-rate-mortgage-arm-and-how-do-they-work-en-1951/">CFPB guide to ARM rate caps</a>.
                 </p>
                 <div className="bg-blue-50 p-6 rounded-xl border border-blue-100 my-6">
                     <ul className="mb-0">
                         <li><strong>Initial Cap (e.g., 2%):</strong> The maximum amount the rate can increase on the very first adjustment (Month 61).</li>
-                        <li><strong>Periodic Cap (e.g., 1%):</strong> The maximum amount the rate can increase on any subsequent yearly adjustment.</li>
+                        <li><strong>Periodic Cap (e.g., 1%):</strong> The maximum amount the rate can increase on a later scheduled adjustment, which need not be annual.</li>
                         <li><strong>Lifetime Cap (e.g., 5%):</strong> The absolute maximum your rate can ever increase above your initial teaser rate. If you start at 5%, your rate can never legally exceed 10%.</li>
                     </ul>
                 </div>
                 <p>
-                    <strong>The Golden Rule of ARMs:</strong> Before signing an ARM, you must calculate the exact monthly payment if the rate hits its Lifetime Cap. If you cannot afford that &quot;Worst-Case&quot; payment, you should not take the loan. Our calculator perfectly simulates this worst-case scenario.
+                    <strong>The Golden Rule of ARMs:</strong> Before signing an ARM, you must calculate the exact monthly payment if the rate hits its Lifetime Cap. If you cannot afford that &quot;Worst-Case&quot; payment, you should not take the loan. The calculator applies the lifetime rate cap to the first-reset balance as a stress illustration. It does not simulate the entire reset schedule.
                 </p>
 
                 <h3 className="text-2xl font-bold mt-10 mb-4 text-navy-800">

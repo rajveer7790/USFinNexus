@@ -205,8 +205,8 @@ const COUNTY_ZIPS: Record<string, { label: string; tax: number; value: number; s
 export function lookupMortgageZip(zip: string) {
     if (!/^\d{5}$/.test(zip)) return null;
     const county = COUNTY_ZIPS[zip];
-    if (county) return { rate: county.tax / county.value * 100, insurance: STATE_TAX_RATES[county.state].insurance, label: county.label + ' · 2020–2024 ACS county proxy', county: true };
+    if (county) return { rate: county.tax / county.value * 100, insurance: STATE_TAX_RATES[county.state].insurance, label: county.label + ' · 2020–2024 ACS county proxy', state: county.state, county: true };
     const state = zipToState(zip);
     if (!state || !STATE_TAX_RATES[state]) return null;
-    return { ...STATE_TAX_RATES[state], label: state + ' · state-level scenario (ZIP prefix, not address verified)', county: false };
+    return { ...STATE_TAX_RATES[state], label: state + ' · state-level scenario (ZIP prefix, not address verified)', state, county: false };
 }

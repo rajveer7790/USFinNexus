@@ -80,7 +80,9 @@ export default function MortgageCalculator({
     const [customTerm, setCustomTerm] = useState('');
     const [zip, setZip] = useState('');
     const californiaPurchase = initialState === "CA";
-    const [zipTaxRate, setZipTaxRate] = useState<number | null>(californiaPurchase ? 1 : null);
+    const texasPurchase = initialState === "TX";
+    const texasStartingRate = texasPurchase ? getTaxEstimate("", "TX").rate : null;
+    const [zipTaxRate, setZipTaxRate] = useState<number | null>(californiaPurchase ? 1 : texasStartingRate);
     const [propTax, setPropTax] = useState(californiaPurchase ? Math.round(DEFAULT.homePrice / 100) : initialState ? Math.round(DEFAULT.homePrice * getTaxEstimate("", initialState).rate / 100) : DEFAULT.propertyTax);
     const [insurance, setInsurance] = useState(initialState ? getTaxEstimate("", initialState).insurance : DEFAULT.insurance);
     const [hoa, setHoa] = useState(0);
@@ -110,12 +112,13 @@ export default function MortgageCalculator({
         }
         if (shared.pt !== undefined) { setPropTax(shared.pt); setZipTaxRate(null); }
         else if (californiaPurchase) setPropTax(Math.round(shared.hp / 100));
+        else if (texasStartingRate !== null) setPropTax(Math.round(shared.hp * texasStartingRate / 100));
         if (shared.ins !== undefined) setInsurance(shared.ins);
         if (shared.hoa !== undefined) setHoa(shared.hoa);
         if (shared.em !== undefined) setExtraMonthly(shared.em);
         if (shared.pmi !== undefined) setPmiOverride(shared.pmi);
         setBiWeekly(shared.bw);
-    }, [californiaPurchase]);
+    }, [californiaPurchase, texasStartingRate]);
 
     // Sync down payment ↔ percent
     const syncFromDollar = (val: number) => {
@@ -137,6 +140,7 @@ export default function MortgageCalculator({
     const handleZipChange = (z: string) => {
         setZip(z);
         const est = lookupMortgageZip(z);
+        if (texasPurchase && est?.state !== "TX") return;
         if (californiaPurchase) {
             if (est) setInsurance(est.insurance);
             return;
@@ -399,7 +403,9 @@ export default function MortgageCalculator({
                                 maxLength={5}
                                 aria-label="ZIP code for property tax estimate"
                             />
-                            <p className="mt-2 text-xs text-slate-600" aria-live="polite">{californiaPurchase ? (zipTaxRate === null ? 'Manual annual property tax entry is active.' : 'California purchase estimate: 1% base only. Enter parcel-specific charges below.') : zipEstimate
+                            <p className="mt-2 text-xs text-slate-600" aria-live="polite">{californiaPurchase ? (zipTaxRate === null ? 'Manual annual property tax entry is active.' : 'California purchase estimate: 1% base only. Enter parcel-specific charges below.') : texasPurchase && zipEstimate && zipEstimate.state !== "TX" ? 'This ZIP does not match the Texas estimate. Existing inputs are unchanged.'
+                                : texasPurchase && !zipEstimate && zip.length < 5 && zipTaxRate !== null ? `Illustrative property-tax preset: ${zipTaxRate.toFixed(2)}% of price. Enter your parcel’s annual amount below.`
+                                : zipEstimate
                                 ? `${zipEstimate.label}. ${zipTaxRate === null ? 'Manual tax entry active.' : `Tax preset: ${zipEstimate.rate.toFixed(2)}%.`} Insurance is a rough state-level placeholder, not a ZIP quote.`
                                 : zip.length === 5 ? 'No estimate for this ZIP. Existing values are unchanged; enter taxes and insurance manually.'
                                 : 'Auto-fills available estimates after five digits. You can edit both costs below.'}</p>

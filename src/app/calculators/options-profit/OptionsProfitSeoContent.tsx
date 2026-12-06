@@ -30,6 +30,7 @@ export default function OptionsProfitSeoContent() {
                 </div>
             </div>
 
+            <p>The premium input is per share. A standard, unadjusted equity contract generally represents 100 shares; verify the deliverable on your contract. The short-call result models an uncovered option leg only, not a covered call. Early assignment, margin requirements and commissions are not modeled. See the <a href="https://www.theocc.com/company-information/documents-and-archives/options-disclosure-document">OCC options disclosure</a>.</p>
             <h3 className="text-xl font-semibold text-gray-800 mt-8">What is a Break-Even Point?</h3>
             <p className="text-gray-600">
                 Because you pay (or receive) a premium for an option, the stock hitting the strike price does not mean you are profitable. 

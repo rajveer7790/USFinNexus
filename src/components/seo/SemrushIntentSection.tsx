@@ -209,10 +209,10 @@ const intentPages = {
     answer: 'An investment growth calculator projects a future value from the starting balance, additional contributions, time horizon and assumed annual return. The result is a scenario, not a forecast, and does not include every fee, tax or market risk.',
     points: [
       { title: 'Rate of return', detail: 'Test more than one average annual return. Actual returns vary by investment type and can be negative, especially over shorter periods.' },
-      { title: 'Contribution timing', detail: 'A recurring additional contribution can materially change the projection. Match the calculator frequency to the schedule you can sustain.' },
+      { title: 'Contribution timing', detail: 'This tool adds a deposit at the end of each month. The frequency selector controls interest compounding, not the deposit schedule.' },
       { title: 'Nominal versus real value', detail: 'A nominal balance does not show future purchasing power. Consider inflation, taxes and fees before using the result for a goal.' },
     ],
-    scenarios: ['Compare monthly and annual contributions.', 'Stress-test a lower annual return.', 'Compare nominal growth with an inflation-adjusted goal.'],
+    scenarios: ['Compare two monthly deposit amounts.', 'Stress-test a lower annual return.', 'Compare nominal growth with an inflation-adjusted goal.'],
     links: [
       { href: '/calculators/retirement', label: 'estimate retirement savings' },
       { href: '/calculators/fire-planner', label: 'model a financial-independence goal' },

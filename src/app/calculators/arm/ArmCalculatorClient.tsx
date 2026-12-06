@@ -154,9 +154,9 @@ export default function ArmCalculatorClient() {
                                             <p className="text-xs text-gray-500 mt-1">Index + Margin</p>
                                         </div>
                                         <div>
-                                            <p className="text-xs text-gray-400 uppercase tracking-widest font-black mb-2">Expected Payment</p>
+                                            <p className="text-xs text-gray-400 uppercase tracking-widest font-black mb-2">Uncapped Indexed Illustration</p>
                                             <p className="text-2xl font-black text-white">{formatCurrency(result.fullyIndexedPayment)}</p>
-                                            <p className="text-xs text-gray-500 mt-1">If rates stay same</p>
+                                            <p className="text-xs text-gray-500 mt-1">Uses today’s entered index + margin</p>
                                         </div>
                                     </div>
                                 </div>
@@ -166,15 +166,15 @@ export default function ArmCalculatorClient() {
                                     <div className="glass-card p-8 border-rose-500/30 bg-rose-500/5">
                                         <div className="flex items-center gap-2 mb-6">
                                             <span className="w-2 h-2 rounded-full bg-rose-500 animate-pulse flex-shrink-0" />
-                                            <span className="text-xs font-black uppercase tracking-[0.3em] text-rose-500">Worst-Case</span>
+                                            <span className="text-xs font-black uppercase tracking-[0.3em] text-rose-500">Lifetime-Cap Stress</span>
                                         </div>
                                         <div className="flex items-center gap-2 mb-2">
                                             <AlertCircle className="text-rose-500 flex-shrink-0" size={20} />
                                         </div>
                                         <p className="text-2xl sm:text-4xl font-black text-rose-400 mb-2 tabular-nums">{formatCurrency(result.worstCasePayment)}</p>
-                                        <p className="text-xs text-rose-400/70 font-bold mb-6">Maximum Possible Payment</p>
+                                        <p className="text-xs text-rose-400/70 font-bold mb-6">Lifetime rate cap applied at the first reset</p>
                                         <div className="glass-panel p-3 rounded-xl flex justify-between items-center">
-                                            <span className="text-xs text-gray-500">Max Rate:</span>
+                                            <span className="text-xs text-gray-500">Lifetime rate cap:</span>
                                             <span className="text-sm font-black text-rose-400">{formatPercent(result.worstCaseRate)}</span>
                                         </div>
                                     </div>
@@ -188,9 +188,9 @@ export default function ArmCalculatorClient() {
                                             <CheckCircle className="text-emerald-500 flex-shrink-0" size={20} />
                                         </div>
                                         <p className="text-2xl sm:text-4xl font-black text-emerald-400 mb-2 tabular-nums">{formatCurrency(result.bestCasePayment)}</p>
-                                        <p className="text-xs text-emerald-400/70 font-bold mb-6">Minimum Possible Payment</p>
+                                        <p className="text-xs text-emerald-400/70 font-bold mb-6">Payment using the first-reset rate</p>
                                         <div className="glass-panel p-3 rounded-xl flex justify-between items-center">
-                                            <span className="text-xs text-gray-500">Min Rate (Margin):</span>
+                                            <span className="text-xs text-gray-500">Modeled first-reset rate:</span>
                                             <span className="text-sm font-black text-emerald-400">{formatPercent(result.bestCaseRate)}</span>
                                         </div>
                                     </div>
@@ -203,10 +203,7 @@ export default function ArmCalculatorClient() {
                                         <h3 className="font-black text-sm uppercase tracking-widest text-gray-400">How Your Caps Work</h3>
                                     </div>
                                     <p className="text-sm text-gray-600 leading-relaxed">
-                                        Your ARM has a <strong className="text-white">{capInitial}/{capInitial}/{capLifetime}</strong> cap structure.
-                                        At your first adjustment in year {initialTerm + 1}, your rate cannot increase more than <strong className="text-amber-500">{capInitial}%</strong>.
-                                        Each subsequent year, it cannot change by more than <strong className="text-amber-500">{capInitial}%</strong>.
-                                        Over the life of the loan, your rate will never exceed <strong className="text-rose-400">{formatPercent(initialRate + capLifetime)}</strong>.
+                                        At the first adjustment in year {initialTerm + 1}, this model limits the rate increase to <strong className="text-amber-500">{capInitial} percentage points</strong>. The lifetime-cap illustration uses <strong className="text-rose-400">{formatPercent(initialRate + capLifetime)}</strong> on the balance at the first reset as a stress test. It is not a forecast. Later periodic caps, floors and reset dates depend on your contract and are not modeled here.
                                     </p>
                                 </div>
                             </>

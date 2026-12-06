@@ -68,7 +68,7 @@ export default function OptionsProfitClient() {
                         </div>
                         <div className="grid grid-cols-2 gap-4">
                             <div>
-                                <label htmlFor="optionsprofit-premium-cost" className="block text-sm font-medium text-gray-700 mb-1">Premium/Cost $</label>
+                                <label htmlFor="optionsprofit-premium-cost" className="block text-sm font-medium text-gray-700 mb-1">Premium per share ($)</label>
                                 <input id="optionsprofit-premium-cost" type="number" min="0" step="0.01" value={premium} onChange={(e) => setPremium(Number(e.target.value))} className="w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500" />
                             </div>
                             <div>

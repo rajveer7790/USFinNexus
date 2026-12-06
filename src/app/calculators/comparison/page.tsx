@@ -35,15 +35,15 @@ export const metadata: Metadata = {
 const COMPARISON_FAQS = [
     {
         question: 'Is a 15-year or 30-year mortgage better?',
-        answer: 'A 30-year mortgage gives you flexibility. The monthly payment is low, which protects you if you lose your job. A 15-year mortgage has a significantly higher monthly payment, but it destroys the loan balance twice as fast. A 15-year mortgage will literally save you hundreds of thousands of dollars in interest, but you must be mathematically certain you can afford the massive monthly payment.',
+        answer: 'At the same balance and rate, a shorter term generally increases the monthly principal-and-interest payment and lowers lifetime interest. Compare both with your budget and actual quotes.',
     },
     {
         question: 'Should I put 10% or 20% down on a house?',
-        answer: 'If you put 10% down, the bank will force you to pay Private Mortgage Insurance (PMI) every single month, which is essentially a useless penalty fee. If you put 20% down, PMI is completely outlawed. You can use our calculator to see exactly how much money a 20% down payment saves you every month by removing the PMI line item.',
+        answer: 'A conventional purchase loan with less than 20% down generally requires PMI. Putting down 20% generally avoids borrower-paid PMI, but may leave less cash in reserve. This comparison excludes PMI; enter a lender quote in the mortgage calculator for a more complete estimate.',
     },
     {
         question: 'Should I buy mortgage points to lower my rate?',
-        answer: 'When you buy "points," you are giving the bank extra cash upfront (usually thousands of dollars) in exchange for a permanently lower interest rate. You must run the math to find your "break-even" point. If the points cost $4,000 upfront, but they only save you $40 a month, it will take 100 months (over 8 years) just to break even. If you plan to sell the house in 5 years, buying points is a terrible financial decision.',
+        answer: 'Discount points can lower the note rate in exchange for an upfront cost. Compare the costs, expected holding period and remaining balance. This tool compares fixed-rate principal and interest only; use the points calculator to model upfront points.',
     },
 ];
 
