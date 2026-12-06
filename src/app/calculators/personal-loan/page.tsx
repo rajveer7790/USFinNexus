@@ -58,6 +58,11 @@ export default function PersonalLoanPage() {
             <Breadcrumbs items={[{ name: 'Calculators', item: '/#calculators' }, { name: 'Personal Loan Calculator', item: '/calculators/personal-loan' }]} />
             <PersonalLoanClient />
 
+            <section className="prose prose-slate mx-auto my-8 max-w-3xl">
+                <h2>What if the origination fee comes out of the loan?</h2>
+                <p>For a $15,000 loan at a 10.5% fixed note rate over 36 months, a 3% fee withheld upfront reduces the cash you receive to $14,550. It does not change the $15,000 used to calculate the scheduled payment. Under these assumptions, the monthly payment is about $487.54 and the actuarial APR estimate is about 12.61%. Compare the amount you receive with the total scheduled repayments before accepting an offer.</p>
+                <p>This tool models a fee withheld at disbursement, not one added to the loan or paid separately. Ask which method your lender uses and compare written disclosures. See the <a href="https://www.consumerfinance.gov/ask-cfpb/do-personal-installment-loans-have-fees-en-2120/">CFPB overview of installment-loan fees</a>.</p>
+            </section>
             <PersonalLoanSeoContent />
             <CalculatorGuide slug="personal-loan" />
             <SemrushIntentSection slug="personal-loan" />

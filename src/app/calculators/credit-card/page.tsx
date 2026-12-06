@@ -59,6 +59,11 @@ export default function CreditCardPage() {
             <Breadcrumbs items={[{ name: 'Calculators', item: '/#tools' }, { name: 'Credit Card', item: '/calculators/credit-card' }]} />
             <CreditCardClient />
 
+            <section className="prose prose-slate mx-auto my-8 max-w-3xl">
+                <h2>Why can your statement interest differ from this estimate?</h2>
+                <p>The calculator uses a monthly estimate and does not model purchases or changing rates. Many card issuers use daily balances, and purchases, balance transfers and cash advances can have different APRs. Check your statement and card agreement for the APR on each balance, the minimum-payment formula and any promotional end date rather than forcing mixed balances into one payoff estimate.</p>
+                <p>If you are carrying a balance and have lost the purchase grace period, a new purchase may start accruing interest on the transaction date. Use the <a href="https://www.consumerfinance.gov/ask-cfpb/how-does-my-credit-card-company-calculate-the-amount-of-interest-i-owe-en-51/">CFPB explanation of card interest</a> and <a href="https://www.consumerfinance.gov/ask-cfpb/what-is-a-grace-period-for-a-credit-card-en-47/">grace-period rules</a> to check what applies before adding new charges.</p>
+            </section>
             <SemrushIntentSection slug="credit-card" />
             <CalculatorFAQ faqs={CREDIT_CARD_FAQS} title="Credit Card Payoff — Frequently Asked Questions" />
         <ContextualInternalLinks currentSlug="credit-card" showBlogs showCalculators />

@@ -12,7 +12,7 @@ export default function AffordabilitySeoContentV2() {
 
                 <h3>What changes how much home you can afford?</h3>
                 <ul>
-                    <li><strong>Interest rate:</strong> a higher rate increases the payment supported by the same loan amount.</li>
+                    <li><strong>Interest rate:</strong> at the same loan amount and term, a higher rate raises the required payment. At the same payment budget, it lowers the principal you can borrow.</li>
                     <li><strong>Down payment:</strong> a larger down payment reduces the amount financed and can change mortgage-insurance costs.</li>
                     <li><strong>Property taxes and insurance:</strong> these can materially change the monthly housing budget even when principal and interest are unchanged.</li>
                     <li><strong>Existing debts:</strong> required monthly obligations reduce the room available in a total-debt scenario.</li>
@@ -25,6 +25,8 @@ export default function AffordabilitySeoContentV2() {
                 <h3>Affordability is different from maximum approval</h3>
                 <p>A lender can potentially approve a payment that is uncomfortable for your household budget. Consider emergency savings, maintenance, utilities, childcare, transportation, retirement contributions and other goals that are not captured by a simple mortgage DTI calculation.</p>
 
+                <h3>How much of your savings can you use for a down payment?</h3>
+                <p>Cash available is a separate limit from the monthly payment your income can support. If you have $100,000 saved, expect $12,000 in costs you will pay at closing other than the down payment, and want $18,000 left for emergencies, at most $70,000 is available for the down payment before any additional moving or repair costs. Use the lower of your cash-based and monthly-payment budgets, then update the estimate when you receive a Loan Estimate. See the <a href="https://www.consumerfinance.gov/owning-a-home/prepare/determine-your-down-payment/">CFPB guide to estimating your down payment</a>.</p>
                 <h3>Related calculators</h3>
                 <p>Estimate the payment on a specific property with the <Link href="/calculators/mortgage">Mortgage Calculator</Link>, examine recurring debt with the <Link href="/calculators/dti">Debt-to-Income Ratio Calculator</Link>, or compare loan structures with the <Link href="/calculators/fha-va-usda">FHA, VA &amp; USDA Loan Calculator</Link>.</p>
 

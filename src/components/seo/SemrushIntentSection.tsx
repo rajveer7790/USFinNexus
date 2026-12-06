@@ -176,7 +176,7 @@ const intentPages = {
   },
   'personal-loan': {
     title: 'Personal loan payment, APR and total-cost guide',
-    answer: 'A personal loan calculator estimates the monthly payment and interest paid from the loan amount, annual percentage rate (APR) and repayment term. Compare the amount received after any origination fee with the amount you must repay.',
+    answer: 'Use the loan principal, contract interest rate and repayment term to calculate the scheduled payment. Use the disclosed APR, net proceeds and total payments to compare offers: APR can include fees and is not the note-rate input here.',
     points: [
       { title: 'APR versus interest rate', detail: 'APR can reflect certain lender fees as well as interest, so it is usually more useful than the note rate when comparing offers with the same term.' },
       { title: 'Credit profile matters', detail: 'Credit scores, income, existing debt and lender rules can affect eligibility and pricing. A calculator result is not a rate quote or approval.' },
