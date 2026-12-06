@@ -31,7 +31,7 @@ export default function BlogPost() {
             description="Estimate a realistic home price from income, debts, down payment and total monthly housing costs."
             url="https://usfinnexus.com/blog/how-much-house-can-i-afford-2026"
             datePublished="2026-05-26"
-            dateModified="2026-09-10"
+            dateModified="2026-12-06"
             authorName="USFinNexus Editorial Team"
             keywords={['Home Buying', 'Budgeting', 'Mortgage', '2026']}
         />
@@ -74,7 +74,7 @@ export default function BlogPost() {
 
                 <h3 className="text-xl font-bold mt-8 mb-3">The "28" (Front-End Ratio)</h3>
                 <p>
-                    The rule dictates that your absolute maximum housing payment should never exceed <strong>28% of your Gross Monthly Income</strong>.
+                    A planning target for housing costs is <strong>28% of your Gross Monthly Income</strong>.
                 </p>
                 <p>
                     Let's assume you make $10,000 a month before taxes.
@@ -82,24 +82,24 @@ export default function BlogPost() {
                     <em>$10,000 × 0.28 = $2,800.</em>
                 </p>
                 <p>
-                    Your entire housing bill (which must include Principal, Interest, Taxes, Insurance, and HOA fees) cannot exceed $2,800 a month.
+                    In this example $2,800 is the 28% planning target for housing costs including principal, interest, taxes, insurance and HOA dues, not a universal ceiling.
                 </p>
 
                 <h3 className="text-xl font-bold mt-8 mb-3">The "36" (Back-End Ratio)</h3>
                 <p>
-                    The second half of the rule is even more critical. Your total debt obligations (your new $2,800 mortgage, plus your student loans, car payments, and minimum credit card bills) must never exceed <strong>36% of your Gross Monthly Income</strong>.
+                    The second half of the rule is even more critical. Your total debt obligations (your new $2,800 mortgage, plus your student loans, car payments, and minimum credit card bills) are compared with a <strong>36% of gross monthly income</strong> planning benchmark.
                 </p>
                 <p>
-                    If you make $10,000 a month, your maximum allowed debt is $3,600.
+                    If you make $10,000 a month, the total monthly debt benchmark is $3,600.
                     <br/>
-                    If your car payment is $700 and your student loan is $400, you are already spending $1,100 on debt. You only have $2,500 left over for housing ($3,600 - $1,100). The car loan literally forces you to buy a cheaper house.
+                    If your car payment is $700 and your student loan is $400, you are already spending $1,100 on debt. You only have $2,500 left over for housing ($3,600 - $1,100). For this planning method, the existing debt reduces the benchmark housing payment. Verify which obligations a lender counts and what your take-home budget can actually support.
                 </p>
 
                 <div className="card p-6 mb-8 border-l-4 border-red-500 bg-red-50">
                     <div className="flex gap-4">
                         <AlertTriangle className="w-6 h-6 shrink-0 text-red-600 mt-1" />
                         <div>
-                            <h3 className="font-bold mb-2">The Bank's Dangerous Math</h3>
+                            <h3 className="font-bold mb-2">Planning benchmark versus lender approval</h3>
                             <p className="text-sm m-0 text-gray-700">
                                 Approval limits vary by loan program, lender, credit profile, reserves and compensating factors. A higher qualifying DTI can be possible, but it does not account for every real-life expense. Use a conservative payment that still leaves room for savings and irregular costs.
                             </p>

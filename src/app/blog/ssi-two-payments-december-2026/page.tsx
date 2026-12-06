@@ -68,7 +68,8 @@ export default function Page() {
       </ol>
       <p>Example: if $1,029 arrives and January fixed bills total $700, then $329 remains, or roughly $72 a week over 32 days. Replace these numbers with your own. The <Link href="/calculators/budget">budget calculator</Link> can help you lay them out.</p>
 
-      <h2>What if a payment is missing?</h2>
+      <p><strong>Simple budget check:</strong> Label the December 31 SSI deposit as January income in your budget app or ledger so it is not counted twice. If a utility or rent payment is due before the February deposit, reserve that amount first. Use <a href="https://www.ssa.gov/pubs/calendar.htm">SSA’s official calendars</a> to identify your benefit category and the next expected date.</p>
+        <h2>What if a payment is missing?</h2>
       <p>Check your bank or Direct Express account and any SSA notice first, then contact the bank or SSA through official channels. SSA does not charge a fee to release a payment, so do not pay a caller who asks for one.</p>
     </ReviewedGuide>
   );

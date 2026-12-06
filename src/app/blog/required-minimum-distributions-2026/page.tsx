@@ -19,7 +19,7 @@ export const metadata: Metadata = {
         description: 'An official IRS-source guide to calculating and taking 2026 RMDs from IRAs and workplace retirement plans.',
         url: URL,
         publishedTime: '2026-08-10',
-        modifiedTime: '2026-08-10',
+        modifiedTime: "2026-12-06",
         images: [{ url: IMAGE, width: 1200, height: 630, alt: 'Retired American couple reviewing their 2026 required minimum distribution calculation' }],
     },
     twitter: {
@@ -42,7 +42,7 @@ const faqs = [
 export default function RequiredMinimumDistributions2026Page() {
     return (
         <main id="main-content" className="mx-auto max-w-5xl px-4 py-8 sm:px-6">
-            <ArticleSchema title="Required Minimum Distributions 2026: Ages, Deadlines and Rules" description="An official IRS-source guide to 2026 required minimum distributions from traditional IRAs, 401(k)s and other retirement accounts." url={URL} datePublished="2026-08-10" dateModified="2026-08-10" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['required minimum distributions 2026', 'RMD rules 2026', '2026 RMD calculation', 'RMD age 73', 'IRA RMD deadline 2026', 'RMD penalty']} />
+            <ArticleSchema title="Required Minimum Distributions 2026: Ages, Deadlines and Rules" description="An official IRS-source guide to 2026 required minimum distributions from traditional IRAs, 401(k)s and other retirement accounts." url={URL} datePublished="2026-08-10" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['required minimum distributions 2026', 'RMD rules 2026', '2026 RMD calculation', 'RMD age 73', 'IRA RMD deadline 2026', 'RMD penalty']} />
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((faq) => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) }) }} />
 
             <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: 'Required Minimum Distributions 2026', item: '/blog/required-minimum-distributions-2026' }]} />
@@ -78,7 +78,8 @@ export default function RequiredMinimumDistributions2026Page() {
                     <p>April 1 is a one-time deferral for the first RMD, not a permanent annual deadline. Delaying can put both the first and second taxable withdrawals into the following calendar year. That may increase AGI, affect Medicare income-related surcharges, change Social Security taxation or move other income into a higher bracket.</p>
                     <p>Taking the first RMD by December 31 of the turning-73 year often smooths taxable income, but the best timing depends on cash flow, deductions, withholding and other income. Review the <Link href="/blog/medicare-irmaa-brackets-2026">2026 Medicare IRMAA brackets</Link> when a distribution may affect a future Medicare lookback year.</p>
 
-                    <h2>How to calculate a 2026 traditional IRA RMD</h2>
+                    <p><strong>First-year example:</strong> If you reach age 73 in 2026 and this is your first traditional IRA RMD, the <a href="https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-required-minimum-distributions-rmds">IRS generally allows it by April 1, 2027</a>. The 2027 RMD is still generally due December 31, 2027, so waiting can place both distributions in the same tax year. Verify a workplace plan’s separate timing rule instead of applying this IRA example to it.</p>
+        <h2>How to calculate a 2026 traditional IRA RMD</h2>
                     <p>For most owners, divide the account&apos;s adjusted balance at the close of December 31, 2025 by the denominator in the IRS Uniform Lifetime Table for the owner&apos;s age on their birthday in 2026. A separate Joint and Last Survivor Table applies when the spouse is the sole beneficiary and is more than ten years younger.</p>
                     <p><strong>IRS example:</strong> An IRA owner turns 75 in 2026, has a $100,000 December 31, 2025 balance and has a spouse six years younger. The Uniform Lifetime factor at age 75 is 24.6. The 2026 RMD is $100,000 divided by 24.6, rounded to $4,065.</p>
                     <p>The year-end balance may require adjustments for outstanding rollovers or transfers not reflected in the receiving account on December 31. An annuity held inside an IRA can also trigger special calculation rules. Do not use the current market value in August 2026 as a substitute for the prior December 31 balance.</p>

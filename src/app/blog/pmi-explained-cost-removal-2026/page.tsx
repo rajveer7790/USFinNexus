@@ -36,7 +36,7 @@ export default function BlogPost() {
                 description="Private Mortgage Insurance (PMI) explained for 2026. Learn exactly how much PMI costs, who it protects, and the strategies you can use to avoid paying it."
                 url="https://usfinnexus.com/blog/pmi-explained-cost-removal-2026"
                 datePublished="2026-05-26"
-                dateModified="2026-05-26"
+                dateModified="2026-12-06"
                 authorName="USFinNexus Editorial Team"
                 keywords={['PMI', 'Mortgage Insurance', 'Avoid PMI', 'Home Buying', 'Real Estate', '2026']}
             />
@@ -62,7 +62,7 @@ export default function BlogPost() {
                     </header>
 
                     <p className="lead text-2xl text-gray-700 mb-10 font-light leading-relaxed">
-                        If you are buying a home with less than a 20% down payment, your lender is going to charge you an extra fee every month called Private Mortgage Insurance (PMI). But what exactly are you paying for?
+                        A conventional loan with less than 20% down may require private mortgage insurance (PMI). Some products price coverage or risk differently. Check how your Loan Estimate shows the premium.
                     </p>
 
                     <p>
@@ -150,7 +150,7 @@ export default function BlogPost() {
 
                     <h3 className="text-2xl font-bold mt-8 mb-4">3. VA Loans (Military Only)</h3>
                     <p>
-                        If you are an active-duty service member, veteran, or eligible surviving spouse, you can use a VA loan. VA loans allow for 0% down payments and completely eliminate PMI. However, you will have to pay a one-time VA Funding Fee at closing.
+                        If you are an active-duty service member, veteran, or eligible surviving spouse, you can use a VA loan. VA loans allow for 0% down payments and completely eliminate PMI. However, a one-time VA funding fee generally applies unless you qualify for an exemption.
                     </p>
 
                     <h3 className="text-2xl font-bold mt-8 mb-4">4. Specialized Physician & Professional Loans</h3>
@@ -177,7 +177,7 @@ export default function BlogPost() {
                         <li className="flex items-start gap-3">
                             <ShieldCheck className="w-6 h-6 text-emerald-500 shrink-0 mt-1" />
                             <div>
-                                <strong>Automatic Termination (78% LTV):</strong> The lender is legally required to automatically drop your PMI on the date your amortization schedule hits 78% LTV.
+                                <strong>Automatic termination (scheduled 78%):</strong> For covered borrower-paid PMI, termination generally occurs on the scheduled 78%-of-original-value date if you are current. This is not the same as a rise in home value or a buyer-requested cancellation. Review <a href="https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/">CFPB’s eligibility and termination rules</a>.
                             </div>
                         </li>
                         <li className="flex items-start gap-3">

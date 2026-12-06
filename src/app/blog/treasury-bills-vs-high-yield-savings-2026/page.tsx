@@ -28,7 +28,7 @@ export const metadata: Metadata = {
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} datePublished="2026-10-08" dateModified="2026-10-08" authorName="USFinNexus Editorial Team" image={image} keywords={['Treasury bills vs high yield savings 2026', 'T-bill vs HYSA', 'Treasury bill yield', 'high yield savings APY']} />
+    <ArticleSchema title={title} description={description} url={url} datePublished="2026-10-08" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" image={image} keywords={['Treasury bills vs high yield savings 2026', 'T-bill vs HYSA', 'Treasury bill yield', 'high yield savings APY']} />
     <main className="max-w-4xl mx-auto px-4 py-8">
       <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/treasury-bills-vs-high-yield-savings-2026' }]} />
       <article className="prose prose-slate max-w-none">
@@ -61,6 +61,7 @@ export default function Page() {
         <p>Savings accounts are built for withdrawals, though transfer timing, daily limits and bank holds still matter. Keep at least part of an emergency fund at a bank you can access quickly. Test the transfer connection before an emergency and keep account recovery information current.</p>
         <p>A Treasury bill held to maturity pays on a known date. Selling before maturity requires a marketable account and exposes you to the current price. If yields rose after purchase, the bill may sell for less than expected. TreasuryDirect securities also have transfer and holding-period procedures that can prevent instant liquidation. Do not put rent, a near-term tax payment or medical cash into a maturity that misses the needed date.</p>
 
+        <p><strong>Four-week bill example:</strong> TreasuryDirect requires a 45-day hold before a marketable security can be transferred for sale, so a four-week bill bought there cannot be sold or transferred before maturity. For an expense on day 21, do not treat that bill as cash you can reach that day. See <a href="https://www.treasurydirect.gov/marketable-securities/selling-marketable-securities/">TreasuryDirect’s selling rules</a>.</p>
         <h2>Build a Treasury-bill ladder</h2>
         <p>For a practical purchase calendar, rollover rules and a four-week example, follow our <Link href="/blog/treasury-bill-ladder">step-by-step Treasury bill ladder guide</Link>.</p>
         <p>A ladder divides cash across staggered maturities. Instead of investing the full amount in one bill, you might place portions in bills maturing at regular intervals. Each maturity can fund a planned expense or be reinvested. This reduces the risk of locking all cash at one rate and improves scheduled access.</p>
@@ -108,7 +109,7 @@ export default function Page() {
         <h2>Frequently asked questions</h2>
         <CalculatorFAQ faqs={faqs} title="Treasury Bills vs High-Yield Savings 2026 FAQs" />
         <h2>Disclaimer</h2>
-        <p>This article was reviewed October 8, 2026 for general education. It does not recommend a security, bank or account. Market yields, APYs, taxes, insurance eligibility and liquidity can change.</p>
+        <p>This article was reviewed December 6, 2026 for general education. It does not recommend a security, bank or account. Market yields, APYs, taxes, insurance eligibility and liquidity can change.</p>
             </article>
             <ContextualInternalLinks currentSlug="treasury-bills-vs-high-yield-savings-2026" showBlogs showCalculators />
     </main>

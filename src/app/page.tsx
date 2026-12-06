@@ -80,8 +80,8 @@ const INSIGHTS = [
 ];
 
 const REPORTS = [
-    { href: '/data/home-affordability-by-state', title: 'Affordability by state', summary: 'Compare home affordability across U.S. states.', image: 'affordability-state.webp' },
-    { href: '/data/home-affordability-by-city', title: 'Affordability by city', summary: 'See how home affordability varies across major U.S. cities.', image: 'affordability-city.webp' },
+    { href: '/data/home-affordability-by-state', title: 'Affordability by state', summary: 'See how local taxes and insurance change a housing budget.', image: 'affordability-state.webp' },
+    { href: '/data/home-affordability-by-city', title: 'Affordability by city', summary: 'Compare published metro price-to-income data with monthly payment scenarios.', image: 'affordability-city.webp' },
 ];
 
 const HOME_FAQS = [
@@ -94,8 +94,8 @@ const HOME_FAQS = [
         answer: 'No account is required for the core USFinNexus calculators. The website may use advertising and ordinary technical services as described in the Privacy Policy.',
     },
     {
-        question: 'What is the 2026 conforming loan limit?',
-        answer: 'For a one-unit property, the 2026 FHFA baseline conforming loan limit is $832,750 in most U.S. counties. The one-unit high-cost ceiling can reach $1,249,125 depending on location.',
+        question: 'What are the 2026 and 2027 conforming loan limits?',
+        answer: 'For a one-unit property in most U.S. counties, the FHFA baseline is $832,750 for 2026 and $855,400 for 2027. Check the limit for the property’s county and applicable year. A limit does not establish mortgage eligibility.',
     },
     {
         question: 'Is 43% DTI the current CFPB Qualified Mortgage maximum?',

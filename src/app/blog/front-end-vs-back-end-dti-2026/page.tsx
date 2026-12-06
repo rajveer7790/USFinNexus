@@ -8,12 +8,12 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = {
-    title: "Front-End vs Back-End DTI: CFPB Guidelines for 2026",
+    title: "Front-End vs Back-End DTI: Mortgage Ratios Explained",
     description: 'Learn the difference between front-end and back-end debt-to-income (DTI) ratios. Discover exactly what lenders and the CFPB look for in 2026 mortgage applications.',
     alternates: { canonical: 'https://usfinnexus.com/blog/front-end-vs-back-end-dti-2026' },
     openGraph: { 
         type: 'article', 
-        title: 'Front-End vs Back-End DTI: CFPB Guidelines for 2026', 
+        title: 'Front-End vs Back-End DTI: Mortgage Ratios Explained',
         description: 'Learn the difference between front-end and back-end debt-to-income (DTI) ratios and what lenders require for approval.', 
         url: 'https://usfinnexus.com/blog/front-end-vs-back-end-dti-2026', 
         siteName: 'USFinNexus', 
@@ -26,11 +26,11 @@ export default function BlogPost() {
         <>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [] }) }} />
         <ArticleSchema
-            title="Front-End vs Back-End DTI: CFPB Guidelines for 2026"
+            title="Front-End vs Back-End DTI: Mortgage Ratios Explained"
             description="Learn the difference between front-end and back-end debt-to-income (DTI) ratios. Discover exactly what lenders and the CFPB look for in 2026 mortgage applications."
             url="https://usfinnexus.com/blog/front-end-vs-back-end-dti-2026"
             datePublished="2026-05-26"
-            dateModified="2026-05-26"
+            dateModified="2026-12-06"
             authorName="USFinNexus Editorial Team"
             keywords={['Finance', '2026']}
         />
@@ -43,12 +43,12 @@ export default function BlogPost() {
                     Finance Guide
                 </span>
                 <h1 className="text-3xl md:text-5xl font-black mb-6 leading-tight" style={{ color: 'var(--color-text)' }}>
-                    Front-End vs Back-End DTI: CFPB Guidelines for 2026
+                    Front-End vs Back-End DTI: Mortgage Ratios Explained
                 </h1>
                 <div className="flex flex-wrap items-center gap-3 text-sm font-medium" style={{ color: 'var(--color-text-muted)' }}>
                     <span>By {USFinNexusEditorialTeam.name}</span>
                     <span>·</span>
-                    <span>May 26, 2026</span>
+                    <span>December 6, 2026</span>
                     <span>·</span>
                     <span>5 min read</span>
                 </div>
@@ -74,7 +74,7 @@ export default function BlogPost() {
                     </ul>
                 </div>
                 <p>
-                    <strong>The 2026 Target:</strong> Historically, lenders like to see a Front-End DTI of <strong>28% or lower</strong>. 
+                    <strong>Budgeting benchmark:</strong> A front-end ratio near 28% is a common planning reference, not a universal eligibility rule.
                 </p>
 
                 <h2 className="text-2xl font-bold mt-12 mb-4">What is Back-End DTI? (The Total Debt Ratio)</h2>
@@ -96,17 +96,18 @@ export default function BlogPost() {
                     <em>Note: Back-End DTI does NOT include utility bills, groceries, health insurance, or cell phone bills.</em>
                 </p>
 
-                <h2 className="text-2xl font-bold mt-12 mb-4">What Are the CFPB Guidelines for 2026?</h2>
+                <h2 className="text-2xl font-bold mt-12 mb-4">How do mortgage programs use DTI?</h2>
                 <p className="mb-4">
                     The <a href="https://www.consumerfinance.gov/ask-cfpb/what-is-a-debt-to-income-ratio-en-1791/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">Consumer Financial Protection Bureau (CFPB)</a> explains DTI as one measure of repayment capacity. Mortgage qualification still depends on the applicable loan category and underwriting rules.
                 </p>
                 <ul className="list-disc pl-6 mb-8 space-y-2">
                     <li><strong>General Qualified Mortgage:</strong> The current definition uses price-based thresholds and no longer applies the former fixed 43% DTI cap. Lenders must still consider and verify income, assets and debts when evaluating ability to repay.</li>
-                    <li><strong>FHA Loans:</strong> The FHA is slightly more forgiving, often allowing a Front-End DTI of 31% and a Back-End DTI of 43% (and sometimes up to 50% with compensating factors like excellent credit).</li>
-                    <li><strong>Fannie Mae / Freddie Mac:</strong> Conventional loans generally aim for a 36% Back-End DTI, though automated underwriting systems regularly approve ratios up to 45% (or 50% for highly qualified borrowers).</li>
+                    <li><strong>FHA Loans:</strong> FHA qualification depends on the underwriting path and case details. Confirm what the lender includes in the payment and debt figures.</li>
+                    <li><strong>Fannie Mae / Freddie Mac:</strong> Conventional underwriting depends on the specific agency guide, loan and underwriting method; do not treat a single threshold as universal.</li>
                 </ul>
 
-                <div className="card p-6 mb-8 border-l-4 border-yellow-500 bg-yellow-50">
+                <p><strong>Example:</strong> On $6,000 gross monthly income, $1,650 of housing costs yields 27.5% front-end DTI. Add $650 in qualifying monthly non-housing debt and back-end DTI is about 38.3%. Neither figure by itself proves eligibility. See <a href="https://www.consumerfinance.gov/rules-policy/regulations/1026/43/">Regulation Z’s ability-to-repay and qualified-mortgage rule</a>; for affordability, compare both figures with your actual take-home budget, too.</p>
+        <div className="card p-6 mb-8 border-l-4 border-yellow-500 bg-yellow-50">
                     <div className="flex gap-4">
                         <AlertCircle className="w-6 h-6 shrink-0 text-yellow-600 mt-1" />
                         <div>
@@ -170,7 +171,7 @@ export default function BlogPost() {
                     </div>
                 </div>
 
-                <AuthorBio author={USFinNexusEditorialTeam} updatedDate="May 26, 2026" />
+                <AuthorBio author={USFinNexusEditorialTeam} updatedDate="December 6, 2026" />
             </div>
             </article>
         </div>

@@ -19,7 +19,7 @@ export const metadata: Metadata = {
         description: 'The new deduction can cover up to $10,000 of qualified car-loan interest. Check the loan, vehicle, income and filing rules.',
         url: URL,
         publishedTime: '2026-07-27',
-        modifiedTime: '2026-07-27',
+        modifiedTime: '2026-12-06',
         images: [{ url: IMAGE, width: 1200, height: 630, alt: 'American car buyers reviewing a new vehicle loan and tax documents' }],
     },
     twitter: {
@@ -65,7 +65,7 @@ export default function CarLoanInterestTaxDeductionPage() {
                 description="A practical guide to the 2026 qualified passenger vehicle loan interest deduction, including eligible loans, vehicles, income limits and filing records."
                 url={URL}
                 datePublished="2026-07-27"
-                dateModified="2026-07-27"
+                dateModified="2026-12-06"
                 authorName="USFinNexus Editorial Team"
                 image={IMAGE}
                 keywords={[
@@ -146,6 +146,7 @@ export default function CarLoanInterestTaxDeductionPage() {
                         <li><strong>Income:</strong> Your deduction may be reduced once MAGI crosses the applicable threshold.</li>
                     </ul>
 
+                    <p><strong>Check the lender’s 2026 statement:</strong> For 2026 and subsequent years, the <a href="https://www.irs.gov/instructions/i1098vli">IRS Form 1098-VLI instructions</a> generally require covered lenders to report at least $600 in interest received during the year on a specified passenger vehicle loan. This is a lender reporting trigger, not a $600 minimum for claiming the deduction. Reconcile reported interest, VIN, refinancing and original-use records before entering the amount on Schedule 1-A.</p>
                     <h2>Which vehicles qualify?</h2>
                     <p>The rule is based on final assembly, not merely the badge on the hood, the manufacturer&apos;s headquarters or where most components were produced. A foreign-headquartered brand can assemble a qualifying model in the United States, while a familiar American brand may sell a particular model assembled elsewhere. Model names alone are also unreliable because assembly locations can differ by model year, trim or individual vehicle.</p>
                     <p>The practical solution is to check the actual vehicle. Review the label at the dealership and use the VIN with the official <a href="https://vpic.nhtsa.dot.gov/decoder/" target="_blank" rel="noopener noreferrer">NHTSA VIN Decoder</a> to verify the plant and assembly information. Save a copy of the window sticker or relevant purchase documentation. Do this before signing if the expected deduction affects your buying decision.</p>

@@ -70,6 +70,7 @@ export default function PersonalLoanTermPage() {
         </ol>
         <p>Calculator results are estimates. The promissory note and federal disclosure determine the legal obligation. Daily simple interest, the first payment date, rounding and extra-payment processing can create small differences from a monthly model.</p>
 
+        <p><strong>Consider how long you will keep the loan:</strong> If you plan to pay the balance from a known bonus in month 12, ask both lenders for an estimated month-12 payoff and confirm how they apply extra payments. Compare cash paid through that month, including fees and payoff, instead of choosing solely from 36- or 60-month totals.</p>
         <h2>Why origination fees can change the comparison</h2>
         <p>The CFPB notes that personal installment loans can include origination, documentation, optional insurance and late fees. Its <a href="https://www.consumerfinance.gov/ask-cfpb/do-personal-installment-loans-have-fees-en-2120/">fee guidance</a> recommends checking the disclosure and loan documents. A 5% origination fee on a stated $20,000 loan is $1,000. If deducted from proceeds, you may receive only $19,000 while owing payments based on $20,000.</p>
         <p>Do not compare one lender&apos;s net deposit with another lender&apos;s face amount. Put each offer on the same basis: cash received, amount financed, APR, payment, number of payments, total of payments and any amount due before funding. If a fee is nonrefundable, paying the loan off early may reduce future interest without recovering that upfront cost.</p>

@@ -30,7 +30,7 @@ export default function PostComponent() {
                 description="Avoid Private Mortgage Insurance (PMI) without a 20% down payment using the 80/10/10 piggyback loan strategy."
                 url="https://usfinnexus.com/blog/piggyback-mortgage-80-10-10-strategy"
                 datePublished="2026-05-26"
-                dateModified="2026-05-26"
+                dateModified="2026-12-06"
                 authorName="USFinNexus Editorial Team"
                 keywords={['piggyback mortgage', 'avoid PMI', '80 10 10 loan']}
             />
@@ -45,7 +45,7 @@ export default function PostComponent() {
                 <article className="prose prose-slate prose-lg max-w-none">
                     <header className="mb-12">
                         <h1 className="text-4xl md:text-5xl font-black mb-6 text-navy-900 leading-tight">
-                            Piggyback Mortgages (80/10/10): The Loophole to Avoid PMI in 2026
+                            Piggyback Mortgages (80/10/10): How the Two Loans Compare
                         </h1>
                         <div className="flex items-center text-sm text-gray-600 gap-4">
                             <span className="font-semibold text-blue-700">By {USFinNexusEditorialTeam.name}</span>
@@ -61,17 +61,18 @@ export default function PostComponent() {
                     </p>
 
                     <p>
-                        In 2026, with the median home price hovering around $425,000, saving a 20% cash down payment ($85,000) is mathematically impossible for most first-time buyers.
+                        On a $400,000 purchase, 20% down is $80,000 and 10% down is $40,000 before closing costs. The second figure alone does not decide whether one mortgage and PMI or two mortgages give a lower lifetime or monthly cost.
                     </p>
                     <p>
-                        But there is a legal, widely-used loophole that allows you to buy a house with only 10% down while completely avoiding PMI. It is called the <strong>Piggyback Mortgage</strong>, or the <strong>80/10/10 Strategy</strong>. Here is exactly how it works.
+                        An 80/10/10 structure pairs an 80% first lien with a 10% second lien and 10% down. Compare both contracts and ask whether the first loan actually avoids borrower-paid PMI.
                     </p>
 
                     <hr className="my-10" />
 
+                    <p>Before choosing, ask what happens at the second lien’s repayment date and if you refinance. Many refinances require the second lien to be paid off or the second lender to agree to remain subordinate. The <a href="https://www.consumerfinance.gov/ask-cfpb/what-is-a-piggyback-second-mortgage-en-1955/">CFPB piggyback guide</a> explains why two lenders complicate refinancing. Compare both rates, fees and balances at your likely sale date, not just whether the initial statement shows PMI.</p>
                     <h2 className="text-3xl font-bold mt-12 mb-6 text-navy-900 flex items-center gap-3">
                         <SplitSquareHorizontal className="w-8 h-8 text-blue-600" />
-                        How Does the Math Behind the 80/10/10 Loophole Work?
+                        How Does 80/10/10 Loan Math Work?
                     </h2>
 
                     <p>

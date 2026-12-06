@@ -19,7 +19,7 @@ export const metadata: Metadata = {
         description: 'Official IRS 2026 EITC limits, maximum credits, eligibility tests, qualifying-child rules and filing steps for working households.',
         url: URL,
         publishedTime: '2026-08-09',
-        modifiedTime: '2026-08-09',
+        modifiedTime: '2026-12-06',
         images: [{ url: IMAGE, width: 1200, height: 630, alt: 'Working American parent reviewing 2026 Earned Income Tax Credit records at a kitchen table' }],
     },
     twitter: {
@@ -42,7 +42,7 @@ const faqs = [
 export default function EarnedIncomeTaxCredit2026Page() {
     return (
         <main id="main-content" className="mx-auto max-w-5xl px-4 py-8 sm:px-6">
-            <ArticleSchema title="Earned Income Tax Credit 2026: Income Limits, Amounts and Eligibility" description="An official IRS-source guide to 2026 EITC maximum credits, phaseouts, investment-income limits, qualifying-child rules and filing steps." url={URL} datePublished="2026-08-09" dateModified="2026-08-09" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['earned income tax credit 2026', 'EITC income limits 2026', 'earned income credit table 2026', '2026 EIC maximum credit', 'EITC investment income limit 2026', 'EITC qualifying child rules']} />
+            <ArticleSchema title="Earned Income Tax Credit 2026: Income Limits, Amounts and Eligibility" description="An official IRS-source guide to 2026 EITC maximum credits, phaseouts, investment-income limits, qualifying-child rules and filing steps." url={URL} datePublished="2026-08-09" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['earned income tax credit 2026', 'EITC income limits 2026', 'earned income credit table 2026', '2026 EIC maximum credit', 'EITC investment income limit 2026', 'EITC qualifying child rules']} />
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((faq) => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) }) }} />
 
             <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: 'Earned Income Tax Credit 2026', item: '/blog/earned-income-tax-credit-2026' }]} />
@@ -74,6 +74,7 @@ export default function EarnedIncomeTaxCredit2026Page() {
                     </div>
                     <p>For joint filers with at least one qualifying child, the phaseout begins at $31,160; for other eligible filing statuses it begins at $23,890. With no qualifying child, phaseout begins at $18,140 on a joint return and $10,860 for other eligible statuses. A credit may be smaller than the maximum well before income reaches the completed-phaseout limit.</p>
 
+                    <p><strong>Check the year on your return, not the year you submit it.</strong> A 2026 return filed during 2027 still uses the 2026 credit and income limits, including the $12,200 investment-income limit for 2026. The comparable limit is $12,600 for tax year 2027. Compare our <Link href="/blog/earned-income-tax-credit-2027-income-limits">2027 EITC guide</Link> and <a href="https://www.irs.gov/irb/2026-48_irb">IRS Revenue Procedure 2026-35</a> before using a table for another year.</p>
                     <h2>How EITC grows and then phases out</h2>
                     <p>EITC is not a flat payment for everyone below an income ceiling. The credit first increases as earned income rises, reaches a maximum plateau and then falls as income moves through the phaseout range. For 2026, the earned-income amount associated with the maximum is $8,680 without a qualifying child, $13,020 with one child and $18,290 with two or three or more children.</p>
                     <p>That structure explains why two households with the same number of children can receive different credits. It also means the maximum-credit figure should not be treated as a promised refund. Federal withholding, other credits, tax owed and refund offsets affect the final payment.</p>

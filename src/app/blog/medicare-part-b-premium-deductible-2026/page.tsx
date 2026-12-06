@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     openGraph: {
         type: 'article', title: 'Medicare Part B Premium and Deductible for 2026',
         description: 'Understand the $202.90 standard premium, $283 deductible, usual 20% coinsurance, higher-income charges and help with costs.',
-        url: URL, publishedTime: '2026-09-02', modifiedTime: '2026-09-02',
+        url: URL, publishedTime: '2026-09-02', modifiedTime: '2026-12-06',
         images: [{ url: IMAGE, width: 1200, height: 630, alt: 'Older couple reviewing their 2026 Medicare Part B costs and household health-care budget' }],
     },
     twitter: { card: 'summary_large_image', title: 'Medicare Part B Costs 2026: Premium and Deductible', description: 'A CMS-sourced guide to standard Part B costs, IRMAA, enrollment penalties and cost-help programs.', images: [IMAGE] },
@@ -34,12 +34,12 @@ const faqs = [
 export default function MedicarePartBPremiumDeductible2026Page() {
     return (
         <main id="main-content" className="mx-auto max-w-5xl px-4 py-8 sm:px-6">
-            <ArticleSchema title="Medicare Part B Premium and Deductible 2026: Complete Cost Guide" description="CMS-sourced guide to the 2026 Part B standard premium, annual deductible, common coinsurance, IRMAA, late enrollment penalties and help with costs." url={URL} datePublished="2026-09-02" dateModified="2026-09-02" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['Medicare Part B premium 2026', 'Medicare Part B deductible 2026', 'Medicare costs 2026', 'Part B coinsurance 2026', 'Part B late enrollment penalty', 'Medicare Savings Program 2026']} />
+            <ArticleSchema title="Medicare Part B Premium and Deductible 2026: Complete Cost Guide" description="CMS-sourced guide to the 2026 Part B standard premium, annual deductible, common coinsurance, IRMAA, late enrollment penalties and help with costs." url={URL} datePublished="2026-09-02" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['Medicare Part B premium 2026', 'Medicare Part B deductible 2026', 'Medicare costs 2026', 'Part B coinsurance 2026', 'Part B late enrollment penalty', 'Medicare Savings Program 2026']} />
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((faq) => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) }) }} />
             <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: 'Medicare Part B Costs 2026', item: '/blog/medicare-part-b-premium-deductible-2026' }]} />
             <article>
                 <header className="mx-auto mb-8 max-w-4xl">
-                    <p className="text-sm font-black uppercase tracking-[0.2em] text-blue-700">Medicare • Published September 2, 2026</p>
+                    <p className="text-sm font-black uppercase tracking-[0.2em] text-blue-700">Medicare • Updated December 6, 2026</p>
                     <h1 className="mt-3 text-4xl font-black tracking-tight text-slate-950 sm:text-5xl">Medicare Part B Premium and Deductible 2026: Complete Cost Guide</h1>
                     <p className="mt-5 text-xl leading-relaxed text-slate-600">The standard premium is only the first line of a Part B budget. Understand the deductible, coinsurance, income surcharge and enrollment rules before estimating annual cost.</p>
                 </header>
@@ -62,6 +62,7 @@ export default function MedicarePartBPremiumDeductible2026Page() {
                     </div>
                     <p>CMS announced the 2026 figures on November 14, 2025. The standard premium rose $17.90 from $185 in 2025, while the deductible rose $26 from $257. CMS attributed the increase mainly to projected price changes and expected use of services.</p>
 
+                    <h3>2027 Part B figures for a new budget</h3><p><a href="https://www.medicare.gov/basics/costs/medicare-costs">Medicare’s official costs page</a> lists $209.40 a month for the standard 2027 premium and $292 for the 2027 annual deductible. That is $78 more in annual standard premiums and a $9 higher deductible than in 2026. The deductible comparison only affects your budget if you incur enough eligible services to meet it. Your actual premium may also differ. Read the <Link href="/blog/medicare-part-b-premium-2027-what-to-know">full 2027 costs guide</Link>.</p>
                     <h2>What does the $202.90 Part B premium cover?</h2>
                     <p>Part B is medical insurance. It helps cover physicians&apos; services, outpatient hospital services, certain home health services, durable medical equipment and other medically necessary or preventive care that Part A does not cover. Paying the premium does not mean every service is free; the deductible, coinsurance, copayments and coverage rules still apply.</p>
                     <p>The standard monthly premium adds up to <strong>$2,434.80 for 12 months</strong> in 2026 before considering IRMAA, any late penalty or service-related costs. Many Social Security beneficiaries have the premium deducted from their monthly benefit. Others receive a bill from Medicare or use another approved payment arrangement.</p>

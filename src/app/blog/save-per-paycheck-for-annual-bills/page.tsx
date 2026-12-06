@@ -15,12 +15,12 @@ const faqs = [
 ];
 export const metadata: Metadata = {
   title, description, alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-12-02', modifiedTime: '2026-12-02', images: [{ url: image, width: 1200, height: 630, alt }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-12-02', modifiedTime: "2026-12-06", images: [{ url: image, width: 1200, height: 630, alt }] },
   twitter: { card: 'summary_large_image', title, description, images: [{ url: image, alt }] },
 };
 export default function Page() {
   return <main className="mx-auto max-w-4xl px-4 py-8">
-    <ArticleSchema title={title} description={description} url={url} image={`https://usfinnexus.com${image}`} datePublished="2026-12-02" dateModified="2026-12-02" authorName="USFinNexus Editorial Team" />
+    <ArticleSchema title={title} description={description} url={url} image={`https://usfinnexus.com${image}`} datePublished="2026-12-02" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(({ question, answer }) => ({ '@type': 'Question', name: question, acceptedAnswer: { '@type': 'Answer', text: answer } })) }) }} />
     <article className="prose prose-slate max-w-none">
       <p>Published December 2, 2026 · USFinNexus Editorial Team</p>
@@ -44,7 +44,8 @@ export default function Page() {
       <h3>What if the next payday comes too late?</h3>
       <p>Suppose the registration transfer must clear before payday three. With two usable paychecks, the $300 remaining balance requires $150 from each. Keeping the old $100 transfer would leave $100 missing at the cutoff. Record the changed deadline first, then check whether the higher transfer fits beside rent, groceries and other bills due that week.</p>
       <p>When you cannot cover the new amount, put a dollar figure on the shortfall. If you can dedicate $110 from each of those two checks, the shortfall is $80. Knowing that amount lets you review other spending, check whether a payment arrangement is offered, or decide which flexible goals to postpone. Ask the provider about terms and fees before changing a payment plan.</p>
-      <h2>Make the plan fit your actual cash flow</h2>
+      <p><strong>Count only deposits that clear before the debit:</strong> If $260 remains to save and you have five nominal paydays, but the fifth arrives on the bill date after the debit, count four. The target is $65 per check, not $52. Check both payroll availability and the biller’s cutoff, and consider the <a href="https://www.consumerfinance.gov/consumer-tools/educator-tools/your-money-your-goals/">CFPB financial planning worksheets</a>.</p>
+        <h2>Make the plan fit your actual cash flow</h2>
       <p>Put the planned contributions into the <Link href="/calculators/budget">monthly budget calculator</Link> as savings allocations. Then compare the total against actual net income and bills for that month. A monthly surplus can still hide a tight week, so do a second pass in payday order. Put rent, utilities and minimum payments on their actual dates and check the remaining balance after each transfer. The <a href="https://files.consumerfinance.gov/f/documents/cfpb_your-money-your-goals_financial-empowerment_toolkit.pdf">CFPB cash-flow budgeting toolkit</a> explains how to compare the timing of income and outgoings.</p>
       <p>Track the purchase once. If you count the monthly transfer as money already committed to insurance, the later premium payment comes from that saved money. In a separate checking-account ledger, show the transfer back into checking and the payment out. This keeps the checking balance accurate without accidentally treating the same premium as two new expenses in the budget.</p>
       <h3>Adapt the formula to variable pay</h3>

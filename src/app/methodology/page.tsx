@@ -32,7 +32,13 @@ const SOURCES = [
     {
         org: 'Federal Housing Finance Agency (FHFA)',
         url: 'https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-values-for-2026',
-        description: 'Conforming loan limits. For 2026, the one-unit baseline is $832,750 and the one-unit high-cost ceiling can reach $1,249,125 depending on location.',
+        description: 'Conforming loan limits. For 2026, the one-unit baseline is $832,750. Use our 2027 source below when comparing loan years or checking newly announced limits.',
+        icon: '🏦',
+    },
+    {
+        org: 'FHFA 2027 conforming loan limits',
+        url: 'https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027',
+        description: 'One-unit baseline of $855,400 for 2027. County lookup and applicable loan year still matter; the limit is not an approval rule.',
         icon: '🏦',
     },
     {
@@ -65,7 +71,7 @@ const FORMULAS = [
     {
         title: 'Fixed-Rate Monthly Principal & Interest',
         formula: 'M = P × [r(1+r)ⁿ] / [(1+r)ⁿ - 1]',
-        explanation: 'M is the monthly principal-and-interest payment, P is principal, r is the monthly interest rate and n is the number of monthly payments. Taxes, insurance, PMI/MIP, HOA dues and other costs are added separately when applicable.',
+        explanation: 'M is the monthly principal-and-interest payment, P is principal, r is the monthly interest rate and n is the number of monthly payments. At a 0% interest rate, use P ÷ n instead. Taxes, insurance, PMI/MIP, HOA dues and other costs are added separately when applicable.',
     },
     {
         title: 'Debt-to-Income Ratio (DTI)',
@@ -85,7 +91,7 @@ const FORMULAS = [
     {
         title: 'Simple Refinance Break-Even',
         formula: 'Break-Even Months = Upfront Refinance Costs ÷ Monthly Payment Savings',
-        explanation: 'This simple payback calculation does not by itself measure total economic benefit. Loan term changes, interest already paid, cash-out, taxes, opportunity cost and how long you keep the new loan can materially affect a refinance decision.',
+        explanation: 'This simple payback is defined only when monthly payment savings are positive. It does not by itself measure total economic benefit. Loan term changes, interest already paid, cash-out, taxes, opportunity cost and how long you keep the new loan can materially affect a refinance decision.',
     },
 ];
 
@@ -98,7 +104,7 @@ export default function MethodologyPage() {
         description: 'Formulas, assumptions, limitations and primary sources used by USFinNexus financial calculators.',
         url: 'https://usfinnexus.com/methodology',
         datePublished: '2025-12-01',
-        dateModified: '2026-08-07',
+        dateModified: '2026-12-06',
         inLanguage: 'en-US',
         isAccessibleForFree: true,
         image: {

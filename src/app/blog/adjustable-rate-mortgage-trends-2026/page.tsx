@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = {
-    title: "Adjustable-Rate Mortgage (ARM) Trends 2026: Is It Worth the",
+    title: "Adjustable-Rate Mortgage: Caps and Payment Risk",
     description: 'Should you use a 5/1 or 7/1 ARM to secure a lower initial interest rate in 2026? We break down the math, rate caps, and the Federal Reserve risks you must consider.',
     alternates: { canonical: 'https://usfinnexus.com/blog/adjustable-rate-mortgage-trends-2026' },
     openGraph: {
@@ -29,7 +29,7 @@ export default function BlogPost() {
             description="Adjustable-Rate Mortgages are surging in popularity. But how dangerous is an ARM in the 2026 economic climate? We break down the math and rate caps."
             url="https://usfinnexus.com/blog/adjustable-rate-mortgage-trends-2026"
             datePublished="2026-05-26"
-            dateModified="2026-05-26"
+            dateModified="2026-12-06"
             authorName="USFinNexus Editorial Team"
             keywords={['Mortgage', 'ARM', 'Interest Rates', '2026']}
         />
@@ -88,7 +88,7 @@ export default function BlogPost() {
                         <div>
                             <h3 className="font-bold mb-2">The SOFR Index & The Margin</h3>
                             <p className="text-sm m-0 text-gray-700">
-                                When year 6 arrives on your 5/1 ARM, how does the bank decide what your new rate will be? They do not just pick a number out of thin air. Your new rate is calculated by adding a fixed <strong>Margin</strong> (agreed upon in your original contract, usually around 2.75%) to a financial <strong>Index</strong> (typically the SOFR—Secured Overnight Financing Rate). If the SOFR is 3.0% and your margin is 2.75%, your newly adjusted mortgage rate will be 5.75%.
+                                The <a href="https://www.consumerfinance.gov/ask-cfpb/for-an-adjustable-rate-mortgage-arm-what-are-the-index-and-margin-and-how-do-they-work-en-1949/">CFPB explains</a> that the reference index can move and the margin is generally fixed. For example, a 3.00% index plus a 2.75% margin gives 5.75% before applying the contract’s caps, floor and rounding rules. Confirm the exact index and observation date in your loan terms.
                             </p>
                         </div>
                     </div>
@@ -96,7 +96,7 @@ export default function BlogPost() {
 
                 <h2 className="text-2xl font-bold mt-12 mb-4">What Are ARM Rate Caps and How Do They Protect Borrowers?</h2>
                 <p>
-                    The biggest fear surrounding ARMs is that your interest rate will suddenly explode to 15%, doubling your monthly payment and forcing you into foreclosure. Because of post-2008 federal lending regulations, this is no longer legally possible on standard conforming loans.
+                    A cap limits the rate increase specified in the note, not the total dollar payment. Even a capped reset can materially raise the payment; the maximum rate depends on the product’s disclosed initial, periodic and lifetime caps, not a universal ceiling.
                 </p>
                 <p>
                     Every ARM is now governed by a strict set of <strong>Rate Caps</strong>, usually formatted as three numbers (e.g., <strong>2 / 2 / 5</strong> or <strong>5 / 2 / 5</strong>).
@@ -127,6 +127,8 @@ export default function BlogPost() {
                     </table>
                 </div>
 
+                <h3>First reset: a cap can still raise the payment</h3>
+                <p>Suppose the first reset starts with a $400,000 remaining balance, 25 years remaining, a 6.00% initial rate and a 2/2/5 cap structure as defined above. If the applicable index plus margin equals 9.00%, a two-point first-increase cap gives 8.00% in this simplified case (no floor or other adjustment). For the same balance and remaining term, monthly principal and interest would be about $2,577 at 6.00% versus $3,087 at 8.00%, a roughly $510 difference. Compare your actual note and its maximum payment disclosure; this excludes taxes and insurance.</p>
                 <h2 className="text-2xl font-bold mt-12 mb-4">When Is an Adjustable-Rate Mortgage a Smart Choice?</h2>
                 <p>
                     So, if the risk is capped, when should you actually use an ARM? An Adjustable-Rate Mortgage is purely a bet on your own future timeline.

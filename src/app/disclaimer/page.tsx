@@ -30,7 +30,7 @@ export default function DisclaimerPage() {
                 <Shield style={{ color: '#f59e0b' }} size={28} />
                 <h1 className="text-3xl font-black" style={{ color: 'var(--color-text)' }}>Disclaimer</h1>
             </div>
-            <p className="text-sm mb-8" style={{ color: 'var(--color-text-muted)' }}>Last updated: February 2026</p>
+            <p className="text-sm mb-8" style={{ color: 'var(--color-text-muted)' }}>Last updated: December 6, 2026</p>
 
             <div className="disclaimer-banner mb-8 text-sm p-5">
                 <strong>IMPORTANT: All calculations are for estimation and educational purposes only. They do not constitute financial, mortgage, tax, legal, or investment advice.</strong>
@@ -42,7 +42,7 @@ export default function DisclaimerPage() {
                     ['Not Financial Advice', 'Nothing on USFinNexus.com constitutes financial advice, mortgage advice, legal advice, tax advice, or investment advice. Results should not be relied upon as the sole basis for any financial decision.'],
                     ['Actual Results Will Vary', 'Actual mortgage payments, interest rates, property taxes, homeowners insurance premiums, PMI costs, and all other financial figures will differ based on your specific situation, lender requirements, local tax assessments, insurance market conditions, and many other factors.'],
                     ['Consult a Professional', 'Before making any financial decision - including purchasing a home, refinancing a mortgage, or taking out any loan - you should consult with a licensed financial advisor, mortgage professional, CPA, or attorney.'],
-                    ['Loan Limit Data Sources', '2026 conforming loan limits from FHFA (fhfa.gov). FHA loan limits from HUD (hud.gov). VA baseline limits from VA.gov. Property tax estimates from Tax Foundation state averages. DTI guidelines from CFPB (consumerfinance.gov). All government data is subject to annual updates.'],
+                    ['Loan Limit Data Sources', 'Check the applicable year and source on each page. FHFA publishes conforming limits and HUD publishes FHA limits. VA entitlement and lender rules do not establish a universal cap for every VA borrower. Use the property’s tax bill and actual insurance quote in place of scenario defaults.'],
                     ['No Warranty', 'USFinNexus.com makes no warranty, express or implied, regarding the accuracy, completeness, reliability, or suitability of the information provided. We expressly disclaim any liability for errors or omissions.'],
                     ['Approval Not Guaranteed', 'Calculator results showing a home price you can "afford" do not guarantee mortgage approval. Approval is subject to lender underwriting criteria including credit score, income verification, employment history, debt obligations, appraisal, and other factors.'],
                 ].map(([title, body]) => (
@@ -51,7 +51,7 @@ export default function DisclaimerPage() {
                         <p className="text-sm leading-relaxed" style={{ color: 'var(--color-text-muted)' }}>{body}</p>
                     </section>
                 ))}
-                <p>For the conditions that apply when using the calculators, read the <Link href="/terms">USFinNexus terms of use</Link>.</p>
+                <p>See our <Link href="/methodology">formula and source notes</Link> or read the <Link href="/terms">USFinNexus terms of use</Link>.</p>
             </div>
             <div className="mt-8 pt-6 border-t" style={{ borderColor: 'var(--color-border)' }}>
                 <Link href="/" className="text-sm font-semibold" style={{ color: '#00C853' }}>← Back to Calculators</Link>

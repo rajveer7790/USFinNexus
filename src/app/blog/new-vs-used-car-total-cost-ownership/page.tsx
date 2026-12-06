@@ -10,7 +10,7 @@ export const metadata: Metadata = { title: 'New vs Used Car: Total Cost Comparis
 
 export default function PostComponent() {
   return (<>
-    <ArticleSchema title="New vs Used Car: Total Cost of Ownership Analysis" description="Buy new or used? Compare total costs including depreciation, insurance, and maintenance." url="https://usfinnexus.com/blog/new-vs-used-car-total-cost-ownership" datePublished="2026-05-15" dateModified="2026-11-29" authorName="USFinNexus Editorial Team" keywords={['finance']} />
+    <ArticleSchema title="New vs Used Car: Total Cost of Ownership Analysis" description="Buy new or used? Compare total costs including depreciation, insurance, and maintenance." url="https://usfinnexus.com/blog/new-vs-used-car-total-cost-ownership" datePublished="2026-05-15" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" keywords={['finance']} />
     <div className="max-w-4xl mx-auto px-4 py-7">
       <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: 'New vs Used Car: Total Cost of Ownership Analysis', item: '/blog/new-vs-used-car-total-cost-ownership' }]} />
       <article className="prose prose-slate max-w-none">
@@ -24,6 +24,7 @@ export default function PostComponent() {
         <p>Multiply annual miles by fuel price and divide by miles per gallon for a simple fuel estimate. Add scheduled maintenance, tires, registration, insurance, and a repair reserve. The <a href="https://www.fueleconomy.gov/" className="text-blue-600">U.S. Department of Energy fuel-economy site</a> provides comparable fuel data for many models.</p>
         <h2 className="text-2xl font-bold mt-12 mb-4">Example framework</h2>
         <p>If a new vehicle costs $34,000 and a comparable three-year-old vehicle costs $25,000, compare the $9,000 price difference with expected repair costs, insurance premiums, fuel savings, financing rates, and resale values. A used vehicle can win on depreciation while a new vehicle may offer warranty coverage and predictable maintenance. Your mileage and ownership period determine which difference matters most.</p>
+        <p><strong>Isolate one input before comparing:</strong> At 12,000 miles per year and $3 per gallon, 30 mpg costs about $1,200 a year and 24 mpg about $1,500: a $1,500 difference over five years at those assumptions. Use matching vehicle data from <a href="https://www.fueleconomy.gov/">FuelEconomy.gov</a>. In a cash-flow model that counts down payment, loan payments, any payoff and resale proceeds, do not add the same depreciation again.</p>
         <h2 className="text-2xl font-bold mt-12 mb-4">Before you decide</h2>
         <ul><li>Obtain an independent inspection for a used vehicle.</li><li>Check recalls by VIN through the manufacturer or NHTSA.</li><li>Get insurance quotes for both vehicles.</li><li>Compare out-the-door prices and loan totals.</li></ul>
         <p>Use our <Link href="/calculators/auto-loan" className="text-blue-600">auto loan calculator</Link> to compare payment and interest assumptions.</p>

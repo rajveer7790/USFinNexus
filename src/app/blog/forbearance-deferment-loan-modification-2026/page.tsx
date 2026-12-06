@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     openGraph: {
         type: 'article',
         title: 'How to Save Your Home from Foreclosure in 2026',
-        description: 'Before you miss a mortgage payment and destroy your credit, you must understand the three "Loss Mitigation" programs your bank is legally required to offer you.',
+        description: 'Compare mortgage hardship options and find out what to confirm with your servicer before changing your payments.',
         url: 'https://usfinnexus.com/blog/forbearance-deferment-loan-modification-2026',
         siteName: 'USFinNexus',
         images: [{ url: 'https://images.unsplash.com/photo-1589829085413-56de8ae18c73?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80', width: 800, height: 533, alt: 'Mortgage Forbearance' }]
@@ -29,7 +29,7 @@ export default function BlogPost() {
             description="If you lose your job and cannot pay your mortgage, learn the exact difference between Forbearance, Deferment, and Loan Modification to save your home."
             url="https://usfinnexus.com/blog/forbearance-deferment-loan-modification-2026"
             datePublished="2026-05-26"
-            dateModified="2026-05-26"
+            dateModified="2026-12-06"
             authorName="USFinNexus Editorial Team"
             keywords={['Mortgage', 'Foreclosure', 'Forbearance', '2026']}
         />
@@ -65,12 +65,13 @@ export default function BlogPost() {
                     <strong>Do not panic.</strong> Banks do not want to foreclose on your house. Foreclosures are incredibly expensive and legally exhausting for lenders. To avoid this, banks offer a suite of "Loss Mitigation" programs designed specifically to keep you in your home. You simply have to know which one to ask for: Forbearance, Deferment, or Modification.
                 </p>
 
+                <p><strong>What to ask first:</strong> If your $1,800 payment is reduced to $800 for three months, the $3,000 difference is not forgiven. Ask the servicer in writing when it is due, how escrow and interest are handled, which exit options apply and how the account will be reported. The <a href="https://www.consumerfinance.gov/ask-cfpb/what-is-mortgage-forbearance-en-289/">CFPB forbearance guide</a> describes different repayment arrangements.</p>
                 <h2 className="text-2xl font-bold mt-12 mb-4">What Is Forbearance (The Pause Button)?</h2>
                 <p>
                     If your financial crisis is strictly temporary (e.g., you were laid off but expect to find a new job within three months), you need a <strong>Forbearance</strong>.
                 </p>
                 <p>
-                    A forbearance is a legally binding agreement where the bank allows you to completely pause (or reduce) your mortgage payments for a set period, usually 3 to 6 months. During this time, the bank will not report you as "late" to the credit bureaus, protecting your credit score from destruction.
+                    Forbearance lets you pause or reduce payments for an agreed period. The terms and credit reporting may depend on your loan, your account status and the program. Ask the servicer for written terms rather than assuming that credit reporting will be unaffected.
                 </p>
 
                 <div className="card p-6 mb-8 border-l-4 border-yellow-500 bg-yellow-50">
@@ -141,10 +142,10 @@ export default function BlogPost() {
                     <Calculator className="w-12 h-12 mx-auto text-red-300 mb-4" />
                     <h3 className="text-2xl font-bold mb-3 text-white">Calculate a Loan Modification</h3>
                     <p className="text-red-100 mb-8 max-w-xl mx-auto">
-                        If you are applying for a modification, you need to know exactly what interest rate the bank must offer to make your payment affordable. Use our Mortgage Calculator to reverse-engineer your required rate based on your new, lower income.
+                        If you are applying for a modification, you can estimate which payment would fit your budget, without assuming the servicer must offer a particular rate. Use our Mortgage Calculator to reverse-engineer your required rate based on your new, lower income.
                     </p>
                     <Link href="/calculators/mortgage" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
-                        Calculate Required Modification Rate
+                        Estimate a Mortgage Payment
                     </Link>
                 </div>
 
@@ -164,7 +165,7 @@ export default function BlogPost() {
 
                     <h3 className="text-2xl font-bold mt-8 mb-4 text-slate-800">What Is the "Trial Payment Plan" (TPP) Reality?</h3>
                     <p className="text-slate-700 mb-4">
-                        If you are approved for a permanent loan modification, you will not receive the final paperwork immediately. Banks legally require you to complete a Trial Payment Plan (TPP)—usually three consecutive months of making the new, lower payment perfectly on time. If you miss a trial payment by even one day, the entire modification is instantly cancelled, and the foreclosure process can resume. Treat TPP payments as your highest financial priority.
+                        If you are approved for a permanent loan modification, you will not receive the final paperwork immediately. Some modification programs require a Trial Payment Plan (TPP) before final approval. If you miss a trial payment by even one day, the entire modification is instantly cancelled, and the foreclosure process can resume. Treat TPP payments as your highest financial priority.
                     </p>
 
                     <h3 className="text-2xl font-bold mt-8 mb-4 text-slate-800">How Do You Escalate Servicer Errors?</h3>

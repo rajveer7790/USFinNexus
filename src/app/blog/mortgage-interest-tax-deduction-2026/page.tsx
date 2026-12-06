@@ -10,7 +10,7 @@ export const metadata: Metadata = { title: 'Mortgage Interest Tax Deduction 2026
 
 export default function PostComponent() {
   return (<>
-    <ArticleSchema title="Mortgage Interest Tax Deduction 2026: How Much Can You Save?" description="If you itemize, mortgage interest may be deductible. Calculate your potential tax savings." url="https://usfinnexus.com/blog/mortgage-interest-tax-deduction-2026" datePublished="2026-05-15" dateModified="2026-11-29" authorName="USFinNexus Editorial Team" keywords={['finance']} />
+    <ArticleSchema title="Mortgage Interest Tax Deduction 2026: How Much Can You Save?" description="If you itemize, mortgage interest may be deductible. Calculate your potential tax savings." url="https://usfinnexus.com/blog/mortgage-interest-tax-deduction-2026" datePublished="2026-05-15" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" keywords={['finance']} />
     <div className="max-w-4xl mx-auto px-4 py-7">
       <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: 'Mortgage Interest Tax Deduction 2026: How Much Can You Save?', item: '/blog/mortgage-interest-tax-deduction-2026' }]} />
       <article className="prose prose-slate max-w-none">
@@ -20,7 +20,8 @@ export default function PostComponent() {
         <p>Itemizing makes sense only when eligible deductions exceed the standard deduction for your filing status. Add eligible mortgage interest to other deductible expenses, such as certain state and local taxes and charitable gifts, then compare the total with the standard deduction. The <a href="https://www.irs.gov/publications/p936" className="text-blue-600">IRS Publication 936</a> explains the mortgage-interest rules and worksheets.</p>
         <h2 className="text-2xl font-bold mt-12 mb-4">Which interest may qualify?</h2>
         <p>For a qualifying main home or second home, interest on debt used to buy, build, or substantially improve the home may qualify, subject to the applicable acquisition-debt limit. Keep Form 1098, settlement statements, and records showing how any refinance cash was used. Interest on debt used for unrelated personal spending may receive different treatment.</p>
-        <h2 className="text-2xl font-bold mt-12 mb-4">A simple estimate</h2>
+        <p><strong>Mortgage insurance is a separate 2026 check.</strong> Federal law again treats eligible qualified mortgage insurance on home-acquisition debt as qualified residence interest for tax years beginning after 2025. The 2025 Publication 936 note about expiry does not describe that change. Verify the <a href="https://www.irs.gov/irm/part21/irm_21-006-004r">IRS reinstatement guidance</a>, your eligibility and applicable income limits before adding a premium. See the <Link href="/blog/homeowner-tax-deductions-2026">2026 homeowner deduction checklist</Link>.</p>
+                    <h2 className="text-2xl font-bold mt-12 mb-4">A simple estimate</h2>
         <p>Suppose your mortgage statement shows $18,000 of potentially deductible interest. If itemizing increases your deductible total by $6,000 over the standard deduction and your marginal federal tax rate is 22%, the rough federal tax reduction is $1,320. This is an estimate of taxable-income savings, not a credit, and state rules can differ.</p>
         <h2 className="text-2xl font-bold mt-12 mb-4">Questions to review before filing</h2>
         <ul><li>Did you itemize in the year being reviewed?</li><li>Was the debt used to acquire, build, or improve the home?</li><li>Do your loan and property records support the balance and interest reported?</li><li>Would itemizing still exceed the standard deduction after all limits?</li></ul>

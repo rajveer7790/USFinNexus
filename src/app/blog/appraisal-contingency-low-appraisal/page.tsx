@@ -150,7 +150,7 @@ export default function BlogPost() {
                         <span className="text-2xl font-black text-red-600 block text-center">$450,000 - $336,000 = $114,000 cash required.</span>
                     </p>
                     <p className="mt-6">
-                        Suddenly, your required cash out of pocket has jumped from $90,000 to $114,000. This $30,000 difference is known as the <strong>Appraisal Gap</strong>. If you do not have an extra $30,000 in your bank account, your mortgage will be denied by the underwriter.
+                        The appraisal gap is $30,000 ($450,000 − $420,000). The extra cash is $24,000 ($114,000 − $90,000), before fees and credits, because this example caps the loan at 80% of the appraised value. Ask the lender to rerun the numbers and check your contract deadlines before deciding whether to renegotiate. The <a href="https://www.consumerfinance.gov/ask-cfpb/my-appraisal-is-less-than-the-sale-price-what-does-that-mean-for-me-en-2007/">CFPB explains options for a low appraisal</a>.
                     </p>
 
                     <h2 className="text-3xl font-bold mt-16 mb-6 text-navy-900 flex items-center gap-3">
@@ -174,7 +174,7 @@ export default function BlogPost() {
                             <span className="flex-shrink-0 w-10 h-10 bg-blue-100 text-blue-700 rounded-full flex items-center justify-center font-bold text-lg">2</span>
                             <div>
                                 <strong className="block text-navy-900 mb-2 text-xl">Bring Cash to Cover the Gap (The Compromise)</strong>
-                                <p className="text-slate-700 m-0">If you are in a highly competitive market and the seller absolutely refuses to lower the price (perhaps they have a backup cash buyer waiting), you must cover the gap yourself. <br/><br/>Sometimes, buyers and sellers meet in the middle. If the gap is $30,000, the seller might agree to drop the price by $15,000, and you agree to bring an extra $15,000 in cash to the closing table. You must be cautious here: paying $15,000 over appraised value means you are starting your homeownership journey with negative equity.</p>
+                                <p className="text-slate-700 m-0">If the price drops by $15,000 to $435,000 and the loan stays at $336,000, your cash toward the price is $99,000. That is $9,000 more than the original $90,000 scenario, not $15,000 more. You are paying $15,000 above the appraisal, but that alone does not mean your loan exceeds the home value.</p>
                             </div>
                         </li>
                         <li className="flex gap-4">

@@ -62,6 +62,7 @@ export default function BlogPost() {
                     Whether you are a first-time homebuyer utilizing an FHA loan or a veteran utilizing your VA benefits, these limits dictate exactly how much purchasing power you have in your specific county. Here is your complete, definitive guide to the 2026 mortgage limits.
                 </p>
 
+                <p><strong>Use the right year:</strong> This page covers 2026 limits. The 2026 standard one-unit baseline is $832,750. For loans subject to the next year’s limits, use the <Link href="/blog/2027-conforming-loan-limits">2027 conforming loan limits guide</Link> and confirm the applicable county and timing with your lender.</p>
                 <h2 className="text-2xl font-bold mt-12 mb-4">What is a Conforming Loan Limit?</h2>
                 <p>
                     In the United States, the vast majority of mortgages are eventually sold to two government-sponsored enterprises: Fannie Mae and Freddie Mac. However, Fannie and Freddie are legally forbidden from buying mortgages that exceed a specific dollar amount. That dollar amount is the <strong>Conforming Loan Limit</strong>.
@@ -95,23 +96,23 @@ export default function BlogPost() {
                         <tbody className="border border-gray-200">
                             <tr className="bg-white border-b border-gray-100">
                                 <td className="p-4 font-bold text-gray-700">1-Unit (Single Family)</td>
-                                <td className="p-4 border-l border-gray-100 font-black text-blue-700">$806,500</td>
-                                <td className="p-4 border-l border-gray-100 font-black text-red-700">$1,209,750</td>
+                                <td className="p-4 border-l border-gray-100 font-black text-blue-700">$832,750</td>
+                                <td className="p-4 border-l border-gray-100 font-black text-red-700">$1,249,125</td>
                             </tr>
                             <tr className="bg-gray-50 border-b border-gray-100">
                                 <td className="p-4 font-bold text-gray-700">2-Unit (Duplex)</td>
-                                <td className="p-4 border-l border-gray-100">$1,032,500</td>
-                                <td className="p-4 border-l border-gray-100">$1,548,750</td>
+                                <td className="p-4 border-l border-gray-100">$1,066,250</td>
+                                <td className="p-4 border-l border-gray-100">$1,599,375</td>
                             </tr>
                             <tr className="bg-white border-b border-gray-100">
                                 <td className="p-4 font-bold text-gray-700">3-Unit (Triplex)</td>
-                                <td className="p-4 border-l border-gray-100">$1,248,000</td>
-                                <td className="p-4 border-l border-gray-100">$1,872,000</td>
+                                <td className="p-4 border-l border-gray-100">$1,288,800</td>
+                                <td className="p-4 border-l border-gray-100">$1,933,200</td>
                             </tr>
                             <tr className="bg-gray-50 border-b border-gray-100">
                                 <td className="p-4 font-bold text-gray-700">4-Unit (Quadplex)</td>
-                                <td className="p-4 border-l border-gray-100">$1,551,000</td>
-                                <td className="p-4 border-l border-gray-100">$2,326,500</td>
+                                <td className="p-4 border-l border-gray-100">$1,601,750</td>
+                                <td className="p-4 border-l border-gray-100">$2,402,625</td>
                             </tr>
                         </tbody>
                     </table>
@@ -123,7 +124,7 @@ export default function BlogPost() {
                         <div>
                             <h3 className="font-bold mb-2">What is a High-Cost Area?</h3>
                             <p className="text-sm m-0 text-gray-700">
-                                High-cost areas are designated counties where 115% of the local median home value exceeds the baseline conforming loan limit. This includes places like Los Angeles, San Francisco, New York City, Seattle, and Washington D.C. In these counties, the loan limit is artificially raised to a "ceiling" of $1,209,750 to allow residents to buy homes without being forced into Jumbo loans. (Note: Alaska and Hawaii have special statutory limits that match the high-cost ceiling).
+                                High-cost areas are designated counties where 115% of the local median home value exceeds the baseline conforming loan limit. This includes places like Los Angeles, San Francisco, New York City, Seattle, and Washington D.C. The county-specific limit may be above the baseline but below the standard one-unit ceiling of $1,249,125. Alaska, Hawaii, Guam and the U.S. Virgin Islands follow special statutory limits.
                             </p>
                         </div>
                     </div>
@@ -135,8 +136,8 @@ export default function BlogPost() {
                 </p>
 
                 <ul className="list-disc pl-6 space-y-4 mb-8">
-                    <li><strong>The FHA Floor (Low-Cost Areas):</strong> In counties where housing is inexpensive, the FHA loan limit is set at 65% of the national conforming limit. For 2026, the FHA "floor" is <strong>$524,225</strong> for a one-unit property.</li>
-                    <li><strong>The FHA Ceiling (High-Cost Areas):</strong> In expensive metropolitan areas, the FHA maximum matches the conventional high-cost ceiling: <strong>$1,209,750</strong>.</li>
+                    <li><strong>The FHA Floor (Low-Cost Areas):</strong> In counties where housing is inexpensive, the FHA loan limit is set at 65% of the national conforming limit. For 2026, the FHA "floor" is <strong>$541,287</strong> for a one-unit property.</li>
+                    <li><strong>The FHA Ceiling (High-Cost Areas):</strong> In expensive metropolitan areas, the FHA maximum matches the conventional high-cost ceiling: <strong>$1,249,125</strong>.</li>
                     <li><strong>In-Between Counties:</strong> If you live in a county that is neither cheap nor wildly expensive, your FHA limit will be exactly 115% of your county's specific median home price.</li>
                 </ul>
 
@@ -157,7 +158,7 @@ export default function BlogPost() {
                         <AlertCircle className="w-8 h-8 text-yellow-500 mb-3" />
                         <h4 className="font-bold text-lg mb-2">Partial Entitlement</h4>
                         <p className="text-gray-600 text-sm">
-                            If you currently hold an active VA loan and want to buy a <em>second</em> home using your remaining VA benefits, loan limits DO apply. Your maximum zero-down borrowing power is restricted to the FHFA county loan limit minus the amount of entitlement you've already used.
+                            When you use remaining VA entitlement for another eligible primary residence, the county loan limit matters to the guaranty. The county’s one-unit FHFA limit helps determine the remaining VA guaranty. It is not correct to subtract previous entitlement directly from the loan limit and call the result your maximum loan. Have the lender check your Certificate of Eligibility, remaining entitlement and any down payment.
                         </p>
                     </div>
                 </div>
@@ -167,7 +168,7 @@ export default function BlogPost() {
                     Notice how the loan limits dramatically increase for 2-unit, 3-unit, and 4-unit properties. This is what makes "House Hacking" so incredibly powerful in 2026.
                 </p>
                 <p>
-                    If you buy a 4-unit building (a quadplex) in a high-cost area, you can borrow up to <strong>$2,326,500</strong> using standard conventional financing. Furthermore, recent Fannie Mae rule changes allow you to buy that 4-unit property with just a <strong>5% down payment</strong> (previously 20%-25%), provided you live in one of the units as your primary residence.
+                    If you buy a 4-unit building (a quadplex) in a high-cost area, you can borrow up to <strong>$2,402,625</strong> using standard conventional financing. Furthermore, recent Fannie Mae rule changes allow you to buy that 4-unit property with just a <strong>5% down payment</strong> (previously 20%-25%), provided you live in one of the units as your primary residence.
                 </p>
                 <p>
                     You can then use the projected rental income from the other three units to help you qualify for that massive multi-million dollar loan limit, drastically lowering your debt-to-income (DTI) ratio during the underwriting process.
@@ -192,7 +193,7 @@ export default function BlogPost() {
                 <div className="bg-slate-50 p-8 rounded-3xl border border-slate-200 my-10">
                     <h2 className="text-3xl font-black mb-6 text-slate-900">What Are the Key Considerations About the Limits of Borrowing?</h2>
                     <p className="text-lg text-slate-700 mb-6">
-                        Just because the FHFA raised the conforming loan limit to $806,500 does not mean you <em>should</em> borrow that much. Securing a massive mortgage carries significant downstream implications for your overall wealth-building journey.
+                        Just because the FHFA raised the conforming loan limit to $832,750 does not mean you <em>should</em> borrow that much. Securing a massive mortgage carries significant downstream implications for your overall wealth-building journey.
                     </p>
 
                     <h3 className="text-2xl font-bold mt-8 mb-4 text-slate-800">What Is the Danger of Being &quot;House Poor&quot;?</h3>
@@ -213,7 +214,7 @@ export default function BlogPost() {
 
                     <h3 className="text-2xl font-bold mt-8 mb-4 text-slate-800">How Do Multi-Unit Strategies Enable Scaling a Rental Portfolio?</h3>
                     <p className="text-slate-700 mb-4">
-                        As noted earlier, the limits for 2-to-4 unit properties are significantly higher. Real estate investors often utilize FHA or conventional owner-occupied financing to acquire a 4-unit building up to the $1.55 million limit.
+                        The loan amount limit for a four-unit property differs by program and county. Owner-occupied financing also requires meeting occupancy and underwriting rules, so the table is not a borrowing approval.
                     </p>
                     <p className="text-slate-700 mb-4">
                         After living in one unit for the required 12-month owner-occupancy period, the investor can move out, rent out all four units, and repeat the process. Because the multi-unit conforming limits are so high, this strategy allows an investor to scale a massive rental portfolio using strictly conventional, 30-year fixed-rate debt, bypassing commercial lenders entirely.

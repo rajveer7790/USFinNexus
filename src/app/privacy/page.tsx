@@ -32,7 +32,7 @@ export default function PrivacyPage() {
         },
         {
             title: '3. Hosting, Security and Technical Logs',
-            body: 'Like most websites, our hosting and security infrastructure may process technical request information needed to deliver and protect the site, such as IP address, user-agent, request time, requested URL and security signals. These records are separate from the financial values you type into calculator fields and may be retained according to the infrastructure provider’s operational and security practices.',
+            body: 'Like most websites, our hosting and security infrastructure may process technical request information needed to deliver and protect the site, such as IP address, user-agent, request time, requested URL and security signals. Typing into a calculator is different from visiting a shared scenario URL. If you open a URL that includes scenario values in its query string, those values can appear in request logs and browser history. To share just the tool, remove the query string. Infrastructure providers may retain technical records under their operational and security practices.',
         },
         {
             title: '4. Browser Storage',
@@ -52,7 +52,7 @@ export default function PrivacyPage() {
         },
         {
             title: '8. Changes and Contact',
-            body: 'We may update this Privacy Policy when site features, providers or legal requirements change. For privacy questions, use the Contact page. The date below identifies the latest substantive review of this policy.',
+            body: 'We may update this Privacy Policy when site features, providers or legal requirements change. For privacy questions, use the Contact page. The date on this page identifies the latest substantive review of this policy.',
         },
     ];
 
@@ -60,7 +60,7 @@ export default function PrivacyPage() {
         <div className="max-w-3xl mx-auto px-4 py-7 sm:py-9">
             <Breadcrumbs items={[{ name: 'Privacy Policy', item: '/privacy' }]} />
             <h1 className="text-3xl font-black mb-2" style={{ color: 'var(--color-text)' }}>Privacy Policy</h1>
-            <p className="text-sm mb-8" style={{ color: 'var(--color-text-muted)' }}>Last reviewed: August 7, 2026</p>
+            <p className="text-sm mb-8" style={{ color: 'var(--color-text-muted)' }}>Last reviewed: December 6, 2026</p>
 
             <div className="prose prose-sm max-w-none space-y-6" style={{ color: 'var(--color-text)' }}>
                 {sections.map((section) => (

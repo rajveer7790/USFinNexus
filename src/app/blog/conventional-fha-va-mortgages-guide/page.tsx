@@ -29,7 +29,7 @@ export default function BlogPost() {
             description="Compare the exact down payment, credit score, and PMI requirements for Conventional, FHA, VA, and USDA loans."
             url="https://usfinnexus.com/blog/conventional-fha-va-mortgages-guide"
             datePublished="2026-05-26"
-            dateModified="2026-05-26"
+            dateModified="2026-12-06"
             authorName="USFinNexus Editorial Team"
             keywords={['Mortgage', 'Home Buying', 'FHA', 'VA', 'Conventional', '2026']}
         />
@@ -76,7 +76,7 @@ export default function BlogPost() {
                 <ul className="list-disc pl-6 space-y-2 mb-8">
                     <li><strong>Minimum Down Payment:</strong> 3% for first-time buyers (5% for repeat buyers).</li>
                     <li><strong>Minimum Credit Score:</strong> 620 (Though 740+ gets you the best interest rates).</li>
-                    <li><strong>The PMI Advantage:</strong> If you put less than 20% down, you must pay Private Mortgage Insurance (PMI). However, with a conventional loan, this PMI <strong>automatically cancels</strong> once you pay the loan down to 78% of the home's original value. </li>
+                    <li><strong>Private mortgage insurance:</strong> Some conventional loans below 20% down require PMI. For covered borrower-paid PMI, written cancellation at 80% of original value has conditions; automatic termination generally uses the scheduled 78% date when payments are current. See the <a href="https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/">CFPB timing guide</a>.</li>
                 </ul>
                 <p>
                     <strong>Who it is for:</strong> Borrowers with good-to-excellent credit (680+) who want to eventually cancel their mortgage insurance without having to refinance.
@@ -115,7 +115,7 @@ export default function BlogPost() {
                 </p>
 
                 <ul className="list-disc pl-6 space-y-2 mb-8">
-                    <li><strong>Minimum Down Payment:</strong> 0% (You can finance 100% of the home).</li>
+                    <li><strong>Down payment:</strong> A VA purchase may require none when the appraisal and available entitlement support it. Some transactions still require a contribution.</li>
                     <li><strong>Minimum Credit Score:</strong> The VA does not set a minimum, though lenders usually require 580 to 620.</li>
                     <li><strong>NO Mortgage Insurance:</strong> This is the holy grail. Even with 0% down, the VA strictly forbids lenders from charging monthly mortgage insurance, saving veterans hundreds of dollars a month.</li>
                 </ul>
@@ -123,9 +123,15 @@ export default function BlogPost() {
                     The only catch is the "VA Funding Fee," a one-time charge (usually 1.25% to 3.3% of the loan amount) that is rolled into the total loan balance. Veterans receiving VA disability compensation are completely exempt from this fee.
                 </p>
                 <p>
-                    <strong>Who it is for:</strong> If you are an eligible veteran, you should almost always use a VA loan. It mathematically beats every other loan type on the market.
+                    <strong>Who it is for:</strong> Eligible borrowers can compare a VA quote with conventional and FHA offers. Keep the same loan amount and term, and compare cash to close, the funding fee, APR and five-year borrowing cost.
                 </p>
 
+                <h3>Three checks before comparing down payments</h3>
+                <div className="overflow-x-auto"><table><caption>Product checks verified December 6, 2026; not an approval decision</caption><thead><tr><th scope="col">Product</th><th scope="col">Verify</th></tr></thead><tbody>
+                <tr><th scope="row">Conventional</th><td>Confirm exact program, county conforming limit and whether PMI applies to your quote.</td></tr>
+                <tr><th scope="row">FHA</th><td>HUD’s published minimum decision credit-score bands distinguish 500–579 (90% maximum LTV) from 580 and above (eligible for maximum financing, subject to underwriting). Confirm case date and MIP.</td></tr>
+                <tr><th scope="row">VA</th><td>Ask the lender to obtain the Certificate of Eligibility, verify remaining entitlement and check whether the funding fee applies. Zero down does not mean zero closing costs.</td></tr></tbody></table></div>
+                <p>Primary guidance: <a href="https://answers.hud.gov/FHA/s/article/What-are-the-FHA-Loan-to-Value-LTV-limitations-based-on-the-Minimum-Decision-Credit-Score-MDCS">HUD’s 2027 score bands</a>, <a href="https://www.va.gov/housing-assistance/home-loans/loan-limits/">VA entitlement</a> and <a href="https://www.fhfa.gov/data/conforming-loan-limit">FHFA county limits</a>.</p>
                 <h2 className="text-2xl font-bold mt-12 mb-4">What Are the Requirements for a USDA Rural Development Loan?</h2>
                 <p>
                     Most Americans assume they need a down payment to buy a house, but the USDA (United States Department of Agriculture) offers a 0% down loan program designed to spur economic development outside of major cities.

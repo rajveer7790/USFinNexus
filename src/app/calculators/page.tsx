@@ -98,7 +98,7 @@ export default function CalculatorsPage() {
                     </div>
                     <section className="mt-14" aria-labelledby="state-calculators-heading">
                         <h2 id="state-calculators-heading" className="neo-sec-h2">State Mortgage Calculators</h2>
-                        <p className="neo-sec-p">Use local tax and insurance assumptions for high-intent state mortgage searches. Always replace defaults with the property’s current bill and quote.</p>
+                        <p className="neo-sec-p">Compare properties using the actual county tax bill and your insurance quote. Defaults are estimates; a sale can change the assessment. See our <Link href="/data/home-affordability-by-state">state budget scenarios</Link>.</p>
                         <div className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
                             {['Arizona','Colorado','Georgia','Illinois','Massachusetts','New Jersey','New York','North Carolina','Ohio','Pennsylvania','Virginia','Washington'].map((state) => <Link key={state} href={`/calculators/${state.toLowerCase().replaceAll(' ', '-')}`} className="rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-bold text-blue-700 hover:border-blue-300 hover:bg-blue-50">{state} mortgage calculator</Link>)}
                         </div>

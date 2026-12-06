@@ -19,7 +19,7 @@ export const metadata: Metadata = {
         description: 'An official-source guide to 2026 Marketplace subsidies, the 400% FPL ceiling, advance-credit reconciliation and income updates.',
         url: URL,
         publishedTime: '2026-08-03',
-        modifiedTime: '2026-08-03',
+        modifiedTime: '2026-12-06',
         images: [{ url: IMAGE, width: 1200, height: 630, alt: 'American family reviewing 2026 Marketplace health insurance premiums and household income' }],
     },
     twitter: {
@@ -65,7 +65,7 @@ export default function AcaPremiumTaxCredit2026Page() {
                 description="An IRS, CMS and HealthCare.gov-sourced guide to 2026 Marketplace premium tax credit eligibility, income reporting and reconciliation."
                 url={URL}
                 datePublished="2026-08-03"
-                dateModified="2026-08-03"
+                dateModified="2026-12-06"
                 authorName="USFinNexus Editorial Team"
                 image={IMAGE}
                 keywords={[
@@ -148,6 +148,7 @@ export default function AcaPremiumTaxCredit2026Page() {
                     <p>Alaska and Hawaii use higher poverty guidelines, so the dollar ceilings differ. For households larger than five, use the official table rather than extending a memorized number. Marketplace eligibility can also direct some applicants toward Medicaid or CHIP, particularly at lower incomes.</p>
                     <p>The guidelines used for premium tax credit purposes are tied to the most recently published figures when open enrollment for that coverage year began. That is why a “2026 income limit” can be based on the 2025 poverty guideline rather than the January 2026 guideline.</p>
 
+                    <p>Reconcile advance payments for <strong>2026 coverage</strong> using your 2026 Marketplace statement and <a href="https://www.irs.gov/forms-pubs/about-form-8962">Form 8962</a>. Applying for 2027 coverage is a separate step: use projected 2027 household income and the <Link href="/blog/aca-premium-tax-credit-2027">2027 ACA contribution and eligibility guide</Link>, not the income figure or benchmark premium from your prior return.</p>
                     <h2>Household income is not simply salary</h2>
                     <p>Premium tax credit household income starts with modified adjusted gross income for the taxpayer and, when required by the rules, certain family members who must file a return. PTC modified AGI generally adds tax-exempt interest, excluded foreign earned income and the nontaxable portion of Social Security benefits to AGI.</p>
                     <p>Wages, self-employment income, taxable investment income, retirement distributions, unemployment compensation and capital gains can affect the projection. A dependent&apos;s income may matter when the dependent is required to file for reasons beyond merely claiming a refund.</p>

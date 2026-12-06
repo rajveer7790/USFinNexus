@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     openGraph: {
         type: 'article',
         title: 'How to Get Approved for a Mortgage in 2026',
-        description: 'Applying for a mortgage is the most financially invasive process of your life. Here is exactly what the bank is looking for, and how to guarantee your approval.',
+        description: 'Applying for a mortgage is the most financially invasive process of your life. Here is exactly what the bank is looking for, and what to verify before closing.',
         url: 'https://usfinnexus.com/blog/first-time-homebuyer-mortgage-guide-2026',
         siteName: 'USFinNexus',
         images: [{ url: 'https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80', width: 800, height: 533, alt: 'Mortgage Guide' }]
@@ -29,7 +29,7 @@ export default function BlogPost() {
             description="A step-by-step guide to getting approved for your first mortgage in 2026. Learn how underwriters analyze your finances."
             url="https://usfinnexus.com/blog/first-time-homebuyer-mortgage-guide-2026"
             datePublished="2026-05-26"
-            dateModified="2026-05-26"
+            dateModified="2026-12-06"
             authorName="USFinNexus Editorial Team"
             keywords={['Mortgage', 'First Time Buyer', 'Home Buying', '2026']}
         />
@@ -59,7 +59,7 @@ export default function BlogPost() {
                 </p>
 
                 <p>
-                    Because 2026 brings tighter lending restrictions and higher interest rates, mortgage underwriters are absolutely merciless. If you have a single unexplained $500 Venmo deposit in your checking account, they will halt your home purchase until you legally prove where the cash came from.
+                    A lender may ask about a deposit relevant to your loan file. Keep the records for large deposits and ask which documentation your program requires rather than assuming a universal dollar trigger.
                 </p>
                 <p>
                     Do not apply for a loan blindly. Here is the step-by-step guide to perfectly preparing your finances so the bank has no choice but to approve your mortgage.
@@ -70,10 +70,10 @@ export default function BlogPost() {
                     Before you ever log onto Zillow or talk to a real estate agent, you must secure a <strong>Pre-Approval Letter</strong>.
                 </p>
                 <p>
-                    Do not confuse this with a "Pre-Qualification." A pre-qualification is a useless piece of paper where you simply tell an app how much money you make, and they print a generic estimate. No seller will accept an offer based on a pre-qualification.
+                    Lenders use prequalification and preapproval differently. Ask whether figures are self-reported or verified, whether an inquiry is used, and which open conditions the letter lists.
                 </p>
                 <p>
-                    A <strong>Pre-Approval</strong> is a legally binding process. The lender will run a Hard Credit Pull and require you to upload your W-2s, tax returns, and two months of bank statements. Once verified, they will issue a letter explicitly stating: <em>"We guarantee to lend this buyer $400,000 at a 6.5% interest rate."</em>
+                    A <strong>preapproval</strong> is usually a conditional estimate, not a promise to fund or lock a rate. Even when a lender has reviewed income, assets and credit, property and final underwriting conditions may remain. See the <a href="https://www.consumerfinance.gov/owning-a-home/explore/get-a-preapproval-letter/">CFPB preapproval guidance</a>.
                 </p>
 
                 <h2 className="text-2xl font-bold mt-12 mb-4">What Are the 4 C&apos;s of Mortgage Underwriting?</h2>
@@ -98,7 +98,7 @@ export default function BlogPost() {
 
                 <h3 className="text-xl font-bold mt-8 mb-3">4. Credit (Your History)</h3>
                 <p>
-                    Finally, they look at your FICO score. A 740+ score will secure the absolute lowest interest rate. A 620 score will still get you approved, but you will pay a massive "risk premium" in the form of a higher interest rate and expensive Private Mortgage Insurance (PMI).
+                    Credit score is one pricing and qualification input; it does not guarantee approval or the lowest rate. Compare written estimates for the same loan type, term, points and lock period.
                 </p>
 
                 <div className="card p-6 mb-8 border-l-4 border-red-500 bg-red-50">
@@ -140,7 +140,7 @@ export default function BlogPost() {
                 <hr className="my-12 border-gray-200" />
 
                 <div className="bg-white p-8 rounded-3xl border border-slate-200 my-10 shadow-sm">
-                    <h2 className="text-3xl font-black mb-6 text-slate-900">Advanced Strategies to Guarantee Loan Approval</h2>
+                    <h2 className="text-3xl font-black mb-6 text-slate-900">Verification Steps Before Final Approval</h2>
                     <p className="text-lg text-slate-700 mb-6">
                         Underwriters look for reasons to deny you. Here is how proactive buyers bulletproof their mortgage applications before the bank even asks.
                     </p>

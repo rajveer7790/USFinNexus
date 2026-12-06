@@ -29,7 +29,7 @@ export const metadata: Metadata = completeEditorialMetadata({
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-11-12" dateModified="2026-11-12" authorName="USFinNexus Editorial Team" keywords={['529 to Roth IRA rollover', 'unused 529 funds', '529 rollover 15 year rule', '2026 IRA contribution limit']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-11-12" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" keywords={['529 to Roth IRA rollover', 'unused 529 funds', '529 rollover 15 year rule', '2026 IRA contribution limit']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <div className="max-w-4xl mx-auto py-7 sm:py-9">
       <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/529-to-roth-ira-rollover-rules' }]} />
@@ -38,7 +38,7 @@ export default function Page() {
           <span className="fn-article-kicker">Education savings &amp; retirement</span>
           <h1>{title}</h1>
           <p className="fn-article-deck">Leftover college savings can sometimes start a beneficiary’s retirement fund. The transfer is a controlled pathway—not a blanket escape from 529 rules.</p>
-          <div className="fn-article-byline"><span>By <Link href="/about">USFinNexus Editorial Team</Link></span><span>Published and reviewed <time dateTime={date}>November 12, 2026</time></span></div>
+          <div className="fn-article-byline"><span>By <Link href="/about">USFinNexus Editorial Team</Link></span><span>Published <time dateTime={date}>November 12, 2026</time> · Updated December 6, 2026</span></div>
         </header>
         <figure><EditorialImage src="/images/529-to-roth-ira-rollover-rules.webp" alt={alt} width={1200} height={630} priority sizes="(min-width: 1050px) 790px, 100vw" className="w-full h-auto rounded-xl my-5" /><figcaption>Original AI-generated editorial illustration of a family reviewing education savings.</figcaption></figure>
         <p><strong>Quick answer:</strong> A qualifying 529-to-Roth IRA rollover must go directly to the same beneficiary’s Roth IRA. Federal rules impose a $35,000 lifetime limit, a 15-year account requirement, a five-year contribution-aging restriction and an annual IRA contribution limit. The beneficiary also needs sufficient qualifying taxable compensation. For 2026, the general IRA limit is $7,500, reduced by other IRA contributions. State treatment needs a separate review.</p>
@@ -51,7 +51,8 @@ export default function Page() {
 
         <h2 id="annual-room">Calculate remaining 2026 IRA room</h2>
         <p>The IRS announced a <a href="https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500">$7,500 general IRA contribution limit for 2026</a>, with an additional $1,100 catch-up amount for eligible people age 50 or older. These are annual ceilings, not a promise that every beneficiary may transfer that much. Other IRA contributions and taxable compensation can reduce the amount available.</p>
-        <h3>Example: a graduate already contributing to a Roth</h3>
+        <h3>What changes for a transfer in 2027?</h3><p>The <a href="https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500">IRS kept the 2027 general IRA limit at $7,500</a>. For an eligible beneficiary under 50 who has at least that much qualifying compensation and makes $3,000 of 2027 IRA contributions, at most $4,500 of annual room remains for an eligible transfer before the $35,000 lifetime cap or the account’s eligible balance. Confirm the reporting year with both providers before moving money across year-end. The annual limit does not override the account-age or contribution-age tests.</p>
+                    <h3>Example: a graduate already contributing to a Roth</h3>
         <p>Assume a beneficiary under 50 has at least $7,500 of qualifying taxable compensation in 2026 and has already contributed $2,000 to an IRA for that year. The remaining annual room is $5,500. Even with $25,000 of otherwise eligible aged 529 funds and no previous rollovers, the annual test would limit this hypothetical transfer to $5,500. The unused lifetime allowance does not override the annual test.</p>
         <h3>Example: compensation is the tighter limit</h3>
         <p>Now assume qualifying taxable compensation is only $4,000 and existing IRA contributions are $1,000. Under those assumptions, remaining room is $3,000, not $6,500. Investment income or a family gift should not automatically be treated as compensation supporting the transfer. Have the receiving custodian confirm the applicable compensation rules and any special circumstances before money moves.</p>
@@ -82,7 +83,7 @@ export default function Page() {
 
         <h2 id="faq">529-to-Roth rollover FAQs</h2>
         {faqs.map(f => <section key={f.question}><h3>{f.question}</h3><p>{f.answer}</p></section>)}
-        <aside aria-label="Financial disclaimer"><p><strong>Educational disclaimer:</strong> Official sources checked November 12, 2026. Examples are hypothetical and assume all unstated eligibility tests are met. This is not individualized financial, investment, legal or tax advice. Confirm current federal guidance, state treatment and institution instructions before transferring funds.</p></aside>
+        <aside aria-label="Financial disclaimer"><p><strong>Educational disclaimer:</strong> Official sources checked December 6, 2026. Examples are hypothetical and assume all unstated eligibility tests are met. This is not individualized financial, investment, legal or tax advice. Confirm current federal guidance, state treatment and institution instructions before transferring funds.</p></aside>
       <ContextualInternalLinks currentSlug="529-to-roth-ira-rollover-rules" />
             </article>
     </div>

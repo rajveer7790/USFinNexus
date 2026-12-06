@@ -29,7 +29,7 @@ export const metadata: Metadata = completeEditorialMetadata({
 
 export default function BiweeklyVsSemimonthlyPayPage() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-11-18" dateModified="2026-11-18" authorName="USFinNexus Editorial Team" keywords={['biweekly vs semimonthly pay', '26 vs 24 paychecks', 'salary to paycheck', 'biweekly take home pay calculator']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-11-18" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" keywords={['biweekly vs semimonthly pay', '26 vs 24 paychecks', 'salary to paycheck', 'biweekly take home pay calculator']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <div className="max-w-4xl mx-auto py-7 sm:py-9"><Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/biweekly-vs-semimonthly-pay' }]} />
       <article className="prose prose-slate max-w-none">
@@ -93,6 +93,7 @@ export default function BiweeklyVsSemimonthlyPayPage() {
         <p>A calendar can occasionally contain 27 biweekly paydays depending on the first payday and the employer&apos;s schedule. Do not decide on your own whether annual salary should simply be divided by 27. Employers may use different lawful payroll approaches and should communicate how the extra payday affects gross pay and deductions. Use the official calendar and payroll notice.</p>
         <p>If the employer changes frequency during the year, reconcile year-to-date gross wages rather than multiplying a transition paycheck by 24 or 26. Partial periods, benefit catch-ups and one-time adjustments can make the first new check unrepresentative.</p>
 
+        <p><strong>Ask payroll before budgeting a 27th payment:</strong> On $78,000 annual gross pay, 26 equal checks are $3,000; 27 equal checks would be about $2,888.89 if the employer divides the same salary across all 27. Whether the employer adjusts the amount, and whether deductions apply to the extra date, depends on its payroll policy. The <a href="https://www.irs.gov/publications/p15t">IRS withholding tables</a> use a standard 26-period biweekly and 24-period semimonthly convention; they do not settle how your employer allocates salary.</p>
         <h2>Paycheck comparison checklist</h2>
         <ul>
           <li>Annual base salary or hourly rate and expected hours</li>

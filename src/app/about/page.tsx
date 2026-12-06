@@ -67,7 +67,7 @@ export default function AboutPage() {
                         <ul className="list-none space-y-2">
                             {[
                                 ['Mortgage consumer guidance', 'Consumer Financial Protection Bureau (consumerfinance.gov) for mortgage and ability-to-repay guidance'],
-                                ['2026 conforming loan limit', 'FHFA baseline one-unit limit of $832,750; high-cost limits vary by area and can reach $1,249,125'],
+                                ['Conforming loan limits', 'FHFA baseline one-unit limit of $832,750 for 2026 and $855,400 for 2027. County limits can differ.'],
                                 ['2026 FHA limits', 'HUD one-unit national floor of $541,287 and standard high-cost ceiling of $1,249,125, with location-specific limits'],
                                 ['Federal income tax', 'IRS Revenue Procedure 2025-32 and related IRS 2026 tax guidance'],
                                 ['2026 Social Security wage base', 'Social Security Administration taxable maximum of $184,500'],
@@ -108,7 +108,7 @@ export default function AboutPage() {
                         <h2 className="text-lg font-bold mb-3" style={{ color: 'var(--color-text)' }}>
                             <span className="inline-flex items-center gap-2"><Database size={16} /> Editorial &amp; Update Standards</span>
                         </h2>
-                        <p className="mb-2">For year-dependent financial values, we aim to cite or identify authoritative sources and update the affected calculator when official figures change. We do not describe a calculator as government-approved or regulator-certified unless an official source expressly provides that status.</p>
+                        <p className="mb-2">For year-dependent financial values, we cite authoritative sources and label whether a rule applies to the calculator’s modeled year or a later planning year. If you spot a discrepancy, use our contact page and include the URL, applicable year and a non-sensitive example. We do not describe a calculator as government-approved or regulator-certified unless an official source expressly provides that status.</p>
                         <p>USFinNexus content is educational. A calculator can simplify a rule and may omit exceptions that matter to an individual borrower or taxpayer. Important decisions should be checked against the linked government source and, when appropriate, a qualified professional.</p>
                     </section>
 

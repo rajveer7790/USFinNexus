@@ -19,7 +19,7 @@ export const metadata: Metadata = {
         description: 'See how wages can temporarily reduce retirement or survivor benefits before full retirement age, with official 2026 limits and examples.',
         url: URL,
         publishedTime: '2026-07-29',
-        modifiedTime: '2026-07-29',
+        modifiedTime: '2026-12-06',
         images: [{ url: IMAGE, width: 1200, height: 630, alt: 'Older American worker reviewing a paycheck and retirement benefit documents at a desk' }],
     },
     twitter: {
@@ -65,7 +65,7 @@ export default function SocialSecurityEarningsTest2026Page() {
                 description="A practical guide to the 2026 Social Security retirement earnings test for people who claim benefits and continue working."
                 url={URL}
                 datePublished="2026-07-29"
-                dateModified="2026-07-29"
+                dateModified="2026-12-06"
                 authorName="USFinNexus Editorial Team"
                 image={IMAGE}
                 keywords={[
@@ -99,7 +99,7 @@ export default function SocialSecurityEarningsTest2026Page() {
 
             <article>
                 <header className="mx-auto mb-8 max-w-4xl">
-                    <p className="text-sm font-black uppercase tracking-[0.2em] text-blue-700">Retirement benefits • Updated July 29, 2026</p>
+                    <p className="text-sm font-black uppercase tracking-[0.2em] text-blue-700">Retirement benefits • Updated December 6, 2026</p>
                     <h1 className="mt-3 text-4xl font-black tracking-tight text-slate-950 sm:text-5xl">
                         Social Security Earnings Test 2026: How Working Changes Your Benefits
                     </h1>
@@ -141,6 +141,7 @@ export default function SocialSecurityEarningsTest2026Page() {
                     </div>
                     <p>The test applies when a person receives Social Security retirement or survivor benefits before full retirement age and has work earnings. It does not mean a beneficiary is prohibited from working, and it is not the same as income taxation of Social Security benefits.</p>
 
+                    <h3>Which limits apply if you work in 2027?</h3><p>Use <a href="https://www.ssa.gov/OACT/COLA/rtea.html">SSA’s 2027 earnings-test schedule</a> for 2027 wages: $25,560 if you are below full retirement age all year, or $67,920 for earnings before the month you reach full retirement age in 2027. For example, at $30,000 of wages while under full retirement age all year, the estimated reduction is $2,760 under the 2026 limit, versus $2,220 under the 2027 limit. Starting in your full-retirement-age month the earnings test no longer applies.</p>
                     <h2>Example 1: under full retirement age all year</h2>
                     <p>Suppose a worker receives $1,500 per month in retirement benefits, or $18,000 for the year, and earns $34,480 from a job during 2026. Earnings are $10,000 above the $24,480 limit. At $1 withheld for every $2 above the limit, the calculated withholding is $5,000.</p>
                     <p>SSA generally withholds whole monthly payments until the required amount is covered and then adjusts as applicable; it does not necessarily trim every check by the same fraction. The timing can therefore affect monthly cash flow even when the annual calculation is understood. Report expected earnings changes promptly instead of waiting for SSA to reconcile reported wages later.</p>

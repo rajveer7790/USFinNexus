@@ -19,7 +19,7 @@ export const metadata: Metadata = {
         description: 'A practical guide to 2026 prescription-drug costs, catastrophic coverage and the Medicare Prescription Payment Plan.',
         url: URL,
         publishedTime: '2026-08-11',
-        modifiedTime: '2026-08-11',
+        modifiedTime: '2026-12-06',
         images: [{ url: IMAGE, width: 1200, height: 630, alt: 'Retired American woman and adult daughter comparing prescription drug costs at home' }],
     },
     twitter: {
@@ -42,13 +42,13 @@ const faqs = [
 export default function MedicarePartDCosts2026Page() {
     return (
         <main id="main-content" className="mx-auto max-w-5xl px-4 py-8 sm:px-6">
-            <ArticleSchema title="Medicare Part D Costs 2026: Deductible, Coverage and $2,100 Cap" description="Official 2026 Medicare Part D deductible, out-of-pocket cap, coverage stages, insulin rules, Extra Help and payment-plan guidance." url={URL} datePublished="2026-08-11" dateModified="2026-08-11" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['Medicare Part D costs 2026', 'Medicare Part D out of pocket maximum 2026', 'Part D deductible 2026', 'Medicare prescription payment plan 2026', 'Medicare drug coverage 2026', 'Part D catastrophic coverage']} />
+            <ArticleSchema title="Medicare Part D Costs 2026: Deductible, Coverage and $2,100 Cap" description="Official 2026 Medicare Part D deductible, out-of-pocket cap, coverage stages, insulin rules, Extra Help and payment-plan guidance." url={URL} datePublished="2026-08-11" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['Medicare Part D costs 2026', 'Medicare Part D out of pocket maximum 2026', 'Part D deductible 2026', 'Medicare prescription payment plan 2026', 'Medicare drug coverage 2026', 'Part D catastrophic coverage']} />
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((faq) => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) }) }} />
 
             <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: 'Medicare Part D Costs 2026', item: '/blog/medicare-part-d-costs-2026' }]} />
             <article>
                 <header className="mx-auto mb-8 max-w-4xl">
-                    <p className="text-sm font-black uppercase tracking-[0.2em] text-blue-700">Medicare & Retirement • Updated August 11, 2026</p>
+                    <p className="text-sm font-black uppercase tracking-[0.2em] text-blue-700">Medicare & Retirement • Updated December 6, 2026</p>
                     <h1 className="mt-3 text-4xl font-black tracking-tight text-slate-950 sm:text-5xl">Medicare Part D Costs 2026: Deductible, Coverage and the $2,100 Cap</h1>
                     <p className="mt-5 text-xl leading-relaxed text-slate-600">The new drug-cost ceiling is valuable, but it is not a cap on premiums, noncovered prescriptions or every pharmacy purchase.</p>
                 </header>
@@ -73,6 +73,7 @@ export default function MedicarePartDCosts2026Page() {
                         </tbody></table>
                     </div>
 
+                    <h3>Budget separately for coverage in 2027</h3><p><a href="https://www.medicare.gov/health-drug-plans/part-d/basics/costs">Medicare lists a $2,400 cap for covered Part D drug spending in 2027</a>, up $300 from the 2026 cap. This does not mean every person will spend $300 more; drug prices, the plan’s formulary, cost sharing and pharmacy network can change. Premiums and purchases that are not covered do not become capped drug costs. Compare using the same medication list, dosage and pharmacy for each plan.</p>
                     <h2>How the 2026 Part D benefit stages work</h2>
                     <h3>1. Deductible stage</h3>
                     <p>A plan may require the enrollee to pay the negotiated cost of covered prescriptions until the deductible is met. The 2026 deductible cannot exceed $615, but some plans charge less, waive it or apply it only to higher drug tiers. A low premium does not guarantee a low deductible.</p>

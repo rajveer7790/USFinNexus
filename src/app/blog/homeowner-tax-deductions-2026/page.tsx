@@ -24,7 +24,7 @@ export default function HomeownerTaxDeductionsBlog() {
                 description="IRS-verified guide to tax-year 2026 SALT, mortgage-interest, mortgage-insurance and enhanced senior-deduction rules."
                 url="https://usfinnexus.com/blog/homeowner-tax-deductions-2026"
                 datePublished="2026-04-08"
-                dateModified="2026-08-09"
+                dateModified="2026-12-06"
                 authorName="USFinNexus Editorial Team"
                 keywords={['homeowner tax deductions 2026', 'SALT deduction 2026', 'PMI tax deductible', 'mortgage interest deduction', 'senior homeowner deduction', 'tax filing 2026', 'property tax deduction']}
             />
@@ -43,18 +43,18 @@ export default function HomeownerTaxDeductionsBlog() {
                         <div className="flex items-center text-sm text-gray-600 gap-4">
                             <span className="font-semibold text-blue-700">By {USFinNexusEditorialTeam.name}</span>
                             <span>·</span>
-                            <span>Updated for 2026 Tax Season</span>
+                            <span>Tax year 2026 • Updated December 6, 2026</span>
                             <span>·</span>
                             <span>15 min read</span>
                         </div>
                     </header>
 
                     <p className="lead text-2xl text-gray-700 mb-10 font-light leading-relaxed">
-                        Tax season is here, and if you own a home, you are sitting on deductions that could literally save you thousands of dollars. The 2025 tax year (which you file in 2026) brought massive legislative changes that directly benefit homeowners.
+                        This guide covers federal tax year 2026, generally reported on a return filed in 2027. Start by comparing eligible itemized deductions with the applicable standard deduction.
                     </p>
 
                     <p>
-                        For tax year 2026, the federal SALT deduction limit is <strong>$40,400</strong> for most filing statuses other than married filing separately. The IRS also confirms that mortgage-insurance premiums are <strong>not currently deductible</strong>, while an enhanced deduction of up to <strong>$6,000 per eligible person age 65 or older</strong> may apply regardless of homeownership.
+                        For tax year 2026, the federal SALT deduction limit is <strong>$40,400</strong> for most filing statuses other than married filing separately. Qualified mortgage insurance can again count as qualified residence interest for eligible itemizers in 2026, while an enhanced deduction of up to <strong>$6,000 per eligible person age 65 or older</strong> may apply regardless of homeownership.
                     </p>
                     <p>
                         However, you cannot simply claim these deductions automatically. You must understand how they work, how they interact with the standard deduction, and whether you meet the strict IRS income thresholds. This comprehensive guide walks you through every single homeowner tax deduction available in 2026, who exactly qualifies, and how to make sure you are not leaving thousands of dollars in the government's pockets.
@@ -67,7 +67,7 @@ export default function HomeownerTaxDeductionsBlog() {
                             <DollarSign className="w-6 h-6" /> When Is the April 15 Tax Deadline?
                         </h2>
                         <p className="text-emerald-900 mb-0">
-                            The federal tax filing deadline for the 2025 tax year is <strong>April 15, 2026</strong>. If you need more time to gather your mortgage documents or energy credit receipts, you can easily file Form 4868 for an automatic six-month extension. However, any actual taxes owed must still be paid by April 15 to avoid steep IRS penalties and compounding interest.
+                            For most calendar-year federal individual returns, the 2026 filing deadline is <strong>April 15, 2027</strong>. A timely Form 4868 extension generally extends filing time, not time to pay. Confirm disaster relief and other special deadlines with the IRS.
                         </p>
                     </div>
 
@@ -85,7 +85,7 @@ export default function HomeownerTaxDeductionsBlog() {
                         <br/>2. "Itemize" your deductions (meaning you manually add up your mortgage interest, property taxes, charitable donations, etc., and claim that combined total).
                     </p>
                     <p>
-                        <strong>You should only itemize if your total itemized deductions exceed the standard deduction.</strong> For 2025 (filing in 2026), the incredibly high standard deduction amounts are:
+                        <strong>Compare your eligible itemized total with the standard deduction.</strong> Some taxpayers cannot take the standard deduction, including a married-filing-separately taxpayer whose spouse itemizes. The 2026 basic amounts include:
                     </p>
 
                     <div className="overflow-hidden rounded-xl border border-gray-200 my-8 shadow-sm not-prose">
@@ -170,7 +170,7 @@ export default function HomeownerTaxDeductionsBlog() {
                         This one is a big deal for first-time buyers who put down less than 20%.
                     </p>
                     <p>
-                        No. Current IRS Publication 936 states that the itemized deduction for mortgage-insurance premiums has expired. You <strong>cannot currently claim PMI premiums</strong> as an itemized deduction.
+                        Potentially. The <a href="https://www.irs.gov/irm/part21/irm_21-006-004r">IRS confirms</a> the federal itemized deduction for qualified mortgage insurance was unavailable for 2022–2025 and reinstated for tax years beginning after December 31, 2025. Premiums must meet the qualified-residence acquisition-debt rules and applicable income limitations.
                     </p>
                     <p>
                         Do not add conventional PMI, FHA MIP or similar insurance costs to mortgage interest solely because they appear on a housing statement. Use the current Form 1098, Schedule A instructions and IRS Publication 936 when preparing a return.
@@ -179,7 +179,7 @@ export default function HomeownerTaxDeductionsBlog() {
                     <div className="bg-red-50 p-6 rounded-xl border border-red-200 my-8">
                         <p className="text-red-900 text-sm m-0 flex gap-2">
                             <AlertTriangle className="w-5 h-5 shrink-0" />
-                            <strong>Current-rule note:</strong> Historic PMI phaseout thresholds do not revive an expired deduction. Verify future legislation and the current-year IRS instructions before filing.
+                            <strong>Tax-year check:</strong> A 2025 edition of Publication 936 does not resolve a 2026 deduction. Check <a href="https://uscode.house.gov/us/usc/119-124/t26/s163/">26 U.S.C. §163</a>, the applicable filing-year instructions, and your loan records.
                         </p>
                     </div>
 
@@ -223,23 +223,8 @@ export default function HomeownerTaxDeductionsBlog() {
                     </h2>
 
                     <p>
-                        If you installed energy-efficient upgrades in 2025, you qualify for tax credits. <strong>Tax credits are far more valuable than deductions.</strong> A deduction reduces your taxable income, but a credit reduces your actual tax bill dollar-for-dollar. A $2,000 credit saves you exactly $2,000 in taxes.
+                        <a href="https://www.irs.gov/instructions/i5695">IRS Form 5695 guidance</a> distinguishes the two expired federal credits. The energy-efficient home improvement credit generally does not apply to property placed in service after December 31, 2025. The residential clean energy credit generally does not apply to expenditures treated as made after that date; prepaying in 2025 does not make an installation completed in 2026 qualify. An eligible unused residential clean energy credit from a prior year may still carry forward. Keep dated invoices and installation records to distinguish a carryforward from a new claim.
                     </p>
-
-                    <ul className="space-y-4 my-8">
-                        <li className="flex items-start gap-3">
-                            <Target className="w-6 h-6 text-emerald-500 shrink-0 mt-1" />
-                            <div>
-                                <strong>Residential Clean Energy Credit:</strong> Covers 30% of the cost for installing solar panels, solar water heaters, and geothermal heat pumps. There is no annual maximum limit on this credit.
-                            </div>
-                        </li>
-                        <li className="flex items-start gap-3">
-                            <Target className="w-6 h-6 text-emerald-500 shrink-0 mt-1" />
-                            <div>
-                                <strong>Energy Efficient Home Improvement Credit:</strong> Provides up to $3,200 per year for qualifying improvements like high-end insulation, energy-efficient windows, exterior doors, and modern electric heat pumps.
-                            </div>
-                        </li>
-                    </ul>
 
                     <hr className="my-10 border-gray-200" />
 

@@ -68,6 +68,7 @@ export default function BlogPost() {
                     The truth is, 0% APR is rarely "free money." It is a highly engineered marketing tool used by automotive manufacturers to move specific inventory, and it almost always comes with a massive, hidden trade-off. Before you walk into a dealership and sign away the next six years of your income, you need to understand exactly how captive finance companies operate, the stringent credit requirements involved, and the mathematical reality that taking a traditional bank loan often saves you more money.
                 </p>
 
+                <p><strong>Fast comparison:</strong> Ask for two written out-the-door quotes on the same vehicle: one with the 0% offer and one with the available cash rebate and outside financing. Hold the down payment and trade-in assumptions constant, then compare total scheduled payments plus cash paid at signing. A lower payment alone does not make the deal cheaper. See the <a href="https://www.consumerfinance.gov/consumer-tools/auto-loans/">CFPB auto-loan guide</a>.</p>
                 <h2 className="text-2xl font-bold mt-12 mb-4">What is a Captive Finance Company?</h2>
                 <p>
                     To understand 0% APR, you first have to understand who is offering it. Traditional banks (like Chase or Bank of America) and local credit unions do not offer 0% APR auto loans. They are in the business of lending money for profit, and in a market where the Federal Reserve benchmark rate is well above zero, lending money for free is a guaranteed path to bankruptcy.

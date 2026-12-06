@@ -27,7 +27,7 @@ export const metadata: Metadata = {
 };
 
 export default function Page() { return <>
-  <ArticleSchema title={title} description={description} url={url} datePublished="2026-10-12" dateModified="2026-10-12" authorName="USFinNexus Editorial Team" image={image} keywords={['bank impersonation scam 2026', 'fake bank fraud department call', 'move money to protect it scam', 'bank fraud alert text', 'recover scam bank transfer']} />
+  <ArticleSchema title={title} description={description} url={url} datePublished="2026-10-12" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" image={image} keywords={['bank impersonation scam 2026', 'fake bank fraud department call', 'move money to protect it scam', 'bank fraud alert text', 'recover scam bank transfer']} />
   <main className="max-w-4xl mx-auto px-4 py-8"><Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/bank-impersonation-scam-2026' }]} />
     <article className="prose prose-slate max-w-none">
       <p className="text-sm font-bold uppercase tracking-wider text-red-700">Fraud Prevention · Reviewed October 12, 2026</p>
@@ -73,6 +73,7 @@ export default function Page() { return <>
       <p>Use the number on the back of your physical card, a recent statement or the bank's verified website. If you received a suspicious text, do not tap its link. Open the banking app independently and check notifications. Ask the real bank whether the alert exists and whether any new payee, device, password reset or transfer appears.</p>
       <p>If the caller claimed a card charge was fraudulent, a real bank can close the card and issue a replacement without asking you to send money elsewhere. If the concern is an account takeover, the bank can restrict the account through its own systems.</p>
 
+      <p><strong>Example:</strong> A caller claims there is a $1,900 wire and asks you to move your balance to a “safe” account. Even if the caller correctly names your bank and shows a familiar phone number, end the call without moving money. Call the number on your card and ask the real bank to check for a pending wire or recently added payee.</p>
       <h2>If you already transferred money: act in this order</h2>
       <h3>1. Contact the payment provider immediately</h3>
       <p>Tell the bank, wire service, payment app or crypto platform that the payment was induced by fraud. Ask for the fraud department and request a recall, reversal, recipient freeze or beneficiary-bank notification. Use accurate language: explain that an impersonator deceived you. Do not wait for a police report before making the first call.</p>

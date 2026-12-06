@@ -19,7 +19,7 @@ export const metadata: Metadata = {
         description: 'Use the official 2026 limits to understand qualified adoption expenses, the MAGI phaseout, special-needs rules and when to claim the credit.',
         url: URL,
         publishedTime: '2026-08-16',
-        modifiedTime: '2026-08-16',
+        modifiedTime: '2026-12-06',
         images: [{ url: IMAGE, width: 1200, height: 630, alt: 'Prospective adoptive parents reviewing adoption expenses and family paperwork at home' }],
     },
     twitter: {
@@ -42,7 +42,7 @@ const faqs = [
 export default function AdoptionTaxCredit2026Page() {
     return (
         <main id="main-content" className="mx-auto max-w-5xl px-4 py-8 sm:px-6">
-            <ArticleSchema title="Adoption Tax Credit 2026: $17,670 Limit, Income Phaseout and Filing Guide" description="Official 2026 adoption tax credit limits, refundable amount, qualified expenses, special-needs rules, timing and Form 8839 filing steps." url={URL} datePublished="2026-08-16" dateModified="2026-08-16" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['adoption tax credit 2026', '2026 adoption credit income limit', 'Form 8839', 'qualified adoption expenses', 'adoption assistance exclusion', 'special needs adoption tax credit']} />
+            <ArticleSchema title="Adoption Tax Credit 2026: $17,670 Limit, Income Phaseout and Filing Guide" description="Official 2026 adoption tax credit limits, refundable amount, qualified expenses, special-needs rules, timing and Form 8839 filing steps." url={URL} datePublished="2026-08-16" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['adoption tax credit 2026', '2026 adoption credit income limit', 'Form 8839', 'qualified adoption expenses', 'adoption assistance exclusion', 'special needs adoption tax credit']} />
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((faq) => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) }) }} />
 
             <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: 'Adoption Tax Credit 2026', item: '/blog/adoption-tax-credit-2026' }]} />
@@ -74,6 +74,7 @@ export default function AdoptionTaxCredit2026Page() {
                     </div>
                     <p>These figures come from IRS Revenue Procedure 2025-32, which sets inflation-adjusted tax amounts for 2026. The credit is calculated per eligible child, not per return. A family adopting two eligible children may therefore have two separate maximums, but each child&apos;s expenses and the overall income and tax rules must still be applied correctly.</p>
 
+                    <p><strong>Which tax year applies?</strong> The $17,670 maximum is for tax year 2026. The IRS indexed the 2027 cap to $18,250; use the 2027 threshold only when your expenses are claimable in tax year 2027 under the relevant adoption-timing rules. A return filed in 2027 for 2026 still uses the 2026 rules. See <a href="https://www.irs.gov/irb/2026-48_irb">Revenue Procedure 2026-35</a>.</p>
                     <h2>What changed for the adoption credit?</h2>
                     <p>The adoption credit historically operated as a nonrefundable credit. A 2025 federal law added a refundable component of up to $5,000 for tax year 2025 and indexed that amount for inflation after 2025. The IRS set the 2026 refundable ceiling at $5,120. Refundable does not mean every adoption automatically produces a $5,120 refund: a taxpayer must first have an allowed credit after applying qualified-expense, special-needs and MAGI rules.</p>
                     <p>The rest of an allowed credit remains nonrefundable. It can reduce federal income tax to zero, but it does not by itself create an additional refund. Unused nonrefundable credit may generally be carried forward for up to five years. The IRS has also clarified that carryforwards from years before the refundable change do not become refundable merely because they are claimed on a later return.</p>

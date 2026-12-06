@@ -29,7 +29,7 @@ export default function BlogPost() {
             description="Why do millionaires refuse to pay down their mortgage principal? Learn the dangerous math behind Interest-Only loans and the Payment Shock trap."
             url="https://usfinnexus.com/blog/interest-only-mortgage-pros-cons"
             datePublished="2026-05-26"
-            dateModified="2026-05-26"
+            dateModified="2026-12-06"
             authorName="USFinNexus Editorial Team"
             keywords={['Mortgage', 'Investing', 'Real Estate', '2026']}
         />
@@ -62,7 +62,7 @@ export default function BlogPost() {
                     If you ask a wealthy real estate investor, they will say the exact opposite. They will actively fight to keep their mortgage balance as high as possible.
                 </p>
                 <p>
-                    To achieve this, the wealthy utilize a highly specialized financial tool that is widely considered too dangerous for the average consumer: <strong>The Interest-Only Mortgage</strong>. This is the exact loan structure that triggered the 2008 financial collapse, yet in 2026, it remains the ultimate cheat code for optimizing cash flow. Here is the terrifying math behind the loan.
+                    An interest-only mortgage can reduce the required early payment, but it does not reduce principal during that phase unless you make additional principal payments. Verify when the interest-only period ends and what replaces it.
                 </p>
 
                 <h2 className="text-2xl font-bold mt-12 mb-4">How Does an Interest-Only Mortgage Work?</h2>
@@ -73,7 +73,7 @@ export default function BlogPost() {
                     An <strong>Interest-Only (I/O) Mortgage</strong> legally alters that contract.
                 </p>
                 <p>
-                    For the first 5 to 10 years of the loan, the bank completely excuses you from paying the principal. Your monthly payment strictly covers the interest. Because you cut the principal out of the equation entirely, your mandatory monthly payment drops drastically.
+                    During the contract’s interest-only phase, the required loan payment covers interest rather than principal. Taxes, insurance and other costs still affect your housing bill.
                 </p>
 
                 <h3 className="text-xl font-bold mt-8 mb-3">Why Investors Love It: Cash Flow Arbitrage</h3>
@@ -81,13 +81,13 @@ export default function BlogPost() {
                     Imagine you buy a $1,000,000 house to rent out.
                 </p>
                 <p>
-                    If you take a standard mortgage, the monthly payment is $7,000. You rent the house out for $7,000. Your net cash flow is zero.
+                    Assume a $1,000,000 balance and a fixed 6.00% rate. For a fully amortizing 30-year loan, monthly principal and interest would be about $5,996. Taxes, insurance, maintenance and vacancies are excluded.
                 </p>
                 <p>
-                    If you take an Interest-Only mortgage, the monthly payment drops to $5,000. You still rent the house out for $7,000. You are now instantly generating <strong>$2,000 a month in pure, liquid cash flow</strong>.
+                    The interest-only portion would be $5,000 a month at 6.00%. A lower loan payment is not the same as rental profit; subtract other ownership costs and vacancy before comparing cash flow.
                 </p>
                 <p>
-                    Instead of letting that $2,000 get trapped inside the "equity" of the house, you take that liquid cash and aggressively invest it into the S&P 500 or use it to buy a second rental property. You are utilizing maximum leverage to compound your wealth faster.
+                    If you invest the difference, compare risk and liquidity rather than assuming a positive return or a future refinance.
                 </p>
 
                 <div className="card p-6 mb-8 border-l-4 border-red-500 bg-red-50">
@@ -100,7 +100,7 @@ export default function BlogPost() {
                                 <br/><br/>
                                 When Year 11 arrives, the bank forces you to start paying down the principal. But because you wasted the first 10 years, you now only have 20 years left to pay off the entire $1,000,000 balance. The bank mathematically compresses a 30-year loan into a 20-year window.
                                 <br/><br/>
-                                Your $5,000 monthly payment will instantly skyrocket to <strong>$8,500 a month</strong>. This sudden, violent increase is called <strong>Payment Shock</strong>. If you cannot afford the massive new payment, and you cannot refinance because your credit dropped, the bank will foreclose on your house.
+                                If the rate stays at 6.00% and you still owe $1,000,000 after ten years, amortizing it over the remaining twenty years raises monthly principal and interest to about $7,164. An adjustable rate, balloon or other contract term can change the result. Check the <a href="https://www.consumerfinance.gov/ask-cfpb/what-is-an-interest-only-loan-en-101/">CFPB’s interest-only guidance</a> and the exact note before relying on the illustrative payment.
                             </p>
                         </div>
                     </div>

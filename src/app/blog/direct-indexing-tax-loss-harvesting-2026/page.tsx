@@ -29,7 +29,7 @@ export default function BlogPost() {
             description="Why are wealthy investors abandoning traditional ETFs? Learn how Direct Indexing algorithms use micro-losses to generate massive tax deductions."
             url="https://usfinnexus.com/blog/direct-indexing-tax-loss-harvesting-2026"
             datePublished="2026-05-26"
-            dateModified="2026-05-26"
+            dateModified="2026-12-06"
             authorName="USFinNexus Editorial Team"
             keywords={['Investing', 'Taxes', 'Direct Indexing', '2026']}
         />
@@ -81,7 +81,7 @@ export default function BlogPost() {
                     <strong>Direct Indexing</strong> shatters the ETF wrapper. Instead of buying one share of VOO, your brokerage account uses algorithmic software to simultaneously buy fractional shares of <em>all 500 individual companies</em>.
                 </p>
                 <p>
-                    You own the exact same assets in the exact same proportions. Your portfolio will still go up 15%. But now, your account holds 500 separate, distinct positions.
+                    A direct-index portfolio owns individual securities rather than one fund. A manager may sample the index, and trades, individualized exclusions, tax lots and fees can cause returns to differ.
                 </p>
 
                 <h3 className="text-xl font-bold mt-8 mb-3">How Does Direct Indexing Unlock Tax-Loss Harvesting?</h3>
@@ -92,7 +92,7 @@ export default function BlogPost() {
                     Let's say the overall market is booming, but a specific airline stock in the S&P 500 crashes by 20% on a Tuesday. The algorithm instantly sells your fractional shares of that airline stock, capturing a real, legally recognized financial loss.
                 </p>
                 <p>
-                    The algorithm then instantly takes that cash and buys a <em>competitor's</em> airline stock to maintain your portfolio's balance (carefully navigating the IRS "Wash-Sale" rule).
+                    A replacement can change sector or company exposure and does not prove that the realized loss is currently deductible. Check the <a href="https://www.irs.gov/publications/p550">IRS 30-day rule</a> in both directions, including outside accounts, a spouse’s purchases and IRAs.
                 </p>
 
                 <div className="card p-6 mb-8 border-l-4 border-green-500 bg-green-50">
@@ -101,9 +101,7 @@ export default function BlogPost() {
                         <div>
                             <h3 className="font-bold mb-2">What Is the IRS Benefit of Direct Indexing?</h3>
                             <p className="text-sm m-0 text-gray-700">
-                                Over the course of the year, the software will harvest hundreds of these micro-losses across the 150 failing companies. By December, you might have generated <strong>$3,000 in harvested losses</strong>.
-                                <br/><br/>
-                                You can use those losses to offset capital gains on other investments (like selling real estate or crypto). Even better, the IRS allows you to use up to $3,000 of harvested losses to directly reduce your ordinary W-2 income. If you are in the 24% tax bracket, a $3,000 deduction instantly saves you <strong>$720 in cash on your tax return</strong>, even though your actual portfolio went up 15% that year!
+                                Suppose eligible sales leave an investor with $3,000 of net capital losses after offsetting gains. The federal deduction against other income is generally limited to $3,000 ($1,500 if married filing separately), with unused losses potentially carried forward. At an assumed 24% marginal rate, $3,000 of usable deduction could reduce federal income tax by about $720 before other effects. That is not a cash refund promise or a guarantee that the strategy beats an index fund.
                             </p>
                         </div>
                     </div>
@@ -131,7 +129,7 @@ export default function BlogPost() {
                     Historically, this strategy was impossible for regular people. Buying 500 individual stocks meant paying $500 in trading commissions every time you deposited a paycheck, and you needed millions of dollars just to afford one full share of the most expensive companies.
                 </p>
                 <p>
-                    In 2026, robo-advisors (like Wealthfront, Betterment, and Fidelity) execute these 500 trades for zero commission using fractional shares. However, Direct Indexing is still not for everyone.
+                    Compare management fees, minimums, available fractional trading, bid–ask spreads and tracking differences. Even commission-free orders do not make a managed strategy free or suitable.
                 </p>
 
                 <div className="overflow-x-auto my-8">

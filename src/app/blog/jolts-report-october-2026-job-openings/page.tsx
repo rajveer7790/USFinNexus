@@ -15,7 +15,7 @@ export const metadata: Metadata = completeEditorialMetadata({
   description,
   authors: [{ name: 'USFinNexus Editorial Team', url: 'https://usfinnexus.com/about' }],
   alternates: { canonical: url },
-  openGraph: { type: 'article', url, title, description, siteName: 'USFinNexus', publishedTime: '2026-12-01', modifiedTime: '2026-12-01', images: [{ url: `https://usfinnexus.com${image}`, width: 1200, height: 630, alt }] },
+  openGraph: { type: 'article', url, title, description, siteName: 'USFinNexus', publishedTime: '2026-12-01', modifiedTime: "2026-12-06", images: [{ url: `https://usfinnexus.com${image}`, width: 1200, height: 630, alt }] },
   twitter: { card: 'summary_large_image', title, description, images: [`https://usfinnexus.com${image}`] },
 });
 
@@ -157,7 +157,8 @@ export default function Page() {
       <YearChart />
       <p>A <strong>job opening</strong> is a position open on the last business day of the month that could start within 30 days and that the employer is actively trying to fill from outside. <strong>Hires</strong> are all additions to payrolls during the month. A <strong>quit</strong> is a voluntary departure other than retirement or transfer. <strong>Layoffs and discharges</strong> are departures started by the employer, including firings.</p>
 
-      <h2>Is the job market getting stronger or weaker?</h2>
+      <p><strong>Compare the time windows first:</strong> The <a href="https://www.bls.gov/jlt/jltfaq.htm">BLS JOLTS methodology</a> measures openings on the last business day of the month, but hires and separations across the whole month. Subtracting monthly hires from that one-day openings count does not measure the share of vacancies filled. Compare each series with its own prior readings and check the release vintage before comparing reported estimates.</p>
+        <h2>Is the job market getting stronger or weaker?</h2>
       <p>Demand for workers looks firmer than a year ago, while hiring has not picked up much. By our check of BLS data, the October openings level was <strong>the highest since May 2024</strong>, and the layoffs level was <strong>the lowest since June 2024</strong>. The <strong>hires rate</strong>, meaning hires as a share of employment, was 3.4%, unchanged from September and close to the 3.3% of a year earlier.</p>
       <TrendChart />
       <div className="overflow-x-auto">

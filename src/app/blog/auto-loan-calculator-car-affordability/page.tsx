@@ -65,6 +65,7 @@ export default function BlogPost() {
                     Before you step foot in a dealership, you must calculate your exact affordability limits. Here is the definitive guide to the 20/4/10 rule, the hidden costs of ownership, and why you must never let a car salesman ask you: <em>"So, what monthly payment are you looking for?"</em>
                 </p>
 
+                <p><strong>Start with all-in cost:</strong> A $550 monthly ceiling with a $130 insurance quote, $90 fuel budget and $55 maintenance reserve leaves $275 for the loan payment before parking or registration. Back into your financed amount from that payment and a real APR, not from the dealer’s maximum approval. See the <a href="https://www.consumerfinance.gov/consumer-tools/auto-loans/">CFPB auto-loan guide</a>.</p>
                 <h2 className="text-2xl font-bold mt-12 mb-4">What Is the Golden Standard: The 20/4/10 Rule?</h2>
                 <p>
                     Personal finance experts generally agree on one specific formula for buying a car without sabotaging your financial future: <strong>The 20/4/10 Rule</strong>.

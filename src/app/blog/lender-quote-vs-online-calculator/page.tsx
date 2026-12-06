@@ -30,7 +30,7 @@ export default function PostComponent() {
                 description="Understand why lender quotes differ from online calculators and what factors cause the variance."
                 url="https://usfinnexus.com/blog/lender-quote-vs-online-calculator"
                 datePublished="2026-05-26"
-                dateModified="2026-05-26"
+                dateModified="2026-12-06"
                 authorName="USFinNexus Editorial Team"
                 keywords={['lender quote', 'mortgage calculator', 'loan estimate']}
             />
@@ -92,16 +92,17 @@ export default function PostComponent() {
 
                     <h3 className="text-2xl font-bold mt-8 mb-4">What Is the Escrow Account for Taxes & Insurance?</h3>
                     <p>
-                        Lenders don't trust you to pay your property taxes and homeowners insurance once a year. If you default on your taxes, the county can seize the house, which destroys the bank's collateral.
+                        Escrow collects money for certain property bills such as taxes and homeowners insurance. Whether it applies depends on the loan and lender requirements.
                     </p>
                     <p>
-                        To protect themselves, lenders force you to pay 1/12th of your annual tax bill and 1/12th of your annual insurance bill every single month as part of your mortgage payment. They hold this money in an "Escrow Account" and pay the bills on your behalf.
+                        If your loan escrows taxes and insurance, the servicer generally collects estimated amounts as part of the mortgage payment and pays the bills from the escrow account. Escrow payments can change as costs and balances change.
                     </p>
                     <p>
-                        In a state like New Jersey or Texas, property taxes alone can add $800 to your monthly payment. Basic calculators assume your taxes are zero.
+                        Check the actual assessment and insurance quote. Some calculators include both; others estimate principal and interest only.
                     </p>
 
-                    <h3 className="text-2xl font-bold mt-8 mb-4">What Is Private Mortgage Insurance (PMI)?</h3>
+                    <p><strong>Reconcile the gap line by line:</strong> If the calculator shows $1,800 principal and interest and the Loan Estimate shows the same $1,800 plus $250 taxes and $100 insurance, the $350 gap is not an interest-rate difference. If no escrow is listed, budget taxes and insurance separately. Confirm the amount, rate, term and any mortgage insurance in the <a href="https://www.consumerfinance.gov/owning-a-home/loan-estimate/">CFPB Loan Estimate explainer</a>.</p>
+        <h3 className="text-2xl font-bold mt-8 mb-4">What Is Private Mortgage Insurance (PMI)?</h3>
                     <p>
                         If you told the lender you are only putting 5% down, they immediately added Private Mortgage Insurance (PMI) to your quote. PMI is a fee you pay to insure the bank in case you get foreclosed on. It adds anywhere from $100 to $300 to your monthly payment.
                     </p>

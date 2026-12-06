@@ -18,12 +18,12 @@ const faqs = [
 export const metadata: Metadata = {
   title: 'CD Maturity & Grace Period 2026: Avoid an Unwanted Renewal', description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-17', modifiedTime: '2026-10-17', images: [{ url: image, width: 1200, height: 630, alt: 'Saver reviewing envelopes beside a calendar and hourglass before a CD maturity deadline' }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-17', modifiedTime: '2026-12-06', images: [{ url: image, width: 1200, height: 630, alt: 'Saver reviewing envelopes beside a calendar and hourglass before a CD maturity deadline' }] },
   twitter: { card: 'summary_large_image', title, description, images: [image] },
 };
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-17" dateModified="2026-10-17" authorName="USFinNexus Editorial Team" keywords={['CD maturity grace period', 'CD automatic renewal', 'CD rollover', 'what happens when a CD matures']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-17" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" keywords={['CD maturity grace period', 'CD automatic renewal', 'CD rollover', 'what happens when a CD matures']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <main className="mx-auto max-w-4xl px-4 py-8"><Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/cd-maturity-grace-period-auto-renewal-2026' }]} />
     <article className="prose prose-slate max-w-none">
@@ -42,6 +42,7 @@ export default function Page() {
       <p>Ask for the exact final date, cutoff time and permitted method for giving instructions. Clarify how weekends and holidays affect the process. If a branch instruction and an online screen disagree, resolve the conflict before the window closes. Save written confirmation rather than relying only on a representative’s first name and your recollection of a phone call.</p>
       <h3>Use two reminders, with room to act</h3>
       <p>As a personal planning method, set one reminder before maturity to collect offers and a second before the bank’s confirmed action deadline. These reminders do not extend the bank’s window. Give yourself room to establish a destination account, verify transfer instructions and ask about availability of funds. If the money will pay a bill, work backward from the bill’s due date rather than assuming a same-day withdrawal will solve everything.</p>
+      <p><strong>Example:</strong> If your notice lists a December 29 maturity and a January 5 withdrawal deadline, ask whether an instruction submitted online on January 5 is sufficient or must already have processed. Save the bank’s written confirmation of cutoff time, processing and payout; do not assume a holiday extends the notice deadline.</p>
       <h2>What should the renewal notice tell you?</h2>
       <p><a href="https://www.consumerfinance.gov/rules-policy/regulations/1030/5/">Regulation DD, section 1030.5</a> sets notice requirements that vary with the CD’s term and renewal status. For automatically renewing accounts longer than one month, the general timing is at least 30 calendar days before maturity, with an alternative tied to the end of a qualifying grace period. The rule is not a promise that every account has a grace period of the same length.</p>
       <p>A renewal notice may arrive before the new rate is known. When relevant disclosures say the rate has not been determined, note when it will be available and how to obtain it. Do not fill the blank with your old APY. Review the new maturity date and changed terms too: a familiar account number does not make a different term harmless.</p>

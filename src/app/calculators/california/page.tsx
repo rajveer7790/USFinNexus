@@ -1,8 +1,6 @@
 import CalculatorBenchmarks from '@/components/CalculatorBenchmarks';
 import type { Metadata } from 'next';
 import ContextualInternalLinks from '@/components/ContextualInternalLinks';
-import nextDynamic from 'next/dynamic';
-import CalculatorSkeleton from '@/components/ui/CalculatorSkeleton';
 import CaliforniaSeoContent from './CaliforniaSeoContent';
 import SemrushIntentSection from '@/components/seo/SemrushIntentSection';
 
@@ -14,20 +12,20 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: 'California Mortgage Calculator 2026 — Prop 13, Jumbo Loans &',
-    description: 'Free California mortgage calculator. Includes Proposition 13 property tax protection, CA jumbo loan limits, and 2026 conforming limits for high-cost CA counties.',
+    title: 'California Mortgage Calculator: Prop 13 & Taxes',
+    description: 'Estimate California mortgage PITI with editable property tax, insurance and HOA inputs. Check Prop 13 reassessment and county loan limits separately.',
     alternates: { canonical: 'https://usfinnexus.com/calculators/california' },
     openGraph: {
         type: 'website',
-        title: 'California Mortgage Calculator 2026 — Prop 13, Jumbo Loans & Taxes',
-        description: 'CA-specific mortgage calculator with Prop 13 property tax protection and high-cost county jumbo loan limits.',
+        title: 'California Mortgage Calculator: Prop 13 & Taxes',
+        description: 'Estimate California mortgage PITI with editable property tax, insurance and HOA inputs. Check Prop 13 reassessment and county loan limits separately.',
         url: 'https://usfinnexus.com/calculators/california',
-        images: [{ url: 'https://usfinnexus.com/icon-512.png', width: 512, height: 512, alt: 'California Mortgage Calculator 2026 — USFinNexus' }],
+        images: [{ url: 'https://usfinnexus.com/icon-512.png', width: 512, height: 512, alt: 'California Mortgage Calculator — USFinNexus' }],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'California Mortgage Calculator 2026 — Prop 13, Jumbo Loans & Taxes',
-        description: 'CA mortgage calculator with Prop 13 taxes, jumbo loan limits, and 2026 high-cost county limits.',
+        title: 'California Mortgage Calculator: Prop 13 & Taxes',
+        description: 'Estimate California mortgage PITI with editable property tax, insurance and HOA inputs. Check Prop 13 reassessment and county loan limits separately.',
         images: ['https://usfinnexus.com/icon-512.png'],
     },
 };
@@ -36,11 +34,11 @@ export default function CaliforniaPage() {
     return (
         <div className="max-w-7xl mx-auto px-4 py-8">
             <WebApplicationSchema
-                name="California Mortgage Calculator 2026"
-                description="Free California mortgage calculator with Prop 13 tax limits and jumbo loan thresholds for 2026."
+                name="California Mortgage Calculator"
+                description="Estimate California mortgage PITI with editable property tax, insurance and HOA inputs. Check Prop 13 reassessment and county loan limits separately."
                 url="https://usfinnexus.com/calculators/california"
             />
-            <Breadcrumbs items={[{ name: 'Calculators', item: '/#calculators' }, { name: 'California Mortgage', item: '/calculators/california' }]} />
+            <Breadcrumbs items={[{ name: 'Calculators', item: '/calculators' }, { name: 'California Mortgage', item: '/calculators/california' }]} />
                 <MortgageCalculator initialState="CA" heading="California Mortgage Calculator" intro="Model a California mortgage using your own tax and insurance assumptions." />
             <CaliforniaSeoContent />
             <SemrushIntentSection slug="california" />

@@ -29,7 +29,7 @@ export default function PostComponent() {
                 description="Jumbo loans finance homes above the conventional loan limit. See rates, requirements, and when they apply."
                 url="https://usfinnexus.com/blog/jumbo-mortgages-over-loan-limit"
                 datePublished="2026-05-26"
-                dateModified="2026-05-26"
+                dateModified="2026-12-06"
                 authorName="USFinNexus Editorial Team"
                 keywords={['jumbo loan', 'conforming limit', 'luxury real estate']}
             />
@@ -84,16 +84,9 @@ export default function PostComponent() {
                     </p>
 
                     <div className="bg-slate-50 p-8 rounded-2xl border border-slate-200 my-8 shadow-sm">
-                        <h3 className="text-xl font-bold mb-4 text-navy-900 border-b pb-2">The 2026 Loan Limits</h3>
-                        <p className="mb-4">The Federal Housing Finance Agency (FHFA) adjusts these limits every year based on housing prices.</p>
-                        <ul className="space-y-4 text-slate-800">
-                            <li>
-                                <strong>Standard Areas:</strong> In most of the U.S., the baseline limit for a single-family home is roughly <strong>$800,000</strong>. If you need a loan for $800,001, you must get a Jumbo Loan.
-                            </li>
-                            <li>
-                                <strong>High-Cost Areas:</strong> In notoriously expensive housing markets (like San Francisco, Honolulu, or Washington D.C.), the government grants an exception. The "high-cost" conforming limit can be as high as <strong>$1.2 Million</strong> before you cross into Jumbo territory.
-                            </li>
-                        </ul>
+                        <h3 className="text-xl font-bold mb-4">One-unit conforming limits: 2026 and 2027</h3>
+                        <div className="overflow-x-auto"><table><caption>FHFA baseline and ordinary high-cost ceiling</caption><thead><tr><th scope="col">Year</th><th scope="col">Baseline</th><th scope="col">Ordinary ceiling</th></tr></thead><tbody><tr><th scope="row">2026</th><td>$832,750</td><td>$1,249,125</td></tr><tr><th scope="row">2027</th><td>$855,400</td><td>$1,283,100</td></tr></tbody></table></div>
+                        <p>An $850,000 loan exceeds the one-unit 2026 baseline but falls below the 2027 baseline. It might already be inside the 2026 conforming limit in a higher-cost county. Check applicable year, county, units and special jurisdictions in the <a href="https://www.fhfa.gov/data/conforming-loan-limit">FHFA lookup</a>, then confirm delivery timing with the lender. The purchase price itself does not determine whether the loan is jumbo.</p>
                     </div>
 
                     <h2 className="text-3xl font-bold mt-16 mb-6 text-navy-900 flex items-center gap-3">

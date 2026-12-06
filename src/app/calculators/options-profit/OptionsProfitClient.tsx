@@ -3,7 +3,7 @@
 import React, { useState, useMemo } from 'react';
 import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip as RechartsTooltip, ResponsiveContainer, ReferenceLine } from 'recharts';
 
-type OptionsChartPoint = { price: number; profit: number };
+import { calculateExpirationPayoff } from "./expiration-payoff";
 type OptionsTooltipProps = { active?: boolean; payload?: Array<{ value?: number | string }>; label?: number | string };
 
 export default function OptionsProfitClient() {
@@ -13,61 +13,8 @@ export default function OptionsProfitClient() {
     const [premium, setPremium] = useState<number>(3.50);
     const [contracts, setContracts] = useState<number>(1);
 
-    const { chartData, maxProfit, maxLoss, breakEven } = useMemo(() => {
-        const numShares = contracts * 100;
-        const totalPremium = premium * numShares;
-
-        const data: OptionsChartPoint[] = [];
-        let calculatedMaxProfit: number | string = 0;
-        let calculatedMaxLoss: number | string = 0;
-        let calculatedBreakEven = 0;
-
-        // Generate a range of stock prices around the current price for the chart
-        const startPrice = Math.max(0, stockPrice * 0.5);
-        const endPrice = stockPrice * 1.5;
-        const step = (endPrice - startPrice) / 50;
-
-        for (let i = 0; i <= 50; i++) {
-            const p = startPrice + i * step;
-            let profit = 0;
-
-            if (strategy === 'long_call') {
-                // Buy Call
-                profit = (Math.max(0, p - strikePrice) * numShares) - totalPremium;
-            } else if (strategy === 'short_call') {
-                // Sell Call (Naked)
-                profit = totalPremium - (Math.max(0, p - strikePrice) * numShares);
-            } else if (strategy === 'long_put') {
-                // Buy Put
-                profit = (Math.max(0, strikePrice - p) * numShares) - totalPremium;
-            } else if (strategy === 'short_put') {
-                // Sell Put (Cash Secured)
-                profit = totalPremium - (Math.max(0, strikePrice - p) * numShares);
-            }
-
-            data.push({ price: Number(p.toFixed(2)), profit: Number(profit.toFixed(2)) });
-        }
-
-        if (strategy === 'long_call') {
-            calculatedMaxProfit = 'Unlimited';
-            calculatedMaxLoss = totalPremium;
-            calculatedBreakEven = strikePrice + premium;
-        } else if (strategy === 'short_call') {
-            calculatedMaxProfit = totalPremium;
-            calculatedMaxLoss = 'Unlimited';
-            calculatedBreakEven = strikePrice + premium;
-        } else if (strategy === 'long_put') {
-            calculatedMaxProfit = (strikePrice * numShares) - totalPremium; // Max profit is if stock goes to 0
-            calculatedMaxLoss = totalPremium;
-            calculatedBreakEven = strikePrice - premium;
-        } else if (strategy === 'short_put') {
-            calculatedMaxProfit = totalPremium;
-            calculatedMaxLoss = (strikePrice * numShares) - totalPremium;
-            calculatedBreakEven = strikePrice - premium;
-        }
-
-        return { chartData: data, maxProfit: calculatedMaxProfit, maxLoss: calculatedMaxLoss, breakEven: calculatedBreakEven };
-    }, [strategy, stockPrice, strikePrice, premium, contracts]);
+    const result = useMemo(() => calculateExpirationPayoff(strategy, stockPrice, strikePrice, premium, contracts),
+        [strategy, stockPrice, strikePrice, premium, contracts]);
 
     const CustomTooltip = ({ active, payload, label }: OptionsTooltipProps) => {
         if (active && payload && payload.length) {
@@ -112,17 +59,17 @@ export default function OptionsProfitClient() {
                         <div className="grid grid-cols-2 gap-4">
                             <div>
                                 <label htmlFor="optionsprofit-current-stock" className="block text-sm font-medium text-gray-700 mb-1">Current Stock $</label>
-                                <input id="optionsprofit-current-stock" type="number" step="0.01" value={stockPrice} onChange={(e) => setStockPrice(Number(e.target.value))} className="w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500" />
+                                <input id="optionsprofit-current-stock" type="number" min="0" step="0.01" value={stockPrice} onChange={(e) => setStockPrice(Number(e.target.value))} className="w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500" />
                             </div>
                             <div>
                                 <label htmlFor="optionsprofit-strike-price" className="block text-sm font-medium text-gray-700 mb-1">Strike Price $</label>
-                                <input id="optionsprofit-strike-price" type="number" step="0.01" value={strikePrice} onChange={(e) => setStrikePrice(Number(e.target.value))} className="w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500" />
+                                <input id="optionsprofit-strike-price" type="number" min="0" step="0.01" value={strikePrice} onChange={(e) => setStrikePrice(Number(e.target.value))} className="w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500" />
                             </div>
                         </div>
                         <div className="grid grid-cols-2 gap-4">
                             <div>
                                 <label htmlFor="optionsprofit-premium-cost" className="block text-sm font-medium text-gray-700 mb-1">Premium/Cost $</label>
-                                <input id="optionsprofit-premium-cost" type="number" step="0.01" value={premium} onChange={(e) => setPremium(Number(e.target.value))} className="w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500" />
+                                <input id="optionsprofit-premium-cost" type="number" min="0" step="0.01" value={premium} onChange={(e) => setPremium(Number(e.target.value))} className="w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500" />
                             </div>
                             <div>
                                 <label htmlFor="optionsprofit-contracts" className="block text-sm font-medium text-gray-700 mb-1">Contracts</label>
@@ -130,35 +77,35 @@ export default function OptionsProfitClient() {
                             </div>
                         </div>
                         <div className="bg-blue-50 p-3 rounded border border-blue-100 text-sm text-blue-800">
-                            <strong>Note:</strong> 1 Contract = 100 Shares. Total premium paid/received is ${(premium * contracts * 100).toFixed(2)}.
+                            <strong>Assumption:</strong> Standard 100-share contract, no commissions or fees. {result && `Total premium: $${result.totalPremium.toFixed(2)}.`}
                         </div>
                     </div>
                 </div>
 
-                <div className="lg:col-span-2 space-y-6">
+                {result ? <div className="lg:col-span-2 space-y-6">
                     <div className="grid grid-cols-3 gap-4">
                         <div className="p-4 bg-green-50 rounded-lg border border-green-200 shadow-sm">
                             <p className="text-sm font-medium text-gray-600 mb-1">Max Profit</p>
                             <p className="text-xl font-bold text-green-700">
-                                {typeof maxProfit === 'number' ? `$${maxProfit.toLocaleString('en-US')}` : maxProfit}
+                                {typeof result.maxProfit === 'number' ? `$${result.maxProfit.toLocaleString('en-US')}` : result.maxProfit}
                             </p>
                         </div>
                         <div className="p-4 bg-red-50 rounded-lg border border-red-200 shadow-sm">
                             <p className="text-sm font-medium text-gray-600 mb-1">Max Loss</p>
                             <p className="text-xl font-bold text-red-700">
-                                {typeof maxLoss === 'number' ? `$${maxLoss.toLocaleString('en-US')}` : maxLoss}
+                                {typeof result.maxLoss === 'number' ? `$${result.maxLoss.toLocaleString('en-US')}` : result.maxLoss}
                             </p>
                         </div>
                         <div className="p-4 bg-gray-50 rounded-lg border border-gray-200 shadow-sm">
                             <p className="text-sm font-medium text-gray-600 mb-1">Break-Even Point</p>
-                            <p className="text-xl font-bold text-gray-900">${breakEven.toFixed(2)}</p>
+                            <p className="text-xl font-bold text-gray-900">{result.breakEven === null ? 'None at nonnegative prices' : `$${result.breakEven.toFixed(2)}`}</p>
                         </div>
                     </div>
 
                     <div className="bg-gray-50 p-6 rounded-xl border border-gray-200 h-96 relative">
                         <h3 className="text-lg font-semibold text-gray-800 mb-4">P&L at Expiration</h3>
                         <ResponsiveContainer width="100%" height="100%">
-                            <LineChart data={chartData} margin={{ top: 5, right: 20, left: 20, bottom: 20 }}>
+                            <LineChart data={result.chartData} margin={{ top: 5, right: 20, left: 20, bottom: 20 }}>
                                 <CartesianGrid strokeDasharray="3 3" vertical={false} />
                                 <XAxis
                                     dataKey="price"
@@ -174,19 +121,19 @@ export default function OptionsProfitClient() {
                                 <RechartsTooltip content={<CustomTooltip />} />
                                 <ReferenceLine y={0} stroke="#64748b" strokeWidth={2} />
                                 <ReferenceLine x={currentStockPriceMarker(stockPrice)} stroke="#3b82f6" strokeDasharray="3 3" label={{ position: 'top', value: 'Current Price', fill: '#3b82f6', fontSize: 12 }} />
-                                <ReferenceLine x={breakEven} stroke="#10b981" strokeDasharray="3 3" label={{ position: 'top', value: 'Break-Even', fill: '#10b981', fontSize: 12 }} />
+                                {result.breakEven !== null && <ReferenceLine x={result.breakEven} stroke="#10b981" strokeDasharray="3 3" label={{ position: 'top', value: 'Break-Even', fill: '#10b981', fontSize: 12 }} />}
 
                                 <Line
-                                    type="monotone"
+                                    type="linear"
                                     dataKey="profit"
-                                    stroke={chartData.length > 0 && chartData[chartData.length - 1].profit > chartData[0].profit ? "#10b981" : "#3b82f6"}
+                                    stroke={result.chartData.length > 0 && result.chartData[result.chartData.length - 1].profit > result.chartData[0].profit ? "#10b981" : "#3b82f6"}
                                     strokeWidth={3}
                                     dot={false}
                                 />
                             </LineChart>
                         </ResponsiveContainer>
                     </div>
-                </div>
+                </div> : <p className="lg:col-span-2 rounded-lg border border-amber-200 bg-amber-50 p-4 text-sm" role="status">Enter positive stock and strike prices, a nonnegative premium, and a whole number of contracts.</p>}
             </div>
         </div>
     );

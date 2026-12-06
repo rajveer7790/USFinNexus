@@ -40,7 +40,7 @@ export default function ContactPage() {
                     </div>
                     <h2 className="text-lg font-bold mb-2" style={{ color: 'var(--color-text)' }}>Email Us</h2>
                     <p className="text-sm mb-4 leading-relaxed" style={{ color: 'var(--color-text-muted)' }}>
-                        For corrections, include the affected URL and the issue. Never send SSNs, account numbers, tax returns or login credentials.
+                        For corrections, send the affected URL, what you expected and what you saw. Include a public source or non-sensitive example if it helps. Never send SSNs, account numbers, tax returns or login credentials.
                     </p>
                     <a href="mailto:contact@usfinnexus.com" className="text-sm font-bold text-blue-700">contact@usfinnexus.com</a>
                 </div>
@@ -62,7 +62,7 @@ export default function ContactPage() {
                     <p className="mb-2">Before reaching out, you might want to check our frequently asked questions:</p>
                     <ul className="list-disc pl-5 space-y-1 mt-2">
                         <li><strong>Are your calculators really free?</strong> Yes! All our core calculators and tools are 100% free with no hidden fees.</li>
-                        <li><strong>Do you sell my data?</strong> Absolutely not. We do not collect personal data on our calculators, nor do we sell it to lenders.</li>
+                        <li><strong>Do you sell my data?</strong> Core calculators do not ask you to submit a lender lead. See our <Link href="/privacy">Privacy Policy</Link> for advertising, hosting logs and information you choose to share.</li>
                         <li><strong>Can I suggest a new calculator?</strong> We welcome suggestions! Please email us your ideas.</li>
                     </ul>
                 </section>

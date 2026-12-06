@@ -8,46 +8,19 @@ export default function CaliforniaSeoContent() {
                     Buying a Home in California: Jumbo Loans and Prop 13
                 </h2>
                 <p className="lead text-xl text-gray-600">
-                    The California housing market is notoriously expensive, meaning buyers often need specialized &quot;Jumbo&quot; mortgages to secure a home. However, California also offers some of the most powerful property tax protections in the entire world. Our California Mortgage Calculator accounts for both of these unique market realities.
+                    Estimate California mortgage payments using your own tax and insurance figures. The calculator does not apply Proposition 13 or decide whether your loan is conforming.
                 </p>
-
-                <h3 className="text-2xl font-bold mt-10 mb-4 text-navy-800">
-                    Prop 13: Your Shield Against Massive Tax Bills
-                </h3>
+                <h3 className="text-2xl font-bold mt-10 mb-4 text-navy-800">Prop 13: Reassessment and local charges</h3>
                 <p>
-                    In many states, if the value of your home doubles over ten years, your property taxes will also double. This forces many retirees out of their homes. California&apos;s <strong>Proposition 13</strong> permanently prevents this from happening.
+                    A change in ownership generally triggers reassessment at fair market value, subject to exclusions. The base rate is generally 1% of taxable assessed value, plus applicable voter-approved debt; additional assessments may also appear on the bill. The assessed value growth limit is generally 2% per year between reassessment events, not a cap on every charge. Check the <a href="https://www.boe.ca.gov/proptaxes/faqs/changeinownership.htm">California Board of Equalization’s change-in-ownership guidance</a> and ask the county assessor about supplemental bills.
                 </p>
-                <ul>
-                    <li>
-                        <strong>The Base Rate:</strong> When you buy a home in California, your property tax is generally assessed at <strong>1% of the purchase price</strong> (plus smaller local voter-approved bonds).
-                    </li>
-                    <li>
-                        <strong>The 2% Cap:</strong> Prop 13 mandates that the assessed value of your home cannot increase by more than <strong>2% per year</strong> for property tax purposes, regardless of how fast the market inflates.
-                    </li>
-                </ul>
-                <div className="bg-blue-50 p-6 rounded-xl border border-blue-100 my-6">
-                    <p className="mb-0 text-navy-900 font-medium">
-                        <strong>Why you must manually enter your target purchase price:</strong> Because of Prop 13, the previous owner&apos;s tax bill is irrelevant to you. If they bought the house in 1990 for $200,000, they might be paying $2,500 a year in taxes. If you buy it from them today for $1,000,000, the home will instantly trigger a &quot;reassessment&quot; at the new purchase price, and your tax bill will be roughly <strong>$10,000+ a year</strong>.
-                    </p>
-                </div>
-
-                <h3 className="text-2xl font-bold mt-10 mb-4 text-navy-800">
-                    Conforming vs. Jumbo Loans in California (2026)
-                </h3>
                 <p>
-                    Because home prices in coastal California (Los Angeles, San Francisco, San Diego) are so incredibly high, most buyers blow right past the standard federal loan limits. 
+                    Example: On a $1 million assessment, the 1% base tax alone is $10,000 per year, or about $833 per month. This does not include local charges, exemptions or a supplemental bill.
                 </p>
-                <ul>
-                    <li>
-                        <strong>Standard Baseline Limit (2026):</strong> Approximately $832,750.
-                    </li>
-                    <li>
-                        <strong>High-Cost Area Limit (2026):</strong> In expensive California counties, Fannie Mae &amp; Freddie Mac allow &quot;super conforming&quot; loans all the way up to <strong>$1,249,125</strong>. If you stay under this ceiling, you still get favorable conforming interest rates.
-                    </li>
-                    <li>
-                         <strong>Jumbo Loans:</strong> If your loan balance exceeds that high-cost limit, you must get a Jumbo Loan. These are held directly by private banks. They usually require <strong>higher credit scores (700+), larger down payments (often 20%), and extensive cash reserves</strong> (6-12 months of mortgage payments sitting in your bank).
-                     </li>
-                </ul>
+                <h3 className="text-2xl font-bold mt-10 mb-4 text-navy-800">Conforming and jumbo loan limits in 2026 and 2027</h3>
+                <p>
+                    The national one-unit baseline is $832,750 in 2026 and $855,400 in 2027; the standard high-cost one-unit ceilings are $1,249,125 and $1,283,100, respectively. Compare the amount you intend to borrow with the <a href="https://www.fhfa.gov/data/conforming-loan-limit">FHFA limit for the county and year</a>. Loans over the applicable conforming limit fall outside that program; rate and approval are separate decisions.
+                </p>
 
                 <h3 className="text-2xl font-bold mt-10 mb-4 text-navy-800">
                     Frequently Asked Questions

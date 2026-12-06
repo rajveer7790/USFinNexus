@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     openGraph: {
         type: 'article', title: '2026 Estimated Tax Payment Dates and Safe-Harbor Rules',
         description: 'An IRS-sourced guide to 2026 quarterly deadlines, the $1,000 test, 90%/100%/110% safe harbors and uneven income.',
-        url: URL, publishedTime: '2026-09-02', modifiedTime: '2026-09-02',
+        url: URL, publishedTime: '2026-09-02', modifiedTime: '2026-12-06',
         images: [{ url: IMAGE, width: 1200, height: 630, alt: 'Independent business owner planning 2026 estimated tax payment dates at a home-office desk' }],
     },
     twitter: { card: 'summary_large_image', title: '2026 Estimated Tax Payment Dates and Safe Harbor', description: 'Know when to pay, how much may be required and which IRS safe harbor can reduce penalty risk.', images: [IMAGE] },
@@ -34,7 +34,7 @@ const faqs = [
 export default function EstimatedTaxPaymentDates2026Page() {
     return (
         <main id="main-content" className="mx-auto max-w-5xl px-4 py-8 sm:px-6">
-            <ArticleSchema title="2026 Estimated Tax Payment Dates: IRS Deadlines, Safe Harbor and Payment Guide" description="IRS-sourced guide to 2026 estimated tax deadlines, who must pay, 90%/100%/110% safe harbors, uneven-income calculations and payment methods." url={URL} datePublished="2026-09-02" dateModified="2026-09-02" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['2026 estimated tax payment dates', 'September 15 2026 estimated tax deadline', 'quarterly taxes 2026', 'estimated tax safe harbor', 'Form 1040-ES 2026', 'IRS estimated tax payment']} />
+            <ArticleSchema title="2026 Estimated Tax Payment Dates: IRS Deadlines, Safe Harbor and Payment Guide" description="IRS-sourced guide to 2026 estimated tax deadlines, who must pay, 90%/100%/110% safe harbors, uneven-income calculations and payment methods." url={URL} datePublished="2026-09-02" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['2026 estimated tax payment dates', 'September 15 2026 estimated tax deadline', 'quarterly taxes 2026', 'estimated tax safe harbor', 'Form 1040-ES 2026', 'IRS estimated tax payment']} />
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((faq) => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) }) }} />
             <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: '2026 Estimated Tax Dates', item: '/blog/estimated-tax-payment-dates-2026' }]} />
             <article>
@@ -61,6 +61,7 @@ export default function EstimatedTaxPaymentDates2026Page() {
                     </div>
                     <p>“Quarterly taxes” is convenient shorthand, but these are not four equal three-month calendar quarters. The second period covers only April and May, while the final period covers September through December. If a due date falls on a weekend or legal holiday, a payment made on the next non-weekend, non-holiday day is timely.</p>
 
+                    <p><strong>January is still tax year 2026:</strong> Select tax year 2026 and the estimated-payment category when sending the January 15, 2027 installment. The <a href="https://www.irs.gov/pub/irs-pdf/f1040es.pdf">2026 Form 1040-ES</a> says the separate installment is generally not required if you file the 2026 return and pay all remaining tax by February 1, 2027. See the <Link href="/blog/estimated-tax-payment-january-15-2027">January payment guide</Link> for recordkeeping and earlier-installment caveats.</p>
                     <h2>Who must make estimated tax payments in 2026?</h2>
                     <p>Estimated tax is the pay-as-you-go method for income without enough federal tax withheld. Common sources include self-employment profit, freelance work, interest, dividends, rent, capital gains, prizes and certain retirement income. A W-2 employee can also need payments after a large stock sale, side-business profit or insufficient payroll withholding.</p>
                     <p>Under the IRS general rule, estimated tax usually applies when both tests are met:</p>

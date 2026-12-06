@@ -19,7 +19,7 @@ export const metadata: Metadata = {
         description: 'Determine who qualifies for the $2,200 credit, how the $1,700 ACTC works and when income or identification rules reduce eligibility.',
         url: URL,
         publishedTime: '2026-07-31',
-        modifiedTime: '2026-07-31',
+        modifiedTime: '2026-12-06',
         images: [{ url: IMAGE, width: 1200, height: 630, alt: 'American family reviewing household tax documents at a kitchen table' }],
     },
     twitter: {
@@ -65,7 +65,7 @@ export default function ChildTaxCredit2026Page() {
                 description="A practical IRS-sourced guide to the 2026 Child Tax Credit, qualifying-child tests, phaseouts and Additional Child Tax Credit."
                 url={URL}
                 datePublished="2026-07-31"
-                dateModified="2026-07-31"
+                dateModified="2026-12-06"
                 authorName="USFinNexus Editorial Team"
                 image={IMAGE}
                 keywords={[
@@ -144,6 +144,7 @@ export default function ChildTaxCredit2026Page() {
                     </div>
                     <p>Revenue Procedure 2025-32 confirms both 2026 inflation-adjusted amounts: $2,200 for the maximum CTC and $1,700 for the refundable-portion ceiling. The $2,200 maximum does not mean every family receives $2,200 in cash. The regular credit is limited by tax liability, while the refundable calculation depends on earned income and Schedule 8812.</p>
 
+                    <p><strong>Filing in 2027 does not change the 2026 cap.</strong> Use the 2026 figures above on a 2026 return, generally filed in 2027. The IRS increased the per-child maximum to $2,300 for tax year 2027. That is the credit ceiling, not a guaranteed refund. See <a href="https://www.irs.gov/irb/2026-48_irb">IRS Revenue Procedure 2026-35</a> and the <Link href="/blog/child-tax-credit-2027-income-limits-refund">2027 child tax credit guide</Link> for the later tax year.</p>
                     <h2>Seven tests for a qualifying child</h2>
                     <p>A child generally must satisfy all applicable tests, not only age:</p>
                     <ol>

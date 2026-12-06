@@ -29,7 +29,7 @@ export default function BlogPost() {
             description="Learn how tax-loss harvesting offsets capital gains, the wash-sale rule, the $3,000 net-loss limit, and carryforwards."
             url="https://usfinnexus.com/blog/tax-loss-harvesting-calculator-strategy"
             datePublished="2026-05-26"
-            dateModified="2026-05-26"
+            dateModified="2026-12-06"
             authorName="USFinNexus Editorial Team"
             keywords={['Investing', 'Taxes', 'Stock Market', '2026']}
         />
@@ -85,7 +85,7 @@ export default function BlogPost() {
                     What happens if you had a terrible year, and you sold your losing stocks but had absolutely zero winning stocks to offset?
                 </p>
                 <p>
-                    The IRS actually throws you a lifeline. You are legally allowed to take up to <strong>$3,000 of stock market losses</strong> and apply them directly against your ordinary W-2 salary. If you make $80,000 at your day job, but you lost $3,000 in the market, the IRS will only tax you as if you made $77,000, instantly dropping your overall tax burden.
+                    After netting gains and losses, the federal deduction against other income is generally capped at $3,000 ($1,500 if married filing separately). For example, $6,000 in allowable losses less $2,000 in gains leaves a $4,000 net loss. A qualifying single filer may generally deduct up to $3,000 and carry the remaining $1,000 forward. This changes taxable income, not W-2 wages or a refund dollar-for-dollar.
                 </p>
                 <p>
                     If you lost $10,000, you claim $3,000 this year, and you "carry forward" the remaining $7,000 to use in future tax years.
@@ -97,15 +97,15 @@ export default function BlogPost() {
                         <div>
                             <h3 className="font-bold mb-2">The Danger: The Wash-Sale Rule</h3>
                             <p className="text-sm m-0 text-gray-700">
-                                The IRS knows you are trying to game the system. If you sell Stock B for a loss, claim the tax deduction, and then immediately buy Stock B back five minutes later because you still believe in the company, the IRS will punish you.
+                                If you sell securities for a loss and reacquire substantially identical securities within the statutory window, the loss is generally disallowed at that time. The rule can also be triggered by certain purchases by your spouse or an IRA.
                                 <br/><br/>
-                                This is called the <strong>Wash-Sale Rule</strong>. A loss can be deferred when you or a related account buys a substantially identical security during the 30 days before or after the sale. The replacement shares generally receive an adjusted basis, so keep trade records and ask a tax professional about edge cases.
+                                This is called the <strong>Wash-Sale Rule</strong>. A loss can be deferred when you or a related account buys a substantially identical security during the 30 days before or after the sale. In many taxable accounts the disallowed loss adjusts the replacement basis, but this basis adjustment does not apply to the IRA or Roth IRA replacement exception. See <a href="https://www.irs.gov/publications/p550">IRS Publication 550</a> and keep cross-account records.
                             </p>
                         </div>
                     </div>
                 </div>
 
-                <h2 className="text-2xl font-bold mt-12 mb-4">How Do You Bypass the 30-Day Wait?</h2>
+                <h2 className="text-2xl font-bold mt-12 mb-4">How to check replacement purchases in the wash-sale window</h2>
                 <p>
                     If you sell an S&P 500 ETF for a loss, buying a substantially identical replacement during the wash-sale window can defer the loss. The safest workflow is to review the IRS rule and your broker’s tax-lot report before choosing any replacement fund.
                 </p>
@@ -122,8 +122,7 @@ export default function BlogPost() {
                     <Activity className="w-12 h-12 mx-auto text-blue-300 mb-4" />
                     <h3 className="text-2xl font-bold mb-3 text-white">Automate Your Tax Strategy</h3>
                     <p className="text-blue-100 mb-8 max-w-xl mx-auto">
-                        In 2026, you do not need to do this math manually. Use a Robo-Advisor (like Betterment or Wealthfront). Their algorithms automatically scan your portfolio every single day, instantly executing tax-loss harvests and proxy swaps while you sleep.
-                    </p>
+                        A broker tool can help track trades in that account. Reconcile any outside accounts, reinvested dividends and other transactions the tool cannot see.</p>
                     <Link href="/calculators/investment" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
                         Compare Investment Growth
                     </Link>

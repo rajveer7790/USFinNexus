@@ -16,7 +16,7 @@ export const metadata: Metadata = completeEditorialMetadata({
   description,
   authors: [{ name: 'USFinNexus Editorial Team' }],
   alternates: { canonical: url },
-  openGraph: { type: 'article', url, title, description, siteName: 'USFinNexus', publishedTime: '2026-12-05', modifiedTime: '2026-12-05', images: [{ url: `https://usfinnexus.com${image}`, width: 1200, height: 630, alt }] },
+  openGraph: { type: 'article', url, title, description, siteName: 'USFinNexus', publishedTime: '2026-12-05', modifiedTime: "2026-12-06", images: [{ url: `https://usfinnexus.com${image}`, width: 1200, height: 630, alt }] },
   twitter: { card: 'summary_large_image', title, description, images: [`https://usfinnexus.com${image}`] },
 });
 
@@ -135,7 +135,8 @@ export default function Page() {
       <h2>Do the 1% and 50% rules work?</h2>
       <p>The <strong>1% rule</strong> asks whether monthly rent is at least 1% of the price. Here $2,600 is {(rentMonthly / price * 100).toFixed(2)}% of $300,000, so it fails the screen. The <strong>50% rule</strong> guesses that operating costs take about half of rent; our itemized estimate is {pct(opex / gross * 100)} of gross rent. Both are rough filters. Use real tax bills, insurance quotes and repair estimates before buying.</p>
 
-      <h2>What should you check before buying?</h2>
+      <p><strong>Keep metric definitions fixed:</strong> An extra $3,000 held in a cash reserve adds $3,000 to upfront cash invested in the cash-on-cash scenario. It is not a recurring operating expense and does not by itself change the property’s stated NOI or cap rate. For financing costs, record loan and closing terms separately; the <a href="https://www.consumerfinance.gov/owning-a-home/loan-estimate/">CFPB Loan Estimate explainer</a> shows where disclosed costs appear for loans subject to the form.</p>
+        <h2>What should you check before buying?</h2>
       <ul>
         <li>Rent: compare listings for similar homes nearby, not the seller&apos;s asking figure.</li>
         <li>Costs: get the current tax bill, an insurance quote and an inspection.</li>

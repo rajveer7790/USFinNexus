@@ -29,7 +29,7 @@ export default function BlogPost() {
             description="Understand the mathematical miracle of compound interest. Learn the Rule of 72 and see how early investing builds wealth."
             url="https://usfinnexus.com/blog/compound-interest-calculator-growth"
             datePublished="2026-05-26"
-            dateModified="2026-05-26"
+            dateModified="2026-12-06"
             authorName="USFinNexus Editorial Team"
             keywords={['Investing', 'Compound Interest', 'Personal Finance', '2026']}
         />
@@ -47,7 +47,7 @@ export default function BlogPost() {
                 <div className="flex flex-wrap items-center gap-3 text-sm font-medium" style={{ color: 'var(--color-text-muted)' }}>
                     <span>By {USFinNexusEditorialTeam.name}</span>
                     <span>·</span>
-                    <span>May 26, 2026</span>
+                    <span>December 6, 2026</span>
                     <span>·</span>
                     <span>8 min read</span>
                 </div>
@@ -80,7 +80,7 @@ export default function BlogPost() {
 
                 <h2 className="text-2xl font-bold mt-12 mb-4">How Does $10,000 Grow Over 30 Years?</h2>
                 <p>
-                    Let's look at the exact mathematical breakdown of a $10,000 investment. We will assume an <strong>8% annual return</strong> (which is conservative compared to the historical average of the US Stock Market).
+                    Let's look at the exact mathematical breakdown of a $10,000 investment. We will assume an <strong>8% annual return</strong> in a hypothetical model, compounded annually with no new deposits, fees or taxes.
                 </p>
                 <p>
                     Assume you invest $10,000 today, and you never add another penny to the account. You just let it sit there for 30 years.
@@ -108,12 +108,12 @@ export default function BlogPost() {
                             </tr>
                             <tr className="bg-white border-b border-gray-100">
                                 <td className="p-4 font-bold text-gray-700">Year 20</td>
-                                <td className="p-4 border-l border-gray-100 font-bold text-green-600">$46,609</td>
+                                <td className="p-4 border-l border-gray-100 font-bold text-green-600">$46,610</td>
                                 <td className="p-4 border-l border-gray-100 text-green-600">+$25,020</td>
                             </tr>
                             <tr className="bg-blue-50 border-t-2 border-blue-200">
                                 <td className="p-4 font-black text-navy-900">Year 30</td>
-                                <td className="p-4 border-l border-blue-100 font-black text-green-700">$100,626</td>
+                                <td className="p-4 border-l border-blue-100 font-black text-green-700">$100,627</td>
                                 <td className="p-4 border-l border-blue-100 font-bold text-green-700">+$54,017</td>
                             </tr>
                         </tbody>
@@ -146,13 +146,14 @@ export default function BlogPost() {
                         <div>
                             <h3 className="font-bold mb-2">What Is the Dark Side of Compound Interest: Credit Card Debt?</h3>
                             <p className="text-sm m-0 text-gray-700">
-                                The Rule of 72 applies to debt as well. If you carry a balance on a credit card charging 24% interest, divide 72 by 24. The answer is 3. That means your credit card debt will <strong>double every 3 years</strong> if you do not pay it off. This is why Einstein warned that those who do not understand compound interest are doomed to pay it.
+                                The Rule of 72 applies to debt as well. If you carry a balance on a credit card charging 24% interest, divide 72 by 24. The answer is 3. That is only a shortcut for unchecked compounding. Actual credit-card balances depend on the issuer’s interest method, fees, payments and new charges.
                             </p>
                         </div>
                     </div>
                 </div>
 
-                <h2 className="text-2xl font-bold mt-12 mb-4">Why Is Time More Important Than Money in Compound Interest?</h2>
+                <p><strong>Check the inputs:</strong> A model needs starting balance, contribution amount and timing, rate, horizon and compounding frequency. Try the same assumptions in the <a href="https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator">SEC Investor.gov compound interest calculator</a> and then vary the rate. Investment returns are not fixed interest, and fees, taxes and inflation can lower outcomes.</p>
+        <h2 className="text-2xl font-bold mt-12 mb-4">Why Is Time More Important Than Money in Compound Interest?</h2>
                 <p>
                     Because the growth curve of compound interest is exponential, the most critical variable in the equation is not the interest rate, nor the amount of money you invest. <strong>The most critical variable is Time (the number of years).</strong>
                 </p>
@@ -166,7 +167,7 @@ export default function BlogPost() {
                     <strong>Investor B (Starts Late):</strong> Starts investing $500 a month at age 35. He invests every single month until age 65. He invested for 30 years (Total invested: $180,000).
                 </p>
                 <p>
-                    Assuming an 8% return, <strong>Investor A will have more money at age 65 than Investor B.</strong> Even though Investor B contributed three times as much of his own physical cash, he could never catch up to Investor A. Because Investor A gave his money a 10-year head start, his compounding snowball became mathematically unstoppable.
+                    In this specific example, at a constant 8% effective annual return with end-of-month deposits and no fees or taxes, Investor A has about $906,000 at age 65 and Investor B has about $704,000. A different return or larger later contribution can change the outcome.
                 </p>
 
                 <hr className="my-10 border-gray-200" />
@@ -216,7 +217,7 @@ export default function BlogPost() {
                     </p>
                 </div>
 
-                <AuthorBio author={USFinNexusEditorialTeam} updatedDate="May 26, 2026" />
+                <AuthorBio author={USFinNexusEditorialTeam} updatedDate="December 6, 2026" />
             </div>
 
 

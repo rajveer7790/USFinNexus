@@ -20,7 +20,7 @@ export const metadata: Metadata = completeEditorialMetadata({
         description: 'An IRS-sourced guide to the October 15, 2026 filing deadline, unpaid balances, penalties, payment plans and special exceptions.',
         url: URL,
         publishedTime: '2026-09-03',
-        modifiedTime: '2026-09-03',
+        modifiedTime: '2026-12-06',
         images: [{ url: IMAGE, width: 1200, height: 630, alt: 'Taxpayer and tax professional reviewing documents before the October 15, 2026 federal tax extension deadline' }],
     },
     twitter: {
@@ -43,7 +43,7 @@ const faqs = [
 export default function TaxExtensionDeadline2026Page() {
     return (
         <main id="main-content" className="mx-auto max-w-5xl px-4 py-8 sm:px-6">
-            <ArticleSchema title="Tax Extension Deadline 2026: October 15 Filing and Payment Guide" description="IRS-sourced guide to the October 15, 2026 individual tax extension deadline, filing steps, late penalties, payment plans and special deadline rules." url={URL} datePublished="2026-09-03" dateModified="2026-09-03" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['tax extension deadline 2026', 'October 15 2026 tax deadline', 'file taxes after extension', 'IRS extension deadline', 'late tax filing penalty', 'IRS payment plan']} />
+            <ArticleSchema title="Tax Extension Deadline 2026: October 15 Filing and Payment Guide" description="IRS-sourced guide to the October 15, 2026 individual tax extension deadline, filing steps, late penalties, payment plans and special deadline rules." url={URL} datePublished="2026-09-03" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['tax extension deadline 2026', 'October 15 2026 tax deadline', 'file taxes after extension', 'IRS extension deadline', 'late tax filing penalty', 'IRS payment plan']} />
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((faq) => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) }) }} />
             <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: '2026 Tax Extension Deadline', item: '/blog/tax-extension-deadline-2026' }]} />
             <article>
@@ -59,6 +59,7 @@ export default function TaxExtensionDeadline2026Page() {
                     <p><strong>Quick answer:</strong> The extended federal filing deadline is <strong>October 15, 2026</strong> for most calendar-year individuals who properly requested more time to file their 2025 return. The extension did not postpone the April 15 payment deadline. If tax remains unpaid, file the return by October 15 and pay as much as possible rather than delaying the return.</p>
                     <aside className="not-prose my-8 rounded-2xl border border-amber-200 bg-amber-50 p-5 text-sm leading-6 text-amber-950">This article provides general federal tax education, not individualized tax, accounting or legal advice. Disaster relief, military service, residency, business ownership and multi-state filing can change deadlines and calculations. Confirm your facts with current IRS and state instructions or a qualified tax professional.</aside>
 
+                    <p><strong>This page covers the elapsed October 2026 extension for tax year 2025.</strong> For most tax-year 2026 calendar-year individual returns, the <a href="https://www.irs.gov/individual-tax-filing">IRS lists April 15, 2027</a> as the date to file and pay. A timely federal extension generally allows filing through October 15, 2027, but does not postpone payment. If you still have not filed an overdue return, file as soon as you can and confirm any specific relief before using another date.</p>
                     <h2>Who has an October 15, 2026 tax deadline?</h2>
                     <p>The date primarily applies to an individual filing a calendar-year 2025 Form 1040-series return who obtained the automatic six-month extension by the original April 15, 2026 deadline. A timely electronic extension request, Form 4868 or qualifying extension payment generally preserved the extra filing time. The deadline is not a second opportunity to request the extension after April.</p>
                     <p>If you never requested an extension and were required to file, your return is already late. Do not wait for October 15 because it is not a grace period for an unextended return. File an accurate return as soon as possible, even if you cannot pay the balance in full.</p>

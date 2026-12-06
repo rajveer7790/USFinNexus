@@ -19,7 +19,7 @@ export const metadata: Metadata = {
         description: 'The official 2026 Social Security calendar, Wednesday payment groups, SSI timing and holiday adjustments explained clearly.',
         url: URL,
         publishedTime: '2026-08-14',
-        modifiedTime: '2026-08-14',
+        modifiedTime: '2026-12-06',
         images: [{ url: IMAGE, width: 1200, height: 630, alt: 'Retired American couple reviewing a benefit payment calendar and household budget at home' }],
     },
     twitter: {
@@ -57,13 +57,13 @@ const schedule = [
 export default function SocialSecurityPaymentSchedule2026Page() {
     return (
         <main id="main-content" className="mx-auto max-w-5xl px-4 py-8 sm:px-6">
-            <ArticleSchema title="Social Security Payment Schedule 2026: Complete Calendar by Birthday" description="Official 2026 Social Security payment dates by birthday, with SSI, pre-May 1997, holiday and missing-payment rules." url={URL} datePublished="2026-08-14" dateModified="2026-08-14" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['Social Security payment schedule 2026', 'Social Security payment dates 2026', 'SSI payment schedule 2026', 'when will Social Security pay', 'Social Security calendar 2026']} />
+            <ArticleSchema title="Social Security Payment Schedule 2026: Complete Calendar by Birthday" description="Official 2026 Social Security payment dates by birthday, with SSI, pre-May 1997, holiday and missing-payment rules." url={URL} datePublished="2026-08-14" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['Social Security payment schedule 2026', 'Social Security payment dates 2026', 'SSI payment schedule 2026', 'when will Social Security pay', 'Social Security calendar 2026']} />
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((faq) => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) }) }} />
 
             <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: 'Social Security Payment Schedule 2026', item: '/blog/social-security-payment-schedule-2026' }]} />
             <article>
                 <header className="mx-auto mb-8 max-w-4xl">
-                    <p className="text-sm font-black uppercase tracking-[0.2em] text-blue-700">Social Security • Updated August 14, 2026</p>
+                    <p className="text-sm font-black uppercase tracking-[0.2em] text-blue-700">Social Security • Updated December 6, 2026</p>
                     <h1 className="mt-3 text-4xl font-black tracking-tight text-slate-950 sm:text-5xl">Social Security Payment Schedule 2026: Complete Calendar by Birthday</h1>
                     <p className="mt-5 text-xl leading-relaxed text-slate-600">Use your birthday group to find each 2026 payment date, then check the separate SSI and pre-May 1997 rules before assuming a deposit is late.</p>
                 </header>
@@ -94,6 +94,7 @@ export default function SocialSecurityPaymentSchedule2026Page() {
                     <p>An early SSI deposit is not a bonus or a second benefit for the earlier month. It is the next month&apos;s scheduled payment arriving early because of the calendar. Budgeting systems should label the deposit for the month it covers; otherwise, a recipient may mistakenly spend two payments in one month and face a long gap before the next one.</p>
                     <p>For 2026, the first day falls on a weekend in February, March, August and November. January 1 is a federal holiday, so the January 2026 SSI payment was scheduled for December 31, 2025. Always use the official SSA calendar for the exact early date, especially near New Year&apos;s Day.</p>
 
+                    <h3>December 31 is the January 2027 SSI payment</h3><p>For SSI, the December 31, 2026 deposit is for January 2027, not a bonus. For people on the regular Wednesday Social Security schedule, the <a href="https://www.ssa.gov/pubs/EN-05-10031-2027.pdf">SSA 2027 calendar</a> lists January 13 for birthdays on the 1st–10th, January 20 for the 11th–20th and January 27 for the 21st–31st. Special timing rules still apply to people receiving both benefits or receiving Social Security before May 1997.</p>
                     <h2>Payment timing for beneficiaries before May 1997</h2>
                     <p>SSA says people who were entitled to recurring Social Security benefits before May 1997 generally continue to be paid on the third day of the month. People who receive both Social Security and SSI generally receive SSI on the first and Social Security on the third.</p>
                     <p>Weekend and holiday adjustments can move those deposits. The correct way to plan is to begin with the first-or-third-day rule and then compare it with SSA&apos;s annual calendar. Do not substitute the birthday Wednesday table if your award record follows the earlier schedule.</p>

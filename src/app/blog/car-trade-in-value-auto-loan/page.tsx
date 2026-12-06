@@ -95,6 +95,7 @@ export default function BlogPost() {
                     </div>
                 </div>
 
+                <p><strong>Check after signing:</strong> If the dealer agreed to pay your old lender, verify directly that the old account was paid off and the lien released. Get a fresh payoff quote if the quote expires before settlement, and do not assume the balance is zero simply because the vehicle is no longer in your possession. See the <a href="https://www.consumerfinance.gov/consumer-tools/auto-loans/">CFPB auto-loan guide</a>.</p>
                 <h2 className="text-2xl font-bold mt-12 mb-4">What Is the Dealership Shell Game?</h2>
                 <p>
                     The reason you must never negotiate your trade-in and your new car purchase at the same time is because dealers use the "Four-Square" method to confuse you. They manipulate four numbers on a piece of paper: the price of the new car, the down payment, the monthly payment, and the trade-in value.

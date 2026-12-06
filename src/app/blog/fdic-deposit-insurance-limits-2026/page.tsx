@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     title: 'FDIC Insurance Limits 2026: Coverage by Account Type',
     description: 'Learn the 2026 FDIC deposit insurance limit, how single and joint ownership works, what accounts qualify, and how to check a bank’s coverage before depositing money.',
     alternates: { canonical: url },
-    openGraph: { type: 'article', publishedTime: '2026-09-10', modifiedTime: '2026-12-05', title: 'FDIC Deposit Insurance Limits 2026', description: 'A practical guide to the $250,000 FDIC limit, ownership categories and safe bank-account planning.', url, siteName: 'USFinNexus', images: [{ url: 'https://usfinnexus.com/images/fdic-deposit-insurance-2026.webp', width: 1200, height: 630, alt: 'Family reviewing FDIC-insured bank savings' }] },
+    openGraph: { type: 'article', publishedTime: '2026-09-10', modifiedTime: '2026-12-06', title: 'FDIC Deposit Insurance Limits 2026', description: 'A practical guide to the $250,000 FDIC limit, ownership categories and safe bank-account planning.', url, siteName: 'USFinNexus', images: [{ url: 'https://usfinnexus.com/images/fdic-deposit-insurance-2026.webp', width: 1200, height: 630, alt: 'Family reviewing FDIC-insured bank savings' }] },
     twitter: { card: 'summary_large_image', title: 'FDIC Deposit Insurance Limits 2026', description: 'How much money is protected in your checking, savings and CD accounts?', images: ['https://usfinnexus.com/images/fdic-deposit-insurance-2026.webp'] },
 };
 
@@ -27,7 +27,7 @@ export default function FdicDepositInsurancePage() {
     ];
     return <>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(([name, text]) => ({ '@type': 'Question', name, acceptedAnswer: { '@type': 'Answer', text } })) }) }} />
-        <ArticleSchema title="FDIC Deposit Insurance Limits 2026: How Much Is Protected?" description="A practical guide to FDIC coverage limits, account ownership categories and deposit protection." url={url} datePublished="2026-09-10" dateModified="2026-12-05" authorName="USFinNexus Editorial Team" image="https://usfinnexus.com/images/fdic-deposit-insurance-2026.webp" keywords={['FDIC insurance limit 2026', 'FDIC deposit insurance', 'how much money is FDIC insured']} />
+        <ArticleSchema title="FDIC Deposit Insurance Limits 2026: How Much Is Protected?" description="A practical guide to FDIC coverage limits, account ownership categories and deposit protection." url={url} datePublished="2026-09-10" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" image="https://usfinnexus.com/images/fdic-deposit-insurance-2026.webp" keywords={['FDIC insurance limit 2026', 'FDIC deposit insurance', 'how much money is FDIC insured']} />
         <div className="max-w-4xl mx-auto px-4 py-7 sm:py-9">
             <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: 'FDIC Deposit Insurance Limits', item: '/blog/fdic-deposit-insurance-limits-2026' }]} />
             <article className="prose prose-slate max-w-none">
@@ -61,6 +61,7 @@ export default function FdicDepositInsurancePage() {
                     <p>A familiar app name is not always the legal bank. Some fintech companies arrange for customer funds to be deposited at one or more partner banks. The important questions are: Which bank holds the deposit? Is that bank FDIC-insured? Is your balance allocated across partner banks, and what records identify you as the depositor?</p>
                     <p>Before using an app for a large balance, find its “banking services provided by” disclosure, locate the partner-bank name and verify it with <a href="https://banks.data.fdic.gov/bankfind-suite/" className="text-blue-700 underline">FDIC BankFind</a>. A high advertised APY does not replace insurance verification, fee review or a plan for access if the app is unavailable.</p>
 
+                    <p><strong>Example:</strong> A $150,000 single-owner savings account and a $125,000 single-owner CD at the same FDIC-insured bank share one $250,000 category limit. That leaves $25,000 above the limit before additional interest. The result does not change because one account was opened at a branch and the other online.</p>
                     <h2>How to Protect More Than $250,000</h2>
                     <p>If your cash temporarily exceeds the standard limit—for example, after selling a home—start with a deposit inventory. List the bank, account owner, product type, balance and maturity date. Then consider options that fit your liquidity needs:</p>
                     <ul><li>Use more than one FDIC-insured bank after confirming they are separate institutions.</li><li>Use qualifying ownership categories only when they reflect genuine legal ownership and estate-planning goals.</li><li>Ask about insured cash-sweep programs, but read how the program allocates funds across banks and whether limits apply.</li><li>Keep near-term bills in liquid deposits and avoid chasing a higher rate that creates withdrawal penalties or unnecessary complexity.</li></ul>

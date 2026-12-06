@@ -19,7 +19,7 @@ export const metadata: Metadata = {
         description: 'Learn who can deduct student loan interest, which loans qualify, how the 2026 income phaseout works and what to do with Form 1098-E.',
         url: URL,
         publishedTime: '2026-08-16',
-        modifiedTime: '2026-08-16',
+        modifiedTime: '2026-12-06',
         images: [{ url: IMAGE, width: 1200, height: 630, alt: 'Graduate reviewing student loan statements and tax documents with a calculator' }],
     },
     twitter: {
@@ -42,7 +42,7 @@ const faqs = [
 export default function StudentLoanInterestDeduction2026Page() {
     return (
         <main id="main-content" className="mx-auto max-w-5xl px-4 py-8 sm:px-6">
-            <ArticleSchema title="Student Loan Interest Deduction 2026: $2,500 Limit, MAGI Phaseout and Examples" description="Official 2026 student loan interest deduction limits, qualifying-loan tests, phaseout calculations, Form 1098-E guidance and claiming steps." url={URL} datePublished="2026-08-16" dateModified="2026-08-16" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['student loan interest deduction 2026', 'student loan tax deduction income limit', 'Form 1098-E', '2026 student loan interest MAGI phaseout', 'qualified student loan interest', 'student loan tax deduction']} />
+            <ArticleSchema title="Student Loan Interest Deduction 2026: $2,500 Limit, MAGI Phaseout and Examples" description="Official 2026 student loan interest deduction limits, qualifying-loan tests, phaseout calculations, Form 1098-E guidance and claiming steps." url={URL} datePublished="2026-08-16" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['student loan interest deduction 2026', 'student loan tax deduction income limit', 'Form 1098-E', '2026 student loan interest MAGI phaseout', 'qualified student loan interest', 'student loan tax deduction']} />
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((faq) => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) }) }} />
 
             <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: 'Student Loan Interest Deduction 2026', item: '/blog/student-loan-interest-deduction-2026' }]} />
@@ -73,6 +73,7 @@ export default function StudentLoanInterestDeduction2026Page() {
                     </div>
                     <p>The $2,500 ceiling is per return, not per loan and not per borrower. A married couple filing jointly cannot claim $5,000 merely because both spouses paid interest. The IRS announced the 2026 phaseout thresholds in Revenue Procedure 2025-32.</p>
 
+                    <p><strong>Planning for tax year 2027?</strong> The $2,500 deduction ceiling remains unchanged. The 2027 phase-out begins above $90,000 of modified AGI for eligible nonjoint filers and above $180,000 for joint filers, and it is complete at $105,000 and $210,000, respectively. These <a href="https://www.irs.gov/irb/2026-48_irb">2027 IRS thresholds</a> apply to 2027 interest, not to 2026 interest reported on a return filed in 2027.</p>
                     <h2>Why this is a deduction, not a credit</h2>
                     <p>The student loan interest benefit reduces income subject to federal tax; it does not reduce tax dollar for dollar. Because it is an adjustment to income, an eligible borrower can claim it while taking the standard deduction. It may also reduce adjusted gross income used elsewhere on the return, although each tax provision has its own calculation.</p>
                     <p><strong>Example:</strong> A taxpayer who qualifies for the full $2,500 deduction and is in the 22% marginal federal bracket might reduce federal income tax by up to $550. That is $2,500 multiplied by 22%, not a $2,500 refund. Actual savings can differ because taxable income spans brackets, other provisions use AGI, and state rules vary. Compare the effect with the <Link href="/calculators/income-tax">2026 Federal Income Tax Calculator</Link>.</p>

@@ -12,7 +12,7 @@ export const metadata: Metadata = completeEditorialMetadata({
     description: 'Step-by-step guide to finding unclaimed money using free government databases. Includes forgotten 401(k) accounts, FHA mortgage refunds, uncashed tax refunds, and state unclaimed property.',
     alternates: { canonical: 'https://usfinnexus.com/blog/usa-people-search-finance' },
     openGraph: { type: 'article', title: 'How to Find Unclaimed Money in the USA 2026 | Free Guide', description: 'Free government databases for finding unclaimed money, forgotten 401(k)s, FHA refunds, and uncashed tax refunds.', url: 'https://usfinnexus.com/blog/usa-people-search-finance', siteName: 'USFinNexus', images: [{ url: 'https://usfinnexus.com/icon-512.png', width: 512, height: 512, alt: 'Find Unclaimed Money USA 2026' }] },
-    twitter: { card: 'summary_large_image', title: 'Find Unclaimed Money in the USA 2026 | Free Guide', description: 'Americans leave $70+ billion in unclaimed money each year. Here is how to find yours using free government databases.', images: ['https://usfinnexus.com/icon-512.png'] },
+    twitter: { card: 'summary_large_image', title: 'Find Unclaimed Money in the USA 2026 | Free Guide', description: 'Check official state and federal listings for unclaimed property and retirement or refund records.', images: ['https://usfinnexus.com/icon-512.png'] },
 });
 
 export default function UnclaimedMoneyGuideBlog() {
@@ -23,7 +23,7 @@ export default function UnclaimedMoneyGuideBlog() {
             description="Step-by-step guide to finding unclaimed money, forgotten 401(k) accounts, pension benefits, and lost bank accounts using free government databases."
             url="https://usfinnexus.com/blog/usa-people-search-finance"
             datePublished="2026-02-24"
-            dateModified="2026-03-22"
+            dateModified="2026-12-06"
             authorName="USFinNexus Editorial Team"
         />
         <div className="max-w-4xl mx-auto px-4 py-7 sm:py-9">
@@ -45,15 +45,14 @@ export default function UnclaimedMoneyGuideBlog() {
                     <span>·</span>
                     <span>8 min read</span>
                     <span>·</span>
-                    <span className="text-[#0da6f2] font-bold">Updated March 22, 2026</span>
+                    <span className="text-[#0da6f2] font-bold">Updated December 6, 2026</span>
                 </div>
             </header>
 
             <div className="prose prose-lg max-w-none" style={{ color: 'var(--color-text)' }}>
                 <p className="lead text-xl font-medium mb-8" style={{ color: 'var(--color-text-muted)' }}>
-                    According to the National Association of Unclaimed Property Administrators (NAUPA), more than{' '}
-                    <strong>$58 billion in unclaimed property</strong> is held by US state governments - with an average
-                    claim value exceeding $1,000. This guide shows you exactly how to search official government databases
+                    State unclaimed-property offices hold assets for owners who have not yet claimed them.
+                    Amounts vary by state and account type. This guide shows you exactly how to search official government databases
                     to reclaim money that may be rightfully yours. Everything here is 100% free and uses only official
                     government resources.
                 </p>
@@ -72,7 +71,8 @@ export default function UnclaimedMoneyGuideBlog() {
                     </div>
                 </div>
 
-                <h2 className="text-2xl font-bold mt-12 mb-4">What Counts as &ldquo;Unclaimed Property&rdquo;?</h2>
+                <p>Use the <a href="https://www.usa.gov/unclaimed-money">USAGov unclaimed-money directory</a> to find the state office or federal agency that holds the asset. Search former states and names separately when necessary. Fund type matters: state property, a federal tax refund and a lost pension may require different official searches. A name match is not a confirmed claim; verify through the official office before sharing documents.</p>
+        <h2 className="text-2xl font-bold mt-12 mb-4">What Counts as &ldquo;Unclaimed Property&rdquo;?</h2>
                 <p className="mb-4">
                     Unclaimed property is any financial asset that has been abandoned by its owner - typically after
                     3-5 years of inactivity. States are legally required to hold these funds indefinitely until the
@@ -264,7 +264,7 @@ export default function UnclaimedMoneyGuideBlog() {
 
 
 
-                <AuthorBio author={USFinNexusEditorialTeam} updatedDate="March 22, 2026" />
+                <AuthorBio author={USFinNexusEditorialTeam} updatedDate="December 6, 2026" />
             </div>
             <ContextualInternalLinks currentSlug="usa-people-search-finance" />
             </article>

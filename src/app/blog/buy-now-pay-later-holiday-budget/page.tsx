@@ -22,12 +22,12 @@ const faqs = [
 ];
 export const metadata: Metadata = completeEditorialMetadata({
   title, description, alternates: { canonical: url },
-  openGraph: { type: 'article', locale: 'en_US', title, description, url, siteName: 'USFinNexus', publishedTime: date, modifiedTime: "2026-11-30", images: [{ url: image, width: 1200, height: 630, alt }] },
+  openGraph: { type: 'article', locale: 'en_US', title, description, url, siteName: 'USFinNexus', publishedTime: date, modifiedTime: "2026-12-06", images: [{ url: image, width: 1200, height: 630, alt }] },
   twitter: { card: 'summary_large_image', title, description, images: [{ url: image, alt }] },
 });
 export default function HolidayBnplPage() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-11-17" dateModified="2026-11-30" authorName="USFinNexus Editorial Team" keywords={['buy now pay later holiday budget', 'BNPL payment calendar', 'pay in four budgeting', 'BNPL returns and refunds']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-11-17" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" keywords={['buy now pay later holiday budget', 'BNPL payment calendar', 'pay in four budgeting', 'BNPL returns and refunds']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <div className="max-w-4xl mx-auto py-7 sm:py-9"><Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/buy-now-pay-later-holiday-budget' }]} />
       <article className="prose prose-slate max-w-none">
@@ -84,6 +84,7 @@ export default function HolidayBnplPage() {
         <p>These examples show the balance after a refund. Confirm each withdrawal separately. If the merchant issues store credit or the provider has yet to apply the refund, keep the existing debit schedule in your budget until you have confirmation. If another payment clears while you wait, update the starting balance before reconciling the refund. Save the transaction ID, revised schedule and any confirmation of money returned.</p>
         <p>Be cautious with old articles describing universal credit-card-like BNPL dispute protections. The <a href="https://www.consumerfinance.gov/compliance/compliance-resources/consumer-cards-resources/buy-now-pay-later-bnpl-products/">CFPB states that its 2024 BNPL interpretive rule was withdrawn on May 12, 2025</a>. Current rights depend on the product, applicable law and agreement; this guide does not assume that every dispute automatically pauses payments. Ask the provider to confirm your obligations and seek qualified help when a material dispute remains unresolved.</p>
 
+        <p><strong>If you used two payment methods:</strong> Keep the store receipt and check where each portion of the credit is going. If an item was partly funded by installments, the installment app may still show a scheduled debit while the return is pending. If a separate card charge was refunded, check <Link href="/blog/credit-card-refund-pending-payment-due">whether the card payment is still due</Link>. Identify any missed-payment or overdraft risk using the provider terms and <a href="https://www.consumerfinance.gov/ask-cfpb/do-buy-now-pay-later-bnpl-loans-have-fees-en-2118/">CFPB BNPL fee guidance</a>.</p>
         <h2>Credit reporting: avoid both blanket assumptions</h2>
         <p>Do not assume that BNPL is always invisible to credit reporting or that it is a dependable credit-building product. A lender&apos;s inquiry, reporting arrangements, loan type and the scoring model can affect the result. Read the credit authorization before applying, especially for a larger installment loan that differs from a short pay-in-four offer.</p>
         <p>The <a href="https://www.consumerfinance.gov/ask-cfpb/will-a-buy-now-pay-later-bnpl-loan-impact-my-credit-scores-en-2117/">CFPB&apos;s credit-score guidance</a> distinguishes product practices and warns about collection consequences. Because reporting practices can change, verify the provider&apos;s current disclosures. Even if a loan does not appear on a report, include it honestly in your own budget and in any borrowing application that asks about outstanding obligations.</p>

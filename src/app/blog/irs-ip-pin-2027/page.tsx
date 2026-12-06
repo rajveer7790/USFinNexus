@@ -22,13 +22,13 @@ export const metadata: Metadata = {
   title: 'IRS IP PIN 2027: Get Your PIN and Fix Rejections',
   description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-23', modifiedTime: '2026-12-01', images: [{ url: image, width: 1200, height: 630, alt: 'Taxpayer using a secure laptop beside organized federal tax documents at home' }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-23', modifiedTime: '2026-12-06', images: [{ url: image, width: 1200, height: 630, alt: 'Taxpayer using a secure laptop beside organized federal tax documents at home' }] },
   twitter: { card: 'summary_large_image', title, description, images: [image] },
 };
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-23" dateModified="2026-12-01" authorName="USFinNexus Editorial Team" keywords={['IRS IP PIN 2027', 'get an IP PIN', 'identity protection PIN', 'tax identity theft protection', 'IRS IP PIN deadline']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-23" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" keywords={['IRS IP PIN 2027', 'get an IP PIN', 'identity protection PIN', 'tax identity theft protection', 'IRS IP PIN deadline']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <main className="mx-auto max-w-4xl px-4 py-8"><Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/irs-ip-pin-2027' }]} />
       <article className="prose prose-slate max-w-none">
@@ -41,7 +41,8 @@ export default function Page() {
         <p>In an October 22 reminder, the IRS told taxpayers who expect to file early in 2027 to request an IP PIN before the online system becomes unavailable for annual maintenance in mid-November. The system generally returns in mid-January. That is not a tax-return filing deadline, and the precise service dates can change; it is a practical window for setting up protection before filing season.</p>
         <p>The benefit is preventive. A criminal who has a stolen name and taxpayer identification number may try to file first and direct a fraudulent refund elsewhere. When an IP PIN is assigned, a federal return using that identity generally must include the current code. It does not make every form of identity theft impossible, but it adds a filing credential that a stolen SSN alone does not provide.</p>
 
-        <h2>What an IP PIN does—and does not do</h2>
+        <p><strong>Maintenance update:</strong> The IRS says online IP PIN services went offline November 16, 2026 and are expected to return in mid-January 2027. If you opted in online, plan to retrieve the new calendar-year code when service returns. If you normally receive a mailed CP01A, check that notice. If access fails, go directly to the <a href="https://www.irs.gov/identity-theft-fraud-scams/didnt-receive-or-lost-your-identity-protection-pin-ip-pin">IRS recovery guidance</a> for the options applicable to your enrollment and filing method.</p>
+                    <h2>What an IP PIN does—and does not do</h2>
         <div className="not-prose overflow-x-auto"><table className="w-full text-left text-sm"><thead><tr><th className="border p-3">It does</th><th className="border p-3">It does not</th></tr></thead><tbody>
           <tr><td className="border p-3">Help authenticate federal Form 1040-series returns</td><td className="border p-3">Freeze a credit report or block new loans</td></tr>
           <tr><td className="border p-3">Create an extra barrier to tax-return identity theft</td><td className="border p-3">Replace an IRS Online Account password or multifactor security</td></tr>

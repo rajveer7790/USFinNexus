@@ -4,6 +4,7 @@ export default function OptionsProfitSeoContent() {
     return (
         <article className="prose prose-blue max-w-none mt-12 bg-white p-8 rounded-xl shadow-sm border border-gray-100">
             <h2 className="text-2xl font-bold text-gray-900 mt-0">Understanding Options Trading Profit and Loss</h2>
+            <p>This tool shows expiration profit or loss for a standard equity option. The <a href="https://www.theocc.com/clearance-and-settlement/clearing/equity-options-product-specifications">OCC specifications</a> explain the 100-share multiplier and why adjusted contracts can differ. Premium is entered per share. The result excludes fees, early exercise and changes in market price before expiration.</p>
             <p className="text-gray-600">
                 Options trading allows investors to speculate on the future direction of a stock or generate income, but it comes with unique risks. Unlike buying stock outright, options have an expiration date and nonlinear payoff structures. This free Options Profit Calculator helps you visualize your maximum risk, maximum reward, and break-even points before entering a trade.
             </p>

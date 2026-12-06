@@ -17,12 +17,6 @@ export const metadata: Metadata = {
     images: [DEFAULT_SOCIAL_IMAGE],},
 };
 
-const upcoming = [
-    'Canadian Home Affordability Calculator',
-    'Land Transfer Tax Calculator by Province',
-    'Mortgage Prepayment Calculator',
-];
-
 export default function CanadaHubPage() {
     return (
         <main className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
@@ -41,7 +35,7 @@ export default function CanadaHubPage() {
                     <div className="flex items-start gap-4">
                         <span className="rounded-xl bg-red-50 p-3 text-red-700"><Home size={24} /></span>
                         <div>
-                            <span className="text-xs font-bold uppercase tracking-wider text-red-700">New calculator</span>
+                            <span className="text-xs font-bold uppercase tracking-wider text-red-700">Available tool</span>
                             <h3 className="mt-1 text-xl font-black text-slate-900">Canadian Mortgage Calculator</h3>
                             <p className="mt-2 text-gray-600">Monthly payment, minimum down payment, mortgage-default insurance and federal stress-test estimate.</p>
                             <span className="mt-4 inline-flex items-center gap-1.5 font-bold text-red-700">Open calculator <ArrowRight size={16} /></span>
@@ -59,14 +53,12 @@ export default function CanadaHubPage() {
                 <div className="rounded-2xl bg-gray-50 p-5">
                     <ShieldCheck className="text-red-700" />
                     <h2 className="mt-3 font-black text-slate-900">Primary-source rules</h2>
-                    <p className="mt-2 text-sm text-gray-600">Federal rules link directly to Canada.ca, FCAC and CMHC sources.</p>
+                    <p className="mt-2 text-sm text-gray-600">Check federal rules and CMHC premium guidance. The purchase calculator separates the contract payment from the stress-test estimate.</p>
                 </div>
                 <div className="rounded-2xl bg-gray-50 p-5">
                     <Home className="text-red-700" />
-                    <h2 className="mt-3 font-black text-slate-900">Coming next</h2>
-                    <ul className="mt-2 space-y-1 text-sm text-gray-600">
-                        {upcoming.map((item) => <li key={item}>• {item}</li>)}
-                    </ul>
+                    <h2 className="mt-3 font-black text-slate-900">Buying versus renewing</h2>
+                    <p className="mt-2 text-sm text-gray-600">Use the tool for a purchase estimate. If you are switching lenders at renewal without increasing the balance or remaining amortization, check <a className="underline" href="https://www.osfi-bsif.gc.ca/en/supervision/financial-institutions/banks/minimum-qualifying-rate-uninsured-mortgages">OSFI’s uninsured straight-switch rules</a> instead of assuming the purchase stress test applies.</p>
                 </div>
             </section>
         </main>

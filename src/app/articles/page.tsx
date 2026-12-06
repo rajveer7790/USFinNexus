@@ -9,12 +9,12 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: 'FinCEN & BOI Compliance Articles 2026',
-    description: 'Expert guides on 2026 FinCEN BOI exemptions, Real Estate Reporting Rules, LLC Transparency Acts, and US tax compliance. Stay compliant.',
+    title: 'FinCEN, BOI & U.S. Tax Compliance Guides',
+    description: 'Read source-dated explainers on FinCEN BOI, real estate reporting, New York LLC disclosures and U.S. federal tax rules.',
     alternates: { canonical: 'https://usfinnexus.com/articles' },
     openGraph: {
-        title: 'FinCEN & BOI Compliance Articles 2026',
-        description: 'Expert guides on 2026 FinCEN BOI exemptions, Real Estate Reporting Rules, LLC Transparency Acts, and US tax compliance.',
+        title: 'FinCEN, BOI & U.S. Tax Compliance Guides',
+        description: 'Read reporting-status and source-dated guides on FinCEN BOI, real estate reporting, New York LLC disclosures and federal tax rules.',
         url: 'https://usfinnexus.com/articles',
         type: 'website',
         siteName: 'USFinNexus',

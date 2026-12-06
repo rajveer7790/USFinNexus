@@ -19,7 +19,7 @@ export const metadata: Metadata = {
         description: 'Understand the $19,000 annual gift exclusion, $15 million basic exclusion, Form 709 and practical family-gifting rules.',
         url: URL,
         publishedTime: '2026-08-11',
-        modifiedTime: '2026-08-11',
+        modifiedTime: '2026-12-06',
         images: [{ url: IMAGE, width: 1200, height: 630, alt: 'Multigenerational American family reviewing estate and gift planning documents with an adviser' }],
     },
     twitter: {
@@ -42,7 +42,7 @@ const faqs = [
 export default function EstateGiftTaxExemption2026Page() {
     return (
         <main id="main-content" className="mx-auto max-w-5xl px-4 py-8 sm:px-6">
-            <ArticleSchema title="Estate and Gift Tax Exemption 2026: Limits, Filing and Planning" description="Official 2026 federal estate and gift tax limits, annual exclusions, Form 709 triggers, gift splitting, 529 elections and portability explained." url={URL} datePublished="2026-08-11" dateModified="2026-08-11" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['estate tax exemption 2026', 'gift tax exclusion 2026', 'lifetime gift tax exemption 2026', 'Form 709 2026', 'annual gift exclusion 2026', 'estate planning tax limits']} />
+            <ArticleSchema title="Estate and Gift Tax Exemption 2026: Limits, Filing and Planning" description="Official 2026 federal estate and gift tax limits, annual exclusions, Form 709 triggers, gift splitting, 529 elections and portability explained." url={URL} datePublished="2026-08-11" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['estate tax exemption 2026', 'gift tax exclusion 2026', 'lifetime gift tax exemption 2026', 'Form 709 2026', 'annual gift exclusion 2026', 'estate planning tax limits']} />
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((faq) => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) }) }} />
 
             <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: 'Estate and Gift Tax Exemption 2026', item: '/blog/estate-gift-tax-exemption-2026' }]} />
@@ -73,6 +73,7 @@ export default function EstateGiftTaxExemption2026Page() {
                     </div>
                     <p>The annual exclusion is not a once-per-family ceiling. A donor can give $19,000 to a child, another $19,000 to that child&apos;s spouse and $19,000 to each of several other recipients in 2026. Each recipient has a separate exclusion. The recipient does not use their own lifetime exemption merely by receiving the gift.</p>
 
+                    <p><strong>Keep each gift in its calendar year.</strong> The 2026 annual exclusion is $19,000 per recipient for ordinary qualifying gifts. It rises to $20,000 in 2027, and the basic exclusion amount moves from $15 million to $15.48 million. A $20,000 present-interest gift to one recipient in December 2026 therefore generally exceeds the 2026 annual exclusion by $1,000, even if the donor files in 2027. See the <Link href="/blog/gift-estate-tax-limits-2027">2027 gift and estate limits guide</Link> and <a href="https://www.irs.gov/irb/2026-48_irb">IRS Revenue Procedure 2026-35</a>.</p>
                     <h2>Annual exclusion versus lifetime exclusion</h2>
                     <p>The annual exclusion removes qualifying present-interest gifts from the federal gift-tax calculation without using the lifetime exclusion. It refreshes each calendar year and cannot be carried forward when unused. The lifetime exclusion instead shelters taxable transfers accumulated during life and at death.</p>
                     <p><strong>Example:</strong> A parent gives an adult child $69,000 in cash in 2026. Assuming the entire transfer is a present-interest gift and no other gifts were made to that child, $19,000 fits within the annual exclusion. The remaining $50,000 is generally a taxable gift reported on Form 709. If the parent has sufficient basic exclusion remaining, the filing can reduce that balance by $50,000 without producing current federal gift tax.</p>

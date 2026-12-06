@@ -20,13 +20,13 @@ const faqs = [
 export const metadata: Metadata = {
   title: 'Deferred Interest vs. 0% APR: Store Card Guide 2026', description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-19', modifiedTime: '2026-11-30', images: [{ url: image, width: 1200, height: 630, alt: 'Shopper reviewing a receipt and plain credit card before financing a household purchase' }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-19', modifiedTime: "2026-12-06", images: [{ url: image, width: 1200, height: 630, alt: 'Shopper reviewing a receipt and plain credit card before financing a household purchase' }] },
   twitter: { card: 'summary_large_image', title, description, images: [image] },
 };
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-19" dateModified="2026-11-30" authorName="USFinNexus Editorial Team" keywords={['deferred interest vs 0 APR', 'store card deferred interest', 'no interest if paid in full', 'promotional balance payoff']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-19" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" keywords={['deferred interest vs 0 APR', 'store card deferred interest', 'no interest if paid in full', 'promotional balance payoff']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <main className="mx-auto max-w-4xl px-4 py-8"><Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/deferred-interest-vs-zero-apr-store-cards-2026' }]} />
       <article className="prose prose-slate max-w-none">
@@ -80,6 +80,7 @@ export default function Page() {
         <p>The <a href="https://www.consumerfinance.gov/archive/blog/you-could-still-end-up-paying-interest-on-a-zero-percent-interest-credit-card-offer/">CFPB also cautions that carrying a promotional balance can affect the grace period for other purchases</a>. A card used to finance one appliance may be a poor place to put ordinary groceries if those transactions receive different interest treatment.</p>
         <p>As a practical recordkeeping choice, keep the promotional account simple while repaying it. Review the transaction list for accidental subscriptions, returns and adjustments. If a purchase is returned, confirm that the credit reached the correct promotional balance and ask whether any remaining obligation exists. A store’s return receipt and a card issuer’s updated balance are different records; retain both.</p>
 
+        <p><strong>Read the exact checkout language:</strong> “No interest if paid in full by August 15” can mean deferred interest; verify whether interest is tracked from purchase. A true “0% APR through August 15” has a different consequence for the remaining principal. In either case, confirm the actual payment-crediting cutoff; a regular August 25 due date does not move the August 15 promotion deadline. See <a href="https://www.consumerfinance.gov/rules-policy/regulations/1026/53/">Regulation Z and its official payment allocation commentary</a>.</p>
         <h2>What if your budget changes before the deadline?</h2>
         <p>Recalculate as soon as a payment falls short. If the promotional balance is $600 and only four planned payments remain, the principal-only target becomes $150 per payment, before considering other account obligations. Waiting until the final statement reduces your options and makes processing time more important.</p>
         <p>Contact the issuer to discuss available assistance or payment arrangements before assuming a missed target is unavoidable. Compare any alternative financing by total cost, fees and a realistic repayment schedule. Our <Link href="/calculators/credit-card">credit-card payoff calculator</Link> models ordinary revolving-interest scenarios; it does not reproduce a store card’s deferred-interest ledger. The <Link href="/calculators/debt-payoff">debt-payoff calculator</Link> can help organize multiple debts after you establish their actual terms.</p>

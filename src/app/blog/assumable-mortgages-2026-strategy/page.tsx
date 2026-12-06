@@ -29,7 +29,7 @@ export default function BlogPost() {
             description="Learn how assumptions work, including eligibility, equity-gap funding, servicer approval, fees and timelines."
             url="https://usfinnexus.com/blog/assumable-mortgages-2026-strategy"
             datePublished="2026-05-26"
-            dateModified="2026-05-26"
+            dateModified="2026-12-06"
             authorName="USFinNexus Editorial Team"
             keywords={['Assumable Mortgage', 'FHA', 'VA', 'Interest Rates', '2026']}
         />
@@ -42,7 +42,7 @@ export default function BlogPost() {
                     Advanced Buying Strategy
                 </span>
                 <h1 className="text-3xl md:text-5xl font-black mb-6 leading-tight" style={{ color: 'var(--color-text)' }}>
-                    Assumable Mortgages in 2026: How to Buy a Home with a 2.5% Rate
+                    Assumable Mortgages in 2026: Eligibility and Equity-Gap Costs
                 </h1>
                 <div className="flex flex-wrap items-center gap-3 text-sm font-medium" style={{ color: 'var(--color-text-muted)' }}>
                     <span>By {USFinNexusEditorialTeam.name}</span>
@@ -79,7 +79,7 @@ export default function BlogPost() {
                         <div>
                             <h3 className="font-bold mb-2">The Power of the 2.5% Rate</h3>
                             <p className="text-sm m-0 text-gray-700">
-                                If you buy a $500,000 home today at a 6.5% rate, your monthly principal and interest payment is <strong>$2,528</strong>. If you assume a seller's $400,000 mortgage at a 2.5% rate, your monthly payment drops to <strong>$1,580</strong>. Over the remaining 25 years of the loan, assuming a 2.5% rate saves you over <strong>$280,000 in interest</strong>. It is the single most powerful financial hack in real estate.
+                                For the same $400,000 balance paid over 25 years, principal and interest is about $1,794/month at 2.50% versus $2,701/month at 6.50%. The implied lifetime interest difference is about $271,909 if both balances stay on those schedules. This excludes the equity gap, any second loan, fees, escrow and program-specific costs.
                             </p>
                         </div>
                     </div>
@@ -90,7 +90,7 @@ export default function BlogPost() {
                     You cannot assume just any loan. Almost all conventional loans (backed by Fannie Mae or Freddie Mac) contain a "Due-on-Sale" clause. This clause legally requires the loan to be paid in full the moment the property changes hands.
                 </p>
                 <p>
-                    However, <strong>Government-Backed Loans</strong> do not have Due-on-Sale clauses. By federal law, they are assumable. If the seller has one of the following three loan types, you can assume it:
+                    Some FHA, VA and USDA mortgages can be assumed when the loan terms and applicable program permit it. The servicer must confirm the procedure and approval requirements; the program name alone is not approval.
                 </p>
 
                 <ul className="list-disc pl-6 space-y-4 mb-8">
@@ -135,7 +135,7 @@ export default function BlogPost() {
                     While civilians <em>can</em> assume VA loans, there is a massive catch for the seller.
                 </p>
                 <p>
-                    A veteran's VA loan is backed by their "Entitlement" (their military benefit). If a civilian assumes the loan, the veteran's entitlement <strong>remains trapped in the property</strong> until the civilian eventually pays off the loan or sells the house years later. This means the veteran may not be able to use a VA loan with 0% down to buy their <em>next</em> house.
+                    VA separates release of the current borrower’s liability from restoration of that borrower’s VA entitlement. In an approved assumption without substitution of entitlement, the seller’s entitlement remains tied to the loan until it is paid in full. Ask the servicer to confirm the release and any substitution in writing before closing. See <a href="https://www.benefits.va.gov/HOMELOANS/documents/circulars/26-23-10.pdf">VA Circular 26-23-10</a>.
                 </p>
                 <p>
                     Because of this, veterans are extremely hesitant to allow civilians to assume their loans. A veteran will usually only allow an assumption if the buyer is <em>also</em> a veteran who agrees to substitute their own entitlement for the seller's.

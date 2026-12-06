@@ -5,11 +5,11 @@ import { ALL_GUIDES } from '@/lib/guides';
 import Breadcrumbs from '@/components/Breadcrumbs';
 
 export const metadata: Metadata = {
-    title: 'U.S. Homebuying & Mortgage Guides 2026',
+    title: 'U.S. Homebuying & Mortgage Guides',
     description: 'U.S. homebuying, mortgage, credit and financial planning guides with source notes and calculator links.',
     alternates: { canonical: 'https://usfinnexus.com/guides' },
-    openGraph: {type:'website',title:'U.S. Homebuying & Mortgage Guides 2026',description:'U.S. mortgage and homebuying guides with clear assumptions and source notes.',url:'https://usfinnexus.com/guides',images:['https://usfinnexus.com/icon-512.png']},
-    twitter:{card:'summary_large_image',title:'U.S. Homebuying & Mortgage Guides 2026',description:'Source-based U.S. mortgage and homebuying guidance.',images:['https://usfinnexus.com/icon-512.png']},
+    openGraph: {type:'website',title:'U.S. Homebuying & Mortgage Guides',description:'U.S. mortgage and homebuying guides with clear assumptions and source notes.',url:'https://usfinnexus.com/guides',images:['https://usfinnexus.com/icon-512.png']},
+    twitter:{card:'summary_large_image',title:'U.S. Homebuying & Mortgage Guides',description:'Source-based U.S. mortgage and homebuying guidance.',images:['https://usfinnexus.com/icon-512.png']},
 };
 
 const CATEGORY_ICONS: Record<string, React.ReactNode> = {
@@ -61,7 +61,7 @@ export default function GuidesPage() {
             </div>
 
             <div className="mt-16 card p-8 text-center bg-gray-50">
-                <h2 className="text-2xl font-bold mb-4" style={{ color: 'var(--color-text)' }}>Need custom calculations?</h2>
+                <h2 className="text-2xl font-bold mb-4" style={{ color: 'var(--color-text)' }}>Compare the numbers for your own purchase</h2>
                 <p className="mb-6 max-w-xl mx-auto" style={{ color: 'var(--color-text-muted)' }}>
                     Our guides provide the knowledge, but our tools provide the math. Use our 100% free premium calculators for mortgage, auto, and personal finance analysis.
                 </p>

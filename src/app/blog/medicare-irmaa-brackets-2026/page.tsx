@@ -19,7 +19,7 @@ export const metadata: Metadata = {
         description: 'Find your 2026 income bracket, estimate monthly Medicare premiums and learn when a life-changing event may support a reduction.',
         url: URL,
         publishedTime: '2026-07-30',
-        modifiedTime: '2026-07-30',
+        modifiedTime: '2026-12-06',
         images: [{ url: IMAGE, width: 1200, height: 630, alt: 'Retired American couple reviewing Medicare cost planning with a financial professional' }],
     },
     twitter: {
@@ -65,7 +65,7 @@ export default function MedicareIrmaaBrackets2026Page() {
                 description="Official 2026 IRMAA income thresholds, monthly Medicare costs, two-year lookback rules and life-changing-event reduction steps."
                 url={URL}
                 datePublished="2026-07-30"
-                dateModified="2026-07-30"
+                dateModified="2026-12-06"
                 authorName="USFinNexus Editorial Team"
                 image={IMAGE}
                 keywords={[
@@ -99,7 +99,7 @@ export default function MedicareIrmaaBrackets2026Page() {
 
             <article>
                 <header className="mx-auto mb-8 max-w-4xl">
-                    <p className="text-sm font-black uppercase tracking-[0.2em] text-blue-700">Retirement healthcare • Updated July 30, 2026</p>
+                    <p className="text-sm font-black uppercase tracking-[0.2em] text-blue-700">Retirement healthcare • Updated December 6, 2026</p>
                     <h1 className="mt-3 text-4xl font-black tracking-tight text-slate-950 sm:text-5xl">
                         Medicare IRMAA Brackets 2026: How Much Will Part B and Part D Cost?
                     </h1>
@@ -145,6 +145,7 @@ export default function MedicareIrmaaBrackets2026Page() {
                     </div>
                     <p>The 2026 Part B annual deductible is $283. That deductible is separate from the monthly premium and IRMAA. Medicare Advantage and Medigap premiums, Part D plan premiums, late-enrollment penalties and out-of-pocket healthcare costs are also separate.</p>
 
+                    <h3>The 2027 thresholds use a different income year</h3><p><a href="https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles">CMS lists no 2027 surcharge through $112,000 for individual filers or $224,000 for joint filers</a>. SSA generally uses 2025 MAGI for 2027, rather than the 2024 figure used for 2026. Holding MAGI constant for illustration, a joint $222,000 would clear the 2026 surcharge threshold but not the 2027 threshold. Each spouse’s own Medicare premium can be affected; verify against your notice and the correct filing-status table.</p>
                     <h2>Special 2026 table for married filing separately</h2>
                     <p>A married beneficiary who lived with a spouse at some time during the 2024 tax year but filed separately generally faces a compressed table. MAGI of $109,000 or less receives the $202.90 standard Part B premium. MAGI above $109,000 but below $391,000 produces a $649.20 Part B premium and an $83.30 Part D adjustment. MAGI of $391,000 or more produces a $689.90 Part B premium and a $91 Part D adjustment.</p>
                     <p>If spouses lived apart for the entire tax year, different treatment may apply. Do not assume the tax-return filing label tells Social Security the complete living arrangement; respond to the notice with the required facts and evidence.</p>

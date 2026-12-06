@@ -113,6 +113,7 @@ export default function BlogPost() {
                     <strong>The Mathematical Reality:</strong> You are not saving anything. By taking the 84-month loan, you are volunteering to pay the bank an extra <strong>$5,460 in interest</strong> over the life of the loan. You are paying $46,500 total for a $35,000 car.
                 </p>
 
+                <p><strong>If you sell before payoff:</strong> Request an amortization schedule and compare the remaining balance at your planned sale date, not just the full-term interest cost. If the car sells for $19,000 and your written payoff quote is $21,400, you still need $2,400 to clear the lien even if the monthly payment had been affordable. The <a href="https://www.consumerfinance.gov/consumer-tools/auto-loans/">CFPB guide</a> explains how to compare loan terms.</p>
                 <h2 className="text-2xl font-bold mt-12 mb-4">What Is the Trap of Negative Equity (Being Upside Down)?</h2>
                 <p>
                     The extra interest is terrible, but it is not the most dangerous part of an 84-month loan. The real danger is <strong>Depreciation</strong>.
