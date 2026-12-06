@@ -5,21 +5,29 @@ import { calcAutoLoan, formatCurrency } from '@/lib/formulas';
 import DisclaimerBanner from '@/components/DisclaimerBanner';
 import { exportGenericCSV } from '@/lib/csvExporter';
 import { Table2 } from 'lucide-react';
+import { autoLoanTradeInBreakdown } from './trade-in-equity';
 
 export default function AutoLoanClient() {
     const [vehiclePrice, setVehiclePrice] = useState(35000);
     const [downPayment, setDownPayment] = useState(5000);
     const [tradeIn, setTradeIn] = useState(0);
+    const [tradeInPayoff, setTradeInPayoff] = useState(0);
     const [salesTax, setSalesTax] = useState(8);
     const [rate, setRate] = useState(7.5);
     const [termMonths, setTermMonths] = useState(60);
 
+    const breakdown = useMemo(() => autoLoanTradeInBreakdown(vehiclePrice, downPayment, tradeIn, tradeInPayoff, salesTax), [vehiclePrice, downPayment, tradeIn, tradeInPayoff, salesTax]);
     const result = useMemo(() => {
-        if (vehiclePrice <= 0) return null;
-        try {
-            return calcAutoLoan({ vehiclePrice, downPayment, tradeInValue: tradeIn, salesTaxRate: salesTax, annualInterestRate: rate, loanTermMonths: termMonths });
-        } catch { return null; }
-    }, [vehiclePrice, downPayment, tradeIn, salesTax, rate, termMonths]);
+        if (!breakdown || !Number.isFinite(rate) || rate < 0) return null;
+        return calcAutoLoan({
+            vehiclePrice,
+            downPayment: downPayment - tradeInPayoff,
+            tradeInValue: tradeIn,
+            salesTaxRate: breakdown.taxableAmount === 0 ? 0 : salesTax,
+            annualInterestRate: rate,
+            loanTermMonths: termMonths,
+        });
+    }, [breakdown, vehiclePrice, downPayment, tradeIn, tradeInPayoff, salesTax, rate, termMonths]);
 
     const handleCSV = () => {
         if (!result) return;
@@ -35,7 +43,7 @@ export default function AutoLoanClient() {
             <div className="mb-8">
                 <h1 className="text-2xl sm:text-3xl md:text-5xl font-black text-navy-900 mb-4">Auto Loan Calculator 2026</h1>
                 <p className="text-gray-600 max-w-2xl font-medium text-lg">
-                    Estimate your monthly car payments including taxes, trade-in value, and interest. Plus, download your full 2026 amortization schedule.
+                    Estimate your monthly car payments including estimated sales tax, net trade-in equity, and interest. Download an amortization schedule for your estimate.
                 </p>
             </div>
 
@@ -47,6 +55,7 @@ export default function AutoLoanClient() {
                         { label: 'Vehicle Price', value: vehiclePrice, set: setVehiclePrice, prefix: '$', step: 500 },
                         { label: 'Down Payment', value: downPayment, set: setDownPayment, prefix: '$', step: 500 },
                         { label: 'Trade-In Value', value: tradeIn, set: setTradeIn, prefix: '$', step: 500 },
+                        { label: 'Amount Still Owed on Trade-In', value: tradeInPayoff, set: setTradeInPayoff, prefix: '$', step: 100, help: 'Enter the current payoff quote if this car will be traded in. Leave at $0 for a paid-off trade-in or no trade-in.' },
                         { label: 'Sales Tax Rate', value: salesTax, set: setSalesTax, suffix: '%', step: 0.1 },
                         { label: 'Annual Contract Interest Rate', value: rate, set: setRate, suffix: '%', step: 0.1 },
                     ].map(f => (
@@ -54,12 +63,14 @@ export default function AutoLoanClient() {
                             <label className="input-label">{f.label}</label>
                             <div className="relative">
                                 {f.prefix && <span className="absolute left-3 top-1/2 -translate-y-1/2 text-sm font-semibold text-gray-500">{f.prefix}</span>}
-                                <input aria-label={f.label} type="number" className={`input-field ${f.prefix ? 'pl-7' : ''} ${f.suffix ? 'pr-8' : ''}`} value={f.value} onChange={e => f.set(+e.target.value)} step={f.step} min={0} />
+                                <input aria-label={f.label} aria-describedby={f.help ? 'auto-trade-payoff-help' : undefined} type="number" className={`input-field ${f.prefix ? 'pl-7' : ''} ${f.suffix ? 'pr-8' : ''}`} value={f.value} onChange={e => f.set(+e.target.value)} step={f.step} min={0} />
                                 {f.suffix && <span className="absolute right-3 top-1/2 -translate-y-1/2 text-sm font-semibold text-gray-500">{f.suffix}</span>}
                             </div>
+                            {f.help && <p id="auto-trade-payoff-help" className="mt-1 text-xs text-gray-600">{f.help}</p>}
                         </div>
                     ))}
 
+                    <p className="text-sm text-gray-600">This estimate applies tax to vehicle price minus trade-in value, where a trade-in tax credit applies. The old loan payoff does not reduce taxable price. Rules vary by state; dealer and registration fees are not modeled.</p>
                     <div>
                         <label className="input-label">Loan Term</label>
                         <div className="flex flex-wrap gap-2">
@@ -78,7 +89,7 @@ export default function AutoLoanClient() {
                 </div>
 
                 <div className="lg:col-span-3 space-y-5 lg:self-start">
-                    {result ? (
+                    {result && breakdown ? (
                         <div className="card p-6 animate-slide-up">
                             <div className="text-center mb-6">
                                 <p className="text-xs font-bold uppercase tracking-widest mb-1 text-gray-500">Monthly Payment</p>
@@ -88,7 +99,7 @@ export default function AutoLoanClient() {
                                 {[
                                     ['Loan Amount', formatCurrency(result.loanAmount)],
                                     ['Total Interest', formatCurrency(result.totalInterest)],
-                                    ['Total Cost', formatCurrency(result.totalCost)],
+                                    ['Total Cost (With Net Trade-In)', formatCurrency(result.totalCost)],
                                 ].map(([l, v]) => (
                                     <div key={String(l)} className="p-3 rounded-xl text-center" style={{ background: 'var(--color-bg-secondary)' }}>
                                         <p className="text-xs mb-0.5" style={{ color: 'var(--color-text-muted)' }}>{l}</p>
@@ -96,6 +107,14 @@ export default function AutoLoanClient() {
                                     </div>
                                 ))}
                             </div>
+                            <dl className="mb-4 space-y-2 rounded-xl border p-4 text-sm">
+                                <div className="flex justify-between gap-2"><dt>Vehicle price</dt><dd>{formatCurrency(vehiclePrice, 2)}</dd></div>
+                                <div className="flex justify-between gap-2"><dt>Estimated sales tax</dt><dd>{formatCurrency(breakdown.estimatedTax, 2)}</dd></div>
+                                <div className="flex justify-between gap-2"><dt>Cash down payment</dt><dd>{formatCurrency(downPayment, 2)}</dd></div>
+                                <div className="flex justify-between gap-2"><dt>Net trade-in equity (value minus payoff)</dt><dd>{formatCurrency(breakdown.netTradeEquity, 2)}</dd></div>
+                                <div className="flex justify-between gap-2 border-t pt-2 font-bold"><dt>Amount financed</dt><dd>{formatCurrency(result.loanAmount, 2)}</dd></div>
+                            </dl>
+                            {breakdown.netTradeEquity < 0 && <p className="mb-4 text-sm text-amber-800">The estimate rolls {formatCurrency(-breakdown.netTradeEquity, 2)} of negative equity into this loan. Confirm the lender permits it and compare the added interest.</p>}
                             <button onClick={handleCSV} className="btn-outline w-full mb-4">
                                 <Table2 size={16} /> Download Amortization CSV
                             </button>
@@ -118,7 +137,7 @@ export default function AutoLoanClient() {
                         </div>
                     ) : (
                         <div className="card p-4 sm:p-6 text-center">
-                            <p className="text-lg font-bold">Enter vehicle details to calculate</p>
+                            <p className="text-lg font-bold">Enter valid vehicle details with nonnegative costs and a down payment and trade-in that do not exceed the modeled purchase cost.</p>
                         </div>
                     )}
                     <DisclaimerBanner calculatorName="the Auto Loan Calculator" />

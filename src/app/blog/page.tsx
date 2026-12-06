@@ -32,6 +32,8 @@ export default function BlogPage() {
                     <li><Link href="/blog/401k-contribution-limits-2027">2027 401(k) contribution and catch-up limits</Link></li>
                     <li><Link href="/blog/2027-conforming-loan-limits">2027 conforming mortgage loan limits</Link></li>
                     <li><Link href="/blog/fha-loan-limits-2027">2027 FHA loan limits and case numbers</Link></li>
+                    <li><Link href="/blog/reverse-mortgage-hecm-pros-cons-2026">2027 HECM limit and reverse mortgage basics</Link></li>
+                    <li><Link href="/blog/missing-w2-or-1099-r-2027">Filing in 2027 with a missing or incorrect W-2 or 1099-R</Link></li>
                 </ul>
             </section>
             <BlogDirectory posts={POSTS} />

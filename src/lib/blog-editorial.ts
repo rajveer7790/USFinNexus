@@ -9,7 +9,7 @@ export function blogCategory(slug: string): string {
     if (/(?:^|-)cd(?:-|$)|certificate-of-deposit/.test(slug)) return 'Banking';
     if (/auto|(?:^|-)car(?:-|$)|vehicle|trade-in/.test(slug)) return 'Auto Loans';
     if (/credit-card|balance-transfer|deferred-interest|store-cards/.test(slug)) return 'Credit Cards';
-    if (/tax|irs|deduction|withholding|salt/.test(slug)) return 'Taxes';
+    if (/tax|irs|deduction|withholding|salt|w2-or-1099-r/.test(slug)) return 'Taxes';
     if (/personal-loan|debt-payoff|debt-consolidation/.test(slug)) return 'Personal Finance';
     if (/mortgage|refinance|fha|(?:^|-)va(?:-|$)|usda|pmi|heloc|buydown|closing|escrow|down-payment|afford|appraisal/.test(slug)) return 'Mortgage';
     if (/invest|stock|bond|treasury|dividend|compound|crypto/.test(slug)) return 'Investing';

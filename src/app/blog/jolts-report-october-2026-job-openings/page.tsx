@@ -144,7 +144,7 @@ export default function Page() {
       description={description}
       path={path}
       published="2026-12-01"
-      modified="2026-12-01"
+      modified="2026-12-06"
       image={image}
       alt={alt}
       answer={<>U.S. employers had <strong>7.7 million job openings</strong> at the end of October 2026, the Bureau of Labor Statistics reported on December 1. That was little changed from September but <strong>569,000 more</strong> than a year earlier. <strong>3.3 million people quit</strong> and <strong>1.6 million were laid off</strong> or discharged. The Fed&apos;s next rate decision is due December 9.</>}

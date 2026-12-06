@@ -28,7 +28,7 @@ export default function AutoLoanSeoContent() {
                         <strong>Down Payment:</strong> The cash you bring to the table. In 2026, financial experts strongly recommend putting down at least 20% to avoid being "underwater" (owing more than the car is worth) the second you drive off the lot.
                     </li>
                     <li>
-                        <strong>Trade-In Value:</strong> The amount the dealer gives you for your old car. This mathematically acts exactly like a cash down payment, directly lowering the principal balance of your new loan.
+                        <strong>Trade-In Value:</strong> The dealer’s offered value for your old car. Subtract the old loan payoff to get net equity. Positive equity lowers the amount financed; negative equity raises it if carried into the new loan.
                     </li>
                     <li>
                         <strong>Interest Rate (APR):</strong> The cost of borrowing money. Dealerships make massive profits by marking up your interest rate. If you have an 800 credit score, you should secure your financing from a local credit union before walking into the dealership.
@@ -37,7 +37,7 @@ export default function AutoLoanSeoContent() {
                         <strong>Loan Term:</strong> The length of the loan in months. Dealerships will push you toward 72-month or 84-month loans to artificially lower the monthly payment, but this traps you in massive amounts of interest debt. The gold standard is a 48-month or 60-month loan.
                     </li>
                     <li>
-                        <strong>Sales Tax & Fees:</strong> State sales tax, title fees, and dealership documentation fees. These are almost always rolled directly into the loan, meaning you actually pay interest on your taxes.
+                        <strong>Sales Tax & Fees:</strong> This tool estimates financed sales tax using the entered rate and eligible trade-in value, not the payoff balance. It does not include title, registration or dealer fees. Confirm the actual cash due and amount financed from your contract.
                     </li>
                 </ul>
 
