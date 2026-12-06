@@ -61,6 +61,11 @@ export default function HELOCPage() {
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/#calculators' }, { name: 'HELOC Calculator', item: '/calculators/heloc' }]} />
             <HELOCClient />
+            <section className="mx-auto my-8 max-w-4xl space-y-3">
+                <h2 className="text-2xl font-bold">How much can the payment rise after the draw period?</h2>
+                <p>For a $75,000 outstanding balance repaid over 20 years, the estimated monthly principal and interest is $674.79 at 9% or $774.14 at 11%, about $99 more per month. The two rates are illustrations, not offers. Actual payments depend on your rate and contract.</p>
+                <p>This tool models an interest-only draw followed by scheduled principal and interest. Some plans require principal during the draw or a balloon repayment when it ends. If the contract says the entire $75,000 comes due at the end of draw, the amortizing monthly estimate does not apply. Review the <a className="underline" href="https://files.consumerfinance.gov/f/documents/cfpb_heloc-booklet-web.pdf_202610.pdf">CFPB HELOC booklet</a> and confirm the end-of-draw terms with the lender.</p>
+            </section>
             <CalculatorGuide slug="heloc" />
             <SemrushIntentSection slug="heloc" />
 

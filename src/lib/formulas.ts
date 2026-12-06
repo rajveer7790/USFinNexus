@@ -103,6 +103,7 @@ export interface AutoLoanInputs {
     vehiclePrice: number;
     downPayment: number;
     tradeInValue: number;
+    taxableAmountOverride?: number;
     salesTaxRate: number;     // percent
     annualInterestRate: number;
     loanTermMonths: number;
@@ -452,7 +453,7 @@ export function calcRefinance(inputs: RefinanceInputs): RefinanceResult {
  */
 export function calcAutoLoan(inputs: AutoLoanInputs): AutoLoanResult {
     const { vehiclePrice, downPayment, tradeInValue, salesTaxRate, annualInterestRate, loanTermMonths } = inputs;
-    const taxableAmount = vehiclePrice - tradeInValue;
+    const taxableAmount = inputs.taxableAmountOverride ?? Math.max(0, vehiclePrice - tradeInValue);
     const salesTax = taxableAmount * (salesTaxRate / 100);
     const loanAmount = vehiclePrice + salesTax - downPayment - tradeInValue;
 

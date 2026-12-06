@@ -62,6 +62,15 @@ export default function Page() {
         <h3>Recast after the same principal reduction</h3>
         <p>A recast adds flexibility by lowering the contractual payment if approved. But taking that lower payment rather than continuing the old amount reduces the acceleration benefit. <a href="https://www.chase.com/personal/mortgage/recast">Chase’s current recast page</a> explicitly warns that recasting can reduce interest savings from earlier extra payments. Compare paths from the same starting balance and lump sum; otherwise you may attribute the lump sum’s benefit to the recast itself.</p>
         <h3>Refinance into a new mortgage</h3>
+        <h3>Worked comparison: the same lump sum and five-year horizon</h3>
+        <p>Use the same $50,000 cash commitment and 25 years remaining in each case. Assume a refinance rate of 5.50% with $4,000 in fees financed, compared with the existing 6.00% recast. These rates and fees are examples, not quotes.</p>
+        <div className="overflow-x-auto"><table><caption>Principal and interest only; excludes any separate recast fee.</caption><thead><tr><th scope="col">Measure</th><th scope="col">Recast</th><th scope="col">Refinance</th></tr></thead><tbody>
+        <tr><th scope="row">Starting loan balance after $50,000 cash</th><td>$250,000</td><td>$254,000</td></tr>
+        <tr><th scope="row">Monthly payment</th><td>$1,610.75</td><td>$1,559.78</td></tr>
+        <tr><th scope="row">Loan balance after 60 payments</th><td>$224,830</td><td>$226,750</td></tr>
+        <tr><th scope="row">First 60 payments plus remaining balance</th><td>$321,475</td><td>$320,337</td></tr>
+        </tbody></table></div>
+        <p>The refinance payment is about $51 lower per month, but the loan balance after five years is about $1,920 higher. The last row shows why comparing payment alone can overstate the difference. Add any recast fee or refinance costs paid separately and use your own likely payoff date. The common $50,000 is excluded from both totals.</p>
         <p>A refinance can change the rate, term and other loan features. New closing costs and underwriting belong in the analysis. Use the <Link href="/blog/mortgage-refinance-break-even-2026">refinance break-even guide</Link> to account for those costs, or see the <Link href="/blog/pay-off-mortgage-early-strategy">early mortgage payoff guide</Link> if your goal is to shorten the loan. Resetting a loan with 25 years remaining to a fresh 30 years can reduce the payment partly by extending repayment. Run a same-remaining-term comparison as well as the lender’s proposed term using our <Link href="/calculators/refinance">refinance calculator</Link>.</p>
 
         <h2>Do not call principal repayment a break-even cost</h2>

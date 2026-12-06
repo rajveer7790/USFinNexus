@@ -13,17 +13,19 @@ export default function AutoLoanClient() {
     const [tradeIn, setTradeIn] = useState(0);
     const [tradeInPayoff, setTradeInPayoff] = useState(0);
     const [salesTax, setSalesTax] = useState(8);
+    const [creditApplies, setCreditApplies] = useState(false);
     const [rate, setRate] = useState(7.5);
     const [termMonths, setTermMonths] = useState(60);
 
-    const breakdown = useMemo(() => autoLoanTradeInBreakdown(vehiclePrice, downPayment, tradeIn, tradeInPayoff, salesTax), [vehiclePrice, downPayment, tradeIn, tradeInPayoff, salesTax]);
+    const breakdown = useMemo(() => autoLoanTradeInBreakdown(vehiclePrice, downPayment, tradeIn, tradeInPayoff, salesTax, creditApplies), [vehiclePrice, downPayment, tradeIn, tradeInPayoff, salesTax, creditApplies]);
     const result = useMemo(() => {
         if (!breakdown || !Number.isFinite(rate) || rate < 0) return null;
         return calcAutoLoan({
             vehiclePrice,
             downPayment: downPayment - tradeInPayoff,
             tradeInValue: tradeIn,
-            salesTaxRate: breakdown.taxableAmount === 0 ? 0 : salesTax,
+            taxableAmountOverride: breakdown.taxableAmount,
+            salesTaxRate: salesTax,
             annualInterestRate: rate,
             loanTermMonths: termMonths,
         });
@@ -70,7 +72,14 @@ export default function AutoLoanClient() {
                         </div>
                     ))}
 
-                    <p className="text-sm text-gray-600">This estimate applies tax to vehicle price minus trade-in value, where a trade-in tax credit applies. The old loan payoff does not reduce taxable price. Rules vary by state; dealer and registration fees are not modeled.</p>
+                    <div>
+                        <label className="input-label" htmlFor="auto-trade-tax-credit">Does the trade-in reduce taxable price?</label>
+                        <select id="auto-trade-tax-credit" className="input-field" aria-describedby="auto-trade-tax-help" value={creditApplies ? 'yes' : 'no'} onChange={e => setCreditApplies(e.target.value === 'yes')}>
+                            <option value="no">No or not sure · tax the full vehicle price</option>
+                            <option value="yes">Yes · subtract the eligible trade-in value</option>
+                        </select>
+                        <p id="auto-trade-tax-help" className="mt-1 text-sm text-gray-600">Choose Yes only if your transaction qualifies. The old loan payoff does not reduce the taxable price. Dealer and registration fees are not modeled.</p>
+                    </div>
                     <div>
                         <label className="input-label">Loan Term</label>
                         <div className="flex flex-wrap gap-2">
@@ -109,6 +118,7 @@ export default function AutoLoanClient() {
                             </div>
                             <dl className="mb-4 space-y-2 rounded-xl border p-4 text-sm">
                                 <div className="flex justify-between gap-2"><dt>Vehicle price</dt><dd>{formatCurrency(vehiclePrice, 2)}</dd></div>
+                                <div className="flex justify-between gap-2"><dt>Estimated taxable price</dt><dd>{formatCurrency(breakdown.taxableAmount, 2)}</dd></div>
                                 <div className="flex justify-between gap-2"><dt>Estimated sales tax</dt><dd>{formatCurrency(breakdown.estimatedTax, 2)}</dd></div>
                                 <div className="flex justify-between gap-2"><dt>Cash down payment</dt><dd>{formatCurrency(downPayment, 2)}</dd></div>
                                 <div className="flex justify-between gap-2"><dt>Net trade-in equity (value minus payoff)</dt><dd>{formatCurrency(breakdown.netTradeEquity, 2)}</dd></div>

@@ -73,12 +73,12 @@ export default function BlogPost() {
                     For an FHA-insured HECM, eligible borrowers are generally at least 62 and must own the home outright or have enough equity to pay off existing liens at closing. The loan amount and necessary equity depend on the borrower and property; there is not a universal 50% test.
                 </p>
                 <p>
-                    The lender does not buy your home. You retain title and borrow against the property. Common ways to receive funds include:
+                    You keep title to your home and give the lender a lien. Payment choices and first-year disbursement restrictions depend on the loan. Ask for the terms in writing and compare the <a href="https://www.consumerfinance.gov/ask-cfpb/how-much-money-can-i-get-with-a-reverse-mortgage-and-what-are-my-payment-options-en-233/">CFPB guide to HECM payment options</a>.
                 </p>
                 <ul className="list-disc pl-6 space-y-4 mb-8">
-                    <li><strong>Lump Sum:</strong> The bank hands you a massive $100,000 check on day one.</li>
-                    <li><strong>Monthly Payments:</strong> The bank deposits a fixed amount (e.g., $1,000) into your checking account every single month for the rest of your life.</li>
-                    <li><strong>Line of Credit:</strong> The money sits in a secure account, and you only withdraw it when you have a medical emergency or a sudden massive expense.</li>
+                    <li><strong>Lump sum:</strong> A fixed-rate HECM generally pays in one disbursement at closing. Applicable limits and closing obligations can reduce how much you receive.</li>
+                    <li><strong>Monthly advances:</strong> An adjustable-rate HECM may offer <em>term</em> payments for a set number of months or <em>tenure</em> payments while a borrower lives in the home as a principal residence and meets loan requirements. The amount depends on your loan, not a standard monthly benefit.</li>
+                    <li><strong>Line of credit:</strong> Draw from an adjustable-rate HECM up to the available credit under your agreement. It is borrowing capacity, not a bank deposit. Some plans combine a line of credit with monthly advances.</li>
                 </ul>
 
                 <h3 className="text-xl font-bold mt-8 mb-3">The Trap of "Negative Amortization"</h3>
@@ -86,21 +86,19 @@ export default function BlogPost() {
                     A HECM generally has no required monthly principal-and-interest payment, but you remain responsible for property taxes, homeowners insurance, maintenance and any other required property charges. The loan balance can grow as interest and fees accrue.
                 </p>
                 <p>
-                    But the bank is not a charity. They are charging you a massive interest rate on the cash they give you. Because you are not making monthly payments to cover that interest, the interest is continually added to the principal balance of the loan. This is called <strong>Negative Amortization</strong>.
+                    When unpaid interest and fees are added to the loan, the balance can rise rather than fall. This is called <strong>negative amortization</strong>. Compare the interest rate, mortgage insurance and other fees, not just the amount available at closing.
                 </p>
                 <p>
-                    Every single month, your loan balance grows larger and larger. The debt swells like a balloon, silently eating away all the equity in your home.
+                    A rising loan balance can leave less equity to use later or pass on. The amount left depends on how much you draw, future interest and fees, home value and any payments you make.
                 </p>
 
                 <div className="card p-6 mb-8 border-l-4 border-red-500 bg-red-50">
                     <div className="flex gap-4">
                         <AlertCircle className="w-6 h-6 shrink-0 text-red-600 mt-1" />
                         <div>
-                            <h3 className="font-bold mb-2">The Aftermath: When You Die</h3>
+                            <h3 className="font-bold mb-2">When does the loan come due?</h3>
                             <p className="text-sm m-0 text-gray-700">
-                                This is why children despise reverse mortgages.
-                                <br/><br/>
-                                When you eventually die (or move into an assisted living facility for more than 12 months), the reverse mortgage immediately comes due. The bank will contact your children and demand the entire massively inflated loan balance.
+                                A HECM generally comes due after the last borrower dies, sells or stops using the home as a principal residence. A health-related absence of more than 12 consecutive months can trigger repayment if no co-borrower remains. An eligible non-borrowing spouse may qualify for a deferral if requirements are met. See the <a href="https://www.consumerfinance.gov/ask-cfpb/when-do-i-have-to-pay-back-a-reverse-mortgage-loan-en-236/">CFPB repayment rules</a> and discuss your household’s circumstances with the servicer.
                                 <br/><br/>
                                 If the property sells for $600,000 and the payoff is $550,000, approximately $50,000 is available before sale costs and other liens. Heirs can discuss payoff, a sale or possible financing with the servicer rather than assuming that foreclosure is immediate.
                             </p>
@@ -110,22 +108,22 @@ export default function BlogPost() {
 
                 <h2 className="text-2xl font-bold mt-12 mb-4">What Is the Non-Recourse Protection on a Reverse Mortgage?</h2>
                 <p>
-                    What happens if you live until you are 105 years old, and the bank pays you so much money that the loan balance actually becomes larger than the value of the house?
+                    What happens if the loan balance exceeds the appraised home value?
                 </p>
                 <p>
-                    This is the one massive protection built into government-backed HECM loans: They are <strong>Non-Recourse</strong>.
+                    FHA-insured HECMs are generally <strong>non-recourse</strong>. The lender cannot normally collect a shortfall from the borrower’s or heirs’ other assets.
                 </p>
                 <p>
                     If a federally insured HECM is due, the appraised value is $400,000 and the balance is $600,000, <a href="https://www.consumerfinance.gov/ask-cfpb/with-a-reverse-mortgage-loan-can-my-heirs-keep-or-sell-my-home-after-i-die-en-242/">CFPB guidance</a> explains that heirs generally need not pay more than 95% of the appraisal, or $380,000 in this example. Contact the servicer quickly about timelines, appraisal and any eligible non-borrowing spouse protections.
                 </p>
 
-                <h2 className="text-2xl font-bold mt-12 mb-4">Should You Get a Reverse Mortgage?</h2>
-                <p>
-                    <strong>Yes, if:</strong> You are 75 years old, you have absolutely no savings, you cannot afford your medical bills, and you have no children who care about inheriting the house. In this scenario, a reverse mortgage is a brilliant tool to ensure you die with dignity in your own home.
-                </p>
-                <p>
-                    <strong>No, if:</strong> You want to leave a massive inheritance to your children, or if you plan to move to a different state in the next 5 years. If you move, the loan comes due immediately, and you will be forced to sell the house to pay off the debt.
-                </p>
+                <h2 className="text-2xl font-bold mt-12 mb-4">How to decide whether a HECM fits</h2>
+                <ul>
+                    <li><strong>If you expect to remain in the home:</strong> Check whether you can keep paying taxes, insurance, maintenance and any HOA dues even if your budget changes.</li>
+                    <li><strong>If you may move soon:</strong> Compare upfront and ongoing costs with other options. Ask when repayment would be due and estimate what would remain after paying the loan and selling costs.</li>
+                    <li><strong>If someone else lives with you:</strong> Ask what happens to occupancy if you die or move. Protections and continued access to loan advances are not the same.</li>
+                </ul>
+                <p>Discuss the options with an independent <a href="https://www.consumerfinance.gov/ask-cfpb/can-anyone-take-out-a-reverse-mortgage-loan-en-227/">HUD-approved HECM counselor</a> before deciding.</p>
 
                 <hr className="my-10 border-gray-200" />
 
@@ -133,10 +131,10 @@ export default function BlogPost() {
                     <Activity className="w-12 h-12 mx-auto text-red-300 mb-4" />
                     <h3 className="text-2xl font-bold mb-3 text-white">Compare Alternative Options</h3>
                     <p className="text-red-100 mb-8 max-w-xl mx-auto">
-                        Before destroying your home equity with a reverse mortgage, consider downsizing. You could sell your $600,000 house, buy a $300,000 condo in cash, and put $300,000 directly into your bank account. Use our Affordability Calculator to see how far that cash would go.
+                        Compare downsizing using your estimated sale proceeds after mortgage payoff and selling costs, then subtract the replacement home’s purchase price and closing costs. Include moving costs, taxes, insurance and HOA dues in your budget.
                     </p>
-                    <Link href="/calculators/refinance" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
-                        Calculate Downsizing Options
+                    <Link href="/calculators/affordability" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
+                        Estimate Housing Affordability
                     </Link>
                 </div>
 

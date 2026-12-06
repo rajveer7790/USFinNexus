@@ -76,6 +76,7 @@ export default function MortgagePage() {
             <MortgageSeoContentV2 />
             <section className="mx-auto my-10 max-w-4xl rounded-2xl border border-blue-100 bg-blue-50 p-6">
                 <h2 className="text-xl font-bold text-slate-950">Plan beyond the first payment</h2>
+                <p className="mt-2 text-slate-700">The starting payment estimate includes PMI when applicable. The loan amortization schedule tracks principal, interest and balance, not future PMI, property taxes or insurance. For a covered conventional loan, check your PMI disclosure and ask your servicer about the 80% request threshold and scheduled 78% automatic termination. Eligibility and current payments matter; the <a className="underline" href="https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/">CFPB guide to PMI removal</a> explains the conditions.</p>
                 <p className="mt-2 text-slate-700">If taxes or insurance changed after an escrow analysis, use the <Link className="font-semibold text-blue-700 underline" href="/calculators/escrow-shortage">escrow shortage calculator</Link>. Comparing a current market-rate example? Read the <Link className="font-semibold text-blue-700 underline" href="/blog/mortgage-payment-at-676-september-2026">6.76% mortgage payment guide</Link>.</p>
             </section>
             <CalculatorFAQ faqs={MORTGAGE_FAQS} title="Mortgage Calculator FAQs" />

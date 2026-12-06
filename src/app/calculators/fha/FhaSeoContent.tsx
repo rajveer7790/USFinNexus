@@ -29,6 +29,14 @@ export default function FhaSeoContent() {
  <h2>Example: $300,000 home with 3.5% down</h2>
  <p>A $10,500 down payment leaves a $289,500 base loan. Upfront MIP at 1.75% is $5,066.25. Financing it produces a $294,566.25 starting balance before other permitted adjustments. For a 30-year term at 96.5% original LTV, the standard annual MIP rate is 0.55%.</p>
  <p>The simple starting-balance approximation is $289,500 × 0.55% ÷ 12 = $132.69 monthly. The calculator's first-year average differs slightly because the scheduled base balance declines. Add principal and interest, taxes and property insurance; HOA dues, flood insurance and closing costs may require additional budgeting.</p>
+ <h2>How does 3.5% versus 10% down affect FHA mortgage insurance?</h2>
+ <p>At the same $350,000 purchase price on a standard 30-year FHA loan, moving from 3.5% to 10% down requires $22,750 more cash down. It also lowers the base loan and reaches the 90% original LTV threshold at which annual MIP generally ends after 11 years.</p>
+ <div className="overflow-x-auto"><table><caption>Illustration before closing costs and other prepaid charges</caption><thead><tr><th scope="col">Item</th><th scope="col">3.5% down</th><th scope="col">10% down</th></tr></thead><tbody>
+ <tr><th scope="row">Cash down</th><td>$12,250</td><td>$35,000</td></tr>
+ <tr><th scope="row">Base loan</th><td>$337,750</td><td>$315,000</td></tr>
+ <tr><th scope="row">Upfront MIP at 1.75%</th><td>$5,910.63</td><td>$5,512.50</td></tr>
+ <tr><th scope="row">Annual MIP and typical duration</th><td>0.55%, loan term</td><td>0.50%, 11 years</td></tr>
+ </tbody></table></div>
  <h2>When does FHA mortgage insurance end?</h2>
  <p>For standard loans with case numbers assigned on or after June 3, 2013, original LTV of 90% or less generally means 11 years of annual MIP. Above 90%, annual MIP generally remains for the mortgage term. Reaching 80% LTV later does not create conventional PMI cancellation rights. Older FHA mortgages require their own case-date review.</p>
  <p>Refinancing into a non-FHA loan may remove FHA MIP but can introduce a different rate, closing costs and conventional PMI. Compare the whole transaction with the <Link href="/calculators/refinance">refinance calculator</Link>, not just the insurance line. Conventional borrowers should use the <Link href="/calculators/pmi-removal">PMI removal calculator</Link>.</p>
