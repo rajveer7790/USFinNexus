@@ -19,7 +19,7 @@ export const metadata: Metadata = {
         description: 'IRS-verified HSA limits, HDHP thresholds, catch-up contributions and 2026 eligibility changes.',
         url: URL,
         publishedTime: '2026-08-02',
-        modifiedTime: '2026-08-02',
+        modifiedTime: '2026-12-06',
         images: [{ url: IMAGE, width: 1200, height: 630, alt: 'American professional calculating 2026 health savings account contributions at home' }],
     },
     twitter: {
@@ -65,7 +65,7 @@ export default function HsaContributionLimits2026Page() {
                 description="An IRS-sourced guide to 2026 HSA contribution limits, catch-up contributions, HDHP requirements and expanded eligibility."
                 url={URL}
                 datePublished="2026-08-02"
-                dateModified="2026-08-02"
+                dateModified="2026-12-06"
                 authorName="USFinNexus Editorial Team"
                 image={IMAGE}
                 keywords={[
@@ -140,6 +140,8 @@ export default function HsaContributionLimits2026Page() {
                     </div>
                     <p>The out-of-pocket ceiling generally covers deductibles, copayments and other covered cost sharing, but not premiums. These are federal HSA rules, not a promise that every plan at the threshold is automatically eligible. Coverage design and other benefits must also satisfy the applicable requirements unless a specific statutory exception applies.</p>
 
+                    <h3>Start a new calculation for 2027 coverage</h3>
+                    <p>The 2026 limits remain $4,400 for self-only and $8,750 for family coverage. <a href="https://www.irs.gov/pub/irs-drop/rp-26-24.pdf">IRS Revenue Procedure 2026-24</a> moves the 2027 limits to $4,500 and $9,000. For example, an eligible worker with full-year self-only coverage, no catch-up, and $1,000 of employer deposits would have up to $3,400 of remaining contribution room in 2026 and $3,500 in 2027 if those assumptions held in both years. Keep employer deposits and the confirmed coverage tier on the same tax-year worksheet. Compare the <Link href="/blog/hsa-contribution-limits-2027">2027 HSA amounts and eligibility rules</Link> before setting payroll.</p>
                     <h2>Who can contribute to an HSA in 2026?</h2>
                     <p>Under the general rule, a contributor must be an eligible individual for the relevant month. That normally means coverage under an HSA-compatible high-deductible health plan, no disqualifying other health coverage, no enrollment in Medicare and not being claimable as someone else&apos;s dependent.</p>
                     <p>An HSA is individually owned. An employer can contribute, a family member can contribute, or the account owner can contribute, but all applicable deposits are coordinated against the owner&apos;s annual limit. Having an HSA balance from a prior year does not by itself prove eligibility to add new money this year.</p>

@@ -19,7 +19,7 @@ export const metadata: Metadata = {
         description: 'Plan a 2026 health FSA election using the official IRS limit, carryover cap, eligible-expense rules and a practical worksheet.',
         url: URL,
         publishedTime: '2026-08-15',
-        modifiedTime: '2026-08-15',
+        modifiedTime: '2026-12-06',
         images: [{ url: IMAGE, width: 1200, height: 630, alt: 'Employee reviewing healthcare receipts and benefits enrollment costs at a home desk' }],
     },
     twitter: {
@@ -42,7 +42,7 @@ const faqs = [
 export default function FsaContributionLimits2026Page() {
     return (
         <main id="main-content" className="mx-auto max-w-5xl px-4 py-8 sm:px-6">
-            <ArticleSchema title="FSA Contribution Limits 2026: $3,400 Health FSA Maximum and Planning Guide" description="Official 2026 health FSA contribution limit, permitted carryover, eligible expenses, HSA interaction, deadlines and election planning." url={URL} datePublished="2026-08-15" dateModified="2026-08-15" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['FSA contribution limits 2026', 'health FSA limit 2026', 'FSA carryover 2026', 'flexible spending account limit', 'FSA eligible expenses', 'FSA vs HSA']} />
+            <ArticleSchema title="FSA Contribution Limits 2026: $3,400 Health FSA Maximum and Planning Guide" description="Official 2026 health FSA contribution limit, permitted carryover, eligible expenses, HSA interaction, deadlines and election planning." url={URL} datePublished="2026-08-15" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['FSA contribution limits 2026', 'health FSA limit 2026', 'FSA carryover 2026', 'flexible spending account limit', 'FSA eligible expenses', 'FSA vs HSA']} />
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((faq) => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) }) }} />
 
             <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: 'FSA Contribution Limits 2026', item: '/blog/fsa-contribution-limits-2026' }]} />
@@ -100,6 +100,8 @@ export default function FsaContributionLimits2026Page() {
                     <p>A health FSA may instead offer a grace period after the end of the plan year for incurring eligible expenses. A runout period is different: it is extra time to submit documentation for expenses incurred during the allowed coverage period. Confusing the two can cause a valid claim to miss the service-date rule.</p>
                     <p>Plans generally cannot provide both a carryover and a grace period for the same health FSA year. The enrollment guide should state which feature applies, along with the last service date and final claim-submission date. Set calendar reminders at least a month before each deadline and check the administrator&apos;s balance, because card transactions may remain unsubstantiated.</p>
 
+                    <h3>Why the 2027 election is not the 2026 balance deadline</h3>
+                    <p>For a calendar-year Health FSA, a plan that adopts carryover can generally carry no more than $680 of unused 2026 funds into 2027. The federal $700 maximum published for 2027 applies to eligible unused 2027 plan-year amounts, not to the old balance just because it becomes available during 2027. Likewise, the $3,500 salary-reduction limit applies to a plan year that begins in 2027. For example, an $800 end-of-2026 balance can carry up to $680 if the plan allows the federal maximum, with the other $120 subject to the plan’s claims and forfeiture rules. Check your plan’s start date and claim-submission deadline separately. See the <a href="https://www.irs.gov/pub/irs-drop/rp-26-35.pdf">IRS 2027 inflation adjustments</a>.</p>
                     <h2>FSA versus HSA in 2026</h2>
                     <p>A health FSA and a health savings account are different. An HSA is individually owned, can carry its entire balance forward and is available only when the person satisfies HSA eligibility requirements. A general-purpose health FSA can reimburse first-dollar medical expenses and usually prevents the covered person from making HSA contributions.</p>
                     <p>Some employers offer a limited-purpose FSA that reimburses dental and vision expenses, or a post-deductible FSA that begins broader reimbursement after the required deductible. Those designs may preserve HSA eligibility when all rules are met. Coverage through a spouse&apos;s general-purpose FSA can also affect HSA eligibility even when the employee does not personally elect that FSA.</p>

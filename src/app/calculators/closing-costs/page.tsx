@@ -1,9 +1,7 @@
 import CalculatorBenchmarks from '@/components/CalculatorBenchmarks';
 import type { Metadata } from 'next';
 import ContextualInternalLinks from '@/components/ContextualInternalLinks';
-import nextDynamic from 'next/dynamic';
-import CalculatorSkeleton from '@/components/ui/CalculatorSkeleton';
-import ClosingCostsSeoContent from './ClosingCostsSeoContent';
+import Link from 'next/link';
 
 import ClosingCostsClient from './ClosingCostsClient';
 import CalculatorFAQ from '@/components/CalculatorFAQ';
@@ -15,19 +13,19 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: 'Closing Costs Calculator 2026: Estimate Buyer Costs',
-    description: 'Use this closing costs calculator to estimate lender charges, title and settlement fees, prepaid items, taxes and insurance for a home purchase.',
+    title: 'Closing Costs Calculator: Estimate Cash to Close',
+    description: 'Estimate buyer and seller closing costs for a U.S. home purchase. See how the down payment, earnest money and credits change cash to close.',
     alternates: { canonical: '/calculators/closing-costs' },
     openGraph: {
         type: 'website',
-        title: 'Closing Costs Calculator 2026: Estimate Buyer Costs',
+        title: 'Closing Costs Calculator: Estimate Cash to Close',
         description: 'Estimate buyer closing-cost categories for a U.S. home purchase using your own assumptions.',
         url: 'https://usfinnexus.com/calculators/closing-costs',
         images: [{ url: 'https://usfinnexus.com/icon-512.png', width: 512, height: 512, alt: 'Closing Cost Calculator' }],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Closing Costs Calculator 2026: Estimate Buyer Costs',
+        title: 'Closing Costs Calculator: Estimate Cash to Close',
         description: 'Estimate common home-purchase closing-cost categories.',
         images: ['https://usfinnexus.com/icon-512.png'],
     },
@@ -63,11 +61,16 @@ export default function ClosingCostsPage() {
                 name="Closing Cost Calculator"
                 description="Estimate common home-purchase closing-cost categories using transaction and location assumptions."
                 url="https://usfinnexus.com/calculators/closing-costs"
-                dateModified="2026-08-07"
+                dateModified="2026-12-06"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/calculators' }, { name: 'Closing Cost Calculator', item: '/calculators/closing-costs' }]} />
             <ClosingCostsClient />
 
+            <section className="prose prose-slate mx-auto my-10 max-w-3xl">
+                <h2>Closing costs vs. cash to close: a worked example</h2>
+                <p>Suppose you buy a $400,000 home with $80,000 down and $8,000 in buyer closing costs before credits. If you have a $2,000 eligible seller credit and a $5,000 earnest-money deposit already paid, your estimated cash to close is <strong>$81,000</strong> ($80,000 + $8,000 − $2,000 − $5,000), assuming no other adjustments.</p>
+                <p>Compare your lender’s <a href="https://www.consumerfinance.gov/owning-a-home/loan-estimate/">Loan Estimate, page 2</a> with the <a href="https://www.consumerfinance.gov/owning-a-home/closing-disclosure/">Closing Disclosure, page 3</a>. Don’t subtract a credit twice if it’s already in the totals. Need a down payment target? Use the <Link href="/calculators/down-payment">down payment savings calculator</Link>.</p>
+            </section>
             <SemrushIntentSection slug="closing-costs" />
             <CalculatorFAQ faqs={CLOSING_COSTS_FAQS} title="Closing Cost Calculator FAQs" />
         <ContextualInternalLinks currentSlug="closing-costs" showBlogs showCalculators />

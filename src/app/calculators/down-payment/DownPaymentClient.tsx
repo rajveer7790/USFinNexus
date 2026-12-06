@@ -1,5 +1,7 @@
 'use client';
 
+import Link from 'next/link';
+import { projectDownPayment } from '@/lib/down-payment-plan';
 import { useState } from 'react';
 import { Shield, Target, CheckCircle } from 'lucide-react';
 import { formatCurrency } from '@/lib/formulas';
@@ -11,16 +13,16 @@ export default function DownPaymentClient() {
     const [currentSavings, setCurrentSavings] = useState(5000);
     const [savingsApy, setSavingsApy] = useState(0);
 
-    const targetDownPayment = (homePrice * downPct) / 100;
+    const valid = Number.isFinite(homePrice) && homePrice > 0
+        && Number.isFinite(downPct) && downPct >= 0 && downPct <= 100
+        && Number.isFinite(monthlySavings) && monthlySavings >= 0
+        && Number.isFinite(currentSavings) && currentSavings >= 0;
+    const targetDownPayment = valid ? homePrice * downPct / 100 : 0;
     const remainingToSave = Math.max(0, targetDownPayment - currentSavings);
-    let monthsToSave = 0, projectedSavings = Math.max(0, currentSavings);
-    const monthlyYield = Math.pow(1 + Math.max(0, savingsApy) / 100, 1 / 12) - 1;
-    while (projectedSavings < targetDownPayment && monthsToSave < 1200 && (monthlySavings > 0 || monthlyYield > 0)) {
-        projectedSavings = projectedSavings * (1 + monthlyYield) + Math.max(0, monthlySavings); monthsToSave++;
-    }
-    const years = Math.floor(monthsToSave / 12);
-    const months = monthsToSave % 12;
-    const progressPct = Math.min(100, (currentSavings / targetDownPayment) * 100) || 0;
+    const projection = valid ? projectDownPayment(targetDownPayment, currentSavings, monthlySavings, savingsApy) : null;
+    const years = Math.floor((projection?.months ?? 0) / 12);
+    const months = (projection?.months ?? 0) % 12;
+    const progressPct = !valid ? 0 : targetDownPayment === 0 ? 100 : Math.min(100, currentSavings / targetDownPayment * 100);
 
     return (
         <div className="relative min-h-screen bg-white text-navy-900 pb-20">
@@ -41,7 +43,7 @@ export default function DownPaymentClient() {
                         Down Payment Savings Calculator
                     </h1>
                     <p className="text-gray-500 font-medium text-lg">
-                        See how long it will take to save for your dream home.
+                        Estimate how many months it takes to save your down payment. This goal does not include closing costs or emergency savings.
                     </p>
                 </div>
 
@@ -52,7 +54,7 @@ export default function DownPaymentClient() {
                             <label htmlFor="downpayment-target-home-price" className="input-label">Target Home Price</label>
                             <div className="relative group">
                                 <span className="absolute left-4 top-1/2 -translate-y-1/2 z-10 text-base font-semibold text-gray-500 group-focus-within:text-emerald-500 transition-colors">$</span>
-                                <input id="downpayment-target-home-price" type="number" value={homePrice || ''} onChange={(e) => setHomePrice(Number(e.target.value))} className="glass-input pl-8" />
+                                <input id="downpayment-target-home-price" type="number" min={1} value={homePrice || ''} onChange={(e) => setHomePrice(Number(e.target.value))} className="glass-input pl-8" />
                             </div>
                         </div>
 
@@ -62,7 +64,7 @@ export default function DownPaymentClient() {
                                 <span className="text-sm font-black text-emerald-500">{formatCurrency(targetDownPayment)}</span>
                             </div>
                             <div className="relative group mb-3">
-                                <input id="downpayment-down-payment" type="number" value={downPct || ''} onChange={(e) => setDownPct(Number(e.target.value))} className="glass-input pr-8" />
+                                <input id="downpayment-down-payment" type="number" min={0} max={100} step={0.1} value={downPct} onChange={(e) => setDownPct(Number(e.target.value))} className="glass-input pr-8" />
                                 <span className="absolute right-4 top-1/2 -translate-y-1/2 z-10 text-base font-semibold text-gray-500 group-focus-within:text-emerald-500 transition-colors">%</span>
                             </div>
                             <div className="glass-tab-list p-1 flex gap-1">
@@ -79,7 +81,7 @@ export default function DownPaymentClient() {
                             <label htmlFor="downpayment-current-savings-dedicated-to-house" className="input-label">Current Savings Dedicated to House</label>
                             <div className="relative group">
                                 <span className="absolute left-4 top-1/2 -translate-y-1/2 z-10 text-base font-semibold text-gray-500 group-focus-within:text-emerald-500 transition-colors">$</span>
-                                <input id="downpayment-current-savings-dedicated-to-house" type="number" value={currentSavings || ''} onChange={(e) => setCurrentSavings(Number(e.target.value))} className="glass-input pl-8" />
+                                <input id="downpayment-current-savings-dedicated-to-house" type="number" min={0} value={currentSavings} onChange={(e) => setCurrentSavings(Number(e.target.value))} className="glass-input pl-8" />
                             </div>
                         </div>
 
@@ -87,7 +89,7 @@ export default function DownPaymentClient() {
                             <label className="input-label" htmlFor="savings-apy">Illustrative savings APY (%)</label><input id="savings-apy" type="number" min={0} max={20} step={0.1} value={savingsApy} onChange={e => setSavingsApy(Math.max(0, Math.min(20, +e.target.value)))} className="glass-input mb-3" /><p className="text-xs mb-3">User assumption, not a current savings offer. Monthly end-of-period deposits; interest tax and future yield changes excluded.</p><label htmlFor="downpayment-monthly-contributions" className="input-label">Monthly Contributions</label>
                             <div className="relative group">
                                 <span className="absolute left-4 top-1/2 -translate-y-1/2 z-10 text-base font-semibold text-gray-500 group-focus-within:text-emerald-500 transition-colors">$</span>
-                                <input id="downpayment-monthly-contributions" type="number" value={monthlySavings || ''} onChange={(e) => setMonthlySavings(Number(e.target.value))} className="glass-input pl-8" />
+                                <input id="downpayment-monthly-contributions" type="number" min={0} value={monthlySavings} onChange={(e) => setMonthlySavings(Number(e.target.value))} className="glass-input pl-8" />
                             </div>
                         </div>
                     </div>
@@ -96,7 +98,9 @@ export default function DownPaymentClient() {
                     <div className="space-y-6">
                         <div className="glass-card p-4 sm:p-6 flex flex-col justify-center min-h-[240px] sm:min-h-[260px]">
                             <h3 className="text-xs font-black uppercase tracking-[0.3em] text-gray-400 mb-8 text-center">Time to Reach Your Goal</h3>
-                            {remainingToSave <= 0 ? (
+                            {!projection ? (
+                                <p role="status" className="text-center">Enter a positive home price, a 0–100% down payment and nonnegative savings.</p>
+                            ) : projection.status === 'reached' ? (
                                 <div className="text-center">
                                     <span className="text-5xl block mb-3">🎉</span>
                                     <h4 className="text-2xl font-black text-emerald-500 mb-3">You hit your goal!</h4>
@@ -106,10 +110,16 @@ export default function DownPaymentClient() {
                                 </div>
                             ) : (
                                 <div className="text-center">
-                                    <div className="text-3xl sm:text-4xl font-black mb-2 tabular-nums tracking-tighter">
-                                        {years > 0 && <span>{years} <span className="text-3xl text-gray-400 font-bold">yrs </span></span>}
-                                        <span>{months} <span className="text-3xl text-gray-400 font-bold">mo</span></span>
-                                    </div>
+                                    {projection.status === 'projected' ? (
+                                        <div className="text-3xl sm:text-4xl font-black mb-2 tabular-nums tracking-tighter">
+                                            {years > 0 && <span>{years} <span className="text-3xl text-gray-400 font-bold">yrs </span></span>}
+                                            <span>{months} <span className="text-3xl text-gray-400 font-bold">mo</span></span>
+                                        </div>
+                                    ) : (
+                                        <p role="status" className="font-bold">
+                                            {projection.status === 'no-growth' ? 'Not reachable with these inputs.' : 'More than 100 years with these inputs.'}
+                                        </p>
+                                    )}
                                     <p className="text-gray-500 mt-4 font-medium">
                                         Still need to save:<br/>
                                         <strong className="text-[#0da6f2] text-xl">{formatCurrency(remainingToSave)}</strong>
@@ -140,7 +150,7 @@ export default function DownPaymentClient() {
                             <div className="flex gap-3">
                                 <Shield className="flex-shrink-0 text-[#0da6f2]" size={18} />
                                 <p className="text-sm font-medium text-gray-600">
-                                    Remember closing costs (2-5% of home price) and emergency reserves, typically 3-6 months expenses.
+                                    Budget separately for emergency reserves and <Link className="underline" href="/calculators/closing-costs">closing costs</Link>. The <a className="underline" href="https://www.consumerfinance.gov/owning-a-home/prepare/determine-your-down-payment/">CFPB</a> gives a typical closing-cost planning range of 2–5% of the purchase price.
                                 </p>
                             </div>
                         </div>
@@ -150,10 +160,10 @@ export default function DownPaymentClient() {
                             <h4 className="text-xs font-black uppercase tracking-[0.3em] text-gray-400 mb-5">Down Payment Milestones</h4>
                             <div className="space-y-3">
                                 {[
-                                    { pct: '3.5%', label: 'FHA Minimum', val: homePrice * 0.035 },
-                                    { pct: '5%', label: 'Conventional Minimum', val: homePrice * 0.05 },
-                                    { pct: '10%', label: '10% - PMI Reduction', val: homePrice * 0.10 },
-                                    { pct: '20%', label: '20% - No PMI', val: homePrice * 0.20 },
+                                    { pct: '3.5%', label: 'Possible FHA down payment', val: homePrice * 0.035 },
+                                    { pct: '5%', label: 'Example conventional down payment', val: homePrice * 0.05 },
+                                    { pct: '10%', label: '10% planning milestone', val: homePrice * 0.10 },
+                                    { pct: '20%', label: '20%: conventional loans generally avoid PMI', val: homePrice * 0.20 },
                                 ].map(m => (
                                     <div key={m.pct} className="flex items-center justify-between py-2 border-b border-white/5 last:border-0">
                                         <div className="flex items-center gap-2">

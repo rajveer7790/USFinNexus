@@ -20,13 +20,13 @@ export const metadata: Metadata = {
   title: 'Roth 401(k) Catch-Up Rule 2026: $150K Wage Test',
   description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-25', modifiedTime: '2026-10-25', images: [{ url: image, width: 1200, height: 630, alt: 'Employee reviewing a retirement contribution statement and payroll calendar' }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-25', modifiedTime: '2026-12-06', images: [{ url: image, width: 1200, height: 630, alt: 'Employee reviewing a retirement contribution statement and payroll calendar' }] },
   twitter: { card: 'summary_large_image', title, description, images: [image] },
 };
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-25" dateModified="2026-10-25" authorName="USFinNexus Editorial Team" keywords={['Roth 401k catch up rule 2026', '401k catch up wage threshold 2026', 'Roth catch up $150000', 'SECURE 2.0 Roth catch up']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-25" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" keywords={['Roth 401k catch up rule 2026', '401k catch up wage threshold 2026', 'Roth catch up $150000', 'SECURE 2.0 Roth catch up']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <main className="mx-auto max-w-4xl px-4 py-8">
       <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/roth-401k-catch-up-rule-2026' }]} />
@@ -53,7 +53,13 @@ export default function Page() {
         <h3>The threshold says “exceeded,” not “equaled”</h3>
         <p>The IRS wording uses wages that exceeded $150,000. A worker at exactly $150,000 is not the same as a worker at $150,000.01 under that wording. Payroll systems should perform the plan&apos;s determination, but this distinction is worth knowing before assuming a rounded benefits-portal figure settles the issue.</p>
 
-        <h2>Only the catch-up layer is forced into Roth</h2>
+        <h3>Use the wage year before the contribution year</h3>
+                    <div className="overflow-x-auto"><table><thead><tr><th scope="col">Catch-up contribution year</th><th scope="col">Applicable prior-year wages</th><th scope="col">Threshold must be exceeded</th></tr></thead><tbody>
+                      <tr><th scope="row">2026</th><td>2025 wages from the applicable plan sponsor</td><td>$150,000</td></tr>
+                      <tr><th scope="row">2027</th><td>2026 wages from the applicable plan sponsor</td><td>$155,000</td></tr>
+                    </tbody></table></div>
+                    <p>For example, someone with $154,000 in applicable wages from the same plan sponsor in both years would cross the threshold for 2026 catch-up contributions, not for 2027. This illustration assumes catch-up eligibility and no special wage aggregation issue. <a href="https://www.irs.gov/pub/irs-drop/n-26-66.pdf">IRS Notice 2026-66</a> sets the 2027 test; see the <Link href="/blog/401k-contribution-limits-2027">2027 limits and catch-up guide</Link> for the new contribution amounts.</p>
+                    <h2>Only the catch-up layer is forced into Roth</h2>
         <p>Imagine a 55-year-old participant defers $32,500 in 2026 and is otherwise eligible for the full general catch-up. The first $24,500 is the regular elective-deferral layer. The next $8,000 is the catch-up layer. If the participant crossed the applicable prior-year wage threshold, that $8,000 generally must be designated Roth; the regular $24,500 can still follow the participant&apos;s traditional-versus-Roth election to the extent the plan permits.</p>
         <p>This ordering is why a portal that displays only one contribution percentage can be confusing. Some plans can apply a deemed Roth catch-up election once regular deferrals reach the annual limit. Others may ask for separate elections. Do not wait until the final paycheck to learn how the system changes the tax character of a contribution.</p>
 

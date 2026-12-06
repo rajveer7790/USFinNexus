@@ -19,7 +19,7 @@ export const metadata: Metadata = {
         description: 'The 2026 employee limit is $24,500, with higher catch-up amounts for older workers. Learn which limit applies to every contribution type.',
         url: URL,
         publishedTime: '2026-07-28',
-        modifiedTime: '2026-07-28',
+        modifiedTime: '2026-12-06',
         images: [{ url: IMAGE, width: 1200, height: 630, alt: 'American employee reviewing a 401(k) contribution plan with a financial professional' }],
     },
     twitter: {
@@ -65,7 +65,7 @@ export default function ContributionLimits2026Page() {
                 description="A practical guide to the 2026 401(k) employee deferral, catch-up, employer and total contribution limits."
                 url={URL}
                 datePublished="2026-07-28"
-                dateModified="2026-07-28"
+                dateModified="2026-12-06"
                 authorName="USFinNexus Editorial Team"
                 image={IMAGE}
                 keywords={[
@@ -166,6 +166,8 @@ export default function ContributionLimits2026Page() {
                     <p>For 2026, total annual additions to accounts in plans maintained by one employer or related employers generally cannot exceed the lesser of 100% of compensation or $72,000. This total can include employee pre-tax or Roth deferrals, employer match, employer nonelective contributions, after-tax employee contributions and allocated forfeitures. Eligible catch-up contributions sit on top of that amount, so the IRS lists potential totals of $80,000 with the standard catch-up or $83,250 with the age 60–63 catch-up.</p>
                     <p>The $72,000 limit is especially relevant to business owners, participants with profit-sharing contributions and plans that allow voluntary after-tax contributions used in a “mega backdoor Roth” strategy. The availability and tax execution of that strategy depend on plan terms. Read the <Link href="/blog/mega-backdoor-roth-ira-guide-2026">USFinNexus Mega Backdoor Roth guide</Link> before assuming unused overall room is directly available.</p>
 
+                    <h3>Which year’s cap belongs on your pay stub?</h3>
+                    <p>For 2026, the ordinary employee limit is $24,500, and the separate defined-contribution annual-additions dollar ceiling is $72,000. For 2027, those amounts rise to $25,500 and $75,000 under <a href="https://www.irs.gov/pub/irs-drop/n-26-66.pdf">IRS Notice 2026-66</a>. For an under-50 worker with $24,000 of 2026 employee deferrals, $500 remains under the general 2026 limit, not $1,500. Confirm with payroll which year the final contribution will be reported in. The higher 2027 amount does not fix a 2026 excess. See the <Link href="/blog/401k-contribution-per-paycheck">2027 per-paycheck planning guide</Link> for a new-year election.</p>
                     <h2>How much should you contribute per paycheck?</h2>
                     <p>To spread $24,500 evenly over 26 biweekly paychecks, the contribution target is approximately $942.31 per paycheck. Across 24 semimonthly checks, it is about $1,020.83. A worker eligible for the standard $32,500 total would target roughly $1,250 per biweekly paycheck, while the $35,750 age 60–63 total is approximately $1,375 per biweekly paycheck.</p>
                     <p>Percent elections require another step. Divide the desired annual contribution by expected eligible pay. Someone earning $100,000 who wants to reach $24,500 needs an average deferral rate of 24.5%, subject to the plan&apos;s permitted percentage and payroll rounding. Bonuses, commissions, unpaid leave and midyear raises can move the final result.</p>

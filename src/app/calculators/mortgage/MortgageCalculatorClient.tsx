@@ -57,6 +57,7 @@ type TabKey = 'breakdown' | 'amortization' | 'extra' | 'charts';
 
 interface MortgageCalculatorProps {
     initialTab?: TabKey;
+    initialBiWeekly?: boolean;
     heading?: string;
     intro?: string;
     showHeading?: boolean;
@@ -65,6 +66,7 @@ interface MortgageCalculatorProps {
 
 export default function MortgageCalculator({
     initialTab = 'breakdown',
+    initialBiWeekly = false,
     heading = 'Mortgage Calculator',
     intro = 'Estimate principal, interest, property taxes, insurance, PMI and HOA fees using your own assumptions.',
     showHeading = true,
@@ -82,7 +84,7 @@ export default function MortgageCalculator({
     const [insurance, setInsurance] = useState(initialState ? getTaxEstimate("", initialState).insurance : DEFAULT.insurance);
     const [hoa, setHoa] = useState(0);
     const [extraMonthly, setExtraMonthly] = useState(0);
-    const [biWeekly, setBiWeekly] = useState(false);
+    const [biWeekly, setBiWeekly] = useState(initialBiWeekly);
     const [pmiOverride, setPmiOverride] = useState<number | null>(null);
     const [tab, setTab] = useState<TabKey>(initialTab);
     const [, startTabTransition] = useTransition();

@@ -29,7 +29,7 @@ export default function BlogPost() {
             description="A 15-year mortgage saves you massive amounts of interest, but is it the smartest financial move? Compare the exact math for 2026."
             url="https://usfinnexus.com/blog/30-year-vs-15-year-mortgage-2026"
             datePublished="2026-05-26"
-            dateModified="2026-05-26"
+            dateModified="2026-12-06"
             authorName="USFinNexus Editorial Team"
             keywords={['15-year vs 30-year mortgage', 'Mortgage Math', 'Investing', '2026']}
         />
@@ -110,27 +110,27 @@ export default function BlogPost() {
                             </tr>
                             <tr className="bg-white border-b border-gray-100">
                                 <td className="p-4 font-bold text-gray-700">Total Interest Paid (Life of Loan)</td>
-                                <td className="p-4 border-l border-gray-100 text-red-600 font-bold">$510,188</td>
-                                <td className="p-4 border-l border-gray-100 text-green-600 font-bold">$198,046</td>
+                                <td className="p-4 border-l border-gray-100 text-red-600 font-bold">$510,178</td>
+                                <td className="p-4 border-l border-gray-100 text-green-600 font-bold">$197,895</td>
                             </tr>
                             <tr className="bg-gray-50 border-b border-gray-100">
                                 <td className="p-4 font-bold text-gray-700">Total Cost of $400k Loan</td>
-                                <td className="p-4 border-l border-gray-100">$910,188</td>
-                                <td className="p-4 border-l border-gray-100">$598,046</td>
+                                <td className="p-4 border-l border-gray-100">$910,178</td>
+                                <td className="p-4 border-l border-gray-100">$597,895</td>
                             </tr>
                             <tr className="bg-blue-50 border-t-2 border-blue-200">
                                 <td className="p-4 font-black text-navy-900">Interest Saved by choosing 15-Yr</td>
-                                <td className="p-4 border-l border-blue-100 font-black text-navy-900 text-center" colSpan={2}>$312,142</td>
+                                <td className="p-4 border-l border-blue-100 font-black text-navy-900 text-center" colSpan={2}>$312,283</td>
                             </tr>
                         </tbody>
                     </table>
                 </div>
 
                 <p>
-                    <strong>The Verdict on the Surface:</strong> The 15-year mortgage requires you to pay an extra $794 per month. But by doing so, you save a staggering <strong>$312,142 in interest</strong>. For many debt-averse individuals, looking at that $510k total interest figure on the 30-year loan is enough to make them instantly choose the 15-year option.
+                    <strong>The Verdict on the Surface:</strong> The 15-year mortgage requires you to pay an extra $794 per month. But by doing so, you save a staggering <strong>$312,283 in interest</strong>. For many debt-averse individuals, looking at that $510k total interest figure on the 30-year loan is enough to make them instantly choose the 15-year option.
                 </p>
                 <p>
-                    But personal finance is never just about avoiding interest. It is about <em>Opportunity Cost</em>.
+                    For a dated market comparison, <a href="https://www.freddiemac.com/pmms/archive">Freddie Mac’s December 3, 2026 survey</a> reported 7.21% for 30 years and 6.50% for 15. Applied to the same $400,000 principal, these illustrative payments are about $2,718 versus $3,484 in monthly principal and interest. After 60 scheduled payments, the balances are about $377,359 and $306,868 respectively. The survey averages are not individual quotes and do not include your taxes, costs or insurance. If you expect to sell before year 15, compare the remaining balance and cash flow at that date instead of comparing only lifetime interest.
                 </p>
 
                 <h2 className="text-2xl font-bold mt-12 mb-4">Should You Invest the Difference Instead of Getting a 15-Year Mortgage?</h2>

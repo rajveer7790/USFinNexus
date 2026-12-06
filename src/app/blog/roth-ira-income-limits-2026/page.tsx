@@ -19,7 +19,7 @@ export const metadata: Metadata = {
         description: 'Use the official 2026 MAGI ranges to see whether you can make a full, reduced or no direct Roth IRA contribution.',
         url: URL,
         publishedTime: '2026-07-29',
-        modifiedTime: '2026-07-29',
+        modifiedTime: '2026-12-06',
         images: [{ url: IMAGE, width: 1200, height: 630, alt: 'American professional reviewing retirement account documents and a calculator at home' }],
     },
     twitter: {
@@ -65,7 +65,7 @@ export default function RothIraIncomeLimits2026Page() {
                 description="A practical guide to 2026 Roth IRA contribution limits, modified AGI phase-outs, reduced contributions and excess-contribution corrections."
                 url={URL}
                 datePublished="2026-07-29"
-                dateModified="2026-07-29"
+                dateModified="2026-12-06"
                 authorName="USFinNexus Editorial Team"
                 image={IMAGE}
                 keywords={[
@@ -143,6 +143,8 @@ export default function RothIraIncomeLimits2026Page() {
                     </div>
                     <p>The dollar limit is shared across every traditional and Roth IRA owned by the same person. It is not $7,500 for a traditional IRA plus another $7,500 for a Roth IRA. For example, a $2,500 traditional IRA contribution leaves at most $5,000 of the basic 2026 limit for a Roth IRA, before applying compensation and income restrictions.</p>
 
+                    <h3>Check the contribution year before using these thresholds</h3>
+                    <p>A Roth IRA deposit eligible to be designated for tax year 2026 uses the 2026 limits even if you make it during the early part of 2027. The ordinary $7,500 IRA contribution cap is unchanged for 2027, but the direct Roth phase-outs rise from $153,000–$168,000 to $158,000–$173,000 for single and head-of-household filers, and from $242,000–$252,000 to $250,000–$260,000 for joint filers. For example, a single filer with $155,000 MAGI falls inside the 2026 phase-out but below the 2027 phase-out, assuming the same income and eligibility in both years. Check the year recorded by your IRA custodian. See <a href="https://www.irs.gov/pub/irs-drop/n-26-66.pdf">IRS Notice 2026-66</a> or our <Link href="/blog/roth-ira-income-limits-2027">2027 Roth IRA limits guide</Link>.</p>
                     <h2>Full, reduced or zero contribution by filing status</h2>
                     <h3>Single and head of household</h3>
                     <p>A qualifying filer with 2026 Roth IRA MAGI below $153,000 may generally use the full contribution limit. The permitted amount phases down between $153,000 and $168,000. At $168,000 or more, the direct Roth IRA contribution limit is zero.</p>

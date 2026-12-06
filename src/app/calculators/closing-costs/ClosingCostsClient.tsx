@@ -49,14 +49,15 @@ export default function ClosingCostsClient() {
     const [quote, setQuote] = useState<NonNullable<ClosingCostInputs['quote']>>({});
     const [payFhaCash, setPayFhaCash] = useState(false);
 
-    const loanAmount = homePrice * (1 - Math.min(100, Math.max(0, downPct)) / 100);
+    const valid = Number.isFinite(homePrice) && homePrice > 0 && Number.isFinite(downPct) && downPct >= 0 && downPct < 100;
+    const loanAmount = valid ? homePrice * (1 - downPct / 100) : 0;
 
     const result = useMemo(() => {
-        if (homePrice <= 0) return null;
+        if (!valid) return null;
         return calcClosingCosts({
             homePrice, loanAmount, state, loanType, isNewConstruction: false, quote, payFhaUpfrontInCash: payFhaCash,
         });
-    }, [homePrice, loanAmount, state, loanType, quote, payFhaCash]);
+    }, [homePrice, loanAmount, state, loanType, quote, payFhaCash, valid]);
 
     const groupByCategory = (items: ClosingCostLineItem[]) => {
         const groups: Record<string, ClosingCostLineItem[]> = {};
@@ -82,10 +83,10 @@ export default function ClosingCostsClient() {
                     <span className="text-xs font-black uppercase tracking-[0.3em] text-[#0da6f2]">Cost Estimator</span>
                 </div>
                 <h1 className="text-2xl sm:text-4xl md:text-5xl font-black mb-4 tracking-tight bg-gradient-to-r from-navy-900 via-[#0da6f2] to-navy-900 bg-clip-text text-transparent">
-                    Closing Costs Calculator 2026
+                    Closing Costs Calculator
                 </h1>
                 <p className="text-gray-500 max-w-2xl font-medium text-lg">
-                    Itemize buyer and seller costs and estimate cash to close. Default fees and transfer tax allocations are illustrative; replace them with your own figures.
+                    Itemize buyer and seller costs and estimate cash to close. This financed-purchase estimate uses illustrative fees, transfer-tax allocations and seller commissions. Actual charges depend on the property and contract.
                 </p>
             </div>
 
@@ -113,7 +114,7 @@ export default function ClosingCostsClient() {
                                 <span className="absolute right-3 top-1/2 -translate-y-1/2 text-sm font-semibold text-gray-500">%</span>
                             </div>
                             <p className="text-xs mt-1" style={{ color: 'var(--color-text-muted)' }}>
-                                Loan Amount: {formatCurrency(loanAmount)}
+                                {valid ? `Base loan amount: ${formatCurrency(loanAmount)}` : 'Enter a positive price and a down payment from 0% to less than 100%. Cash purchases are not modeled.'}
                             </p>
                         </div>
 
@@ -135,7 +136,7 @@ export default function ClosingCostsClient() {
                                     ['lenderTitle','Lender title insurance ($)'], ['ownerTitle','Owner title insurance ($)'], ['settlement','Settlement ($)'],
                                     ['transfer','Buyer transfer taxes ($)'], ['recording','Recording ($)'], ['annualTax','Annual property tax ($)'],
                                     ['taxMonths','Tax reserve (months)'], ['annualInsurance','Annual home insurance ($)'], ['insuranceReserveMonths','Insurance reserve (months)'],
-                                    ['rate','Interest rate (%)'], ['interestDays','Prepaid interest (days)'], ['credits','Seller and lender credits ($)'], ['deposit','Earnest money paid ($)'],
+                                    ['rate','Interest rate (%)'], ['interestDays','Prepaid interest (days)'], ['credits','Eligible seller and lender credits ($)'], ['deposit','Earnest money paid ($)'],
                                 ] as const).map(([key,label]) => <label key={key} className="text-sm font-semibold">{label}<input className="input-field mt-1" type="number" min={0} step="any" value={quote[key] ?? ''} placeholder="Default" onChange={e => { const value = e.target.value; setQuote(q => ({ ...q, [key]: value === '' ? undefined : Math.max(0, Number(value) || 0) })); }} /></label>)}
                             </div>
                         </details>
@@ -257,7 +258,7 @@ export default function ClosingCostsClient() {
                             </div>
                             <h3 className="text-lg font-bold mb-2" style={{ color: 'var(--color-text)' }}>Enter purchase details</h3>
                             <p className="text-sm" style={{ color: 'var(--color-text-muted)' }}>
-                                Fill in the home price, state, and loan type to see a full closing costs breakdown.
+                                Enter a positive price and a down payment below 100% to estimate costs for a financed purchase.
                             </p>
                         </div>
                     )}
