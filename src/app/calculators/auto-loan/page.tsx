@@ -20,7 +20,7 @@ export const revalidate = 86400;
 
 export const metadata: Metadata = {
     title: 'Auto Loan Calculator: Monthly Car Payment & Interest',
-    description: 'Calculate your monthly auto loan payment and total interest. Enter price, down payment, trade-in, tax, APR and term, or check the payment table.',
+    description: 'Calculate your monthly auto loan payment and total interest. Enter price, down payment, trade-in, tax, rate and term, or check the payment table.',
     alternates: { canonical: '/calculators/auto-loan' },
     openGraph: {
         type: 'website',
@@ -40,11 +40,11 @@ export const metadata: Metadata = {
 const AUTO_LOAN_FAQS = [
     {
         question: 'How is a monthly car payment calculated?',
-        answer: 'For a standard amortizing auto loan, the payment depends on the amount financed, APR and number of monthly payments. Taxes, registration, dealer charges, trade-in treatment and rebates can change the amount financed and vary by state and transaction.',
+        answer: 'For a standard amortizing auto loan, the payment depends on the amount financed, interest rate and number of monthly payments. Taxes, registration, dealer charges, trade-in treatment and rebates can change the amount financed and vary by state and transaction.',
     },
     {
-        question: 'What APR should I use in the calculator?',
-        answer: 'Use the APR or interest rate from a current lender or dealer financing quote for your credit profile and vehicle. Broad market averages are not individualized offers and can become stale quickly.',
+        question: 'Should I enter the interest rate or APR?',
+        answer: 'Enter the contract interest rate for the amortized payment estimate. Use disclosed APR, amount financed and total payments to compare offers; APR can include charges that the contract rate does not.',
     },
     {
         question: 'Does a longer auto-loan term reduce the payment?',
@@ -63,19 +63,21 @@ export default function AutoLoanPage() {
                 name="Auto Loan Calculator"
                 description="Estimate monthly car payments, total interest and amortization using vehicle and loan assumptions."
                 url="https://usfinnexus.com/calculators/auto-loan"
-                dateModified="2026-12-01"
+                dateModified="2026-12-06"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/calculators' }, { name: 'Auto Loan Calculator', item: '/calculators/auto-loan' }]} />
             <AutoLoanClient />
 
             <section className="mx-auto mt-8 max-w-4xl space-y-4 text-slate-800">
                 <h2 className="text-2xl font-bold">How do you calculate an auto loan payment?</h2>
-                <p><strong>Amount financed</strong> is the vehicle price plus taxes and fees you roll into the loan, minus your down payment and trade-in equity. The monthly payment is <strong>P &times; r &divide; (1 &minus; (1 + r)<sup>&minus;n</sup>)</strong>, where P is the amount financed, r is the APR divided by 12 and n is the number of months.</p>
-                <p>For example, $30,000 financed at 8% APR for 60 months is about <strong>{usd(calcMonthlyPI(30000, 8, 5))} a month</strong>, with about {usd(calcMonthlyPI(30000, 8, 5) * 60 - 30000)} of interest over the full term.</p>
+                <p><strong>Amount financed</strong> is the vehicle price plus taxes and fees you roll into the loan, minus your down payment and trade-in equity. The monthly payment is <strong>P &times; r &divide; (1 &minus; (1 + r)<sup>&minus;n</sup>)</strong>, where P is the amount financed, r is the annual contract interest rate divided by 12 and n is the number of months.</p>
+                <p>For example, $30,000 financed at an 8% fixed rate for 60 months is about <strong>{usd(calcMonthlyPI(30000, 8, 5))} a month</strong>, with about {usd(calcMonthlyPI(30000, 8, 5) * 60 - 30000)} of interest over the full term.</p>
+                <h3 className="text-xl font-bold">48 vs. 72 months on the same loan</h3>
+                <p>For $30,000 at the same 8% fixed rate, 48 months costs about <strong>{usd(calcMonthlyPI(30000, 8, 4))} a month</strong> and {usd(calcMonthlyPI(30000, 8, 4) * 48 - 30000)} in interest. At 72 months, the monthly payment falls to <strong>{usd(calcMonthlyPI(30000, 8, 6))}</strong>, but total interest rises to {usd(calcMonthlyPI(30000, 8, 6) * 72 - 30000)}. Fees and changes in the rate are excluded. Use the <a className="underline" href="https://www.consumerfinance.gov/ask-cfpb/how-do-i-compare-auto-loan-offers-what-should-i-look-at-besides-the-monthly-payment-en-753/">CFPB offer comparison checklist</a> and the <Link className="underline" href="/blog/auto-loan-calculator-car-affordability">car affordability guide</Link> to compare dealer and lender quotes.</p>
                 <h3 className="text-xl font-bold">Car payment table: 60-month loan</h3>
                 <div className="overflow-x-auto rounded-xl border border-slate-200 bg-white">
                     <table className="w-full text-sm [&_th]:p-2 [&_td]:p-2 [&_th]:text-left [&_tr]:border-b [&_td]:whitespace-nowrap">
-                        <thead><tr><th scope="col">Financed</th>{[6, 8, 10, 12].map(a => <th scope="col" key={a}>{a}% APR</th>)}</tr></thead>
+                        <thead><tr><th scope="col">Financed</th>{[6, 8, 10, 12].map(a => <th scope="col" key={a}>{a}% rate</th>)}</tr></thead>
                         <tbody>{[20000, 25000, 30000, 35000, 40000, 50000].map(p => <tr key={p}><th scope="row">{usd(p)}</th>{[6, 8, 10, 12].map(a => <td key={a}>{usd(calcMonthlyPI(p, a, 5))}</td>)}</tr>)}</tbody>
                     </table>
                 </div>

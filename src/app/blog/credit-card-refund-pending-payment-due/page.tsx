@@ -17,21 +17,30 @@ const faqs = [
 
 export const metadata: Metadata = {
   title, description, alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-12-01', modifiedTime: '2026-12-01', siteName: 'USFinNexus', images: [{ url: image, width: 1200, height: 630, alt }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-12-01', modifiedTime: '2026-12-06', siteName: 'USFinNexus', images: [{ url: image, width: 1200, height: 630, alt }] },
   twitter: { card: 'summary_large_image', title, description, images: [{ url: image, alt }] },
 };
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-12-01" dateModified="2026-12-01" authorName="USFinNexus Editorial Team" keywords={['credit card refund pending payment due', 'merchant refund minimum payment', 'credit card refund autopay']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-12-01" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" keywords={['credit card refund pending payment due', 'merchant refund minimum payment', 'credit card refund autopay']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <div className="mx-auto max-w-4xl px-4 py-8">
       <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/credit-card-refund-pending-payment-due' }]} />
       <article className="prose prose-slate max-w-none">
-        <p className="text-sm font-semibold text-blue-700">Credit cards · December 1, 2026 · USFinNexus Editorial Team</p>
+        <p className="text-sm font-semibold text-blue-700">Credit cards · Updated December 6, 2026 · USFinNexus Editorial Team</p>
         <h1>{title}</h1>
         <p>If your credit card refund is pending near the due date, pay at least the minimum your issuer confirms is still due. A refund can reduce your balance without satisfying a payment requirement. Ask separately how much preserves your purchase grace period and whether any scheduled automatic debit will change.</p>
         <img src="/images/credit-card-refund-pending-payment-due.webp" width="1200" height="630" alt={alt} className="h-auto w-full rounded-2xl" />
+        <div className="overflow-x-auto"><table>
+          <caption>What to check before the card payment cutoff</caption>
+          <thead><tr><th scope="col">Refund status</th><th scope="col">Your next check</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Pending or not shown</th><td>Check the amount still due and the due date. Do not count the pending refund as a payment.</td></tr>
+            <tr><th scope="row">Posted</th><td>Confirm the remaining minimum, the amount needed to keep any purchase grace period, and the scheduled autopay debit separately.</td></tr>
+            <tr><th scope="row">Posted, with a credit balance</th><td>Verify that no amount remains due and check how to request the credit balance back from the issuer.</td></tr>
+          </tbody>
+        </table></div>
         <h2>Read your account in this order</h2>
         <h3>Find the amount due and the deadline</h3>
         <p>Open the statement that contains the original purchase. Write down the due date, minimum payment and statement balance. Then open current account activity and look for the remaining minimum payment and any cash payments already credited. A statement captures a point in time. The app’s current balance may include purchases and credits that arrived later, so it can answer a different question from the amount you need to pay this cycle.</p>

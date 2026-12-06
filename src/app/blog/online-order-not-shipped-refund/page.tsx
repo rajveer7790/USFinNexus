@@ -15,19 +15,28 @@ const faqs = [
 ];
 export const metadata: Metadata = {
   title, description, alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-12-05', modifiedTime: '2026-12-05', images: [{ url: image, width: 1200, height: 630, alt }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-12-05', modifiedTime: '2026-12-06', images: [{ url: image, width: 1200, height: 630, alt }] },
   twitter: { card: 'summary_large_image', title, description, images: [{ url: image, alt }] },
 };
 export default function Page() {
   return <main className="mx-auto max-w-4xl px-4 py-8">
-    <ArticleSchema title={title} description={description} url={url} image={`https://usfinnexus.com${image}`} datePublished="2026-12-05" dateModified="2026-12-05" authorName="USFinNexus Editorial Team" />
+    <ArticleSchema title={title} description={description} url={url} image={`https://usfinnexus.com${image}`} datePublished="2026-12-05" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(({ question, answer }) => ({ '@type': 'Question', name: question, acceptedAnswer: { '@type': 'Answer', text: answer } })) }) }} />
     <article className="prose prose-slate max-w-none">
-      <p>Published December 5, 2026 · USFinNexus Editorial Team</p>
+      <p>Updated December 6, 2026 · USFinNexus Editorial Team</p>
       <h1>{title}</h1>
       <p>If your online order misses its promised ship date, ask the seller in writing whether it has handed the package to a carrier. For orders covered by the FTC shipping rule, a seller that cannot ship on time generally must offer you a delay or let you cancel for a full refund. If you used a credit card, check your billing dispute deadline separately.</p>
       <EditorialImage src={image} width={1200} height={630} alt={alt} priority className="h-auto w-full rounded-2xl" />
 
+      <div className="overflow-x-auto"><table>
+        <caption>Use the order status to choose your next step</caption>
+        <thead><tr><th scope="col">Order status</th><th scope="col">Next step</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">No carrier handoff and the ship date passed</th><td>Ask the seller in writing for the handoff evidence or for a cancellation and refund if it cannot ship on time.</td></tr>
+          <tr><th scope="row">Carrier accepted it, but delivery stalled</th><td>Save the acceptance scan and contact the seller and carrier. This is not the same question as whether the seller shipped on time.</td></tr>
+          <tr><th scope="row">Delivered, returned and credit pending</th><td>Track the accepted return; check <Link href="/blog/credit-card-refund-pending-payment-due">what to pay while the card refund is pending</Link>.</td></tr>
+        </tbody>
+      </table></div>
       <h2>Find the date the seller actually promised</h2>
       <p>Pull up the confirmation email and the shipping terms that applied at checkout. A retailer can show a delivery estimate on the product page, give a dispatch window during checkout, and send a tracking link later. Save each record with its date. If the wording is unclear, ask the retailer to identify the promised shipping window for your specific order and whether it has changed.</p>
       <p>The <a href="https://www.ftc.gov/business-guidance/resources/selling-internet-prompt-delivery-rules">FTC’s guidance on internet orders</a> says covered sellers need a reasonable basis for shipping within the time they advertise. If they give no shipping time, the usual default is 30 days after receiving a properly completed order. A stated preorder window can matter from the start. A later delay notice presents a separate choice about whether to keep waiting. If you simply change your mind before the seller misses its deadline, look up the ordinary cancellation policy.</p>

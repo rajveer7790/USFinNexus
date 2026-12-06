@@ -22,13 +22,13 @@ const faqs = [
 
 export const metadata: Metadata = completeEditorialMetadata({
   title, description, alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, siteName: 'USFinNexus', publishedTime: '2026-11-08', modifiedTime: '2026-11-08', images: [{ url: image, width: 1200, height: 630, alt: 'Family discussing a 2027 gift and estate plan with a financial professional' }] },
+  openGraph: { type: 'article', title, description, url, siteName: 'USFinNexus', publishedTime: '2026-11-08', modifiedTime: '2026-12-06', images: [{ url: image, width: 1200, height: 630, alt: 'Family discussing a 2027 gift and estate plan with a financial professional' }] },
   twitter: { card: 'summary_large_image', title, description, images: [image] },
 });
 
 export default function GiftEstateTax2027Page() {
   return <main id="main-content" className="mx-auto max-w-5xl px-4 py-8 sm:px-6">
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-11-08" dateModified="2026-11-08" authorName="USFinNexus Editorial Team" keywords={['2027 gift tax exclusion', 'estate tax exemption 2027', '$20000 gift limit', '2027 lifetime gift exemption', 'Form 709 2027']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-11-08" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" keywords={['2027 gift tax exclusion', 'estate tax exemption 2027', '$20000 gift limit', '2027 lifetime gift exemption', 'Form 709 2027']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/gift-estate-tax-limits-2027' }]} />
     <article>
@@ -71,6 +71,14 @@ export default function GiftEstateTax2027Page() {
         <p>A donor commonly files Form 709 when gifts to one recipient exceed the annual exclusion, when spouses elect gift splitting, when a future-interest gift is made or when certain generation-skipping transfers occur. Filing can be required even when no gift tax is payable.</p>
         <p>The return is generally due with the donor’s individual income-tax return deadline for the following year, but it is a separate return. An income-tax filing extension can extend Form 709 in some circumstances; payment rules and special extensions should be checked separately. For a 2027 gift, use the 2027 Form 709 and instructions when the IRS releases them.</p>
 
+        <h3>When reporting does not automatically mean paying</h3>
+        <div className="overflow-x-auto"><table><thead><tr><th scope="col">2027 example</th><th scope="col">Form 709 check</th><th scope="col">Federal gift-tax effect</th></tr></thead><tbody>
+          <tr><th scope="row">$20,000 cash gift to one recipient</th><td>Generally no filing solely for this present-interest gift if it is the only gift to the recipient and no election is needed.</td><td>Within the annual exclusion.</td></tr>
+          <tr><th scope="row">$35,000 cash gift to one recipient</th><td>The donor generally reports the gift.</td><td>$15,000 is above the annual exclusion and generally uses remaining lifetime exclusion before current federal tax becomes due.</td></tr>
+          <tr><th scope="row">One spouse makes a $35,000 gift and spouses elect gift splitting</th><td>Check which spouse must file and how both consent using the filing instructions.</td><td>If the election applies and there are no other gifts to this recipient, each spouse is generally treated as giving $17,500.</td></tr>
+          <tr><th scope="row">Tuition paid directly to a qualifying school</th><td>Generally no filing solely for the qualifying tuition payment.</td><td>The separate tuition exclusion generally applies, but payments for books, supplies, room or board do not qualify for that exclusion.</td></tr>
+        </tbody></table></div>
+        <p>Examples assume U.S. federal gift-tax rules and no special trust, future-interest or nonresident issues. Use the applicable year’s <a href="https://www.irs.gov/instructions/i709">Form 709 instructions</a> for filing and election details.</p>
         <h2>Planning checklist before making a large gift</h2>
         <ol><li><strong>Identify the donor and owner.</strong> Confirm who legally owns the cash or property.</li><li><strong>Value the asset.</strong> Marketable securities are straightforward; business, real-estate and partnership interests can require a qualified appraisal.</li><li><strong>Check present-interest status.</strong> Trust restrictions can prevent annual-exclusion treatment.</li><li><strong>Track prior gifts.</strong> Maintain a recipient-by-recipient ledger for the calendar year.</li><li><strong>Model basis.</strong> Estimate the recipient’s capital-gain exposure after a future sale.</li><li><strong>Consider direct payments.</strong> Pay qualifying tuition or medical providers directly when appropriate.</li><li><strong>Coordinate spouses.</strong> Decide whether each spouse gives separately or a gift-splitting election is needed.</li><li><strong>Preserve liquidity.</strong> Do not give away emergency or retirement resources merely to use an exclusion.</li><li><strong>File and retain Form 709.</strong> Keep returns, appraisals and proof of delivery permanently with estate records.</li></ol>
         <p>Compare the prior-year rules in the <Link href="/blog/estate-gift-tax-exemption-2026">2026 estate and gift tax guide</Link>. For investments received by gift, the <Link href="/blog/capital-gains-tax-rates-2026">capital-gains guide</Link> explains why basis matters. For general federal-rate planning, see the <Link href="/blog/federal-tax-brackets-standard-deduction-2027">2027 tax bracket guide</Link>.</p>

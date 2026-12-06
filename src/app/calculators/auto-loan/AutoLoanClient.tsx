@@ -48,7 +48,7 @@ export default function AutoLoanClient() {
                         { label: 'Down Payment', value: downPayment, set: setDownPayment, prefix: '$', step: 500 },
                         { label: 'Trade-In Value', value: tradeIn, set: setTradeIn, prefix: '$', step: 500 },
                         { label: 'Sales Tax Rate', value: salesTax, set: setSalesTax, suffix: '%', step: 0.1 },
-                        { label: 'Annual Interest Rate (APR)', value: rate, set: setRate, suffix: '%', step: 0.1 },
+                        { label: 'Annual Contract Interest Rate', value: rate, set: setRate, suffix: '%', step: 0.1 },
                     ].map(f => (
                         <div key={f.label}>
                             <label className="input-label">{f.label}</label>

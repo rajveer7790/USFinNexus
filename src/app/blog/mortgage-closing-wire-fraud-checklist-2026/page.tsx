@@ -19,13 +19,13 @@ const faqs = [
 export const metadata: Metadata = {
   title: 'Mortgage Closing Wire Fraud Checklist 2026', description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-16', modifiedTime: '2026-10-16', images: [{ url: image, width: 1200, height: 630, alt: 'Illustration of a homebuyer independently verifying closing instructions by phone' }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-16', modifiedTime: '2026-12-06', images: [{ url: image, width: 1200, height: 630, alt: 'Illustration of a homebuyer independently verifying closing instructions by phone' }] },
   twitter: { card: 'summary_large_image', title, description, images: [image] },
 };
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} datePublished="2026-10-16" dateModified="2026-10-16" authorName="USFinNexus Editorial Team" image={image} keywords={['mortgage closing wire fraud', 'verify wire instructions', 'real estate wire fraud checklist', 'closing funds scam']} />
+    <ArticleSchema title={title} description={description} url={url} datePublished="2026-10-16" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" image={image} keywords={['mortgage closing wire fraud', 'verify wire instructions', 'real estate wire fraud checklist', 'closing funds scam']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <main className="mx-auto max-w-4xl px-4 py-8">
       <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/mortgage-closing-wire-fraud-checklist-2026' }]} />
@@ -36,6 +36,12 @@ export default function Page() {
         <figure><img src="/images/mortgage-closing-wire-fraud-checklist-2026.webp" width="1200" height="630" alt="Illustration of a homebuyer independently verifying closing instructions by phone" className="h-auto w-full rounded-2xl" /><figcaption>AI-generated editorial illustration; no real borrower, account or transaction is depicted.</figcaption></figure>
         <aside className="not-prose rounded-xl border border-amber-200 bg-amber-50 p-5 text-slate-900"><strong>Already sent a suspicious wire?</strong> Contact your bank immediately and request its fraud team and a recall. Then notify your trusted settlement representative and report the incident at <a className="underline" href="https://www.ic3.gov/">IC3.gov</a>. Do not wait for an email reply before contacting the bank.</aside>
 
+        <aside className="not-prose my-7 rounded-xl border border-amber-300 bg-amber-50 p-4 text-slate-900" aria-labelledby="wire-quick-card">
+          <h2 id="wire-quick-card" className="text-lg font-bold">Closing wire: stop, verify or report</h2>
+          <p><strong>Before sending:</strong> pause if instructions change. Call the settlement agent using a number you saved from a trusted source before the message arrived, and have the agent confirm the recipient and payment details.</p>
+          <p><strong>If you already sent it:</strong> immediately call the sending bank’s wire-fraud team, request a recall, alert the genuine settlement agent and report to <a className="underline" href="https://www.ic3.gov/">FBI IC3</a>. Save the transfer reference and original message. A recall may not recover the money.</p>
+          <p><a className="underline" href="https://files.consumerfinance.gov/f/documents/cfpb_mortgages-scams_one-pager.pdf">CFPB closing-scam alert</a></p>
+        </aside>
         <h2>Why the final days before closing deserve extra care</h2>
         <p>You have reviewed the inspection, supplied bank statements and arranged time off work. Then an email arrives saying the title company has changed its account. The amount looks right. The closing date is correct. There is a reassuring logo at the bottom. This is precisely the moment to pause: transaction knowledge is not the same thing as authority to receive your money.</p>
         <p>The <a href="https://www.consumerfinance.gov/owning-a-home/beware-mortgage-closing-scams/">CFPB’s homebuyer warning</a>, checked October 16, 2026, identifies the days before settlement as a target for scammers. This guide is a prevention workflow, not a claim that every closing message is suspicious or that a new 2026 rule has changed how wires work. It focuses on a useful distinction: checking the amount and authenticating the recipient are two separate jobs.</p>

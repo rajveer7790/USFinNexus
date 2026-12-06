@@ -20,13 +20,13 @@ export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-28', modifiedTime: '2026-10-28', siteName: 'USFinNexus', images: [{ url: image, width: 1200, height: 630, alt: 'First-time homebuyer and housing counselor comparing credit trends for an FHA mortgage' }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-28', modifiedTime: '2026-12-06', siteName: 'USFinNexus', images: [{ url: image, width: 1200, height: 630, alt: 'First-time homebuyer and housing counselor comparing credit trends for an FHA mortgage' }] },
   twitter: { card: 'summary_large_image', title, description, images: [image] },
 };
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-28" dateModified="2026-10-28" authorName="USFinNexus Editorial Team" keywords={['FHA alternative credit scores 2027', 'FHA VantageScore 4.0 FICO 10T', 'FHA credit score requirements 2027', 'FHA minimum decision credit score', 'FHA case number January 2027']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-28" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" keywords={['FHA alternative credit scores 2027', 'FHA VantageScore 4.0 FICO 10T', 'FHA credit score requirements 2027', 'FHA minimum decision credit score', 'FHA case number January 2027']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <main className="mx-auto max-w-4xl px-4 py-8">
       <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/fha-alternative-credit-scores-2027' }]} />
@@ -41,7 +41,7 @@ export default function Page() {
         <h2>The new FHA credit-score policy in plain English</h2>
         <p>On October 8, 2026, FHA published Mortgagee Letter 2026-11. It formalizes FICO Score 10T and VantageScore 4.0 alongside Classic FICO as acceptable credit-score model types. The rule applies to FHA-insured Title II single-family mortgage programs for case numbers assigned on or after January 1, 2027.</p>
         <p>That effective-date language matters. A buyer may begin shopping, apply or receive a preliminary preapproval before January while the FHA case number is assigned later. Another transaction may receive its number before January and remain under the earlier method. Ask the lender which case-number date controls rather than assuming the contract or closing date decides.</p>
-        <p>The policy applies to FHA Title II programs and is designed for forward mortgages processed through the TOTAL Mortgage Scorecard. FHA says HECM reverse mortgages do not rely on a credit score as an underwriting component. Streamline refinances and assumptions also have separate treatment under the handbook.</p>
+        <p>Ask which FHA-approved score models the lender can submit for your case. If the lender supports only one model, ask which one; if it can submit more than one, confirm it will apply the same model types to every borrower. The policy applies to FHA Title II programs and is designed for forward mortgages processed through the TOTAL Mortgage Scorecard. FHA says HECM reverse mortgages do not rely on a credit score as an underwriting component. Streamline refinances and assumptions also have separate treatment under the handbook.</p>
 
         <h2>How FHA will calculate the score used for the transaction</h2>
         <p>The new method uses three layers: a selected score within each model type, a borrower-level score, and the transaction&apos;s Minimum Decision Credit Score, or MDCS.</p>
@@ -58,7 +58,7 @@ export default function Page() {
 
         <h2>A worked example with two scoring models</h2>
         <p>Suppose a lender submits Classic FICO and FICO 10T for one borrower. The Classic FICO repository scores are 601, 628 and 642, so the selected Classic score is the middle value, 628. The 10T scores are 610, 619 and 635, so the selected 10T score is 619. The borrower-level score is the lower of those selected model scores: 619.</p>
-        <p>If a co-borrower&apos;s borrower-level score is 587, the transaction MDCS becomes 587. The result is not the average and not the higher applicant&apos;s score. This example illustrates the published sequence; it is not an actual credit report, lending decision or prediction of how anyone&apos;s score will change.</p>
+        <p>For a second borrower on the same application, suppose the lender receives Classic FICO scores of 587 and 606 (use 587), and FICO 10T scores of 593, 607 and 620 (use 607). The lower selected model score is 587 for that borrower, so the transaction MDCS is 587. The result is not the average and not the higher applicant&apos;s score. This example illustrates the published sequence; it is not an actual credit report, lending decision or prediction of how anyone&apos;s score will change.</p>
         <div className="overflow-x-auto"><table><thead><tr><th scope="col">Layer</th><th scope="col">Selection rule</th><th scope="col">What buyers should ask</th></tr></thead><tbody>
           <tr><th scope="row">Repository scores</th><td>Middle of three, lower of two, or the single available score</td><td>Which repositories returned a score for each model?</td></tr>
           <tr><th scope="row">Borrower-level score</th><td>Lowest selected score across submitted model types</td><td>Which model types did the lender submit?</td></tr>

@@ -22,13 +22,13 @@ const faqs = [
 
 export const metadata: Metadata = completeEditorialMetadata({
   title, description, alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, siteName: 'USFinNexus', publishedTime: '2026-11-08', modifiedTime: '2026-11-08', images: [{ url: image, width: 1200, height: 630, alt: 'American family reviewing income records for the 2027 Earned Income Tax Credit' }] },
+  openGraph: { type: 'article', title, description, url, siteName: 'USFinNexus', publishedTime: '2026-11-08', modifiedTime: '2026-12-06', images: [{ url: image, width: 1200, height: 630, alt: 'American family reviewing income records for the 2027 Earned Income Tax Credit' }] },
   twitter: { card: 'summary_large_image', title, description, images: [image] },
 });
 
 export default function EarnedIncomeTaxCredit2027Page() {
   return <main id="main-content" className="mx-auto max-w-5xl px-4 py-8 sm:px-6">
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-11-08" dateModified="2026-11-08" authorName="USFinNexus Editorial Team" keywords={['2027 earned income tax credit', 'EITC income limits 2027', 'earned income credit 2027 table', '2027 EITC maximum', 'EITC investment income limit']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-11-08" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" keywords={['2027 earned income tax credit', 'EITC income limits 2027', 'earned income credit 2027 table', '2027 EITC maximum', 'EITC investment income limit']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/earned-income-tax-credit-2027-income-limits' }]} />
     <article>
@@ -50,6 +50,13 @@ export default function EarnedIncomeTaxCredit2027Page() {
         <p>At a high level, an eligible taxpayer needs earned income from work or self-employment, a valid Social Security number by the return due date, qualifying U.S. residency or citizenship status, and a filing status allowed for EITC. The taxpayer generally cannot file Form 2555 for foreign earned income. A person claimed as another taxpayer’s qualifying child cannot claim the credit on their own return.</p>
         <p>Married taxpayers ordinarily file jointly to claim EITC. A married person filing separately may qualify only under the special separated-spouse rules, which include living apart from the spouse for the required period and maintaining a qualifying child’s main home. This is a facts-and-circumstances rule worth checking carefully.</p>
 
+        <h3>Check three rules the income table cannot answer</h3>
+        <div className="overflow-x-auto"><table><thead><tr><th scope="col">Your situation</th><th scope="col">What to check</th></tr></thead><tbody>
+          <tr><th scope="row">You file Form 2555</th><td>The IRS excludes people who file this form to claim foreign earned income benefits.</td></tr>
+          <tr><th scope="row">Your investment income exceeds $12,600</th><td>You do not qualify for the 2027 credit even if wages and adjusted gross income are within their limits.</td></tr>
+          <tr><th scope="row">You are married and not filing jointly</th><td>Check the IRS separated-spouse exception. Filing separately alone does not qualify you; the exception includes a qualifying-child requirement and specific separation or living-apart rules.</td></tr>
+        </tbody></table></div>
+        <p>Use the <a href="https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/who-qualifies-for-the-earned-income-tax-credit-eitc">IRS eligibility checklist</a>. This page covers tax year 2027, normally reported on a return filed in 2028; filing a 2026 return during 2027 does not make the figures above applicable.</p>
         <h2>2027 qualifying-child tests</h2>
         <p>A child must satisfy several tests at the same time:</p>
         <ul><li><strong>Relationship:</strong> generally a son, daughter, stepchild, eligible foster child, sibling, stepsibling, half-sibling or a descendant of one of them.</li><li><strong>Age:</strong> generally under 19 and younger than the taxpayer, or under 24, younger than the taxpayer and a full-time student for at least five months. A permanently and totally disabled child can be any age.</li><li><strong>Residency:</strong> generally lived with the taxpayer in the United States for more than half the year, subject to temporary-absence and special rules.</li><li><strong>Joint return:</strong> generally did not file a joint return with a spouse, except in limited refund-only circumstances.</li><li><strong>Identification:</strong> has a valid Social Security number meeting the EITC timing rules.</li></ul>

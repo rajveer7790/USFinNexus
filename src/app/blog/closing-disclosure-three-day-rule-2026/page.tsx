@@ -20,13 +20,13 @@ const faqs = [
 export const metadata: Metadata = {
   title, description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-20', modifiedTime: '2026-11-29', images: [{ url: image, width: 1200, height: 630, alt: 'Homebuyers reviewing plain mortgage documents with an adviser before signing' }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-20', modifiedTime: '2026-12-06', images: [{ url: image, width: 1200, height: 630, alt: 'Homebuyers reviewing plain mortgage documents with an adviser before signing' }] },
   twitter: { card: 'summary_large_image', title, description, images: [image] },
 };
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-20" dateModified="2026-11-29" authorName="USFinNexus Editorial Team" keywords={['Closing Disclosure 3 day rule', 'Closing Disclosure waiting period', 'corrected Closing Disclosure', 'does Saturday count for closing disclosure']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-20" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" keywords={['Closing Disclosure 3 day rule', 'Closing Disclosure waiting period', 'corrected Closing Disclosure', 'does Saturday count for closing disclosure']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <main className="mx-auto max-w-4xl px-4 py-8"><Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/closing-disclosure-three-day-rule-2026' }]} />
       <article className="prose prose-slate max-w-none">
@@ -46,11 +46,12 @@ export default function Page() {
 
         <h2>Which business days count?</h2>
         <p>For this waiting period, the <a href="https://www.consumerfinance.gov/rules-policy/regulations/1026/2/">Regulation Z business-day definition</a> counts calendar days other than Sundays and the specified legal public holidays. Saturday can therefore count even if the loan officer is not working. The lender’s office hours and this regulatory definition are different questions.</p>
-        <p>Here are simple teaching examples assuming established receipt, no intervening federal legal holidays, no corrected disclosure that starts a new period, and no other closing constraint. Day one is the first counted day after receipt:</p>
+        <p>Here are simple teaching examples assuming established receipt, no holidays except where shown, no corrected disclosure that starts a new period, and no other closing constraint. Day one is the first counted day after receipt:</p>
         <div className="not-prose overflow-x-auto"><table className="w-full text-left text-sm"><thead><tr><th className="border p-3">Receipt established</th><th className="border p-3">Three counted days after receipt</th><th className="border p-3">Earliest day under this wait alone</th></tr></thead><tbody>
           <tr><td className="border p-3">Monday</td><td className="border p-3">Tuesday, Wednesday, Thursday</td><td className="border p-3">Thursday</td></tr>
           <tr><td className="border p-3">Tuesday</td><td className="border p-3">Wednesday, Thursday, Friday</td><td className="border p-3">Friday</td></tr>
-          <tr><td className="border p-3">Friday</td><td className="border p-3">Saturday, Monday, Tuesday</td><td className="border p-3">Tuesday</td></tr>
+          <tr><td className="border p-3">Friday, no intervening holiday</td><td className="border p-3">Saturday, Monday, Tuesday</td><td className="border p-3">Tuesday</td></tr>
+          <tr><td className="border p-3">Friday, with a Monday legal public holiday</td><td className="border p-3">Saturday, Tuesday, Wednesday</td><td className="border p-3">Wednesday</td></tr>
         </tbody></table></div>
         <p>Holiday weeks deserve a fresh calculation. Do not substitute a generic bank-business-day calculator or assume every observed office closure is excluded. Give the lender the actual delivery and receipt facts and ask it to confirm the timeline. This is especially useful when the seller, title office and lender have different calendars.</p>
 

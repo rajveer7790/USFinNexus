@@ -15,19 +15,28 @@ const faqs = [
 ];
 export const metadata: Metadata = {
   title, description, alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-12-04', modifiedTime: '2026-12-04', images: [{ url: image, width: 1200, height: 630, alt }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-12-04', modifiedTime: '2026-12-06', images: [{ url: image, width: 1200, height: 630, alt }] },
   twitter: { card: 'summary_large_image', title, description, images: [{ url: image, alt }] },
 };
 export default function Page() {
   return <main className="mx-auto max-w-4xl px-4 py-8">
-    <ArticleSchema title={title} description={description} url={url} image={`https://usfinnexus.com${image}`} datePublished="2026-12-04" dateModified="2026-12-04" authorName="USFinNexus Editorial Team" />
+    <ArticleSchema title={title} description={description} url={url} image={`https://usfinnexus.com${image}`} datePublished="2026-12-04" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(({ question, answer }) => ({ '@type': 'Question', name: question, acceptedAnswer: { '@type': 'Answer', text: answer } })) }) }} />
     <article className="prose prose-slate max-w-none">
-      <p>Published December 4, 2026 · USFinNexus Editorial Team</p>
+      <p>Updated December 6, 2026 · USFinNexus Editorial Team</p>
       <h1>{title}</h1>
       <p>Most covered U.S. gift card balances have at least five years of federal protection against expiration. A date printed on the physical card can be different from the date the underlying funds expire. Check the issuer’s balance, the card’s fee disclosures, and applicable state protections before assuming you have lost the money.</p>
       <EditorialImage src={image} width={1200} height={630} alt={alt} priority className="h-auto w-full rounded-2xl" />
 
+      <div className="overflow-x-auto"><table>
+        <caption>What to do when you see a date or a fee</caption>
+        <thead><tr><th scope="col">What you find</th><th scope="col">What to verify</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">The physical card expired</th><td>Check whether the loaded funds are still valid. Ask about a replacement or another way to access the remaining funds.</td></tr>
+          <tr><th scope="row">The issuer says the funds expired</th><td>Ask for the issuance or last load date and the terms; check the federal rule and any stronger state protection.</td></tr>
+          <tr><th scope="row">A promotional bonus expired</th><td>Check the bonus card disclosure separately from the balance you bought. Qualifying promotional cards can fall outside the standard gift card rules.</td></tr>
+        </tbody>
+      </table></div>
       <h2>What federal gift card rules cover</h2>
       <p>The <a href="https://www.consumerfinance.gov/rules-policy/regulations/1005/20/">Consumer Financial Protection Bureau’s Regulation E rule</a> covers qualifying gift certificates, store gift cards and general-use prepaid gift cards. A store card generally limits redemption to a merchant or affiliated merchants. A general-use gift card may work across participating merchants. Check the terms for online use, supported locations and any limits before choosing either type.</p>
       <p>The federal minimum for the underlying funds is generally five years from initial issuance or the last load, whichever is later, subject to the rule’s detailed requirements. The date on the packaging can refer to the card itself. If the card expires while funds are still valid, the rule generally bars charging for replacement or for providing the remaining balance in another manner, subject to an exception for lost or stolen cards. Contact the issuer using its official contact information and ask which date applies.</p>

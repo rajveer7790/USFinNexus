@@ -148,14 +148,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     const calculators: MetadataRoute.Sitemap = Object.entries(CALC_PRIORITY).map(([route, priority]) => ({
         url: `${baseUrl}${route}`,
-        ...(['/calculators/mortgage', '/calculators/debt-payoff', '/calculators/student-loan', '/calculators/personal-loan'].includes(route)
+        ...(['/calculators/mortgage', '/calculators/debt-payoff', '/calculators/student-loan', '/calculators/personal-loan', '/calculators/auto-loan', '/calculators/points-buydown', '/calculators/affordability/by-salary'].includes(route) || /^\/calculators\/affordability\/salary-/.test(route)
             ? { lastModified: new Date('2026-12-06') }
             : ['/calculators/pmi-removal', '/calculators/fha', '/calculators/va'].includes(route)
             ? { lastModified: new Date('2026-11-17') }
             : ['/calculators/refinance', '/calculators/amortization', '/calculators/rent-vs-buy'].includes(route)
             ? { lastModified: new Date('2026-11-13') }
-            : ['/calculators/income-tax', '/calculators/affordability/by-salary'].includes(route)
-                || /^\/calculators\/affordability\/salary-/.test(route)
+            : ['/calculators/income-tax'].includes(route)
                 ? { lastModified: new Date('2026-11-29') } : {}),
         changeFrequency: 'monthly' as const,
         priority,

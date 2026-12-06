@@ -26,7 +26,7 @@ export const metadata: Metadata = completeEditorialMetadata({
   title,
   description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', locale: 'en_US', title, description, url, siteName: 'USFinNexus', publishedTime: date, modifiedTime: date, images: [{ url: image, width: 1200, height: 630, alt }] },
+  openGraph: { type: 'article', locale: 'en_US', title, description, url, siteName: 'USFinNexus', publishedTime: date, modifiedTime: '2026-12-06', images: [{ url: image, width: 1200, height: 630, alt }] },
   twitter: { card: 'summary_large_image', title, description, images: [{ url: image, alt }] },
 });
 
@@ -39,7 +39,7 @@ export default function TraditionalIraDeductionLimits2027Page() {
         url={url}
         image={image}
         datePublished="2026-11-16"
-        dateModified="2026-11-16"
+        dateModified="2026-12-06"
         authorName="USFinNexus Editorial Team"
         keywords={['traditional IRA deduction limits 2027', '2027 IRA phase out', 'traditional IRA income limits 2027', 'IRA deduction MAGI 2027']}
       />
@@ -85,7 +85,14 @@ export default function TraditionalIraDeductionLimits2027Page() {
           </tbody></table></div>
           <p>If neither spouse is covered by a retirement plan at work, these workplace-plan income phase-outs do not apply. That does not remove the shared IRA contribution cap or compensation requirement. If married filing separately but you did not live with your spouse at any time during the year, IRS rules generally treat the filing status as single for this phase-out purpose.</p>
 
-          <h2 id="covered">What “covered by a retirement plan at work” means</h2>
+          <h3>Joint filers: start with the contributing spouse</h3>
+          <div className="overflow-x-auto"><table><thead><tr><th scope="col">Contributor covered at work?</th><th scope="col">Other spouse covered?</th><th scope="col">2027 deduction phase-out for contributor</th></tr></thead><tbody>
+            <tr><th scope="row">Yes</th><td>Either</td><td>$133,000–$153,000 of applicable modified AGI.</td></tr>
+            <tr><th scope="row">No</th><td>Yes</td><td>$250,000–$260,000 of applicable modified AGI.</td></tr>
+            <tr><th scope="row">No</th><td>No</td><td>No workplace-plan income phase-out, but contribution and other eligibility rules still apply.</td></tr>
+          </tbody></table></div>
+          <p>Use <a href="https://www.irs.gov/pub/irs-drop/n-26-66.pdf">IRS Notice 2026-66</a> for the thresholds and the applicable <a href="https://www.irs.gov/forms-pubs/about-form-8606">Form 8606 instructions</a> to track nondeductible traditional IRA contributions.</p>
+        <h2 id="covered">What “covered by a retirement plan at work” means</h2>
           <p>The phase-out depends on active-participant status, not simply whether an employer offers a plan. A Form W-2 retirement-plan checkbox is an important signal, but plan contributions and coverage rules control. Coverage for even part of the year can matter. A worker should not assume that declining elective 401(k) deferrals automatically makes the worker uncovered if the employer contributed or the plan otherwise treated the worker as an active participant.</p>
           <p>Spouses can have different results. On a joint return, one spouse may be covered and face the $133,000–$153,000 range, while the other is not covered and uses the $250,000–$260,000 spousal range. Each spouse owns a separate IRA and computes the available deduction separately. Confirm uncertain coverage with the employer or plan administrator before relying on the larger range.</p>
 

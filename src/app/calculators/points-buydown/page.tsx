@@ -39,11 +39,11 @@ const POINTS_FAQS = [
     },
     {
         question: 'What is the Break-Even Point?',
-        answer: 'The Break-Even Point is the exact month where the accumulated monthly savings from the lower interest rate finally equal the upfront cash you paid to buy the points. If your break-even point is 5 years, you must stay in the house (without refinancing) for more than 5 years for the points to be a good investment.',
+        answer: 'The simple break-even divides the additional upfront cost by the monthly payment savings. It estimates when those savings recover the extra cost, without modeling the time value of money or differences in the remaining loan balance.',
     },
     {
         question: 'Should I buy points in a high interest rate environment?',
-        answer: 'Usually, no. If rates are currently high, most buyers plan to refinance within 2 to 3 years when rates inevitably drop. If you buy points today, but refinance in 2 years, you will not reach your break-even point, meaning you threw that upfront cash away.',
+        answer: 'The current level of rates is not enough to decide. Compare written quotes, how long you expect to keep the loan, other uses for the upfront cash and a scenario where you cannot refinance. Future rates are not guaranteed.',
     },
 ];
 

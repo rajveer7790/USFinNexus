@@ -8,7 +8,7 @@ const description = 'The Fed meets October 27–28, 2026. See what can move mort
 const url = 'https://usfinnexus.com/blog/fomc-october-2026-mortgage-rates';
 const image = 'https://usfinnexus.com/images/fomc-october-2026-mortgage-rates.webp';
 const faqs = [
-  { question: 'When is the October 2026 Federal Reserve meeting?', answer: 'The Federal Open Market Committee meets October 27–28, 2026. The Federal Reserve schedules its policy statement for 2 p.m. Eastern Time on October 28, followed by the Chair’s press conference at 2:30 p.m. Eastern Time.' },
+  { question: 'When is the October 2026 Federal Reserve meeting?', answer: 'The Federal Open Market Committee met October 27–28, 2026. The policy statement was released at 2 p.m. Eastern Time on October 28, followed by the scheduled press conference.' },
   { question: 'Will the October Fed decision immediately change mortgage rates?', answer: 'Not necessarily. Fixed mortgage rates are influenced more directly by longer-term bond yields, mortgage-backed-securities pricing, inflation expectations, lender capacity and borrower-specific factors. Markets can move before the announcement if an expected decision is already priced in.' },
   { question: 'Should I lock my mortgage rate before the Fed announcement?', answer: 'If your closing date is near and the payment works today, locking can remove short-term market risk. Floating may produce a lower rate, but it can also make the loan more expensive. Compare the lock period, points, lender credits, float-down policy and extension fees before deciding.' },
   { question: 'What was the latest national 30-year mortgage average before the meeting?', answer: 'Freddie Mac reported a 7.32% national average for a 30-year fixed mortgage for the week ending October 22, 2026, down from 7.40% the prior week. It is a survey average, not a quote guaranteed to every borrower.' },
@@ -20,27 +20,27 @@ export const metadata: Metadata = {
   title: 'October 2026 Fed Meeting: Mortgage Rate Lock Guide',
   description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-27', modifiedTime: '2026-10-27', siteName: 'USFinNexus', images: [{ url: image, width: 1200, height: 630, alt: 'Homebuyer comparing mortgage rate-lock options during Federal Reserve meeting week' }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-27', modifiedTime: '2026-12-06', siteName: 'USFinNexus', images: [{ url: image, width: 1200, height: 630, alt: 'Homebuyer comparing mortgage rate-lock options during Federal Reserve meeting week' }] },
   twitter: { card: 'summary_large_image', title, description, images: [image] },
 };
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-27" dateModified="2026-10-27" authorName="USFinNexus Editorial Team" keywords={['October 2026 Fed meeting mortgage rates', 'should I lock mortgage rate before Fed meeting', 'current mortgage rates October 2026', 'FOMC mortgage rate lock']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-27" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" keywords={['October 2026 Fed meeting mortgage rates', 'should I lock mortgage rate before Fed meeting', 'current mortgage rates October 2026', 'FOMC mortgage rate lock']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <main className="mx-auto max-w-4xl px-4 py-8">
       <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/fomc-october-2026-mortgage-rates' }]} />
       <article className="prose prose-slate max-w-none">
-        <p className="text-sm font-semibold text-blue-700">Mortgage rates · Published and reviewed October 27, 2026 · USFinNexus Editorial Team</p>
+        <p className="text-sm font-semibold text-blue-700">Mortgage rates · Published October 27, 2026 · Outcome updated December 6, 2026</p>
         <h1>{title}</h1>
-        <p className="lead"><strong>Answer first:</strong> The Fed&apos;s October 27–28 meeting can create mortgage-rate volatility, but the Fed does not set a 30-year mortgage rate. If you have an accepted offer, a firm closing date and a payment that works, decide from today&apos;s complete lender quote—not from a prediction about one announcement. A rate lock buys certainty; floating keeps both the upside and downside.</p>
+        <p className="lead"><strong>What happened:</strong> The <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm">Fed held its target range at 3.75%–4.00% on October 28, 2026</a>. Freddie Mac’s <a href="https://www.freddiemac.com/pmms/archive">30-year fixed survey average</a> fell from 7.32% on October 22 to 7.24% on October 29. The surveys cover different weekly periods; that comparison does not isolate the effect of the Fed meeting. The Fed does not set your mortgage quote.</p>
         <figure><img src="/images/fomc-october-2026-mortgage-rates.webp" width="1200" height="630" alt="Homebuyer comparing mortgage rate-lock options during Federal Reserve meeting week" className="h-auto w-full rounded-2xl" /><figcaption>Original editorial image. The chart and mortgage papers are illustrative and contain no lender branding or borrower data.</figcaption></figure>
 
-        <aside className="not-prose my-8 rounded-2xl border border-amber-200 bg-amber-50 p-5 text-sm leading-6 text-amber-950"><strong>Timing note:</strong> This guide was published October 27, before the October 28 policy statement. It reports the September decision and the latest completed Freddie Mac weekly survey; it does not assume tomorrow&apos;s outcome.</aside>
+        <aside className="not-prose my-8 rounded-2xl border border-amber-200 bg-amber-50 p-5 text-sm leading-6 text-amber-950"><strong>Historical guide:</strong> The original October 27 decision framework is preserved below as a pre-meeting example. For a current closing delay, use the <Link href="/blog/mortgage-rate-lock-expires-before-closing">expired rate-lock and extension checklist</Link>.</aside>
 
-        <h2>What is confirmed before the October decision?</h2>
+        <h2>What borrowers knew before the October decision</h2>
         <p>The Federal Reserve&apos;s official calendar lists a two-day FOMC meeting on October 27–28, 2026. The policy statement is scheduled for 2 p.m. Eastern Time on October 28, with the Chair&apos;s press conference at 2:30 p.m. This meeting is not marked as a Summary of Economic Projections meeting, so borrowers should not expect a new quarterly dot plot. The statement and press conference can still change market expectations about the path ahead.</p>
-        <p>At its September 15–16 meeting, the Committee raised the federal funds target range by one-quarter percentage point to <strong>3.75%–4.00%</strong>. The official statement said inflation remained elevated. That is the last completed policy decision as this article is published. Claims that the October outcome is already official are premature.</p>
+        <p>At its September 15–16 meeting, the Committee raised the federal funds target range by one-quarter percentage point to <strong>3.75%–4.00%</strong>. The official statement said inflation remained elevated. That was the last completed policy decision when the pre-meeting guide was published.</p>
         <p>Freddie Mac&apos;s Primary Mortgage Market Survey reported that the average 30-year fixed mortgage was <strong>7.32%</strong> for the week ending October 22, down from 7.40% one week earlier. The 15-year average was 6.68%. PMMS reflects qualifying conventional purchase applications submitted through lenders; your quote can differ because of credit, points, loan type, property, occupancy, down payment, lock period and lender pricing.</p>
 
         <h2>Why the Fed rate and your mortgage rate are different</h2>
@@ -48,7 +48,7 @@ export default function Page() {
         <p>That is why mortgage rates can move before the FOMC meets. Bond markets continuously process inflation, employment, economic growth, Treasury supply and expected future policy. If traders broadly expect a particular Fed action, much of its rate effect may already be reflected in yields. The surprise relative to expectations often matters more than the headline action.</p>
         <p>For the underlying mechanics, read our <Link href="/blog/fed-vs-mortgage-rates-10-year-treasury-2026">Fed versus mortgage rates explainer</Link>. The practical lesson is simple: do not convert “Fed hikes,” “Fed holds” or “Fed cuts” into a guaranteed same-direction mortgage move.</p>
 
-        <h2>What could move mortgage pricing on October 28?</h2>
+        <h2>What borrowers were watching on October 28</h2>
         <div className="overflow-x-auto"><table><thead><tr><th scope="col">Signal</th><th scope="col">Why markets care</th><th scope="col">Borrower takeaway</th></tr></thead><tbody>
           <tr><th scope="row">Policy-rate decision</th><td>Changes short-term funding conditions and the expected policy path</td><td>Compare the decision with what markets expected, not in isolation</td></tr>
           <tr><th scope="row">Statement language</th><td>Shows how officials describe inflation, jobs and economic activity</td><td>A small wording change can move bonds even when the target range is unchanged</td></tr>

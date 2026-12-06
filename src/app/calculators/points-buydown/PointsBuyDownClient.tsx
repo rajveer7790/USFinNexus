@@ -106,10 +106,10 @@ export default function PointsBuyDownClient() {
                             {result.breakEvenMonths !== Infinity && result.breakEvenMonths <= termYears * 12 && (
                                 <div className="mt-4 p-3 rounded-xl" style={{ background: 'rgba(0,200,83,0.06)', border: '1px solid #00C853' }}>
                                     <p className="text-xs font-bold" style={{ color: '#00C853' }}>
-                                        ✅ Worth It If You Stay {(result.breakEvenMonths / 12).toFixed(1)}+ Years
+                                        Simple payment break-even: {result.breakEvenMonths} months
                                     </p>
                                     <p className="text-xs mt-1" style={{ color: 'var(--color-text-muted)' }}>
-                                        After break-even, you save {formatCurrency(result.monthlySavings)}/month for the remaining loan term.
+                                        The lower rate reduces estimated principal and interest by {formatCurrency(result.monthlySavings)}/month. This comparison does not include other fees or differences in the balance if you sell or refinance.
                                     </p>
                                 </div>
                             )}

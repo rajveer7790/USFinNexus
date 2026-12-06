@@ -20,13 +20,13 @@ const faqs = [
 export const metadata: Metadata = {
   title: 'Inherited IRA 10-Year Rule 2026: RMD Decision Guide', description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-21', modifiedTime: '2026-10-21', images: [{ url: image, width: 1200, height: 630, alt: 'Beneficiary reviewing an inherited retirement account folder, calculator and calendar at home' }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-21', modifiedTime: '2026-12-06', images: [{ url: image, width: 1200, height: 630, alt: 'Beneficiary reviewing an inherited retirement account folder, calculator and calendar at home' }] },
   twitter: { card: 'summary_large_image', title, description, images: [image] },
 };
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-21" dateModified="2026-10-21" authorName="USFinNexus Editorial Team" keywords={['inherited IRA 10-year rule', 'inherited IRA RMD 2026', 'beneficiary IRA withdrawal rules', 'inherited Roth IRA 10-year rule']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-21" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" keywords={['inherited IRA 10-year rule', 'inherited IRA RMD 2026', 'beneficiary IRA withdrawal rules', 'inherited Roth IRA 10-year rule']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <main className="mx-auto max-w-4xl px-4 py-8"><Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/inherited-ira-10-year-rule-rmd-2026' }]} />
       <article className="prose prose-slate max-w-none">
@@ -64,6 +64,9 @@ export default function Page() {
         <h2>Step 4: decide whether 2026 requires an annual RMD</h2>
         <p>If a non-eligible designated beneficiary inherited from an owner who died on or after the required beginning date, the 2024 final regulations generally require annual distributions during the ten-year window. The transition relief that protected certain missed distributions through 2024 should not be treated as a continuing waiver for 2026. The <a href="https://www.irs.gov/irb/2024-33_IRB">IRS final-regulation bulletin</a> and current Publication 590-B should guide the calculation.</p>
         <p>If the owner died before the required beginning date and the ten-year rule applies, Publication 590-B generally does not require a distribution in years one through nine. “Not required” does not mean “always wise to wait.” Deferring the whole taxable balance to year 10 can concentrate ordinary income in one year. Model a measured schedule using the <Link href="/calculators/income-tax">income-tax calculator</Link>, while remembering that future brackets, investment results and personal income are unknown.</p>
+        <h3>One inheritance, two possible calendars</h3>
+        <p>Assume the owner died in 2026 and the beneficiary is an adult nonspouse designated beneficiary who is not an eligible designated beneficiary. If the traditional IRA owner died <em>before</em> the required beginning date, the ten-year rule generally does not require an annual distribution in 2027, but the account must be emptied by December 31, 2036. If the owner died <em>on or after</em> that date, the beneficiary generally has an annual RMD beginning in 2027 and must still empty the account by December 31, 2036. Any remaining year-of-death RMD is a separate calculation.</p>
+        <p>Ask the custodian to confirm the original owner’s required beginning date and your beneficiary classification before using either timeline. See <a href="https://www.irs.gov/publications/p590b">IRS Publication 590-B</a> for exceptions.</p>
         <h3>Year-of-death RMD is a separate check</h3>
         <p>When the owner had an RMD for the year of death and did not complete it, the beneficiary generally must ensure that remaining amount is distributed. This is separate from the beneficiary’s first annual RMD. Confirm how much the owner already withdrew across all relevant accounts before assuming the obligation was satisfied.</p>
 

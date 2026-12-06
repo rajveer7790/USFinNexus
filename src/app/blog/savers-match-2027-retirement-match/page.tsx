@@ -30,13 +30,13 @@ export const metadata: Metadata = {
   title: "Saver's Match 2027: Income Limits and $1,000 Match",
   description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-22', modifiedTime: '2026-12-04', images: [{ url: image, width: 1200, height: 630, alt: "Couple reviewing retirement savings beside two equal stacks of coins representing the 2027 Saver's Match" }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-22', modifiedTime: '2026-12-06', images: [{ url: image, width: 1200, height: 630, alt: "Couple reviewing retirement savings beside two equal stacks of coins representing the 2027 Saver's Match" }] },
   twitter: { card: 'summary_large_image', title, description, images: [image] },
 };
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-22" dateModified="2026-12-04" authorName="USFinNexus Editorial Team" keywords={["Saver's Match 2027", "2027 retirement match", "Saver's Match income limits", "government retirement match"]} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-22" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" keywords={["Saver's Match 2027", "2027 retirement match", "Saver's Match income limits", "government retirement match"]} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <main className="mx-auto max-w-4xl px-4 py-8"><Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/savers-match-2027-retirement-match' }]} />
       <article className="prose prose-slate max-w-none">
@@ -122,6 +122,9 @@ export default function Page() {
         </ol>
         <p>Use the <Link href="/calculators/budget">budget calculator</Link> to test a payroll or monthly contribution against essential expenses, and the <Link href="/calculators/investment">investment calculator</Link> to explore long-term scenarios. Neither calculator determines tax eligibility or predicts returns. For workplace-plan context, see the <Link href="/blog/401k-contribution-limits-2027">2027 401(k) contribution limits guide</Link>. The workplace plan limit and the $2,000 Saver&apos;s Match calculation cap serve different purposes.</p>
 
+        <h3>From a 2027 contribution to a 2028 deposit</h3>
+        <ol><li><strong>When you save:</strong> Keep contribution and distribution records for each IRA or workplace plan you use. Verify which amounts apply to tax year 2027.</li><li><strong>Before you file:</strong> Ask the receiving provider whether it accepts Saver&apos;s Match payments and how to identify the eligible non-Roth account or plan portion. A contribution to a Roth account may help qualify, but that does not make it an eligible receiving account.</li><li><strong>When you file in 2028:</strong> Use the applicable IRS Form 8880-A instructions to claim the match for 2027. A match greater than zero but under $100 may be taken as a refundable credit if you elect it. Keep the filing records and check that any requested retirement deposit reaches the designated account.</li></ol>
+        <p>See the <a href="https://www.irs.gov/credits-deductions/savers-match">IRS Saver&apos;s Match claim instructions and eligibility summary</a>. The 2026 Saver&apos;s Credit and this new match are not interchangeable.</p>
         <h2>Tax treatment and early withdrawals</h2>
         <p>The federal match is generally not included in gross income when deposited. Later distributions attributable to matching funds can be taxable unless moved in a permitted rollover or transfer. Early or nonqualified distributions can also trigger recovery-tax and additional-tax rules. Treat the deposit as retirement money, not a short-term emergency-fund bonus.</p>
         <p>A match does not select investments for you. Fees, diversification, time horizon and risk tolerance remain separate decisions. If emergency savings are thin or high-cost debt is growing, coordinate the contribution with the rest of the household plan rather than chasing the maximum in isolation.</p>
