@@ -2,6 +2,8 @@ import ReadingFrame from '@/components/ReadingFrame';
 import LatestGuides, { type LatestGuide } from '@/components/LatestGuides';
 import { getAllBlogPosts } from '@/lib/blogs';
 import { editorialTopic } from '@/lib/editorial-topics';
+import GuideSpotlight from '@/components/GuideSpotlight';
+import { spotlightTitles } from '@/lib/index-spotlight-titles';
 
 const DAY = 86400000;
 
@@ -16,5 +18,5 @@ function recentPosts(): LatestGuide[] {
 }
 
 export default function BlogLayout({ children }: { children: React.ReactNode }) {
-    return <ReadingFrame>{children}<LatestGuides posts={recentPosts()} /></ReadingFrame>;
+    return <ReadingFrame>{children}<GuideSpotlight titles={spotlightTitles()} /><LatestGuides posts={recentPosts()} /></ReadingFrame>;
 }

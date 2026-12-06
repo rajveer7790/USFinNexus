@@ -5,7 +5,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 
 const url='https://usfinnexus.com/blog/loan-estimate-comparison-checklist-2026';
 const image='https://usfinnexus.com/images/loan-estimate-comparison-checklist-2026.webp';
-const title='Loan Estimate Comparison Worksheet and Checklist (Free)';
+const title='Free Loan Estimate Comparison Worksheet and Template';
 const description='A practical CFPB-based checklist for comparing mortgage Loan Estimates, checking rate locks, fees, cash to close and lender credits before you choose a loan.';
 const faqs=[
  {question:'What is the fastest way to compare two Loan Estimates?',answer:'Confirm that both estimates use the same loan type, amount, term, down payment and rate-lock assumptions. Then compare the interest rate, APR, origination charges, lender credits, cash to close and the five-year cost—not just the monthly payment.'},
