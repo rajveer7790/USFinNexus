@@ -57,7 +57,7 @@ const TOOLS = [
     { href: '/calculators/fire-planner', icon: TrendingUp, title: 'FIRE Retirement Calculator', desc: 'Explore financial-independence scenarios.', cat: 'wealth' },
     { href: '/calculators/investment', icon: LineChart, title: 'Compound Interest Calculator', desc: 'Project compounding with contributions.', cat: 'wealth' },
     { href: '/calculators/drip', icon: LineChart, title: 'Dividend Reinvestment Calculator', desc: 'Model dividend reinvestment assumptions.', cat: 'wealth' },
-    { href: '/calculators/income-tax', icon: FileText, title: '2026 Federal Income Tax Calculator', desc: 'Uses official 2026 IRS brackets and standard deductions.', badge: 'new', cat: 'wealth' },
+    { href: '/calculators/income-tax', icon: FileText, title: 'Federal Income Tax Calculator', desc: 'Compare 2026 and 2027 IRS brackets and standard deductions.', badge: 'new', cat: 'wealth' },
     { href: '/calculators/crypto-tax', icon: FileText, title: 'Crypto Tax Estimator', desc: 'Estimate capital-gain scenarios; verify filing treatment with current IRS guidance.', cat: 'wealth' },
     { href: '/calculators/options-profit', icon: BarChart2, title: 'Options Profit Calculator', desc: 'Visualize call and put payoff scenarios.', cat: 'wealth' },
     { href: '/calculators/budget', icon: PiggyBank, title: 'Budget Calculator', desc: 'Explore a 50/30/20 budgeting scenario.', cat: 'wealth' },
@@ -106,8 +106,8 @@ const HOME_FAQS = [
         answer: 'No. Calculator results are estimates based on the inputs and assumptions shown. Actual rates, fees, taxes, insurance, loan eligibility and underwriting decisions can differ materially.',
     },
     {
-        question: 'How current is the 2026 federal tax calculator?',
-        answer: 'The 2026 federal income-tax calculator uses the official 2026 IRS tax-rate structure and standard deductions, and the 2026 Social Security wage base for its simplified employee FICA estimate. It is educational and does not replace tax-preparation software or professional advice.',
+        question: 'Which tax years does the federal calculator support?',
+        answer: 'Choose 2026 or 2027 to use the IRS brackets and deductions for that tax year and the matching Social Security wage base. The filing year is not the same as the tax year. It is educational and does not replace tax-preparation software or professional advice.',
     },
 ];
 

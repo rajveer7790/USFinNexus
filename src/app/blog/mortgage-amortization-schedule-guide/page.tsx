@@ -112,23 +112,23 @@ export default function BlogPost() {
                             <tr className="border-b border-gray-100">
                                 <td className="py-2 px-3">1</td>
                                 <td className="py-2 px-3 text-right">$1,946</td>
-                                <td className="py-2 px-3 text-right text-green-600">$259</td>
+                                <td className="py-2 px-3 text-right text-green-600">$258</td>
                                 <td className="py-2 px-3 text-right text-red-500">$1,688</td>
-                                <td className="py-2 px-3 text-right">$299,741</td>
+                                <td className="py-2 px-3 text-right">$299,742</td>
                             </tr>
                             <tr className="border-b border-gray-100">
                                 <td className="py-2 px-3">12</td>
                                 <td className="py-2 px-3 text-right">$1,946</td>
-                                <td className="py-2 px-3 text-right text-green-600">$276</td>
-                                <td className="py-2 px-3 text-right text-red-500">$1,670</td>
-                                <td className="py-2 px-3 text-right">$296,794</td>
+                                <td className="py-2 px-3 text-right text-green-600">$275</td>
+                                <td className="py-2 px-3 text-right text-red-500">$1,671</td>
+                                <td className="py-2 px-3 text-right">$296,803</td>
                             </tr>
                             <tr className="border-b border-gray-100">
                                 <td className="py-2 px-3">180</td>
                                 <td className="py-2 px-3 text-right">$1,946</td>
-                                <td className="py-2 px-3 text-right text-green-600">$747</td>
-                                <td className="py-2 px-3 text-right text-red-500">$1,199</td>
-                                <td className="py-2 px-3 text-right">$212,605</td>
+                                <td className="py-2 px-3 text-right text-green-600">$705</td>
+                                <td className="py-2 px-3 text-right text-red-500">$1,241</td>
+                                <td className="py-2 px-3 text-right">$219,886</td>
                             </tr>
                             <tr>
                                 <td className="py-2 px-3">360</td>
@@ -142,7 +142,7 @@ export default function BlogPost() {
                 </div>
 
                 <p className="mb-6">
-                    Notice how in payment #1, only $259 goes to principal while $1,688 goes to interest. By payment #360, nearly the entire payment ($1,935) goes to principal. This is the &quot;front-loaded interest&quot; effect that makes early extra payments incredibly powerful.
+                    Notice how in payment #1, only $258 goes to principal while $1,688 goes to interest. By payment #360, nearly the entire payment ($1,935) goes to principal. This is the &quot;front-loaded interest&quot; effect that makes early extra payments incredibly powerful.
                 </p>
 
                 <h2 className="text-2xl font-bold mt-12 mb-4">How Do Extra Payments Affect Your Amortization Schedule?</h2>

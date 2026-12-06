@@ -40,14 +40,14 @@ export default function OctoberHousingStartsPage() {
         <p>For buyers, the practical message is local: finished builder inventory and incentives may still create opportunities, while fewer permits could restrain future new-home choice if the weakness persists. Do not turn a volatile national release into a buy-or-wait rule. Compare actual homes, financing terms and the complete monthly payment in your market.</p>
 
         <h2>What the November 18 housing report showed</h2>
-        <p>The U.S. Census Bureau and Department of Housing and Urban Development published the <a href="https://www.census.gov/construction/nrc/current/">October New Residential Construction release</a> on November 18, 2026. All headline levels below are seasonally adjusted annual rates, or SAAR. That is an annualized pace after seasonal adjustment—not the number of homes built during October.</p>
+        <p>The U.S. Census Bureau and Department of Housing and Urban Development published the <a href="https://www.census.gov/construction/nrc/pdf/newresconst_202610.pdf">October New Residential Construction release</a> on November 18, 2026. All headline levels below are seasonally adjusted annual rates, or SAAR. That is an annualized pace after seasonal adjustment—not the number of homes built during October.</p>
         <div className="overflow-x-auto"><table><thead><tr><th>Measure</th><th>October 2026 SAAR</th><th>Revised September</th><th>Monthly change</th><th>October 2025 change</th></tr></thead><tbody>
           <tr><td>All building permits</td><td>1,295,000</td><td>1,398,000</td><td>−7.4%</td><td>−8.7%</td></tr>
           <tr><td>All housing starts</td><td>1,309,000</td><td>1,191,000</td><td>+9.9%</td><td>+2.8%</td></tr>
           <tr><td>All completions</td><td>1,272,000</td><td>1,194,000</td><td>+6.5%</td><td>−10.4%</td></tr>
           <tr><td>Single-family permits</td><td>772,000</td><td>846,000</td><td>−8.7%</td><td>Not stated in headline table</td></tr>
-          <tr><td>Single-family starts</td><td>864,000</td><td>831,000</td><td>+4.0%</td><td>Not stated in headline table</td></tr>
-          <tr><td>Single-family completions</td><td>900,000</td><td>847,000</td><td>+6.3%</td><td>Not stated in headline table</td></tr>
+          <tr><td>Single-family starts</td><td>864,000</td><td>831,000</td><td>+4.0%</td><td>±9.0 percentage points</td></tr>
+          <tr><td>Single-family completions</td><td>900,000</td><td>847,000</td><td>+6.3%</td><td>±13.3 percentage points</td></tr>
         </tbody></table></div>
         <p>The percentages were cross-checked from the published levels, subject to rounding. The all-units start increase was heavily influenced by the five-unit-or-more category, which ran at 433,000 in October. That makes the single-family rows especially important for households shopping for detached new construction.</p>
 

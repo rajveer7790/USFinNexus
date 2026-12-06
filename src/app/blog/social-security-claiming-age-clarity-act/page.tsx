@@ -29,7 +29,7 @@ export default function Page() {
       <EditorialImage src={image} width={1200} height={630} alt={alt} priority className="h-auto w-full rounded-2xl" />
 
       <h2>What the new Social Security age labels mean</h2>
-      <p>The new terms describe what happens to a worker’s monthly retirement benefit when it starts at different ages. They appear in section 2 of <a href="https://www.govinfo.gov/content/pkg/PLAW-119publ144/pdf/PLAW-119publ144.pdf">Public Law 119–144</a>, the enacted version of H.R. 5284. The law applies to SSA materials online and in print, including guidance and rules. While those materials are being updated, you can read older and newer wording side by side.</p>
+      <p>The new terms describe what happens to a worker’s monthly retirement benefit when it starts at different ages. They appear in section 2 of <a href="https://www.govinfo.gov/content/pkg/PLAW-119publ144/html/PLAW-119publ144.htm">Public Law 119–144</a>, the enacted version of H.R. 5284. The law applies to SSA materials online and in print, including guidance and rules. While those materials are being updated, you can read older and newer wording side by side.</p>
       <table>
         <caption>How to translate SSA’s claiming-age terms</caption>
         <thead><tr><th scope="col">Earlier wording</th><th scope="col">New wording</th><th scope="col">What it refers to</th></tr></thead>

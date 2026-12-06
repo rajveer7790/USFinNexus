@@ -127,7 +127,7 @@ export default function PostComponent() {
 
                     <h3 className="text-2xl font-bold mt-8 mb-4">How Much Does an Appraisal Fee Cost ($400 - $800)?</h3>
                     <p>
-                        The bank will not lend you $400,000 if your house is only worth $300,000. An independent appraiser must visit the property to verify its current market value.
+                        A lender generally evaluates the property’s value and loan-to-value under its program. An in-person appraisal may be required, but some files qualify for a waiver or another valuation method. Ask what this specific quote assumes.
                         <strong>Exceptions:</strong> If you are doing an FHA Streamline or VA IRRRL, the appraisal is waived entirely. Furthermore, in 2026, many conventional loans are eligible for "Appraisal Waivers" through automated desktop underwriting if you have massive equity.
                     </p>
 
@@ -165,7 +165,7 @@ export default function PostComponent() {
 
                     <p>
                         You have probably heard radio ads screaming about "Zero Closing Cost Refinances!"
-                        <strong>This is a mathematical lie.</strong> The fees are never waived; they are simply hidden in one of two ways:
+                        <strong>Check who pays.</strong> A <a href="https://www.consumerfinance.gov/ask-cfpb/is-there-such-a-thing-as-a-no-cost-or-no-closing-loan-or-refinancing-en-141/">no-closing-cost refinance</a> may mean a higher rate funds lender credits or that costs are added to the loan. Ask whether any charge is actually waived and compare its impact on loan amount and the price over your expected holding period.
                     </p>
 
                     <h3 className="text-2xl font-bold mt-8 mb-4">How Does Rolling Closing Costs into the Loan Work?</h3>
@@ -179,7 +179,7 @@ export default function PostComponent() {
                     </p>
 
                     <p>
-                        Both options are completely valid strategies if you are cash-poor but desperately need to refinance out of an adjustable-rate mortgage. Just understand that you are always paying the toll troll—you are just deciding whether to pay him today or pay him tomorrow.
+                        Check total fees, lender credits, cash at closing and the remaining balance at your expected move or refinance date. A smaller upfront bill is not the same as a lower overall cost.
                     </p>
 
                 <ContextualInternalLinks currentSlug="refinancing-costs-2026-breakdown" showBlogs showCalculators />

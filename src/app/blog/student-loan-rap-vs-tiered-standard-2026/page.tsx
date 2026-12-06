@@ -55,17 +55,17 @@ export default function Page() {
         <p>RAP has a 30-year repayment period. A smaller monthly bill can protect near-term cash flow, but a long term can also change total interest and the time required to reach discharge. Federal Student Aid also notes that full and on-time RAP payments may receive protections when the payment does not cover monthly accrued interest, plus a possible matching principal benefit. Use the official Repayment Calculator for the personalized projection rather than reproducing those rules in a spreadsheet.</p>
 
         <h2>How Tiered Standard works</h2>
-        <p>Tiered Standard is a fixed-payment plan. Federal Student Aid lists a 10-year term for balances under $25,000, 15 years for balances under $50,000, 20 years for balances under $100,000, and 25 years for balances over $100,000. The servicer calculates a payment intended to retire principal and interest within the assigned term.</p>
+        <p>Tiered Standard is a fixed-payment plan. Federal Student Aid lists a 10-year term for balances under $25,000, 15 years for balances from $25,000 to less than $50,000, 20 years from $50,000 to less than $100,000, and 25 years for balances of $100,000 or more. The servicer calculates a payment intended to retire principal and interest within the assigned term.</p>
         <p>A longer term generally lowers the required monthly payment compared with amortizing the same balance over ten years, but it can increase lifetime interest. The plan does not automatically become cheaper because the payment is fixed. Compare the total paid, payoff date and interest—not only the next bill.</p>
         <p>Direct Loans first disbursed on or after July 1, 2026 use Tiered Standard as the fixed-payment option. If a borrower does not choose a repayment plan, the servicer may place eligible newer loans into Tiered Standard. Older loans can have different fixed-plan choices.</p>
 
         <h2>The July 1, 2026 eligibility divide</h2>
-        <h3>Loans entirely after July 1, 2026</h3>
+        <h3>Loans entirely on or after July 1, 2026</h3>
         <p>For borrowers whose loans were all disbursed on or after that date, RAP is the only listed income-driven option. Tiered Standard is the listed fixed option. Parent PLUS debt remains outside RAP.</p>
         <h3>Loans entirely before July 1, 2026</h3>
         <p>Depending on loan type and borrower history, older loans may have access to RAP, IBR, PAYE or ICR. PAYE and ICR are scheduled to end no later than July 1, 2028. That does not mean every older loan qualifies for every plan.</p>
         <h3>Mixed loan dates or FFEL loans</h3>
-        <p>Mixed portfolios may need separate treatment. Some FFEL and Perkins loans can become RAP-eligible only through Direct Consolidation. Consolidation creates a new loan and can affect benefits, payment counts and other rights, so review the personalized official results before consolidating.</p>
+        <p>Mixed loan dates can change the choices for the entire portfolio. For example, taking a new Direct Loan after July 1, 2026 can change the fixed-plan options for loans already in repayment. Ask the servicer to identify which rules apply before a new disbursement or consolidation. Some FFEL and Perkins loans can become RAP-eligible only through Direct Consolidation. Consolidation creates a new loan and can affect benefits, payment counts and other rights, so review the personalized official results before consolidating.</p>
 
         <h2>What SAVE borrowers need to do</h2>
         <p>A federal court order ended the SAVE Plan in March 2026. Federal Student Aid says servicers began sending plan-change notices July 1 and will notify all affected borrowers before the end of 2026. The borrower&apos;s 90-day action window starts from the servicer notice—not a general news date. A final 30-day notice follows if no selection is made.</p>

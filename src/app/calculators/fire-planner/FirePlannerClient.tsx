@@ -16,15 +16,15 @@ export default function FirePlannerClient() {
     const [safeWithdrawalRate, setSafeWithdrawalRate] = useState<number>(4);
 
     const [fireNumber, setFireNumber] = useState<number>(0);
-    const [yearsToFire, setYearsToFire] = useState<number>(0);
-    const [fireAge, setFireAge] = useState<number>(0);
+    const [yearsToFire, setYearsToFire] = useState<number | null>(null);
+    const [fireAge, setFireAge] = useState<number | null>(null);
     
     const [chartData, setChartData] = useState<FireChartPoint[]>([]);
 
     useEffect(() => {
         // Calculate Savings based on rate or expenses
         const savings = annualIncome - annualExpenses;
-        setAnnualSavingsRate((savings / annualIncome) * 100);
+        setAnnualSavingsRate(annualIncome > 0 ? (savings / annualIncome) * 100 : 0);
     }, [annualIncome, annualExpenses]);
 
     useEffect(() => {
@@ -32,6 +32,15 @@ export default function FirePlannerClient() {
     }, [currentAge, currentSavings, annualIncome, annualExpenses, expectedReturn, safeWithdrawalRate]);
 
     const calculateFIRE = () => {
+        if (![currentAge, currentSavings, annualIncome, annualExpenses, expectedReturn, safeWithdrawalRate].every(Number.isFinite)
+            || currentAge < 18 || currentAge > 100 || !Number.isInteger(currentAge) || currentSavings < 0
+            || annualIncome < 0 || annualExpenses <= 0 || expectedReturn <= -100 || safeWithdrawalRate <= 0 || safeWithdrawalRate > 100) {
+            setFireNumber(0);
+            setYearsToFire(null);
+            setFireAge(null);
+            setChartData([]);
+            return;
+        }
         // FIRE Number = Annual Expenses / Safe Withdrawal Rate
         const targetFireNumber = annualExpenses / (safeWithdrawalRate / 100);
         setFireNumber(targetFireNumber);
@@ -55,14 +64,14 @@ export default function FirePlannerClient() {
             balance = balance * (1 + realReturn) + annualSavings;
             data.push({
                 age: currentAge + years,
-                portfolio: balance > targetFireNumber * 1.5 ? targetFireNumber * 1.5 : balance, // Cap chart slightly above target
+                portfolio: balance,
                 actualPortfolio: balance,
                 fireTarget: targetFireNumber
             });
         }
 
-        setYearsToFire(years);
-        setFireAge(currentAge + years);
+        setYearsToFire(balance >= targetFireNumber ? years : null);
+        setFireAge(balance >= targetFireNumber ? currentAge + years : null);
         setChartData(data);
     };
 
@@ -112,12 +121,12 @@ export default function FirePlannerClient() {
                         <div>
                             <label htmlFor="fireplanner-real-inv-return" className="block text-sm font-medium text-gray-700 mb-1">Real Inv. Return (%)</label>
                             <input id="fireplanner-real-inv-return" type="number" step="0.1" value={expectedReturn} onChange={(e) => setExpectedReturn(Number(e.target.value))} className="w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-emerald-500 focus:border-emerald-500" />
-                            <p className="text-xs text-gray-500 mt-1">Return after accounting for inflation (typically 5-7%)</p>
+                            <p className="text-xs text-gray-500 mt-1">User-selected real return after inflation; lower values stress-test the projection.</p>
                         </div>
                         <div>
-                            <label htmlFor="fireplanner-safe-withdrawal-rate" className="block text-sm font-medium text-gray-700 mb-1">Safe Withdrawal Rate (%)</label>
+                            <label htmlFor="fireplanner-safe-withdrawal-rate" className="block text-sm font-medium text-gray-700 mb-1">Initial withdrawal assumption (%)</label>
                             <input id="fireplanner-safe-withdrawal-rate" type="number" step="0.1" value={safeWithdrawalRate} onChange={(e) => setSafeWithdrawalRate(Number(e.target.value))} className="w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-emerald-500 focus:border-emerald-500" />
-                            <p className="text-xs text-gray-500 mt-1">Commonly 3.5% - 4.0%</p>
+                            <p className="text-xs text-gray-500 mt-1">Planning input, not a guaranteed sustainable withdrawal rate.</p>
                         </div>
                     </div>
                 </div>
@@ -127,16 +136,16 @@ export default function FirePlannerClient() {
                         <div className="p-4 bg-emerald-50 rounded-lg border border-emerald-200 shadow-sm">
                             <p className="text-sm font-medium text-gray-600 mb-1">Your FIRE Number</p>
                             <p className="text-3xl font-bold text-emerald-700">
-                                ${fireNumber.toLocaleString('en-US', { maximumFractionDigits: 0 })}
+                                {fireNumber > 0 ? `$${fireNumber.toLocaleString('en-US', { maximumFractionDigits: 0 })}` : 'Check inputs'}
                             </p>
                         </div>
                         <div className="p-4 bg-gray-50 rounded-lg border border-gray-200 shadow-sm">
                             <p className="text-sm font-medium text-gray-600 mb-1">Years to FIRE</p>
-                            <p className="text-3xl font-bold text-teal-700">{yearsToFire} Years</p>
+                            <p className="text-3xl font-bold text-teal-700">{yearsToFire === null ? (chartData.length ? 'Not reached in 60 years' : 'Check inputs') : `${yearsToFire} years`}</p>
                         </div>
                         <div className="p-4 bg-gray-50 rounded-lg border border-gray-200 shadow-sm">
                             <p className="text-sm font-medium text-gray-600 mb-1">Retirement Age</p>
-                            <p className="text-3xl font-bold text-gray-900">{fireAge} Years Old</p>
+                            <p className="text-3xl font-bold text-gray-900">{fireAge === null ? 'Not estimated' : `${fireAge} years old`}</p>
                         </div>
                     </div>
 

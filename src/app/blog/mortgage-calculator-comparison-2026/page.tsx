@@ -83,7 +83,8 @@ export default function PostComponent() {
                         But when you actually close on the house, your mortgage bill arrives in the mail for <strong>$3,378</strong>. You are suddenly $850 short every single month. Why? Because the calculator lied to you by omission. It didn't calculate your <strong>PITI</strong>.
                     </p>
 
-                    <h2 className="text-3xl font-bold mt-16 mb-6 text-navy-900 flex items-center gap-3">
+                    <h2 className="text-2xl font-bold mt-12 mb-4">Compare the same inputs with your Loan Estimate</h2><p>A $400,000 30-year loan at an illustrative 6.5% is about $2,528 in principal and interest. Add $500 for taxes, $150 for insurance, $125 for mortgage insurance and $75 in separately billed HOA dues: the housing budget is $3,378, but not all charges necessarily appear on the servicer bill. Use <a href="https://www.consumerfinance.gov/owning-a-home/loan-estimate/">the CFPB Loan Estimate explainer</a> to check which items are included in the projected payment and which you pay separately.</p>
+                <h2 className="text-3xl font-bold mt-16 mb-6 text-navy-900 flex items-center gap-3">
                         <Search className="w-8 h-8 text-blue-600" />
                         What Are the 5 Numbers Every Good Calculator Needs?
                     </h2>

@@ -17,7 +17,7 @@ export default function AffordabilityClient({ initialMonthlyIncome = 7500, showH
     const [creditScore, setCreditScore] = useState<'excellent' | 'good' | 'fair' | 'poor'>('good');
 
     const result = useMemo(() => {
-        if (income <= 0) return null;
+        if (![income, debts, downPayment, rate, term, propTaxRate, annualInsurance, monthlyHOA].every(Number.isFinite) || income <= 0 || Math.min(debts, downPayment, rate, propTaxRate, annualInsurance, monthlyHOA) < 0 || term <= 0) return null;
         try {
             return calcAffordability({
                 grossMonthlyIncome: income,
@@ -117,17 +117,17 @@ export default function AffordabilityClient({ initialMonthlyIncome = 7500, showH
                                     <div className="glass-card p-5 border-emerald-500/20">
                                         <p className="text-xs font-black uppercase tracking-[0.2em] text-emerald-600 mb-3">28% housing-cost scenario</p>
                                         <p className="text-4xl font-black tabular-nums">{formatCurrency(result.conservativeHomePrice, 0)}</p>
-                                        <p className="text-xs text-gray-500 mt-3">A conservative planning output based on housing cost at 28% of gross monthly income.</p>
+                                        <p className="text-xs text-gray-500 mt-3">Uses the smaller of 28% of income for housing or the room remaining under a 36% total-debt budget.</p>
                                     </div>
                                     <div className="glass-card p-5 border-indigo-500/20">
                                         <p className="text-xs font-black uppercase tracking-[0.2em] text-indigo-600 mb-3">43% total-debt scenario</p>
-                                        <p className="text-4xl font-black tabular-nums">{formatCurrency(result.maxHomePrice, 0)}</p>
+                                        <p className="text-4xl font-black tabular-nums">{formatCurrency(result.aggressiveHomePrice, 0)}</p>
                                         <p className="text-xs text-gray-500 mt-3">A stretch planning output based on total debt at 43% — not a current General QM maximum or approval guarantee.</p>
                                     </div>
                                 </div>
 
                                 <div className="glass-card p-5 sm:p-6">
-                                    <div className="flex items-center gap-2 mb-5"><Scale size={18} className="text-indigo-500" /><h2 className="font-black">Debt-to-Income Snapshot</h2></div>
+                                    <div className="flex items-center gap-2 mb-5"><Scale size={18} className="text-indigo-500" /><h2 className="font-black">Conservative Debt-to-Income Snapshot</h2></div>
                                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                                         <div className="rounded-xl border border-gray-200 p-4"><p className="text-xs uppercase tracking-wider text-gray-500">Housing / gross income</p><p className="text-3xl font-black mt-2">{formatPercent(result.frontEndDTI, 1)}</p></div>
                                         <div className="rounded-xl border border-gray-200 p-4"><p className="text-xs uppercase tracking-wider text-gray-500">Total debt / gross income</p><p className="text-3xl font-black mt-2">{formatPercent(result.backEndDTI, 1)}</p></div>
@@ -141,15 +141,15 @@ export default function AffordabilityClient({ initialMonthlyIncome = 7500, showH
                                 <div className="glass-card p-5 sm:p-6">
                                     <div className="flex items-center gap-2 mb-5"><TrendingUp size={18} className="text-indigo-500" /><h2 className="font-black">Planning Output</h2></div>
                                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
-                                        <div className="flex justify-between border-b border-gray-100 py-3"><span>Stretch loan amount</span><strong>{formatCurrency(result.maxLoanAmount)}</strong></div>
-                                        <div className="flex justify-between border-b border-gray-100 py-3"><span>Estimated monthly payment</span><strong>{formatCurrency(result.monthlyPaymentAtMax)}</strong></div>
+                                        <div className="flex justify-between border-b border-gray-100 py-3"><span>Conservative loan amount</span><strong>{formatCurrency(result.maxLoanAmount)}</strong></div>
+                                        <div className="flex justify-between border-b border-gray-100 py-3"><span>Conservative monthly payment</span><strong>{formatCurrency(result.monthlyPaymentAtMax)}</strong></div>
                                         <div className="flex justify-between border-b border-gray-100 py-3"><span>2026 conforming baseline</span><strong>{formatCurrency(US_MORTGAGE_CONSTANTS.CONFORMING_LOAN_LIMIT)}</strong></div>
                                         <div className="flex justify-between border-b border-gray-100 py-3"><span>2026 FHA one-unit floor</span><strong>{formatCurrency(US_MORTGAGE_CONSTANTS.FHA_FLOOR)}</strong></div>
                                     </div>
                                 </div>
                             </>
                         ) : (
-                            <div className="glass-card p-8 text-center"><p className="font-bold">Enter a positive income to calculate an affordability range.</p></div>
+                            <div className="glass-card p-8 text-center"><p className="font-bold">Enter a positive income and term with nonnegative cost inputs to calculate a planning range.</p></div>
                         )}
                         <DisclaimerBanner calculatorName="the Home Affordability Calculator" />
                     </div>

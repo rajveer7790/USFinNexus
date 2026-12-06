@@ -20,13 +20,13 @@ export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-30', modifiedTime: '2026-10-30', siteName: 'USFinNexus', images: [{ url: image, width: 1200, height: 630, alt: 'Worker reviewing retirement records after an employer closes' }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-30', modifiedTime: '2026-12-06', siteName: 'USFinNexus', images: [{ url: image, width: 1200, height: 630, alt: 'Worker reviewing retirement records after an employer closes' }] },
   twitter: { card: 'summary_large_image', title, description, images: [image] },
 };
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-30" dateModified="2026-10-30" authorName="USFinNexus Editorial Team" keywords={['employer closed what happens to 401k', 'company closed 401k', 'abandoned 401k plan', 'find old 401k', '401k rollover after employer closes']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-30" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" keywords={['employer closed what happens to 401k', 'company closed 401k', 'abandoned 401k plan', 'find old 401k', '401k rollover after employer closes']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <main className="mx-auto max-w-4xl px-4 py-8">
       <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/employer-closed-401k-what-to-do' }]} />
@@ -70,6 +70,7 @@ export default function Page() {
         <p>A <strong>direct rollover</strong> sends eligible funds from the plan to the receiving IRA or employer plan. The IRS says a distribution paid to you is generally subject to 20% federal withholding even if you intend to complete a rollover. To roll over the full amount within 60 days, you may need to replace the withheld amount from other funds. Missing the deadline can make some or all of the payment taxable.</p>
         <p>Do not choose an IRA solely because a salesperson says it is easier. Compare total costs, investment menus, withdrawal rules, protection from creditors, required minimum distribution treatment and whether you may need access under a plan-specific exception. Model long-term savings with our <Link href="/calculators/retirement">retirement calculator</Link>, but treat it as an estimate rather than a rollover recommendation.</p>
 
+        <p><strong>For example:</strong> For an otherwise eligible $20,000 pre-tax rollover paid to you, 20% withholding means a $16,000 payment and $4,000 sent to the IRS. To roll over all $20,000 in time, you generally must supply $4,000 from elsewhere. Withholding is not the final tax result, and the same mandatory withholding generally does not apply to a direct rollover. Check <a href="https://www.irs.gov/taxtopics/tc413">IRS rollover rules</a> before signing.</p>
         <h2>What if you do not respond to the notice?</h2>
         <p>Under the Abandoned Plan Program, the notice should explain the distribution options and what happens if you do not elect within the stated period. The Department of Labor says a qualified termination administrator may generally roll the balance to an IRA for a participant who does not make an election. In some cases, an amount of $1,000 or less may go to an interest-bearing federally insured account or a state unclaimed-property fund.</p>
         <p>If you missed the letter, search the database and contact the qualified termination administrator. Do not assume an account opened automatically is fraudulent; verify it independently, then review its fees and investments. Also search official state unclaimed-property sites using the state&apos;s own government domain.</p>

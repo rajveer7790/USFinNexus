@@ -62,15 +62,15 @@ export default function BlogPost() {
                     If you are part of the massive 2026 Gig Economy—a freelancer, a YouTuber, an independent contractor, or a small business owner—the banking system considers you a terrifying risk.
                 </p>
                 <p>
-                    You could make $300,000 this year, but if you aggressively use legal tax write-offs to reduce your taxable income to $40,000, the bank will look at your tax returns and instantly deny your mortgage application. To buy a house, you must abandon traditional banks and use the underground world of <strong>Non-QM Mortgages</strong>.
+                    A self-employed applicant whose taxable income is lower than gross receipts should ask how each lender documents qualifying income. Gross deposits and taxable income are not interchangeable, and eligibility depends on the complete underwriting file.<strong>Non-QM Mortgages</strong>.
                 </p>
 
                 <h2 className="text-2xl font-bold mt-12 mb-4">What is a Non-QM Mortgage?</h2>
                 <p>
-                    A "Qualified Mortgage" (QM) is a loan that perfectly follows all the strict rules set by Fannie Mae and the federal government.
+                    A Qualified Mortgage (QM) meets standards under Regulation Z that give the creditor specified protection under the ability-to-repay rule. This is not the same as a conforming loan that meets Fannie Mae or Freddie Mac purchase rules.
                 </p>
                 <p>
-                    A <strong>Non-Qualified Mortgage (Non-QM)</strong> is a rogue loan. The lender intentionally ignores the government's rules. Because they cannot sell this rogue loan to Fannie Mae, the bank must keep the loan on their own books. This is why they are often called <strong>Portfolio Loans</strong>.
+                    A <strong>Non-Qualified Mortgage (Non-QM)</strong> does not meet the applicable QM standards. For loans covered by the <a href="https://www.consumerfinance.gov/ask-cfpb/what-is-the-ability-to-repay-rule-en-1787/">ability-to-repay rule</a>, lenders still must make a reasonable, good-faith determination that the borrower can repay. A portfolio loan describes who holds the loan, not whether it is a QM; non-QM loans are not necessarily retained by their originator.
                 </p>
                 <p>
                     Because the bank is holding the risk entirely on their own, they have the ultimate freedom to use <em>common sense</em> to approve you, utilizing alternative proof of income.

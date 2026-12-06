@@ -161,7 +161,8 @@ export default function PostComponent() {
                         </li>
                     </ul>
 
-                    <h2 className="text-3xl font-bold mt-16 mb-6 text-navy-900">What about "Negative Points" (Lender Credits)?</h2>
+                    <h2 className="text-2xl font-bold mt-12 mb-4">Check what happens if you leave before break-even</h2><p>Using the illustrated $133 monthly savings, selling or refinancing after 36 payments saves about $4,788 in payments against $8,000 paid upfront, a $3,212 shortfall on this simple cash-flow measure. It does not account for a different remaining balance, taxes or investment returns. <a href="https://www.consumerfinance.gov/ask-cfpb/how-should-i-use-lender-credits-and-points-also-called-discount-points-en-136/">Compare written Loan Estimates at the same lock duration</a> and request the expected total costs over more than one holding period.</p>
+                <h2 className="text-3xl font-bold mt-16 mb-6 text-navy-900">What about "Negative Points" (Lender Credits)?</h2>
 
                     <p>
                         The math works in reverse, too. If you are extremely cash-poor at closing, you can actually take a <em>higher</em> interest rate in exchange for the lender giving you cash to cover your closing costs.

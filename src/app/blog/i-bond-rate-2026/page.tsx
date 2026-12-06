@@ -82,7 +82,8 @@ export default function IBondRate2026Page() {
                     <p>Treasury announces new rates in May and November, but an individual bond changes rates every six months based on its issue month. A September bond changes in March and September; an October bond changes in April and October. Buying near the end of the Treasury announcement window does not shorten the first six-month rate period.</p>
                     <p>I Bonds earn interest from the first day of their issue month. Treasury adds accumulated interest to principal every six months, then applies future rates to the higher value. This semiannual compounding differs from a savings account that visibly credits interest each month, even though Treasury says I Bond interest accrues monthly.</p>
 
-                    <h3>When existing bonds pick up the new inflation rate</h3>
+                    <p><strong>Rate-reset examples:</strong> A November 2026 issue resets in May 2027, a January 2027 issue resets in July 2027, and an April 2027 issue resets in October 2027. Each receives the 5.51% annualized composite rate for six months; it is not shortened when Treasury changes the rate for new bonds.</p>
+        <h3>When existing bonds pick up the new inflation rate</h3>
                     <p>The November announcement changes the inflation component for older bonds as they reach their own reset months. A bond issued in May resets in November, while one issued in July resets in January. The older bond keeps its original fixed rate. For example, Treasury lists a 5.00% composite rate for May–October 2026 issues during their individual six-month earning periods that start from November 2026 through April 2027.</p>
 
                     <h3>Three illustrations of first-period interest</h3>

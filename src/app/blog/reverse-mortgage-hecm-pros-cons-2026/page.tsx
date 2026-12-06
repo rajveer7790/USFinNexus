@@ -67,7 +67,7 @@ export default function BlogPost() {
 
                 <h2 className="text-2xl font-bold mt-12 mb-4">How Does a Reverse Mortgage Work?</h2>
                 <p>
-                    To qualify for a Reverse Mortgage, you must be at least <strong>62 years old</strong>, and you must have massive equity in your home (usually 50% or more).
+                    For an FHA-insured HECM, eligible borrowers are generally at least 62 and must own the home outright or have enough equity to pay off existing liens at closing. The loan amount and necessary equity depend on the borrower and property; there is not a universal 50% test.
                 </p>
                 <p>
                     When you sign the contract, the bank essentially begins buying the house back from you in slow motion. You can choose to receive the money in three ways:
@@ -80,7 +80,7 @@ export default function BlogPost() {
 
                 <h3 className="text-xl font-bold mt-8 mb-3">The Trap of "Negative Amortization"</h3>
                 <p>
-                    The greatest selling point of a reverse mortgage is that you never make a monthly payment to the bank. You just get to sit in your house and collect cash.
+                    A HECM generally has no required monthly principal-and-interest payment, but you remain responsible for property taxes, homeowners insurance, maintenance and any other required property charges. The loan balance can grow as interest and fees accrue.
                 </p>
                 <p>
                     But the bank is not a charity. They are charging you a massive interest rate on the cash they give you. Because you are not making monthly payments to cover that interest, the interest is continually added to the principal balance of the loan. This is called <strong>Negative Amortization</strong>.
@@ -99,7 +99,7 @@ export default function BlogPost() {
                                 <br/><br/>
                                 When you eventually die (or move into an assisted living facility for more than 12 months), the reverse mortgage immediately comes due. The bank will contact your children and demand the entire massively inflated loan balance.
                                 <br/><br/>
-                                If the house is worth $600,000, and the loan balance has swollen to $550,000, your children only inherit $50,000. If your children cannot produce $550,000 in cash to pay off the bank, the bank will legally seize the house, sell it, take their money, and give your kids the scraps. A reverse mortgage effectively destroys generational wealth.
+                                If the property sells for $600,000 and the payoff is $550,000, approximately $50,000 is available before sale costs and other liens. Heirs can discuss payoff, a sale or possible financing with the servicer rather than assuming that foreclosure is immediate.
                             </p>
                         </div>
                     </div>
@@ -113,7 +113,7 @@ export default function BlogPost() {
                     This is the one massive protection built into government-backed HECM loans: They are <strong>Non-Recourse</strong>.
                 </p>
                 <p>
-                    If the house is worth $400,000, but your reverse mortgage debt has grown to $600,000 by the time you die, the bank cannot sue your children for the missing $200,000. The bank is legally forced to take a loss. They seize the house, and the debt is completely wiped out. Your heirs will never inherit the underwater debt.
+                    If a federally insured HECM is due, the appraised value is $400,000 and the balance is $600,000, <a href="https://www.consumerfinance.gov/ask-cfpb/with-a-reverse-mortgage-loan-can-my-heirs-keep-or-sell-my-home-after-i-die-en-242/">CFPB guidance</a> explains that heirs generally need not pay more than 95% of the appraisal, or $380,000 in this example. Contact the servicer quickly about timelines, appraisal and any eligible non-borrowing spouse protections.
                 </p>
 
                 <h2 className="text-2xl font-bold mt-12 mb-4">Should You Get a Reverse Mortgage?</h2>

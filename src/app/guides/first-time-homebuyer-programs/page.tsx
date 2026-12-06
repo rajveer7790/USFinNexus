@@ -43,7 +43,7 @@ export default function FirstTimeProgramsPage() {
                 <h2>Who Qualifies as a &quot;First-Time Buyer&quot;?</h2>
                 <div className="bg-green-50 p-6 rounded-xl border border-green-100 my-6">
                     <p className="mb-0 text-navy-900">
-                        <strong>The 3-Year Rule:</strong> Under HUD guidelines, you are considered a &quot;first-time homebuyer&quot; if you have not owned a principal residence for the past <strong>three years</strong>. If you owned a home 5 years ago, sold it, and have been renting since, you legally qualify for these programs all over again!
+                         <strong>Common three-year test:</strong> Many programs look at whether you previously owned your primary residence in the last three years. The lookback date, exceptions, income limits and required documentation come from the specific program; meeting the first-time definition is not automatic approval.
                     </p>
                 </div>
 
@@ -73,17 +73,17 @@ export default function FirstTimeProgramsPage() {
 
                 <h3>DPA Grants (Free Money)</h3>
                 <p>
-                    Some states offer outright grants to cover 3% to 5% of your purchase price. As long as you follow the rules (which usually involve living in the house for at least 3 to 5 years), the grant never has to be repaid. If you sell the house in Year 1, you must refund the government.
+                    A grant may not require repayment if you meet all written terms. Ask whether the aid is a true grant or a lien with occupancy and repayment conditions, and make sure you know what happens if you sell or refinance early.
                 </p>
 
                 <h3>Forgivable Second Mortgages</h3>
                 <p>
-                    The state places a &quot;second mortgage&quot; on your home for the amount of the down payment (e.g., $15,000) at 0% interest. For every year you live in the home, they forgive a portion of the debt (often 20% per year). After 5 years, the debt completely disappears.
+                    A forgivable second mortgage may vest gradually or only after a defined occupancy period. Ask the provider for an amortization or forgiveness schedule and a written example of the amount owed if you leave before that date.
                 </p>
 
                 <h3>Deferred Second Mortgages</h3>
                 <p>
-                    The state loans you the down payment at 0% interest with zero monthly payments. You literally never pay a dime toward it until you eventually sell the home, refinance, or pay off the primary mortgage 30 years later. When you sell, the state takes their original $15,000 back out of the home&apos;s equity.
+                    A deferred second mortgage delays repayment. Its trigger may be sale, refinance, move-out or maturity, and its interest terms vary. Ask whether a future refinance requires repayment or written subordination.
                 </p>
 
                 <hr className="my-10" />
@@ -102,7 +102,7 @@ export default function FirstTimeProgramsPage() {
 
                 <h2>Next Steps</h2>
                 <p>
-                    To find the exact grants available to you, search Google for &quot;[Your State] Housing Finance Agency&quot; (e.g., &quot;Texas State Affordable Housing Corporation&quot;). Before applying, map out your budget using our <Link href="/calculators/affordability" className="text-blue-600 hover:underline">CFPB Affordability Calculator</Link> to ensure you don&apos;t overextend yourself.
+                    To find the exact grants available to you, search Google for &quot;[Your State] Housing Finance Agency&quot; (e.g., &quot;Texas State Affordable Housing Corporation&quot;). Before applying, map out your budget using our <Link href="/calculators/affordability" className="text-blue-600 hover:underline">USFinNexus Affordability Calculator</Link> to ensure you don&apos;t overextend yourself.
                 </p>
 
                 <section className="mt-10 border-t border-gray-200 pt-6 not-prose">

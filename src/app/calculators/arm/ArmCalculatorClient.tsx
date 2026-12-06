@@ -16,7 +16,7 @@ export default function ArmCalculatorClient() {
     const [loanTerm, setLoanTerm] = useState(30);
 
     const result = useMemo(() => {
-        if (loanAmount <= 0) return null;
+        if (![loanAmount, initialRate, margin, indexRate, capInitial, capLifetime, loanTerm].every(Number.isFinite) || loanAmount <= 0 || Math.min(initialRate, margin, capInitial, capLifetime) < 0 || indexRate + margin < 0 || margin > initialRate + Math.min(capInitial, capLifetime) || !Number.isInteger(loanTerm) || loanTerm <= initialTerm || loanTerm > 50) return null;
         try {
             return calcArmMortgage({
                 loanAmount,
@@ -24,7 +24,7 @@ export default function ArmCalculatorClient() {
                 initialRate,
                 margin,
                 indexRate,
-                capInitial,
+                capInitial: Math.min(capInitial, capLifetime),
                 capPeriodic: capInitial,
                 capLifetime,
                 loanTermYears: loanTerm,
@@ -36,7 +36,7 @@ export default function ArmCalculatorClient() {
 
     return (
         <div className="relative min-h-screen bg-white text-navy-900 pb-20">
-            <p className="mx-auto max-w-5xl p-3 text-sm">5/6, 7/6 and 10/6 identify the initial fixed years followed by six-month adjustment intervals. This model estimates the first reset and lifetime-cap stress payment, not a complete sequence of later six-month resets. Read the index, margin and periodic caps in the loan documents.</p>{/* Ambient Glows */}
+            <p className="mx-auto max-w-5xl p-3 text-sm">5/6, 7/6 and 10/6 identify the initial fixed years followed by six-month adjustment intervals. This model estimates the first reset and lifetime-cap stress payment, not a complete sequence of later six-month resets. This scenario uses the margin as its floor and models only the upward cap on the first reset. Check the floor and any downward cap in your loan documents.</p>{/* Ambient Glows */}
             <div className="absolute inset-0 overflow-hidden pointer-events-none" aria-hidden="true">
                 <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-amber-500/6 rounded-full blur-[140px]" />
                 <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-[#0da6f2]/8 rounded-full blur-[120px]" />
@@ -117,7 +117,7 @@ export default function ArmCalculatorClient() {
                                 {[
                                     { label: 'Index Rate (e.g., SOFR)', v: indexRate, set: setIndexRate, step: 0.25 },
                                     { label: 'Lender Margin', v: margin, set: setMargin, step: 0.125 },
-                                    { label: 'Initial/Periodic Cap', v: capInitial, set: setCapInitial, step: 1 },
+                                    { label: 'First upward cap', v: capInitial, set: setCapInitial, step: 1 },
                                     { label: 'Lifetime Cap (Above Initial)', v: capLifetime, set: setCapLifetime, step: 1 },
                                 ].map(f => (
                                     <div key={f.label}>
@@ -182,7 +182,7 @@ export default function ArmCalculatorClient() {
                                     <div className="glass-card p-8 border-emerald-500/30 bg-emerald-500/5">
                                         <div className="flex items-center gap-2 mb-6">
                                             <span className="w-2 h-2 rounded-full bg-emerald-500 flex-shrink-0" />
-                                            <span className="text-xs font-black uppercase tracking-[0.3em] text-emerald-500">Best-Case</span>
+                                            <span className="text-xs font-black uppercase tracking-[0.3em] text-emerald-500">Modeled First Reset</span>
                                         </div>
                                         <div className="flex items-center gap-2 mb-2">
                                             <CheckCircle className="text-emerald-500 flex-shrink-0" size={20} />

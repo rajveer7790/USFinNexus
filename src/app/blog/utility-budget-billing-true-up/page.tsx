@@ -15,12 +15,12 @@ const faqs = [
 ];
 export const metadata: Metadata = {
   title, description, alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-12-04', modifiedTime: '2026-12-04', images: [{ url: image, width: 1200, height: 630, alt }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-12-04', modifiedTime: '2026-12-06', images: [{ url: image, width: 1200, height: 630, alt }] },
   twitter: { card: 'summary_large_image', title, description, images: [{ url: image, alt }] },
 };
 export default function Page() {
   return <main className="mx-auto max-w-4xl px-4 py-8">
-    <ArticleSchema title={title} description={description} url={url} image={`https://usfinnexus.com${image}`} datePublished="2026-12-04" dateModified="2026-12-04" authorName="USFinNexus Editorial Team" />
+    <ArticleSchema title={title} description={description} url={url} image={`https://usfinnexus.com${image}`} datePublished="2026-12-04" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(({ question, answer }) => ({ '@type': 'Question', name: question, acceptedAnswer: { '@type': 'Answer', text: answer } })) }) }} />
     <article className="prose prose-slate max-w-none">
       <p>Published December 4, 2026 · USFinNexus Editorial Team</p>
@@ -35,7 +35,8 @@ export default function Page() {
 
       <h2>Calculate a possible true-up in dollars</h2>
       <p>In a simple settlement plan, add up the actual charges covered by the plan and subtract the payments applied to them. A positive result is a potential amount owed. A negative result is a potential credit. Include a starting balance, assistance credits or other adjustments if your program carries them into the comparison. New York’s Department of Public Service hosts a <a href="https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B6D55FE76-D47D-49A6-878D-0E1AC97926D5%7D">sample plan filing</a> that illustrates a reconciliation. Your own agreement controls how and when your balance is handled.</p>
-      <h3>Three outcomes at the same monthly payment</h3>
+      <p>Do not assume a final lump-sum bill. For example, <a href="https://www.pge.com/en/account/billing-and-assistance/financial-assistance/budget-billing-program.html">PG&amp;E’s budget-billing page</a> explains that it tracks your regular payment and the account balance separately, and the amount can be re-evaluated as usage changes. Use the settlement policy in your own utility agreement to distinguish a balance owed now from a balance reported for tracking.</p>
+<h3>Three outcomes at the same monthly payment</h3>
       <p>Assume you pay $150 each month for 12 months, for $1,800 total. Start at zero, and assume the payment stays fixed with no program fees, separate balances or credits. The cost figures are illustrative. The last column assumes you discover the gap four months before settlement and set aside an equal amount each month to cover it.</p>
       <div className="overflow-x-auto"><table>
         <caption>Illustrative settlement scenarios in U.S. dollars</caption>

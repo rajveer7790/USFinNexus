@@ -79,7 +79,7 @@ export default function PostComponent() {
                     </p>
 
                     <p>
-                        Generally, the USDA defines a rural area as open country or a town with a population of less than 35,000 people. Because city borders shift slowly, many expanding suburban neighborhoods that feel thoroughly modernized are still legally zoned as "rural" by the USDA maps.
+                        Eligibility is address-specific; a town’s size or distance from a city does not settle it. Search the exact address in the USDA eligibility map before treating a property as eligible.
                     </p>
 
                     <div className="bg-slate-50 p-8 rounded-2xl border border-slate-200 my-8 shadow-sm">
@@ -160,7 +160,7 @@ export default function PostComponent() {
 
                     <h3 className="text-2xl font-bold mt-8 mb-4">What Is the Credit Score Threshold?</h3>
                     <p>
-                        To get streamlined approval through GUS, you generally need a credit score of <strong>640 or higher</strong>. If your score falls below 640, the loan must be "manually underwritten" by a human being. This requires massive documentation, letters of explanation for past derogatory credit, and strict adherence to debt-to-income caps.
+                        The <a href="https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-guaranteed-loan-program">USDA guaranteed program</a> does not publish a universal minimum credit score. A lender may apply its own underwriting requirements, and GUS findings and the rest of the file determine the review path. Ask the lender how it evaluates your credit history before assuming that a score of 640 is a pass/fail line.
                     </p>
 
                     <h3 className="text-2xl font-bold mt-8 mb-4">What Is the DTI Limit?</h3>

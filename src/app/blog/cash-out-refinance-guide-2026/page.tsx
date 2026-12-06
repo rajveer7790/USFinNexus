@@ -194,15 +194,15 @@ export default function BlogPost() {
 
                     <h3 className="text-2xl font-bold mt-8 mb-4 text-slate-800">The 80% LTV Rule and PMI</h3>
                     <p className="text-slate-700 mb-4">
-                        Most lenders will not allow you to pull out 100% of your home equity. The industry standard limit is an 80% Loan-to-Value (LTV) ratio. This means your new loan cannot exceed 80% of your home's newly appraised value.
+                        Program, occupancy and property type control your maximum loan-to-value ratio. <a href="https://answers.hud.gov/FHA/s/article/What-is-a-CashOut-Refinance-and-what-are-the-requirements">FHA caps its cash-out refinance</a> at 80% of adjusted value. Check the applicable eligibility matrix for conventional loans.
                     </p>
                     <p className="text-slate-700 mb-4">
-                        If your home is worth $500,000, your maximum new loan size is $400,000. If you already owe $350,000, the maximum cash you can pull out is $50,000 (minus closing costs). If you attempt to use an FHA cash-out refinance to go up to 85% LTV, you will instantly trigger costly Mortgage Insurance Premiums (MIP) that destroy the financial benefit of the cash-out.
+                        At an 80% cap on an eligible $500,000 property, the new loan can be up to $400,000. With $350,000 owed, that leaves at most $50,000 before closing costs, other liens and other deductions.
                     </p>
 
                     <h3 className="text-2xl font-bold mt-8 mb-4 text-slate-800">The Seasoning Requirement</h3>
                     <p className="text-slate-700 mb-4">
-                        In 2026, Fannie Mae and Freddie Mac require "seasoning" before you can execute a cash-out refinance. You must have owned the property for at least 12 months before applying. This rule was implemented to stop speculative investors from "flipping" houses with cash-out loans.
+                        Under <a href="https://selling-guide.fanniemae.com/sel/b2-1.3-03/cash-out-refinance-transactions">Fannie Mae’s cash-out rules</a>, at least one borrower generally must have held title for six months before the new loan disburses. Separately, a first mortgage being paid off generally must be at least 12 months old, measured note date to note date. Exceptions are transaction-specific, including eligible delayed financing; ask the lender which rule applies.
                     </p>
 
                     <h3 className="text-2xl font-bold mt-8 mb-4 text-slate-800">Impact on Your Debt-to-Income (DTI) Ratio</h3>

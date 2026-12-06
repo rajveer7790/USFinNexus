@@ -16,20 +16,20 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: "2026 Federal Income Tax Calculator | Free Tool",
-    description: 'Estimate 2026 U.S. federal income tax using official IRS tax brackets and standard deductions. Includes marginal rate, effective rate and an employee FICA estimate.',
+    title: "Federal Income Tax Calculator: 2026 and 2027 | Free Tool",
+    description: 'Estimate 2026 or 2027 U.S. federal income tax using official IRS tax brackets and standard deductions. Includes marginal rate, effective rate and an employee FICA estimate.',
     alternates: { canonical: '/calculators/income-tax' },
     openGraph: {
         type: 'website',
-        title: '2026 Federal Income Tax Calculator',
-        description: 'Estimate 2026 federal income tax with official IRS brackets and standard deductions.',
+        title: 'Federal Income Tax Calculator: 2026 and 2027',
+        description: 'Estimate 2026 or 2027 federal income tax with official IRS brackets and standard deductions.',
         url: 'https://usfinnexus.com/calculators/income-tax',
-        images: [{ url: 'https://usfinnexus.com/icon-512.png', width: 512, height: 512, alt: '2026 Federal Income Tax Calculator' }],
+        images: [{ url: 'https://usfinnexus.com/icon-512.png', width: 512, height: 512, alt: 'Federal Income Tax Calculator: 2026 and 2027' }],
     },
     twitter: {
         card: 'summary_large_image',
-        title: '2026 Federal Income Tax Calculator',
-        description: 'Estimate 2026 federal income tax with official IRS brackets and standard deductions.',
+        title: 'Federal Income Tax Calculator: 2026 and 2027',
+        description: 'Estimate 2026 or 2027 federal income tax with official IRS brackets and standard deductions.',
         images: ['https://usfinnexus.com/icon-512.png'],
     },
 };
@@ -61,16 +61,17 @@ export default function IncomeTaxPage() {
     return (
         <div className="max-w-7xl mx-auto px-4 py-8">
             <WebApplicationSchema
-                name="2026 Federal Income Tax Calculator"
-                description="Estimate 2026 federal income tax using official IRS brackets and standard deductions."
+                name="Federal Income Tax Calculator: 2026 and 2027"
+                description="Estimate 2026 or 2027 federal income tax using official IRS brackets and standard deductions."
                 url="https://usfinnexus.com/calculators/income-tax"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/calculators' }, { name: 'Income Tax Calculator', item: '/calculators/income-tax' }]} />
             <IncomeTaxClient />
-            <p className="mx-auto my-4 max-w-4xl text-sm">This calculator uses tax year 2026. For income earned in 2027, see the <Link className="underline" href="/blog/federal-tax-brackets-standard-deduction-2027">2027 federal brackets and standard deduction guide</Link>.</p>
+            <p className="mx-auto my-5 max-w-4xl text-sm">The selected tax year determines the brackets and deduction, not the filing date. The 2027 standard deduction is $16,600 single, $33,200 joint or $24,925 head of household. See <a className="underline" href="https://www.irs.gov/pub/irs-drop/rp-26-35.pdf">IRS Revenue Procedure 2026-35</a> and the <a className="underline" href="https://www.ssa.gov/cola/factsheets/2027.html">SSA wage-base table</a>.</p>
+            <p className="mx-auto my-4 max-w-4xl text-sm">For tax year 2027 details and examples, see the <Link className="underline" href="/blog/federal-tax-brackets-standard-deduction-2027">2027 federal brackets and standard deduction guide</Link>.</p>
             <IncomeTaxSeoContent />
             <SemrushIntentSection slug="income-tax" />
-            <CalculatorFAQ faqs={INCOME_TAX_FAQS} title="2026 Federal Income Tax Calculator FAQs" />
+            <CalculatorFAQ faqs={INCOME_TAX_FAQS} title="Federal Income Tax Calculator: 2026 and 2027 FAQs" />
         <ContextualInternalLinks currentSlug="income-tax" showBlogs showCalculators />
         <CalculatorBenchmarks slug="income-tax" /></div>
     );

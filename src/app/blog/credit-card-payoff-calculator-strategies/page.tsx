@@ -81,7 +81,7 @@ export default function BlogPost() {
                     </div>
                 </div>
 
-                <h2 className="text-2xl font-bold mt-12 mb-4">What Is the Debt Avalanche Strategy and Why Is It Mathematically Optimal?</h2>
+                <h2 className="text-2xl font-bold mt-12 mb-4">How Does Paying the Highest Rate First Reduce Interest?</h2>
                 <p>
                     The <strong>Debt Avalanche</strong> is the strategy endorsed by accountants and mathematicians because it saves you the absolute maximum amount of money and gets you out of debt the fastest.
                 </p>
@@ -96,10 +96,10 @@ export default function BlogPost() {
                 </ol>
 
                 <p>
-                    <strong>The Verdict:</strong> By attacking the highest interest rate first, you stop the most aggressive "bleeding." This is the best strategy for highly disciplined people who care strictly about the numbers.
+                    <strong>Cost comparison:</strong> The highest-rate method usually lowers interest when payments, interest-rate schedules and other terms are comparable. The <a href="https://files.consumerfinance.gov/f/documents/cfpb_ymyg-toolkit_reducing-debt-worksheet.pdf">CFPB debt worksheet</a> explains both methods. Recheck any promotional rates, deferred interest or prepayment terms before using APR alone.
                 </p>
 
-                <h2 className="text-2xl font-bold mt-12 mb-4">What Is the Debt Snowball Strategy and Why Is It Psychologically Optimal?</h2>
+                <h2 className="text-2xl font-bold mt-12 mb-4">How Does Paying the Smallest Balance First Work?</h2>
                 <p>
                     The <strong>Debt Snowball</strong> (popularized by financial gurus like Dave Ramsey) completely ignores the math and focuses entirely on human psychology. Humans are emotional creatures; we need quick wins to stay motivated on a 2-year debt payoff journey.
                 </p>
@@ -114,7 +114,7 @@ export default function BlogPost() {
                 </ol>
 
                 <p>
-                    <strong>The Verdict:</strong> Mathematically, you will pay slightly more in total interest using this method. However, studies show that people who use the Snowball method have a significantly higher success rate of actually becoming debt-free because the quick early victories keep them motivated.
+                    <strong>Behavior comparison:</strong> Clearing a small balance can make progress easier to see. It can cost more if higher-rate debts carry large balances, and there is no single method that works best for every household.
                 </p>
 
                 <h2 className="text-2xl font-bold mt-12 mb-4">What Is the Debt Snowflake Micro-Payment Hack?</h2>
@@ -142,7 +142,7 @@ export default function BlogPost() {
                     If you are committed to the Avalanche or Snowball method, you can supercharge your progress using a 0% APR Balance Transfer card.
                 </p>
                 <p>
-                    If you move your 24% debt to a card offering 0% interest for 15 months, 100% of your monthly payment will go directly toward destroying the principal balance. However, you must be careful to account for the 3% to 5% transfer fee, and you must never use the new card for new purchases.
+                    A $4,000 transfer with a 3% fee creates a $4,120 balance. To clear it in 15 months at a true 0% rate, with no other charges, budget about $274.67 monthly. Verify the fee, transfer limit and APR afterward; do not confuse deferred interest with a true 0% offer.
                 </p>
 
                 <hr className="my-10 border-gray-200" />
@@ -179,7 +179,7 @@ export default function BlogPost() {
 
                     <h3 className="text-2xl font-bold mt-8 mb-4 text-slate-800">Should You Use Your Emergency Fund?</h3>
                     <p className="text-slate-700 mb-4">
-                        Financial planners generally agree that carrying 24% consumer debt is an active financial emergency. It often makes mathematical sense to drain a portion of your emergency savings (leaving a $1,000 to $2,000 buffer) to execute a lump-sum payoff on a high-interest credit card. While this leaves you temporarily exposed to risk, the guaranteed 24% return on investment from paying off the debt mathematically outweighs the 5% yield you are earning in a savings account.
+                        Keep enough accessible cash for essential expenses and emergencies before making a large extra payment. Compare the likely interest savings with the risk of needing to borrow again; there is no universal emergency-fund minimum.
                     </p>
                 </div>
 

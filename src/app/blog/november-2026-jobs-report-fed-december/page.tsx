@@ -15,7 +15,7 @@ export const metadata: Metadata = completeEditorialMetadata({
   description,
   authors: [{ name: 'USFinNexus Editorial Team', url: 'https://usfinnexus.com/about' }],
   alternates: { canonical: url },
-  openGraph: { type: 'article', url, title, description, siteName: 'USFinNexus', publishedTime: '2026-12-05', modifiedTime: '2026-12-05', images: [{ url: `https://usfinnexus.com${image}`, width: 1200, height: 630, alt }] },
+  openGraph: { type: 'article', url, title, description, siteName: 'USFinNexus', publishedTime: '2026-12-05', modifiedTime: "2026-12-06", images: [{ url: `https://usfinnexus.com${image}`, width: 1200, height: 630, alt }] },
   twitter: { card: 'summary_large_image', title, description, images: [`https://usfinnexus.com${image}`] },
 });
 
@@ -155,7 +155,7 @@ export default function Page() {
       </div>
       <p>Seasonally adjusted. Payroll changes are our subtraction of published BLS levels and match the monthly changes BLS reports. &quot;Jobless rate&quot; is the official unemployment rate.</p>
 
-      <h2>Why did unemployment fall if no jobs were added?</h2>
+      <p><strong>Which release is this?</strong> Use the <a href="https://www.bls.gov/news.release/archives/empsit_12042026.htm">December 4, 2026 archived BLS release</a> to reproduce the numbers and revisions discussed here. The headline BLS release page changes every month, and later releases can revise the November estimate. The unemployment rate comes from the household survey; the payroll count comes from the establishment survey.</p><h2>Why did unemployment fall if no jobs were added?</h2>
       <p>The two numbers come from different surveys. The unemployment rate counts people without work who looked for a job in the past four weeks, as a share of the <strong>labor force</strong>, which is everyone working or looking. The rate can fall when people find jobs that a payroll survey does not capture, such as self-employment, or when people stop looking and leave the labor force.</p>
       <p>Both forces showed up. The <strong>labor force participation rate</strong> slipped to 61.8% from 61.9%, while the share of the population with a job held at 59.3%. The number of people working part time who wanted full-time work fell by 384,000 to 4.5 million.</p>
       <div className="overflow-x-auto">

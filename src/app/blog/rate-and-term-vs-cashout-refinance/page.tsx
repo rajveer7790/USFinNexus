@@ -151,15 +151,15 @@ export default function PostComponent() {
                     </h2>
 
                     <p>
-                        Before 2017, you could do a cash-out refinance, use the $100,000 to buy a sports car, and write off all the mortgage interest on your taxes. That loophole has been closed.
+                        Tax treatment depends on the use of proceeds and your facts, not on the product label. Keep a record of how each part of the refinance was used.
                     </p>
                     <p>
-                        Under current IRS rules, you can only deduct the interest on a mortgage if the debt is used to <strong>"buy, build, or substantially improve"</strong> the home securing the loan.
+                        <a href="https://www.irs.gov/publications/p936">IRS Publication 936</a> explains that refinancing qualifying home-acquisition debt generally retains that character up to the old principal balance. Extra proceeds can qualify when used to buy, build, or substantially improve the securing home, subject to applicable limits and itemization.
                     </p>
 
                     <div className="bg-amber-50 p-6 rounded-2xl border border-amber-200 my-8">
                         <ul className="space-y-4 m-0 text-amber-900 text-sm">
-                            <li><strong>Scenario A (Tax Deductible):</strong> You cash out $50,000 and use it to build a new kitchen and add a bathroom. The interest on that $50,000 is tax-deductible.</li>
+                            <li><strong>Scenario A (Potentially Deductible):</strong> You cash out $50,000 and use it to build a new kitchen and add a bathroom. The interest attributable to that $50,000 may be deductible if the expense and debt meet IRS requirements.</li>
                             <li><strong>Scenario B (Not Deductible):</strong> You cash out $50,000 and use it to pay off your high-interest credit cards and student loans. The interest on that $50,000 is <strong>not</strong> tax-deductible. You must separate the interest when filing your taxes.</li>
                         </ul>
                     </div>
@@ -167,13 +167,13 @@ export default function PostComponent() {
                     <h2 className="text-3xl font-bold mt-16 mb-6 text-navy-900">Should You Keep Your Rate and Get a HELOC Instead?</h2>
 
                     <p>
-                        If you currently have a fantastic interest rate (like 3% from the pandemic era) but you need $50,000 in cash, <strong>do not do a cash-out refinance.</strong>
+                        If you already have a low-rate first mortgage and need $50,000, compare keeping that loan and adding a second lien against refinancing the full balance. Use actual lender quotes and the same time horizon.
                     </p>
                     <p>
-                        A cash-out refinance destroys your old 3% rate and forces your entire $300,000 loan balance into today's 6.5% rate environment. The math on this is catastrophic.
+                        A cash-out refinance replaces the first mortgage’s rate and term on the full new balance, not just the extra amount you need.
                     </p>
                     <p>
-                        Instead, keep your 3% first mortgage exactly where it is, and take out a <strong>Home Equity Line of Credit (HELOC)</strong> or a Home Equity Loan for the $50,000. You will pay a higher interest rate (usually 8% to 10%) on the HELOC, but you are only paying it on the small $50,000 balance, while your massive primary mortgage stays protected at 3%.
+                        A second lien lets you retain the first mortgage’s terms but adds a separate payment and possible fees. Ask how a variable HELOC would behave at a higher rate and compare secured and unsecured alternatives before deciding.
                     </p>
 
                 <ContextualInternalLinks currentSlug="rate-and-term-vs-cashout-refinance" showBlogs showCalculators />

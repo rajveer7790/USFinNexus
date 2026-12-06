@@ -1,185 +1,35 @@
-import ContextualInternalLinks from '@/components/ContextualInternalLinks';
-import { completeEditorialMetadata } from '@/lib/editorial-metadata';
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { Home, Globe, AlertTriangle, TrendingUp, DollarSign } from 'lucide-react';
-import AuthorBio, { USFinNexusEditorialTeam } from '@/components/AuthorBio';
-import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
+import Breadcrumbs from '@/components/Breadcrumbs';
 
-export const metadata: Metadata = completeEditorialMetadata({
-    title: "How Global Conflicts Are Impacting US Real Estate in 2026",
-    description: "Think a war across the globe doesn\'t affect your local housing market? Think again. Here is how supply chains and foreign capital alter US real estate.",
-    openGraph: {
-        title: 'How Global Conflicts Impact US Real Estate in 2026',
-        description: 'From surging material costs to the influx of foreign safe-haven capital, explore the hidden links between global war and local housing.',
-        url: 'https://usfinnexus.com/blog/global-conflict-real-estate-impact-2026',
-        type: 'article',
-        siteName: 'USFinNexus',
-        images: [{ url: 'https://usfinnexus.com/icon-512.png', width: 512, height: 512, alt: 'Global Conflict Real Estate Impact 2026 – USFinNexus' }],
-    },
-    twitter: {
-        card: 'summary_large_image',
-        title: 'How Global Conflicts Are Impacting US Real Estate in 2026',
-        description: 'From surging material costs to the influx of foreign safe-haven capital, explore the hidden links between global war and local housing.',
-        images: ['https://usfinnexus.com/icon-512.png'],
-    },
-    alternates: {
-        canonical: 'https://usfinnexus.com/blog/global-conflict-real-estate-impact-2026',
-    },
-});
+const title = 'How Global Shocks Can Affect U.S. Housing Costs';
+const description = 'Separate construction inputs, fixed mortgage quotes and local supply when assessing how global events could affect a U.S. home purchase.';
+const url = 'https://usfinnexus.com/blog/global-conflict-real-estate-impact-2026';
+export const metadata: Metadata = {
+  title, description, alternates: { canonical: url },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-05-03', modifiedTime: '2026-12-06', siteName: 'USFinNexus', images: ['https://usfinnexus.com/icon-512.png'] },
+};
+export default function Page() {
+  return <>
+    <ArticleSchema title={title} description={description} url={url} datePublished="2026-05-03" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" />
+    <main className="mx-auto max-w-4xl px-4 py-8">
+      <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/global-conflict-real-estate-impact-2026' }]} />
+      <article className="prose prose-slate max-w-none">
+      <p>Economic and housing analysis · Reviewed December 6, 2026</p>
+      <h1>{title}</h1>
 
-export default function GlobalConflictRealEstateBlog() {
-    return (
-        <>
-        <ArticleSchema
-            title="How Global Conflicts Are Impacting US Real Estate in 2026"
-            description="Think a war across the globe doesn't affect your local housing market? Think again. Here is how supply chains and foreign capital alter US real estate."
-            url="https://usfinnexus.com/blog/global-conflict-real-estate-impact-2026"
-            datePublished="2026-05-03"
-            dateModified="2026-05-03"
-            authorName="USFinNexus Editorial Team"
-            keywords={['global conflict real estate', 'supply chain housing costs', 'foreign real estate investment', 'war and mortgages', 'housing market 2026']}
-        />
-        <div className="max-w-3xl mx-auto px-4 py-7 sm:py-9">
-            <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: 'Conflicts & Real Estate', item: '/blog/global-conflict-real-estate-impact-2026' }]} />
-            <article className="prose prose-slate max-w-none">
-
-            <header className="mb-10">
-                <span className="inline-block px-3 py-1 rounded text-xs font-bold mb-4" style={{ background: 'rgba(0,200,83,0.12)', color: '#00C853' }}>
-                    Housing Market
-                </span>
-                <h1 className="text-2xl md:text-4xl font-black mb-6 leading-tight" style={{ color: 'var(--color-text)' }}>
-                    How Global Conflicts Are Impacting US Real Estate in 2026
-                </h1>
-                <div className="flex flex-wrap items-center gap-3 text-sm font-medium" style={{ color: 'var(--color-text-muted)' }}>
-                    <span>By {USFinNexusEditorialTeam.name}</span>
-                    <span>·</span>
-                    <span>May 3, 2026</span>
-                    <span>·</span>
-                    <span>8 min read</span>
-                </div>
-            </header>
-
-            <div className="mb-10 rounded-2xl overflow-hidden shadow-lg border border-gray-100">
-                <img src="/images/home-hero-v2.png" alt="Modern house representing global real estate conditions" className="w-full h-auto object-cover max-h-[450px]" />
-            </div>
-
-            <div className="prose max-w-none" style={{ color: 'var(--color-text)' }}>
-                <p className="lead text-lg font-medium mb-8" style={{ color: 'var(--color-text-muted)' }}>
-                    When a crisis erupts across the globe, it&apos;s easy to assume your local suburban housing market is immune. But real estate is inherently tied to the global economy. In 2026, international conflicts are quietly shaping everything from the cost of your kitchen remodel to the mortgage rate you qualify for.
-                </p>
-
-                <p className="mb-4">
-                    Here are the three primary ways global geopolitical instability is impacting the US real estate market today.
-                </p>
-
-                <h2 className="text-2xl font-bold mt-12 mb-4">How Does the Supply Chain Shock Increase Construction Costs?</h2>
-                <p className="mb-4">
-                    The US relies heavily on international trade for raw building materials. When shipping lanes are disrupted by conflict or trade embargoes, the cost of materials spikes immediately.
-                </p>
-                <ul className="list-disc pl-6 mb-6">
-                    <li><strong>Lumber and Steel:</strong> Supply crunches globally drive up the cost to frame a house.</li>
-                    <li><strong>Semiconductors and Copper:</strong> Modern "smart homes" and green energy upgrades (like solar panels and EV chargers) require massive amounts of copper and microchips. Geopolitical tensions in Asia directly increase the cost of these components.</li>
-                </ul>
-                <p className="mb-4">
-                    The result? Homebuilders face squeezed profit margins. To compensate, they either raise the sale prices of new construction or build fewer homes altogether, which worsens the already critical US housing shortage and drives existing home prices higher.
-                </p>
-
-                <div className="card p-6 mb-8 border-l-4" style={{ borderLeftColor: '#FF3B8B' }}>
-                    <div className="flex gap-4">
-                        <DollarSign className="w-6 h-6 shrink-0 mt-1" style={{ color: '#FF3B8B' }} />
-                        <div>
-                            <h3 className="font-bold mb-1 text-base">What Is the &quot;Safe Haven&quot; Capital Flight Effect?</h3>
-                            <p className="text-sm m-0">
-                                When international markets destabilize, wealthy foreign investors look for the safest place to park their cash. Historically, there is no safer asset than US Real Estate. We see massive influxes of foreign cash buying up luxury properties in major cities (like New York, Miami, and Los Angeles). This cash influx artificially inflates property values at the top of the market, which eventually cascades down to middle-market housing.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-                <h2 className="text-2xl font-bold mt-12 mb-4">What Is the Interest Rate Paradox During Global Conflict?</h2>
-                <p className="mb-4">
-                    You might expect that war causes interest rates to skyrocket. Paradoxically, the opposite often happens in the short term.
-                </p>
-                <p className="mb-4">
-                    When conflict creates global panic, investors dump risky assets (like stocks) and buy safe assets (like US Treasury Bonds). When massive demand hits the bond market, bond yields drop. Since US mortgage rates closely track the 10-Year Treasury Yield, mortgage rates can actually <em>fall</em> sharply during a geopolitical crisis.
-                </p>
-                <p className="mb-8">
-                    However, if the conflict drags on and causes massive supply chain disruptions (leading to inflation), the Federal Reserve is eventually forced to step in and raise base rates to cool the economy, pushing mortgage rates back up in the long run.
-                </p>
-
-                <hr className="my-10 border-gray-200" />
-
-                <div className="card p-4 sm:p-6 text-center">
-                    <h3 className="text-xl font-bold mb-3">Lock Your Rate Carefully</h3>
-                    <p className="text-sm mb-6" style={{ color: 'var(--color-text-muted)' }}>
-                        Volatility means mortgage rates can swing wildly week-to-week. Use our mortgage calculator to see how a small rate drop affects your purchasing power.
-                    </p>
-                    <div className="flex flex-col sm:flex-row justify-center gap-4">
-                        <Link href="/calculators/mortgage" className="btn-primary py-3 px-6 text-sm">
-                            Mortgage Calculator
-                        </Link>
-                    </div>
-                </div>
-
-
-                <hr className="my-12 border-gray-200" />
-
-                <div className="bg-slate-50 p-8 rounded-3xl border border-slate-200 my-10">
-                    <h2 className="text-3xl font-black mb-6 text-slate-900">What Are the Advanced Strategies for Navigating Real Estate During Global Instability?</h2>
-                    <p className="text-lg text-slate-700 mb-6">
-                        Geopolitical conflict is no longer just a headline; it is a direct driver of domestic real estate dynamics. Investors and homebuyers must adapt their strategies to account for sudden supply chain shocks, shifting migration patterns, and the "flight to safety" effect on mortgage rates.
-                    </p>
-
-                    <h3 className="text-2xl font-bold mt-8 mb-4 text-slate-800">What Is the "Flight to Safety" Mortgage Rate Phenomenon?</h3>
-                    <p className="text-slate-700 mb-4">
-                        When global conflicts erupt, international institutional investors panic and immediately seek the safest asset on earth: the U.S. 10-Year Treasury note. As trillions of dollars flood into Treasuries, the yield on those bonds plummets. Because 30-year fixed mortgage rates are highly correlated with the 10-Year Treasury, a major international crisis often triggers a sudden, sharp drop in domestic mortgage rates. Savvy homebuyers keep their paperwork ready to instantly lock in a rate drop triggered by overseas volatility.
-                    </p>
-
-                    <h3 className="text-2xl font-bold mt-8 mb-4 text-slate-800">How Do Supply Chain Shocks Drive Up New Construction Costs?</h3>
-                    <p className="text-slate-700 mb-4">
-                        Global instability invariably disrupts the supply chains for raw materials like lumber, steel, and semiconductor chips (crucial for modern HVAC systems and smart appliances). When shipping lanes are compromised, the cost of new home construction spikes. If you are under contract for a new build during a period of conflict, ensure your contract has a firm price guarantee. Without it, builders may trigger "escalation clauses," forcing you to absorb the unexpected surges in material costs before closing.
-                    </p>
-
-                    <h3 className="text-2xl font-bold mt-8 mb-4 text-slate-800">How Does Domestic Migration Create "Safe Haven" Real Estate Markets?</h3>
-                    <p className="text-slate-700 mb-4">
-                        Extended geopolitical conflict often drives foreign capital out of unstable regions and into hard assets in stable countries. We see a significant influx of foreign cash purchasing luxury real estate in major U.S. safe-haven markets like Miami, New York, and Southern California. This foreign demand artificially inflates prices at the top of the market, which eventually creates a cascading effect that pushes middle-class domestic buyers further out into the suburbs, exacerbating urban sprawl.
-                    </p>
-
-                    <h3 className="text-2xl font-bold mt-8 mb-4 text-slate-800">What Are the Frequently Asked Questions About Geopolitical Impacts on Real Estate?</h3>
-                    <div className="space-y-6 mt-6">
-                        <div className="bg-white p-5 rounded-xl border border-slate-200">
-                            <h4 className="font-bold text-lg mb-2">How do energy conflicts affect my housing budget?</h4>
-                            <p className="text-slate-600">Conflicts in major oil or gas-producing regions immediately spike domestic energy prices. This doesn't just increase your cost to commute; it radically increases your monthly utility bills to heat and cool your home. When modeling your housing affordability, always stress-test your budget against a 30% to 50% temporary spike in energy costs.</p>
-                        </div>
-                        <div className="bg-white p-5 rounded-xl border border-slate-200">
-                            <h4 className="font-bold text-lg mb-2">Should I delay buying a house during a war?</h4>
-                            <p className="text-slate-600">Historically, U.S. real estate is highly resilient during international conflicts, often serving as a hedge against the inflation that accompanies wartime spending. If your job is secure and the local market fundamentals are strong, delaying a primary residence purchase due to overseas conflict is generally not recommended.</p>
-                        </div>
-                        <div className="bg-white p-5 rounded-xl border border-slate-200">
-                            <h4 className="font-bold text-lg mb-2">Does conflict increase the risk of a housing crash?</h4>
-                            <p className="text-slate-600">Typically, no. The primary risk of a housing crash is widespread domestic unemployment or a systemic banking failure. While global conflict can cause temporary economic slowdowns, the resulting drop in interest rates (as the Fed tries to stimulate the economy) often acts as a massive support pillar for domestic home prices.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <AuthorBio author={USFinNexusEditorialTeam} updatedDate="May 3, 2026" />
-            </div>
-            <ContextualInternalLinks currentSlug="global-conflict-real-estate-impact-2026" />
-
-
-                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
-                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
-                    <ul className="list-disc pl-6 space-y-2 text-sm">
-                    <li><a href="https://www.consumerfinance.gov/owning-a-home/" target="_blank" rel="noopener noreferrer">Consumer Financial Protection Bureau, owning a home</a></li>
-                    <li><a href="https://www.hud.gov/buying" target="_blank" rel="noopener noreferrer">HUD, buying a home</a></li>
-                    </ul>
-                </section>
+      <p>A global shock can affect a U.S. housing budget through material costs, financing markets and local supply. The direction and size of the change are not automatic. Start with two written quotes and the local properties you can actually buy, not a forecast about all U.S. homes.</p>
+      <h2>Construction inputs: check what your quote includes</h2>
+      <p>The <a href="https://fred.stlouisfed.org/series/WPUIP231110">BLS construction input index distributed by FRED</a> tracks a defined set of inputs and excludes labor, capital investment and imports. It is not the same as a contractor’s bid. Ask which materials are ordered, whether the price is fixed, which items are allowed as estimates, and who pays if a substitution or delay changes the cost.</p>
+      <h2>Mortgage quotes: separate costs from rates</h2>
+      <p>Changing bond yields and lender pricing can affect a mortgage quote, but they do not guarantee that home loan rates move in one direction after a global event. Compare written quotes at the same loan amount, term, points and lock period. The <a href="https://www.consumerfinance.gov/owning-a-home/loan-estimate/">CFPB Loan Estimate guide</a> shows where to look for principal and interest, closing costs and escrow.</p>
+      <h2>Local evidence matters more than a national story</h2>
+      <p>Property values depend on local inventory, comparable sales, condition, employment and financing. A claim that investors are shifting capital does not establish what the seller of one home will accept. Ask for recent closed sales for similar homes and compare your actual alternatives.</p>
+      <h2>Test one cost change at a time</h2>
+      <p>If a builder’s $30,000 materials allowance rises 10%, the modeled change is $3,000. That does not imply the entire home price rose 10%. In a separate scenario, keep the purchase price stable and rerun payments at a different quoted rate. Use the <Link href="/calculators/mortgage">mortgage calculator</Link> and the <Link href="/blog/mortgage-rate-lock-expires-before-closing">rate-lock guide</Link> to check those distinct risks.</p>
+      <h2>Compare purchase risks across three timelines</h2><p>An existing home with a firm price, a new build with an allowance and a property needing a major renovation can respond differently to the same disruption. For the existing home, verify rate-lock expiry, required repairs and insurance availability. For a new build, identify which allowances can change and who pays for delays. For a renovation, ask for itemized materials, availability and substitution terms. Those are three separate price checks, not one forecast about the direction of the whole housing market.</p><p>For a concrete budget test, imagine a $3,000 material allowance goes to $3,600. If you pay the difference directly, the first-order cost is $600 before markup and tax; there is no change to the mortgage payment. If a delayed closing causes the rate lock to expire, request a new estimate with the same loan amount and term. An insurance renewal is another distinct scenario: use a written premium rather than assuming that higher global energy prices changed every quote.</p><p>Do the checks with documents dated close together. A builder quote from April and a lender quote from December do not establish what changed on the same project. Save the written assumptions and run two comparisons: one changing material costs and another changing the mortgage rate. That helps you see what would matter even if the eventual contract differs from either scenario.</p>
 </article>
-        </div>
-
-
-        </>
-    );
+    </main>
+  </>;
 }

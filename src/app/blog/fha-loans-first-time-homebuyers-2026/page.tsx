@@ -9,7 +9,7 @@ import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = {
     title: "FHA Loans: 2026 Guide for First-Time Homebuyers",
-    description: 'A 580 credit score and a 3.5% down payment are all you need to buy a house in 2026. Learn how the FHA loan program bypasses strict bank requirements.',
+    description: 'Compare FHA down payment and credit rules, mortgage insurance duration, and property reviews with a conventional Loan Estimate.',
     alternates: { canonical: 'https://usfinnexus.com/blog/fha-loans-first-time-homebuyers-2026' },
     openGraph: {
         type: 'article',
@@ -26,7 +26,7 @@ export default function BlogPost() {
         <>
         <ArticleSchema
             title="FHA Loans: The Ultimate 2026 Guide for First-Time Homebuyers"
-            description="A 580 credit score and a 3.5% down payment are all you need to buy a house in 2026. Learn how the FHA loan program bypasses strict bank requirements."
+            description="Compare FHA down payment and credit rules, mortgage insurance duration, and property reviews with a conventional Loan Estimate."
             url="https://usfinnexus.com/blog/fha-loans-first-time-homebuyers-2026"
             datePublished="2026-05-26"
             dateModified="2026-05-26"
@@ -77,10 +77,10 @@ export default function BlogPost() {
 
                 <h3 className="text-xl font-bold mt-8 mb-3">What Is the 580 Credit Score Requirement?</h3>
                 <p>
-                    Conventional mortgages typically require a pristine 620+ credit score just to apply, and a 740 to get a good interest rate. The FHA requires a bare minimum FICO score of <strong>580</strong> to qualify for the 3.5% down payment.
+                    <a href="https://answers.hud.gov/FHA/s/article/Does-FHA-require-a-minimum-credit-score-and-how-is-it-determined">HUD’s FHA credit rules</a> allow maximum financing at a minimum decision credit score of 580 or higher. A score of 500–579 generally caps financing at 90% loan-to-value, and a score below 500 is ineligible under this rule.
                 </p>
                 <p>
-                    If your credit score is heavily damaged (between 500 and 579), the FHA will still approve you, but they require you to increase your down payment to 10% to offset the extreme risk.
+                    These are insurance eligibility thresholds, not approval guarantees. Your lender can impose stricter rules and still has to verify income, debt, assets and property eligibility.
                 </p>
 
                 <h3 className="text-xl font-bold mt-8 mb-3">What Is the High DTI Allowance for FHA Loans?</h3>
@@ -92,11 +92,11 @@ export default function BlogPost() {
                     <div className="flex gap-4">
                         <AlertCircle className="w-6 h-6 shrink-0 text-red-600 mt-1" />
                         <div>
-                            <h3 className="font-bold mb-2">What Is the Catch: Permanent Mortgage Insurance?</h3>
+                            <h3 className="font-bold mb-2">How long does FHA mortgage insurance last?</h3>
                             <p className="text-sm m-0 text-gray-700">
                                 The government does not provide this insurance for free. To fund the FHA program, you must pay a <strong>Mortgage Insurance Premium (MIP)</strong>.
                                 <br/><br/>
-                                First, you pay a 1.75% upfront fee at closing. Then, you pay a monthly MIP fee (usually 0.55% of the loan balance annually) every single month. Unlike a Conventional loan where PMI falls off once you reach 20% equity, <strong>FHA MIP is permanent</strong> for the entire 30-year life of the loan. The only way to remove it is to refinance the entire house years later.
+                                Most FHA forward loans charge an upfront premium and an annual premium paid monthly. For applicable case numbers assigned on or after June 3, 2013, <a href="https://answers.hud.gov/FHA/s/article/How-long-is-MIP-collected-for-case-numbers-assigned-on-or-after-June-3-2013">HUD’s duration rule</a> generally applies annual MIP for the loan term when original LTV was above 90%; at 90% or less, the duration is 11 years or the loan term if shorter. Paying down the loan to 80% does not switch FHA MIP to the conventional PMI rules.
                             </p>
                         </div>
                     </div>
@@ -112,11 +112,11 @@ export default function BlogPost() {
                 <ul className="list-disc pl-6 space-y-2 mb-8">
                     <li><strong>Peeling or flaking paint</strong> (a massive issue for houses built before 1978 due to lead paint hazards).</li>
                     <li>Missing handrails on stairs.</li>
-                    <li>A roof with less than 3 years of life remaining.</li>
+                    <li>A roof with leaks or serious condition problems that require further evaluation.</li>
                     <li>Exposed wiring or non-functional plumbing.</li>
                 </ul>
                 <p>
-                    If the appraiser flags these issues, the seller must physically repair them before the FHA will allow the bank to fund your loan. In highly competitive housing markets, many sellers refuse to accept offers from FHA buyers simply because they do not want to deal with the strict government repairs.
+                    An FHA appraisal evaluates the property for the loan, but it does not replace an independent home inspection. If issues are identified, ask the lender which must be addressed, who can do the work and when it must be completed.
                 </p>
 
                 <h2 className="text-2xl font-bold mt-12 mb-4">Is an FHA Loan or a Conventional Loan Better for You?</h2>
@@ -133,7 +133,7 @@ export default function BlogPost() {
                     <Calculator className="w-12 h-12 mx-auto text-blue-300 mb-4" />
                     <h3 className="text-2xl font-bold mb-3 text-white">Compare FHA vs Conventional</h3>
                     <p className="text-blue-100 mb-8 max-w-xl mx-auto">
-                        Do not guess which loan is cheaper. Use our Mortgage Calculator to run an FHA scenario (with permanent MIP) against a Conventional scenario (with temporary PMI) to see exactly which loan saves you the most money over 30 years.
+                        Do not guess which loan is cheaper. Use our Mortgage Calculator to run an FHA scenario (with the applicable MIP duration) against a Conventional scenario (with temporary PMI) to see exactly which loan saves you the most money over 30 years.
                     </p>
                     <Link href="/calculators/mortgage" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
                         Run Your Mortgage Math
@@ -149,9 +149,9 @@ export default function BlogPost() {
                         Getting approved is only step one. Here is how expert buyers navigate the strict FHA guidelines to win bidding wars and protect their cash.
                     </p>
 
-                    <h3 className="text-2xl font-bold mt-8 mb-4 text-slate-800">How Can You Escape the Permanent MIP?</h3>
+                    <h3 className="text-2xl font-bold mt-8 mb-4 text-slate-800">When might refinancing remove FHA MIP?</h3>
                     <p className="text-slate-700 mb-4">
-                        FHA Mortgage Insurance Premium (MIP) is permanent if you put down less than 10%. To escape this fee, aggressive buyers wait for their home to appreciate by 20% (or make forced renovations), and then immediately refinance into a Conventional loan. This drops the MIP entirely and can save hundreds of dollars every month.
+                        A qualifying conventional refinance can replace the FHA loan. Compare the offered rate, refinance costs and any new PMI against keeping the existing loan; appreciation alone does not remove FHA MIP.
                     </p>
 
                     <h3 className="text-2xl font-bold mt-8 mb-4 text-slate-800">How Do You Overcome the "FHA Stigma" in Bidding Wars?</h3>

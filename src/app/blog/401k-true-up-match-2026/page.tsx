@@ -18,12 +18,12 @@ const faqs = [
 export const metadata: Metadata = {
   title: '401(k) True-Up Match 2026: Avoid Missing Employer Money', description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-24', modifiedTime: '2026-10-24', images: [{ url: image, width: 1200, height: 630, alt: 'Worker reviewing an illustrative retirement statement beside a calendar and calculator' }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-24', modifiedTime: '2026-12-06', images: [{ url: image, width: 1200, height: 630, alt: 'Worker reviewing an illustrative retirement statement beside a calendar and calculator' }] },
   twitter: { card: 'summary_large_image', title, description, images: [image] },
 };
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-24" dateModified="2026-10-24" authorName="USFinNexus Editorial Team" keywords={['401k true up match', 'max out 401k early employer match', '401k year end contributions', '401k job change contribution limit']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-24" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" keywords={['401k true up match', 'max out 401k early employer match', '401k year end contributions', '401k job change contribution limit']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <main className="mx-auto max-w-4xl px-4 py-8"><Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/401k-true-up-match-2026' }]} />
       <article className="prose prose-slate max-w-none">
@@ -66,6 +66,7 @@ export default function Page() {
         <h3>An illustrative six-check calculation</h3>
         <p>Suppose an under-50 employee has contributed $20,000 and wants to reach $24,500, with six eligible checks remaining. The remaining employee amount is $4,500, or $750 per check. If each check has $5,000 of eligible pay, that is a 15% election. Under the earlier assumed 5% dollar-for-dollar formula, $750 is enough to earn the $250 match on each remaining check.</p>
         <p>Six checks is a hypothetical payroll count, not a statement about everyone’s October calendar. Use the actual processing dates and any scheduled bonus. Check the impact on take-home pay with the <Link href="/calculators/budget">budget calculator</Link>. A contribution plan that forces essential bills onto expensive revolving debt deserves a second look.</p>
+        <p>For 2027, the <a href="https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500">IRS regular elective-deferral limit</a> rises to $25,500. At 24 equal checks, the arithmetic target is $1,062.50 per check, compared with about $1,020.83 for the 2026 regular limit. A higher federal cap does not change whether the plan matches per paycheck, offers an annual true-up or requires employment on a certain date. Treat these amounts as hypothetical payroll targets, before catch-ups or plan-specific restrictions.</p>
         <h2>Changed jobs? Reconcile both payroll records</h2>
         <p>A new employer’s portal may show only contributions processed there. For ordinary 401(k) elective deferrals, changing employers generally does not reset your personal annual limit. As a simple example, $10,000 at a prior job plus $12,500 at the current job totals $22,500. Against a $24,500 regular limit, the remaining room is $2,000, not $12,000.</p>
         <p>Collect the final prior-employer pay stub, current year-to-date statement and any corrections. Include traditional and designated Roth employee deferrals when reconciling the applicable limit. If you discover a possible excess, contact the plan administrators promptly for the proper corrective process. Do not try to solve it by making an ordinary withdrawal without their instructions.</p>

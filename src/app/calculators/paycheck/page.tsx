@@ -28,13 +28,14 @@ export default function PaycheckPage() {
                 </table>
             </div>
             <h2 className="text-2xl font-bold">How much are Social Security and Medicare?</h2>
-            <p>In 2026 the employee share is <strong>6.2% for Social Security</strong> on wages up to $184,500 and <strong>1.45% for Medicare</strong> on all wages, or 7.65% together below that limit. Employers also withhold an extra 0.9% Medicare tax on wages above $200,000. Source: <a className="underline" href="https://www.ssa.gov/news/en/cola/factsheets/2027.html">SSA 2026 and 2027 figures</a> and <a className="underline" href="https://www.irs.gov/publications/p15">IRS Publication 15</a>.</p>
+            <p>In 2026 the employee share is <strong>6.2% for Social Security</strong> on wages up to $184,500 and <strong>1.45% for Medicare</strong> on all wages, or 7.65% together below that limit. Employers also withhold an extra 0.9% Medicare tax on wages above $200,000. Source: <a className="underline" href="https://www.ssa.gov/cola/factsheets/2027.html">SSA 2026 and 2027 figures</a> and <a className="underline" href="https://www.irs.gov/publications/p15">IRS Publication 15</a>.</p>
             <div className="overflow-x-auto rounded-xl border border-slate-200 bg-white">
                 <table className="w-full text-xs sm:text-sm [&_th]:p-1.5 [&_td]:p-1.5 [&_th]:text-left [&_tr]:border-b [&_th]:whitespace-nowrap [&_td]:whitespace-nowrap [&_th]:![word-break:normal] [&_th]:![overflow-wrap:normal]">
                     <thead><tr><th scope="col">Salary</th><th scope="col">Biweekly</th><th scope="col">FICA</th><th scope="col">After FICA</th></tr></thead>
                     <tbody>{[40000, 50000, 60000, 80000, 100000].map(s => <tr key={s}><th scope="row">{usd(s)}</th><td>{usd(s / 26)}</td><td>{usd(s / 26 * 0.0765)}</td><td>{usd(s / 26 * 0.9235)}</td></tr>)}</tbody>
                 </table>
             </div>
+            <p>At an $80,000 salary, 26 biweekly checks are about $3,077 gross each; 24 semimonthly checks are about $3,333. The annual salary is unchanged. See the <Link className="underline" href="/blog/biweekly-vs-semimonthly-pay">biweekly and semimonthly pay comparison</Link>.</p>
             <p className="text-sm text-slate-600">Biweekly columns show gross pay, 7.65% FICA and the remainder. &quot;After FICA&quot; is not take-home pay: federal income tax, state and local tax and other deductions still come out. It assumes no pre-tax health, HSA or FSA deductions. Use the calculator above for your own estimate.</p>
         </section>
         <section className="mt-10 space-y-3 max-w-3xl">

@@ -94,6 +94,7 @@ export default function BlogPost() {
                     However, the loan is <strong>never forgiven</strong>. It just sits quietly in the background. Years later, when you finally sell the house or refinance it, you must pay the entire $15,000 back to the state out of your home's equity.
                 </p>
 
+                <h2 className="text-2xl font-bold mt-12 mb-4">Check the assistance agreement for payoff triggers</h2><p>Before accepting help, ask whether the assistance is a grant or creates a recorded second lien. For a forgivable or deferred balance, obtain written answers on sale, refinance, conversion to a rental and early move-out. Verify whether payoff is reduced over time or due in full. <a href="https://www.consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/">See CFPB’s mortgage definitions</a> for the difference between assistance and a junior lien.</p>
                 <h2 className="text-2xl font-bold mt-12 mb-4">Who Actually Qualifies for DPA?</h2>
                 <p>
                     Because these funds are heavily subsidized by taxpayers, they are restricted to specific demographics. You must typically meet three strict criteria:

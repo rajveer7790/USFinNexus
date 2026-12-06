@@ -21,13 +21,13 @@ export const metadata: Metadata = {
   title: 'FSA Use-It-or-Lose-It 2026: $680 Carryover Guide',
   description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-22', modifiedTime: '2026-11-30', images: [{ url: image, width: 1200, height: 630, alt: 'Employee organizing healthcare receipts, eyeglasses and benefit documents before a health FSA deadline' }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-22', modifiedTime: '2026-12-06', images: [{ url: image, width: 1200, height: 630, alt: 'Employee organizing healthcare receipts, eyeglasses and benefit documents before a health FSA deadline' }] },
   twitter: { card: 'summary_large_image', title, description, images: [image] },
 };
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-22" dateModified="2026-11-30" authorName="USFinNexus Editorial Team" keywords={['FSA use it or lose it 2026', 'FSA carryover 2026', 'FSA grace period', 'health FSA deadline']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-22" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" keywords={['FSA use it or lose it 2026', 'FSA carryover 2026', 'FSA grace period', 'health FSA deadline']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <main className="mx-auto max-w-4xl px-4 py-8"><Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/fsa-use-it-or-lose-it-2026' }]} />
       <article className="prose prose-slate max-w-none">
@@ -53,6 +53,7 @@ export default function Page() {
         <p>A permitted carryover generally does not reduce the next plan year&apos;s salary-reduction limit. For example, a participant with a full $680 carryover can still make a new election up to the separately applicable employee limit, assuming the plan permits it and the participant remains eligible. That does not mean electing the maximum is always sensible.</p>
         <p>Read our <Link href="/blog/fsa-contribution-limits-2026">2026 FSA contribution-limit guide</Link> for election basics. The limit is a tax-law ceiling, not a spending target. Estimate likely out-of-pocket costs rather than contributing extra merely to capture a tax benefit that may be lost through forfeiture.</p>
 
+        <p>For a calendar-year plan, the <a href="https://www.irs.gov/pub/irs-drop/rp-26-35.pdf">2027 IRS adjustment</a> sets a $3,500 salary-reduction limit for 2027 and a $700 maximum carryover for unused amounts from the 2027 plan year if permitted. It does not retroactively increase the $680 maximum for a calendar-year 2026 balance carried into 2027. The employer can use a lower limit or offer no carryover.</p>
         <h3>Estimate the amount at risk while a claim is pending</h3>
         <p>Suppose your portal shows $950 remaining and a $200 claim has been submitted but has not yet reduced that balance. If the plan approves it in full against the 2026 balance, $750 remains. For a carryover design, subtract your plan’s cap from that projected balance, with a floor of zero. The table assumes no grace period, no other eligible claims and continued eligibility for any carryover.</p>
         <div className="overflow-x-auto"><table><caption>Illustrative amount at risk after a $200 claim is approved</caption>

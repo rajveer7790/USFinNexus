@@ -20,13 +20,13 @@ export const metadata: Metadata = {
   title: 'IRS IRA Correction Program: ICRS Rules and Start Date',
   description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-27', modifiedTime: '2026-10-27', siteName: 'USFinNexus', images: [{ url: image, width: 1200, height: 630, alt: 'IRA owner and financial professional reviewing records for a retirement-account correction' }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-27', modifiedTime: '2026-12-06', siteName: 'USFinNexus', images: [{ url: image, width: 1200, height: 630, alt: 'IRA owner and financial professional reviewing records for a retirement-account correction' }] },
   twitter: { card: 'summary_large_image', title, description, images: [image] },
 };
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-27" dateModified="2026-10-27" authorName="USFinNexus Editorial Team" keywords={['IRA correction program ICRS', 'IRS IRA mistake correction', 'Revenue Procedure 2026-33', 'late 60-day rollover waiver', 'IRA custodian error']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-27" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" keywords={['IRA correction program ICRS', 'IRS IRA mistake correction', 'Revenue Procedure 2026-33', 'late 60-day rollover waiver', 'IRA custodian error']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <main className="mx-auto max-w-4xl px-4 py-8">
       <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/ira-correction-program-icrs' }]} />
@@ -64,6 +64,7 @@ export default function Page() {
         <p>A custodian may seek group treatment for a systemic eligible failure affecting at least 10 IRA owners and resulting in correction for at least 10 IRAs. Affected owners must opt in, and the custodian must follow notice, list and certification requirements. The procedure says group notice generally must be provided at least 45 days before submission.</p>
         <p>After an accepted correction, the procedure establishes implementation windows and owner-notice duties. Those operational rules are mostly relevant to custodians, but owners should retain the final compliance statement and corrected tax documents because a correction can affect personal tax liability.</p>
 
+        <h3>Write down the failure date before computing any deadline</h3><p><a href="https://www.irs.gov/pub/irs-drop/rp-26-33.pdf">Revenue Procedure 2026-33</a> gives a distinct example for an IRA Establishment Failure: a failure on August 15, 2026 has an IVCP filing cutoff of December 31, 2027. This date is not the opening date of ICRS and is not a catch-all deadline for rollovers or every IRA error. Ask the custodian which failure category fits, when it occurred and which deadline applies before waiting for the program.</p>
         <h2>ICRS user fees and professional costs</h2>
         <p>IVCP is not described as a free program. Revenue Procedure 2026-33 includes a user-fee structure for submissions filed before January 1, 2028, and later fees can be updated through the IRS&apos;s annual user-fee procedure. The final cost can also include professional review, amended returns and custodian charges.</p>
         <p>Do not quote an old private-letter-ruling fee or an EPCRS fee as if it automatically applies to ICRS. Confirm the fee in effect when the submission is actually filed. The cost-benefit analysis should compare potential tax exposure, account value, correction complexity and any lower-cost remedy that already exists.</p>

@@ -46,7 +46,7 @@ export default function InvestmentClient() {
     const finalData = chartData[chartData.length - 1];
 
     const InputSection = (
-        <div className="glass-card p-4 sm:p-6 space-y-6"><label htmlFor="compound-frequency">Compounding frequency<select id="compound-frequency" value={frequency} onChange={e=>setFrequency(+e.target.value)} className="input-field">{[[1,"Annual"],[4,"Quarterly"],[12,"Monthly"],[365,"Daily"]].map(([v,label])=><option key={v} value={v}>{label}</option>)}</select></label><label htmlFor="expense-ratio">Annual investment expense ratio (%)<input id="expense-ratio" type="number" min={0} max={10} step={.01} value={expenseRatio} onChange={e=>setExpenseRatio(Math.max(0,Math.min(10,+e.target.value)))} className="input-field" /></label><p className="text-xs">Nominal annual return compounded at the selected frequency; fees applied as annual percentage drag and contributions at month end. Not a forecast. Taxes and inflation excluded.</p>
+        <div className="glass-card p-4 sm:p-6 space-y-6"><label htmlFor="compound-frequency">Compounding frequency<select id="compound-frequency" value={frequency} onChange={e=>setFrequency(+e.target.value)} className="input-field">{[[1,"Annual"],[4,"Quarterly"],[12,"Monthly"],[365,"Daily"]].map(([v,label])=><option key={v} value={v}>{label}</option>)}</select></label><label htmlFor="expense-ratio">Annual investment expense ratio (%)<input id="expense-ratio" type="number" min={0} max={10} step={.01} value={expenseRatio} onChange={e=>setExpenseRatio(Math.max(0,Math.min(10,+e.target.value)))} className="input-field" /></label><p className="text-xs">Nominal annual return compounded at the selected frequency; fees applied as annual percentage drag and contributions at month end. The duration is capped at 50 years. Not a forecast. Taxes and inflation excluded.</p>
             <div className="space-y-4">
                 <LabeledInput
                     label="Initial Deposit"
@@ -74,7 +74,7 @@ export default function InvestmentClient() {
                         suffix="%"
                         type="number"
                         value={interestRate}
-                        onChange={(e) => setInterestRate(Number(e.target.value))}
+                        onChange={(e) => setInterestRate(Math.max(-99, Math.min(100, Number(e.target.value))))}
                         step="0.1"
                         className="w-1/2"
                     />
@@ -89,7 +89,7 @@ export default function InvestmentClient() {
                         suffix="Yrs"
                         type="number"
                         value={years}
-                        onChange={(e) => setYears(Number(e.target.value))}
+                        onChange={(e) => setYears(Math.max(1, Math.min(50, Math.trunc(Number(e.target.value)))))}
                         className="w-1/2"
                     />
                 </div>

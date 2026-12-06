@@ -10,13 +10,13 @@ const money = new Intl.NumberFormat('en-US', {
     maximumFractionDigits: 0,
 });
 
-function projectBalance(startingBalance: number, annualContribution: number, annualReturn: number, years: number) {
+function projectBalance(startingBalance: number, annualContribution: number, annualReturn: number, years: number, contributionYears: number) {
     const monthlyRate = annualReturn / 100 / 12;
     const monthlyContribution = annualContribution / 12;
     let balance = startingBalance;
 
     for (let month = 0; month < years * 12; month += 1) {
-        balance = balance * (1 + monthlyRate) + monthlyContribution;
+        balance = balance * (1 + monthlyRate) + (month < contributionYears * 12 ? monthlyContribution : 0);
     }
     return balance;
 }
@@ -28,15 +28,16 @@ export default function TrumpAccountCalculator() {
     const [employerContribution, setEmployerContribution] = useState(0);
     const [returnRate, setReturnRate] = useState(7);
 
-    const annualContribution = Math.min(5000, Math.max(0, familyContribution + employerContribution));
-    const contributionWarning = familyContribution + employerContribution > 5000;
+    const annualContribution = Math.min(5000, Math.max(0, familyContribution + Math.min(2500, employerContribution)));
+    const contributionWarning = familyContribution + employerContribution > 5000 || employerContribution > 2500;
 
     const projections = useMemo(() => {
         const startingBalance = seedEligible ? 1000 : 0;
         return [18, 28, 65].map((targetAge) => {
             const years = Math.max(0, targetAge - age);
-            const balance = projectBalance(startingBalance, annualContribution, returnRate, years);
-            const contributed = startingBalance + annualContribution * years;
+            const contributionYears = Math.min(years, 18 - age);
+            const balance = projectBalance(startingBalance, annualContribution, returnRate, years, contributionYears);
+            const contributed = startingBalance + annualContribution * contributionYears;
             return {
                 age: targetAge,
                 years,
@@ -62,7 +63,7 @@ export default function TrumpAccountCalculator() {
                     <label className="block">
                         <span className="mb-2 block text-sm font-bold text-slate-700">Child&apos;s current age</span>
                         <input type="number" min="0" max="17" value={age}
-                            onChange={(event) => setAge(Math.min(17, Math.max(0, Number(event.target.value))))}
+                            onChange={(event) => setAge(Math.min(17, Math.max(0, Math.trunc(Number(event.target.value)))))}
                             className="w-full rounded-xl border border-slate-300 px-4 py-3 text-slate-900 focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-100" />
                     </label>
 
@@ -98,7 +99,7 @@ export default function TrumpAccountCalculator() {
 
                     {contributionWarning && (
                         <p className="rounded-xl bg-amber-50 p-3 text-sm font-semibold text-amber-800">
-                            The projection caps combined regular contributions at the 2026 $5,000 annual limit.
+                            The projection caps employer contributions at $2,500 and combined regular contributions at $5,000 under the modeled growth-period rules.
                         </p>
                     )}
 
@@ -148,7 +149,7 @@ export default function TrumpAccountCalculator() {
 
                 <div className="mt-6 flex gap-3 rounded-xl border border-white/10 bg-white/5 p-4 text-xs leading-relaxed text-slate-300">
                     <ShieldCheck className="shrink-0 text-blue-300" size={20} />
-                    <p>This is an educational estimate, not a guarantee. It assumes monthly compounding and even monthly contributions; actual returns, fees, taxes, eligibility, contribution categories and withdrawal rules can differ.</p>
+                    <p>This is an educational estimate, not a guarantee. It assumes monthly compounding and approximates growth-period contributions until age 18. The legal growth period ends December 31 before the calendar year the child turns 18. Later balances assume growth only: no new deposits or withdrawals.</p>
                 </div>
                 <Link href="/blog/trump-accounts-2026-guide" className="mt-5 inline-flex font-bold text-blue-300 hover:text-blue-200">
                     Read the complete 2026 rules guide →

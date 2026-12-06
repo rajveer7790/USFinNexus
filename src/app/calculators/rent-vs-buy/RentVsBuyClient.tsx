@@ -30,7 +30,7 @@ export default function RentVsBuyClient() {
     const [sellingCosts, setSellingCosts] = useState(7);
 
     const result = useMemo(() => {
-        if (homePrice <= 0 || downPayment < 0 || downPayment > homePrice || !Number.isInteger(yearsToStay) || yearsToStay < 1 || yearsToStay > 30 || Math.min(investmentReturn, appreciation, rentIncrease, taxGrowth) <= -100) return null;
+        if (homePrice <= 0 || downPayment < 0 || downPayment > homePrice || Math.min(mortgageRate, propTax, insurance, hoa, maintenance, buyingCosts, monthlyRent, sellingCosts) < 0 || !Number.isInteger(yearsToStay) || yearsToStay < 1 || yearsToStay > 30 || Math.min(investmentReturn, appreciation, rentIncrease, taxGrowth) <= -100) return null;
         try {
             return calcRentVsBuy({
                 homePrice, downPayment, mortgageRate, loanTermYears: loanTerm,

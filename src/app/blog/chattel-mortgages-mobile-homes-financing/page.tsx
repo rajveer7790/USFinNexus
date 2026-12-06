@@ -101,18 +101,18 @@ export default function BlogPost() {
                     If you default on a chattel mortgage, the bank has to hire a repossession crew to tow away a depreciating mobile home.
                 </p>
                 <p>
-                    To compensate for this massive risk, lenders charge much higher interest rates. In 2026, if a traditional 30-year mortgage rate is 6.5%, a chattel mortgage rate for a borrower with identical credit will typically be <strong>9% to 11%</strong>.
+                    A home-only chattel quote can be higher than a real-property mortgage quote. Compare written APR, term, origination charges and financing fees at the same home price and down payment.
                 </p>
                 <p>
-                    Over a 20-year loan, that 4% difference will cost you tens of thousands of dollars in extra interest.
+                    For illustration, on $100,000 over 20 years, 7% costs about $775 a month in principal and interest; 10% costs about $965, about $45,480 more over 240 payments before fees or lot rent. Neither rate is a market quote.
                 </p>
 
                 <h2 className="text-2xl font-bold mt-12 mb-4">Why Are Chattel Loan Terms Shorter?</h2>
                 <p>
-                    You cannot get a 30-year term on a chattel loan. Because manufactured homes depreciate (and physically degrade) faster than traditional stick-built homes, lenders want their money back quickly.
+                    Do not assume a standard 30-year real-property term applies to a home-only loan. Private term limits differ by lender and program.
                 </p>
                 <p>
-                    Most chattel mortgages are capped at <strong>15 or 20-year terms</strong>.
+                    Under <a href="https://www.hud.gov/hud-partners/single-family-manuf14">HUD’s FHA Title I program</a>, a single-unit manufactured housing loan has a maximum term of 20 years and 32 days; home-and-lot configurations can have different terms.
                 </p>
                 <p>
                     When you combine a higher interest rate with a shorter repayment term, the monthly payment on a $100,000 chattel loan can be significantly higher than a $100,000 traditional mortgage. You must run these numbers carefully before assuming a mobile home is mathematically more affordable.

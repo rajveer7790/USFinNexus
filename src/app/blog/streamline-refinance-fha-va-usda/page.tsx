@@ -64,7 +64,7 @@ export default function PostComponent() {
                         But if you currently hold a government-backed mortgage (FHA, VA, or USDA), you have a VIP pass that bypasses almost the entire process. It is called a <strong>Streamline Refinance</strong>.
                     </p>
                     <p>
-                        In 2026, as interest rates fluctuate wildly, the streamline refinance is the fastest and cheapest way to lock in a lower rate and instantly drop your monthly payment. Here is exactly how the FHA Streamline, VA IRRRL, and USDA Streamline programs work.
+                        Compare the current loan with a program-specific streamline quote. Less documentation does not guarantee approval, a smaller payment or the lowest total cost.
                     </p>
 
                     <hr className="my-10" />
@@ -83,8 +83,8 @@ export default function PostComponent() {
                             <li className="flex items-start gap-3">
                                 <FastForward className="w-6 h-6 text-blue-600 shrink-0 mt-1" />
                                 <div>
-                                    <strong>No Appraisal Required</strong><br/>
-                                    The lender uses the original purchase price of your home. Even if your home has plummeted in value and you owe more than it is worth (underwater), you can still refinance.
+                                    <strong>An appraisal may not be required</strong><br/>
+                                    Appraisal rules differ by agency and refinance option. Check the lender’s valuation and eligibility requirements; negative equity alone does not establish that you can refinance.
                                 </div>
                             </li>
                             <li className="flex items-start gap-3">
@@ -110,15 +110,15 @@ export default function PostComponent() {
                         If you currently have an FHA loan, this is your ticket to a lower rate. However, the FHA enforces a strict <strong>Net Tangible Benefit</strong> rule.
                     </p>
                     <p>
-                        A lender cannot legally execute an FHA streamline unless your combined interest rate and mortgage insurance premium (MIP) drops by at least <strong>0.5%</strong>. This rule exists to stop predatory lenders from convincing borrowers to refinance for a tiny 0.1% drop just to charge them thousands in closing costs.
+                        The <a href="https://www.hud.gov/program_offices/housing/sfh/ins/streamline">FHA streamline guidance</a> calls for a net tangible benefit, but its test is not one blanket 0.5-point reduction for all transactions. Ask the lender for the applicable calculation, including the old and new product and any term change.
                     </p>
 
                     <h3 className="text-2xl font-bold mt-8 mb-4">What Are the FHA Streamline Rules?</h3>
                     <ul className="space-y-2">
                         <li>You must have made at least 6 consecutive payments on your current FHA loan.</li>
                         <li>It must be at least 210 days since you closed on the original loan.</li>
-                        <li>You cannot take "cash out." This is strictly a rate-and-term reduction.</li>
-                        <li>You still have to pay the FHA Upfront Mortgage Insurance Premium (UFMIP), though you get a partial refund on the unused portion of your old UFMIP.</li>
+                        <li>This is not a cash-out product; FHA generally limits any incidental cash back to $500.</li>
+                        <li>A new upfront premium may apply. Ask whether the previous loan qualifies for any premium credit and confirm it on your quote.</li>
                     </ul>
 
                     <h2 className="text-3xl font-bold mt-16 mb-6 text-navy-900">How Does the VA IRRRL Work?</h2>
@@ -133,7 +133,7 @@ export default function PostComponent() {
 
                     <h3 className="text-2xl font-bold mt-8 mb-4">What Are the VA IRRRL Rules?</h3>
                     <ul className="space-y-2">
-                        <li>The new interest rate MUST be strictly lower than your old rate (unless you are moving from an Adjustable Rate Mortgage to a Fixed Rate).</li>
+                        <li>For an <a href="https://www.va.gov/housing-assistance/home-loans/loan-types/interest-rate-reduction-loan/">IRRRL</a>, compare the written net tangible benefit, seasoning and fee recoupment calculation. Rate and product-change tests depend on the transaction.</li>
                         <li>You do not have to currently occupy the home. (If you bought it as a primary residence but later PCS'd and rented it out, you can still use the IRRRL).</li>
                         <li>The VA Funding Fee for an IRRRL is heavily discounted to just 0.5% (and waived entirely for disabled veterans).</li>
                     </ul>
@@ -157,12 +157,12 @@ export default function PostComponent() {
                     </p>
 
                     <p>
-                        Like the FHA, the USDA requires a Net Tangible Benefit. To qualify for a Streamline-Assist, the new loan must drop your monthly payment by at least <strong>$50 a month</strong>. If the math does not show at least $50 in savings, the USDA will reject the application.
+                        For Streamlined-Assist, the $50 monthly benefit compares principal, interest and the monthly annual-fee component. Compare like with like rather than including escrow changes as savings.<strong>$50 a month</strong>. If the math does not show at least $50 in savings, the USDA will reject the application.
                     </p>
 
                     <h3 className="text-2xl font-bold mt-8 mb-4">What Are the USDA Streamline Rules?</h3>
                     <ul className="space-y-2">
-                        <li>You must have made your last 12 months of mortgage payments perfectly on time.</li>
+                        <li>Check the current <a href="https://www.rd.usda.gov/media/file/download/usda-rd-sfh-guarantee-loan-program-101-jan-2026.pdf#page=16">USDA Streamlined-Assist requirements</a> with your lender, including the applicable mortgage-payment history period; the January 2026 program overview describes a six-month verification.</li>
                         <li>No appraisal is required.</li>
                         <li>No debt-to-income (DTI) calculations are required.</li>
                         <li>You must still meet USDA income limits (if you got a massive raise and now make too much money for the USDA program, you cannot use the streamline).</li>

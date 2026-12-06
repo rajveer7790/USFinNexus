@@ -85,15 +85,15 @@ export default function PostComponent() {
                         During the first 5 to 10 years of a 30-year mortgage, your monthly payment is heavily front-loaded with interest. If your payment is $2,000, roughly $1,500 might be going straight into the bank's pocket as interest, while only $500 actually pays down the debt (the principal).
                     </p>
                     <p>
-                        When you make an <em>extra</em> payment, 100% of that money bypasses the interest and attacks the principal directly. This instantly reduces the balance the bank can charge interest on next month, triggering a massive domino effect.
+                        When extra funds are actually posted to principal on a current loan, the lower balance generally reduces subsequent interest. Confirm the posting in your servicer account, and check your contract for a <a href="https://www.consumerfinance.gov/ask-cfpb/what-is-a-prepayment-penalty-en-1957/">prepayment penalty</a> before making a large lump sum.
                     </p>
 
                     <div className="bg-slate-50 p-8 rounded-2xl border border-slate-200 my-8 shadow-sm">
                         <h3 className="text-xl font-bold mb-4 text-navy-900 border-b pb-2">Example: The $300,000 Mortgage at 6.5%</h3>
                         <ul className="space-y-4 m-0 text-slate-800">
                             <li><strong>Standard Plan:</strong> You pay $1,896 every month for 30 years. You will pay <strong>$382,600</strong> in total interest.</li>
-                            <li><strong>The $500 Strategy:</strong> You add an extra $500 to the principal every month (paying $2,396 total). You will pay off the loan in <strong>16 years</strong> and save <strong>$198,000</strong> in interest.</li>
-                            <li><strong>The 10-Year Target:</strong> To kill the loan in exactly 10 years, you must pay <strong>$3,406</strong> a month. You will save a staggering <strong>$274,000</strong> in interest.</li>
+                            <li><strong>The $500 Strategy:</strong> You add an extra $500 to the principal every month (paying $2,396 total). You will pay off the loan in <strong>17 years and 6 months</strong> and save about <strong>$179,760</strong> in interest.</li>
+                            <li><strong>The 10-Year Target:</strong> To kill the loan in exactly 10 years, you must pay <strong>$3,406</strong> a month. You will save about <strong>$273,861</strong> in interest.</li>
                         </ul>
                     </div>
 
@@ -109,7 +109,7 @@ export default function PostComponent() {
                         Instead of paying your mortgage once a month, you divide your normal payment in half and pay it every two weeks. Because there are 52 weeks in a year, you will make 26 half-payments. That equals <strong>13 full payments a year</strong> instead of 12.
                     </p>
                     <p>
-                        You won't even feel the extra money leaving your account, but that one single extra payment every year will shave <strong>4.5 to 5.5 years</strong> off your 30-year mortgage and save you tens of thousands in interest.
+                        The payoff impact depends on the interest rate, remaining term and how the servicer handles partial payments. Ask whether it holds each half payment until there is a full installment; do not miss the required monthly due date.<strong>4.5 to 5.5 years</strong> off your 30-year mortgage and save you tens of thousands in interest.
                     </p>
 
                     <h2 className="text-3xl font-bold mt-16 mb-6 text-navy-900 flex items-center gap-3">
@@ -121,7 +121,7 @@ export default function PostComponent() {
                         If you cannot commit to a higher monthly payment because your budget is tight, leverage windfalls.
                     </p>
                     <p>
-                        Whenever you receive an annual work bonus, a tax refund, an inheritance, or a profit-sharing payout, dump 100% of it onto the mortgage principal. A single $10,000 lump sum payment in Year 2 of a 30-year mortgage will completely skip the next two years of amortization.
+                        Compare how much of a bonus or refund you can afford to make unavailable. Keep cash for emergencies and near-term bills; then model the payoff date for the amount you can comfortably send.
                     </p>
 
                     <div className="my-10 p-6 bg-gradient-to-r from-blue-900 to-indigo-900 rounded-xl text-white shadow-lg">
@@ -163,7 +163,7 @@ export default function PostComponent() {
                         However, the math has changed radically for homeowners who bought in 2023, 2024, or 2025 with interest rates between 6.5% and 8%.
                     </p>
                     <p>
-                        If your mortgage rate is 7.5%, every extra dollar you put toward the principal yields a <strong>guaranteed, risk-free 7.5% return on investment</strong>. There is nowhere else in the stock market where you can get a guaranteed 7.5% return with zero volatility. In today's high-rate environment, paying down the mortgage is one of the smartest financial moves you can make.
+                        Paying down a fixed 7.5% mortgage avoids interest on the amount you actually retire under the loan terms, before tax effects and fees. That is not a liquid investment return, and a mortgage payment can be hard to recover when cash is needed.
                     </p>
 
                 <ContextualInternalLinks currentSlug="pay-off-mortgage-early-strategy" />

@@ -24,7 +24,7 @@ export const metadata: Metadata = {
 
 export default function Page() {
   return <>
-    <ArticleSchema title="2027 Medicare Advantage Star Ratings: How to Compare Plans" description={description} url={url} datePublished="2026-10-08" dateModified="2026-10-15" authorName="USFinNexus Editorial Team" keywords={['2027 Medicare Advantage star ratings', 'Medicare plan ratings', 'Medicare Open Enrollment 2027']} />
+    <ArticleSchema title="2027 Medicare Advantage Star Ratings: How to Compare Plans" description={description} url={url} datePublished="2026-10-08" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" keywords={['2027 Medicare Advantage star ratings', 'Medicare plan ratings', 'Medicare Open Enrollment 2027']} />
     <main className="max-w-4xl mx-auto px-4 py-8">
       <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: '2027 Medicare Advantage Star Ratings', item: '/blog/medicare-advantage-star-ratings-2027' }]} />
       <article className="prose prose-slate max-w-none">
@@ -34,6 +34,7 @@ export default function Page() {
         <p>The 1-to-5-star system summarizes how Medicare Advantage and prescription drug plans performed on measures selected by the Centers for Medicare &amp; Medicaid Services (CMS). A five-star score does not mean every service is free or every doctor is in network. A lower-rated plan may still fit a particular person better if its network, formulary and total costs are more suitable.</p>
         <h2>What the 2027 ratings can tell you</h2>
         <p>CMS’s 2027 ratings include measures across clinical quality, member experience, access and prescription drug services. CMS says the 2027 measurement set adds measures for concurrent opioid and benzodiazepine use and anticholinergic medication use among older adults; a respecified colorectal cancer screening measure is also included. The ratings support comparison across contracts, but they do not replace a review of the plan’s current Evidence of Coverage and provider directory.</p>
+        <h3>When does a rating create a Special Enrollment Period?</h3><p>Being newly rated 4.5 stars is not the same as qualifying for the <a href="https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan/special-enrollment-periods">five-star Special Enrollment Period</a>. When a five-star plan is available in your area, the opportunity may be used once between December 8, 2026 and November 30, 2027 for the 2027 plan year. Confirm medical and drug benefits first: switching into a five-star plan without drug coverage can leave you without the Part D coverage you expected.</p>
         <h2>Compare the details that affect your household</h2>
         <ol>
           <li>Write down your doctors, hospitals, pharmacies and prescriptions, including dosage.</li>

@@ -102,6 +102,7 @@ export default function BlogPost() {
                     You are effectively cut off. You cannot buy more houses because your W-2 salary is not high enough to support massive amounts of debt.
                 </p>
 
+                <h2 className="text-2xl font-bold mt-12 mb-4">A lender’s DSCR is not your operating cash flow</h2><p>On the $2,400 rent and $2,000 payment example below, the simplified lender ratio is 1.20. Setting aside $200 per month each for vacancy and maintenance leaves $2,000 before management and other nonmortgage expenses: the apparent $400 cushion disappears. Ask the lender how it defines rent and debt service, and separately model actual operating costs. <a href="https://selling-guide.fanniemae.com/sel/b3-3.8-02/rental-income-subject-property">Fannie Mae’s conventional rental-income rules</a> are a different framework from a private lender’s DSCR program.</p>
                 <h2 className="text-2xl font-bold mt-12 mb-4">What Is the Solution: The DSCR Loan?</h2>
                 <p>
                     To break past the DTI bottleneck, professional investors abandon traditional mortgages entirely. They switch to a <strong>Debt Service Coverage Ratio (DSCR) Loan</strong>.

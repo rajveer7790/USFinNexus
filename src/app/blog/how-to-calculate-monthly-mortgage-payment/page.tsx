@@ -167,8 +167,8 @@ export default function PostComponent() {
                         <h4 className="text-xl font-bold mb-4 text-emerald-900 border-b border-emerald-200 pb-2">Step 4: Solve for M</h4>
                         <p className="text-emerald-800 font-mono text-sm mb-0">
                             M = $400,000 × (0.03786 / 5.991) <br/>
-                            M = $400,000 × 0.006319 <br/>
-                            <strong>M = $2,527.60</strong>
+                            M = $400,000 × 0.00632068 <br/>
+                            <strong>M = $2,528.27</strong>
                         </p>
                     </div>
 
@@ -176,7 +176,7 @@ export default function PostComponent() {
                         Congratulations. You just calculated the exact Principal & Interest payment a bank's underwriting software would generate. Your monthly payment to the bank to service the debt is <strong>$2,528</strong>.
                     </p>
                     <p>
-                        However, if you budget exactly $2,528 for your housing cost, you are going to go bankrupt. Because the formula above is only half the story.
+                        Do not use principal and interest alone to set your housing budget. Add estimated property taxes and insurance, then include applicable mortgage insurance, HOA dues and a maintenance reserve.
                     </p>
 
                     <hr className="my-10" />
@@ -273,7 +273,7 @@ export default function PostComponent() {
                         In 2026, average PMI rates range from 0.5% to 1.5% of your total loan amount annually, depending heavily on your FICO credit score. On a $400,000 loan, a 1% PMI premium adds an agonizing <strong>$333 per month</strong> to your PITI.
                     </p>
                     <p className="text-slate-700 mb-4">
-                        The key to PMI is understanding exactly how to eliminate it. By federal law (the Homeowners Protection Act), your lender must automatically cancel your PMI when your loan-to-value (LTV) ratio reaches 78% of the original purchase price. However, you have the legal right to request manual cancellation when your LTV hits 80%. If your home has appreciated significantly since you purchased it, you can often pay for a new appraisal (typically $500) to prove to the lender that your equity now exceeds 20%, allowing you to drop the PMI years ahead of schedule.
+                        For many conventional mortgages, <a href="https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/">CFPB explains</a> that you can request cancellation at 80% of original value when conditions are met, and automatic termination generally occurs on the scheduled date the balance reaches 78% of original value if you are current. If asking based on a higher current value, ask the servicer about the investor’s separate rules and valuation requirements.
                     </p>
 
                     <h3 className="text-2xl font-bold mt-8 mb-4 text-slate-800">How Does Bi-Weekly Payment Optimization Work?</h3>

@@ -123,6 +123,7 @@ export default function HouseHackingBlog() {
                     </div>
                 </div>
 
+                <h2 className="text-2xl font-bold mt-12 mb-4">Budgeted rent is not qualifying income</h2><p>A $1,600 lease does not necessarily add $1,600 to qualifying income. Under <a href="https://selling-guide.fanniemae.com/sel/b3-3.8-02/rental-income-subject-property">Fannie Mae’s subject-property rules</a>, where a qualifying lease or market rent is used, the 75% calculation gives $1,200 before other applicable underwriting limits. An owner-occupied two- to four-unit property, an eligible ADU and a roommate in your own unit have different rules. Ask which documentation and housing-history requirements apply before relying on tenant income.</p>
                 <h2 className="text-2xl font-bold mt-12 mb-4">What Is the Reality of Being a Live-in Landlord?</h2>
                 <p className="mb-4">
                     House hacking isn't passive income; it's a part-time job. You are the one who gets the text at 2 AM when the toilet is leaking.

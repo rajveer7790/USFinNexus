@@ -56,7 +56,7 @@ export default function SpringHousingMarketBlog() {
                     <div className="flex gap-4">
                         <TrendingUp className="w-6 h-6 shrink-0 mt-1" style={{ color: '#0da6f2' }} />
                         <div>
-                            <h2 className="font-bold mb-1 text-base">Spring 2026 Market Snapshot</h2>
+                            <h2 className="font-bold mb-1 text-base">Archived Spring 2026 Market Snapshot</h2>
                             <div className="grid grid-cols-2 gap-2 text-sm mt-2">
                                 <div><strong>30-yr Rate:</strong> 6.45%</div>
                                 <div><strong>15-yr Rate:</strong> 5.60%</div>
@@ -69,7 +69,8 @@ export default function SpringHousingMarketBlog() {
                     </div>
                 </div>
 
-                <h2 className="text-2xl font-bold mt-12 mb-4">What Is the Mortgage Rate Outlook for 2026?</h2>
+                <p><strong>Archive note:</strong> This article records a spring 2026 forecast, not a current market reading. Use the <a href="https://www.freddiemac.com/pmms/archive">Freddie Mac rate archive</a> to compare dated survey levels and a current Loan Estimate for your own payment.</p>
+                <h2 className="text-2xl font-bold mt-12 mb-4">What Was the Spring 2026 Mortgage Rate Outlook?</h2>
                 <p className="mb-4">
                     If you have been waiting for mortgage rates to fall back to 4% or 5%, it is time to recalibrate your expectations. The 30-year fixed rate has fluctuated between 6.2% and 6.6% since January 2026, and multiple factors are conspiring to keep rates elevated through the summer:
                 </p>
@@ -85,7 +86,7 @@ export default function SpringHousingMarketBlog() {
                     </li>
                 </ul>
                 <p className="mb-4">
-                    The bottom line: do not buy a home based on the assumption that rates will plunge. If rates do drop, you can always refinance. But building your budget around today&apos;s rates protects you against disappointment.
+                    The bottom line: do not buy a home based on the assumption that rates will plunge. If rates fall, refinancing might be available, but approval, equity, closing costs and the future loan terms still matter. But building your budget around today&apos;s rates protects you against disappointment.
                 </p>
 
                 <h2 className="text-2xl font-bold mt-12 mb-4">Why Are Home Prices Still Stubbornly High in 2026?</h2>
@@ -155,7 +156,7 @@ export default function SpringHousingMarketBlog() {
                     <ul className="space-y-4">
                         {[
                             ['Get pre-approved before you start looking', 'In a competitive market, a pre-approval letter signals to sellers that you are a serious, qualified buyer. Get pre-approved by at least 2-3 lenders to also compare rate offers.'],
-                            ['Budget at today\'s rates, not tomorrow\'s hopes', 'Build your monthly payment around a 6.45% rate. If rates drop later, refinancing is always an option. If rates rise, you are protected.'],
+                            ['Budget at today\'s rates, not tomorrow\'s hopes', 'Build your payment around a current written quote. The rates in this spring snapshot were historical assumptions, not a quote or an approval.'],
                             ['Do not waive inspections', 'With more days on market than last year, you have leverage to keep inspection contingencies. A $500 inspection can save you from a $15,000 foundation or roof problem.'],
                             ['Negotiate closing cost credits', 'Sellers in many markets are now willing to offer 1-3% closing cost credits or mortgage rate buydowns. Ask your agent to request these - especially on homes that have been listed for 30+ days.'],
                             ['Explore down payment assistance', 'Over 2,600 DPA programs exist nationwide. Even in competitive markets, free grant money gives you an edge. Check your state HFA website.'],

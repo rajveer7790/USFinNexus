@@ -90,6 +90,7 @@ export default function BlogPost() {
                     </div>
                 </div>
 
+                <h2 className="text-2xl font-bold mt-12 mb-4">Confirm an actual FHLBank reservation before counting the money</h2><p>The <a href="https://www.fhfa.gov/programs/affordable-housing-program">FHFA Homeownership Set-Aside overview</a> explains that FHLBanks make funds available through member financial institutions. A published maximum is not a guaranteed award: ask a participating lender for its current allocation, written reservation terms, local income cutoff and any repayment requirements before using the grant in cash-to-close calculations.</p>
                 <h2 className="text-2xl font-bold mt-12 mb-4">What Are Municipal CDBG Grants for Home Buyers?</h2>
                 <p>
                     Your specific city and county receive millions of dollars from the federal government every year through Community Development Block Grants (CDBG). The mayor and city council are legally required to spend a portion of this money on "affordable housing initiatives."

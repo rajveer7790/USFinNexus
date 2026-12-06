@@ -67,7 +67,7 @@ export default function FirstTimeHomebuyerGuidePage() {
                     <div>
                         <h3 className="text-2xl font-bold text-navy-900 mt-0 mb-2">Get Fully Pre-Approved</h3>
                         <p className="mb-0">
-                            Never look at a house without a Pre-Approval letter. In a competitive market, no seller will accept your offer without it. A &quot;Pre-Qualification&quot; is useless (it&apos;s just a guess based on what you told a robot). A &quot;Pre-Approval&quot; means a human underwriter actually verified your W-2s, tax returns, pay stubs, and bank statements.
+                            A preapproval can strengthen an offer and help you budget. It is not a guaranteed loan, and sellers or agents may have different requirements. Review the lender’s conditions and compare offers before choosing a loan.
                         </p>
                     </div>
                 </div>
@@ -77,7 +77,7 @@ export default function FirstTimeHomebuyerGuidePage() {
                     <div>
                         <h3 className="text-2xl font-bold text-navy-900 mt-0 mb-2">Hire a Buyer&apos;s Real Estate Agent</h3>
                         <p className="mb-0">
-                            Under the massive new National Association of Realtors (NAR) rules instituted recently, <strong>you</strong> are now legally responsible for negotiating your buyer&apos;s agent commission. The seller no longer automatically pays your agent 3%. You must sign a Buyer Representation Agreement outlining exactly how much your agent is owed (e.g., 2.5% of the purchase price) before they can even unlock a door for you. You can try to negotiate that the seller covers this cost in your eventual offer.
+                            Discuss the buyer-agent agreement and compensation before touring where the applicable rules require it. Fees are negotiable; the buyer, seller, or another party may fund agreed compensation depending on the contract. Ask how this affects cash due at closing.
                         </p>
                     </div>
                 </div>
@@ -98,7 +98,7 @@ export default function FirstTimeHomebuyerGuidePage() {
                     <div>
                         <h3 className="text-2xl font-bold text-navy-900 mt-0 mb-2">Earnest Money and Escrow (The 30-45 Day Sprint)</h3>
                         <p className="mb-0">
-                            When the seller accepts your offer, you must immediately wire an &quot;Earnest Money Deposit&quot; (usually 1-2% of the purchase price) to the title company to prove you are serious. This money goes toward your down payment. Over the next 30 days:
+                            The purchase contract sets the earnest-money amount, deadline, recipient and permitted payment methods. If a wire is required, verify the instructions with the closing agent using a trusted phone number you already have, not one from an unexpected email. Follow the <a href="https://www.consumerfinance.gov/owning-a-home/close/">CFPB closing checklist</a>.
                             <br/><br/>
                             1. You hire a private home inspector to tear the house apart.
                             <br/>

@@ -43,7 +43,7 @@ export default function DripClient() {
             year: 0,
             Balance: balance,
             TotalContributions: totalContribs,
-            AnnualDividendIncome: balance * currentYield
+            AnnualDividendIncome: 0
         });
 
         let currentAnnualDividend = 0;
@@ -76,7 +76,7 @@ export default function DripClient() {
                 year: i,
                 Balance: balance,
                 TotalContributions: totalContribs,
-                AnnualDividendIncome: balance * currentYield
+                AnnualDividendIncome: grossDividend
             });
         }
 
@@ -108,7 +108,7 @@ export default function DripClient() {
                         </div>
                         <div>
                             <label htmlFor="drip-years-to-grow" className="block text-sm font-medium text-gray-700 mb-1">Years to Grow</label>
-                            <input id="drip-years-to-grow" type="number" value={years} onChange={(e) => setYears(Number(e.target.value))} className="w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-purple-500 focus:border-purple-500" />
+                            <input id="drip-years-to-grow" type="number" value={years} min={1} max={70} onChange={(e) => setYears(Math.max(1, Math.min(70, Math.trunc(Number(e.target.value)))))} className="w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-purple-500 focus:border-purple-500" />
                         </div>
                     </div>
 
@@ -117,16 +117,16 @@ export default function DripClient() {
                         <div className="grid grid-cols-2 gap-4">
                             <div>
                                 <label htmlFor="drip-initial-div-yield" className="block text-sm font-medium text-gray-700 mb-1">Initial Div. Yield (%)</label>
-                                <input id="drip-initial-div-yield" type="number" step="0.1" value={dividendYield} onChange={(e) => setDividendYield(Number(e.target.value))} className="w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-purple-500 focus:border-purple-500" />
+                                <input id="drip-initial-div-yield" type="number" step="0.1" value={dividendYield} onChange={(e) => setDividendYield(Math.max(0, Math.min(100, Number(e.target.value))))} className="w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-purple-500 focus:border-purple-500" />
                             </div>
                             <div>
                                 <label htmlFor="drip-annual-div-growth" className="block text-sm font-medium text-gray-700 mb-1">Annual Div. Growth (%)</label>
-                                <input id="drip-annual-div-growth" type="number" step="0.1" value={annualDividendGrowth} onChange={(e) => setAnnualDividendGrowth(Number(e.target.value))} className="w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-purple-500 focus:border-purple-500" />
+                                <input id="drip-annual-div-growth" type="number" step="0.1" value={annualDividendGrowth} onChange={(e) => setAnnualDividendGrowth(Math.max(-100, Math.min(100, Number(e.target.value))))} className="w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-purple-500 focus:border-purple-500" />
                             </div>
                         </div>
                         <div>
                             <label htmlFor="drip-annual-stock-appreciation" className="block text-sm font-medium text-gray-700 mb-1">Annual Stock Appreciation (%)</label>
-                            <input id="drip-annual-stock-appreciation" type="number" step="0.1" value={annualStockAppreciation} onChange={(e) => setAnnualStockAppreciation(Number(e.target.value))} className="w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-purple-500 focus:border-purple-500" />
+                            <input id="drip-annual-stock-appreciation" type="number" step="0.1" value={annualStockAppreciation} onChange={(e) => setAnnualStockAppreciation(Math.max(-99, Math.min(100, Number(e.target.value))))} className="w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-purple-500 focus:border-purple-500" />
                         </div>
                     </div>
 

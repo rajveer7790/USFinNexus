@@ -54,9 +54,15 @@ const SOURCES = [
         icon: '🧾',
     },
     {
+        org: 'IRS 2027 tax-year guidance',
+        url: 'https://www.irs.gov/pub/irs-drop/rp-26-35.pdf',
+        description: 'The 2027 option uses these brackets and standard deductions. Select the year you earned the income, not the year you expect to file.',
+        icon: '🧾',
+    },
+    {
         org: 'Social Security Administration (SSA)',
         url: 'https://www.ssa.gov/oact/cola/cbb.html',
-        description: 'Social Security contribution and benefit base. The 2026 employee FICA estimate uses the official $184,500 Social Security taxable wage base.',
+        description: 'Social Security contribution and benefit base. The employee FICA estimate uses a $184,500 taxable wage base for 2026 and $192,300 for 2027.',
         icon: '📘',
     },
     {

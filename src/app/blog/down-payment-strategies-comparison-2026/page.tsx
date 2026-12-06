@@ -62,11 +62,11 @@ export default function BlogPost() {
                     </header>
 
                     <p className="lead text-2xl text-gray-700 mb-10 font-light leading-relaxed">
-                        The greatest lie in American real estate is the 20% Down Payment rule. For decades, outdated financial gurus have shamed first-time homebuyers into renting for five extra years while they slowly stockpile a massive 20% down payment.
+                        A larger down payment reduces borrowing costs; a smaller one can preserve cash. Neither is automatically better, and neither fixes a monthly budget that is too tight.
                     </p>
 
                     <p>
-                        In 2026, waiting five years to save $80,000 for a down payment is often a catastrophic mathematical mistake. While you are busy saving cash in a bank account earning minimal interest, home prices are rapidly appreciating, and you are entirely missing out on the equity gains. You are running a race where the finish line is constantly moving away from you.
+                        Waiting has costs and benefits. Consider added savings and lower financing costs alongside rent and the possibility that home prices or rates move in either direction.
                     </p>
                     <p>
                         Today, the vast majority of first-time buyers use a 3% to 5% down payment strategy. But before you decide how much cash to hand over to the bank, you must deeply understand the mathematical tradeoffs: <strong>Opportunity Cost</strong> versus <strong>Private Mortgage Insurance (PMI)</strong>, and how interest rates completely change the math.
@@ -104,8 +104,8 @@ export default function BlogPost() {
                         <li className="flex gap-4">
                             <span className="flex-shrink-0 w-8 h-8 bg-emerald-100 text-emerald-700 rounded-full flex items-center justify-center font-bold">3</span>
                             <div>
-                                <strong className="block text-navy-900 mb-1 text-xl">Guaranteed Tax-Free Return on Investment</strong>
-                                <p className="text-slate-700 m-0">This is the most crucial math to understand. If your mortgage rate is 6.5%, every extra dollar you put into your down payment is a <em>guaranteed, risk-free 6.5% return</em>. By not borrowing that money at 6.5%, you "earn" that 6.5% in saved interest. In 2026, finding a guaranteed 6.5% tax-free return is highly attractive compared to the volatility of the stock market.</p>
+                                <strong className="block text-navy-900 mb-1 text-xl">Interest avoided by borrowing less</strong>
+                                A smaller loan may reduce interest and mortgage insurance. The total effect depends on the loan’s term and pricing plus the return you give up on the extra cash. Home equity generally takes longer and can cost more to access than cash reserves.
                             </div>
                         </li>
                     </ul>
@@ -125,12 +125,12 @@ export default function BlogPost() {
                         Why would anyone willingly accept higher payments and junk fees when they have the cash to avoid them?
                     </p>
 
-                    <h3 className="text-2xl font-bold mt-8 mb-4">What Is the S&P 500 Arbitrage Bet?</h3>
+                    <h3 className="text-2xl font-bold mt-8 mb-4">Why market returns are not a mortgage comparison</h3>
                     <p>
                         The core argument for a low down payment relies on the concept of arbitrage.
                     </p>
                     <p>
-                        If your mortgage rate is 4%, and the S&P 500 returns a historical average of 8% to 10% a year, handing your cash to the mortgage lender is a mathematical loss. By keeping your $68,000 and investing it in a broad market index fund, your money earns 10%, while your mortgage only costs you 4%. You are making a 6% spread on the bank's money.
+                        Stock returns are uncertain and can be negative when you need the money. Compare the certain contractual cost of borrowing with a range of after-tax investment outcomes; do not use an average historical return as a promise.
                     </p>
 
                     <div className="bg-red-50 p-6 rounded-xl border border-red-200 my-8 shadow-sm">
@@ -142,9 +142,9 @@ export default function BlogPost() {
                         </p>
                     </div>
 
-                    <h3 className="text-2xl font-bold mt-8 mb-4">Why Is a Low Down Payment the Ultimate Inflation Hedge?</h3>
+                    <h3 className="text-2xl font-bold mt-8 mb-4">How can inflation affect a fixed mortgage?</h3>
                     <p>
-                        Inflation destroys debt. If inflation is running at 4%, the real purchasing power value of the dollars you owe the bank is decreasing every single year. By putting 3% down, you are maximizing the amount of money you borrow today, which you get to slowly pay back over 30 years using future, inflated, less-valuable dollars. You are forcing the bank to eat the cost of inflation.
+                        Inflation reduces the real value of a fixed principal-and-interest payment, but it does not ensure your income keeps pace. Taxes, insurance, repairs and other household costs can rise.
                     </p>
 
                     <h3 className="text-2xl font-bold mt-8 mb-4">Why Should You Keep Liquid Cash for Emergencies?</h3>
@@ -202,7 +202,7 @@ export default function BlogPost() {
                     </ul>
 
                     <p>
-                        Paying $150 a month in PMI for three or four years (totaling roughly $6,000) is vastly, astronomically cheaper than missing out on $86,000 of real estate appreciation and throwing away $120,000 in rent.
+                        At $150 per month, four years of PMI is $7,200. Compare the buy-now scenario with rent plus a savings balance, and include mortgage interest, taxes, insurance, repairs and selling costs. Higher home prices are only an assumption; a flat or falling market can change the result.
                     </p>
 
                     <h2 className="text-3xl font-bold mt-16 mb-6 text-navy-900">What Is the Middle Ground: 10% Down?</h2>
@@ -264,7 +264,7 @@ export default function BlogPost() {
 
                     <h3 className="text-2xl font-bold mt-8 mb-4 text-slate-800">How Does Aggressive PMI Removal via Appraisal Work?</h3>
                     <p className="text-slate-700 mb-4">
-                        If you put 3% down on a conventional loan, you aren't stuck with PMI forever. As soon as you believe your home has appreciated enough that your loan balance is less than 80% of the home's <em>current</em> value, you can request PMI removal from your servicer. They will order a new appraisal (typically costing $500). If the appraisal confirms your 20% equity position, the PMI is permanently dropped, saving you thousands of dollars years ahead of schedule.
+                        For many conventional mortgages, <a href="https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/">federal PMI cancellation rules</a> let you request cancellation at 80% of original value when conditions are met. If you instead want to use a higher current value, ask the servicer for the investor’s rules, including seasoning, valuation fees and thresholds.
                     </p>
                 </div>
 

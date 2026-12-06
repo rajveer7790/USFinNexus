@@ -44,7 +44,7 @@ export default function FifteenVsThirtyPage() {
                 <div className="bg-blue-50 p-8 rounded-2xl border border-blue-100 my-8">
                     <h2 className="text-2xl font-bold text-navy-900 mt-0 mb-4">The Short Answer</h2>
                     <p className="mb-0">
-                        If raw <strong>cash flow and investment leverage</strong> are your primary goals, the <strong>30-year mortgage</strong> wins. If <strong>guaranteed returns and debt-free peace of mind</strong> are your goals, the <strong>15-year mortgage</strong> wins. We&apos;ll prove it with the math.
+                        A 30-year term usually offers a smaller required payment. A 15-year term usually repays principal faster and costs less in total interest when compared on the same balance. Use actual quotes, then test whether the higher required payment still leaves enough room for cash reserves.
                     </p>
                 </div>
 
@@ -83,17 +83,17 @@ export default function FifteenVsThirtyPage() {
                             <tr>
                                 <td className="p-4 border font-bold">Monthly PI Payment</td>
                                 <td className="p-4 border">$2,528</td>
-                                <td className="p-4 border font-bold text-red-600">$3,330</td>
+                                <td className="p-4 border font-bold text-red-600">$3,332</td>
                             </tr>
                             <tr>
                                 <td className="p-4 border font-bold">Total Interest Paid</td>
-                                <td className="p-4 border font-bold text-red-600">$510,183</td>
-                                <td className="p-4 border">$199,419</td>
+                                <td className="p-4 border font-bold text-red-600">$510,178</td>
+                                <td className="p-4 border">$199,825</td>
                             </tr>
                             <tr>
                                 <td className="p-4 border font-bold">Interest Savings</td>
                                 <td className="p-4 border">-</td>
-                                <td className="p-4 border font-bold text-green-600">+$310,764</td>
+                                <td className="p-4 border font-bold text-green-600">$310,353</td>
                             </tr>
                         </tbody>
                     </table>
@@ -105,17 +105,17 @@ export default function FifteenVsThirtyPage() {
 
                 <h2>The Opportunity Cost Counter-Argument</h2>
                 <p>
-                    Look at the monthly payment difference: $3,330 vs $2,528. The 15-year mortgage requires you to spend an extra <strong>$802 per month</strong>.
+                    Look at the monthly payment difference: $3,332 vs $2,528. The 15-year mortgage requires you to spend an extra <strong>$804 per month</strong>.
                 </p>
                 <p>
                     What if you took the 30-year mortgage, and instead of giving the bank that extra $802, you invested it in an S&P 500 index fund returning a historical average of 8% annually?
                 </p>
                 <ul>
-                    <li>After 15 years, that $802/month investment would grow to roughly <strong>$277,000</strong>.</li>
+                    <li>After 15 years, that $804/month investment would grow to roughly <strong>$278,000</strong>.</li>
                     <li>By year 30, compounding interest takes over, and that investment portfolio would explode to over <strong>$1.1 Million</strong>.</li>
                 </ul>
                 <p>
-                    Financially maximizing your net worth almost always favors taking the massive 30-year loan and investing the difference in the stock market. However, this assumes you have the discipline to actually invest the $802 every month instead of spending it on cars and vacations.
+                    Neither term automatically maximizes wealth. Investment returns can be negative, and this comparison should also account for taxes, fees, risk and what happens if the 15-year borrower invests after the mortgage ends.
                 </p>
 
                 <h2>The &quot;Hack&quot;: A 30-Year Loan Paid Like a 15-Year</h2>

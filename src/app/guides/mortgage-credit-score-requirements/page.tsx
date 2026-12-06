@@ -42,16 +42,15 @@ export default function CreditScoreRequirementsPage() {
                 </header>
 
                 <div className="bg-red-50 p-6 rounded-xl border border-red-100 my-8">
-                    <h2 className="text-xl font-bold text-red-800 mt-0 mb-2">WARNING: Credit Karma is Lying to You</h2>
+                    <h2 className="text-xl font-bold text-red-800 mt-0 mb-2">Why a Consumer Score Can Differ From a Mortgage Score</h2>
                     <p className="mb-0 text-red-900">
-                        The credit score you see for free on Credit Karma or your banking app is almost always a <strong>VantageScore 3.0</strong>.
-                        Mortgage lenders absolutely <strong>do not care</strong> about your VantageScore. When you apply for a mortgage, the lender pulls your <strong>FICO 2, 4, and 5</strong> scores. These older FICO models are significantly stricter and are often 20 to 40 points lower than what you see on Credit Karma.
+                        A score shown in an app may use a different bureau, date or model from the lender’s score. Classic FICO, VantageScore 4.0 and FICO 10T are at different stages of adoption; ask the lender which model and delivery path applies. See the <a href="https://www.fhfa.gov/news/news-release/u.s.-federal-housing-approves-fico-10t-and-publishes-timeline-for-safe-and-sound-implementation">November 24 FHFA implementation update</a>.
                     </p>
                 </div>
 
                 <h2>How Lenders Calculate Your &quot;Middle Score&quot;</h2>
                 <p>
-                    When you apply for a mortgage, the lender pulls your FICO scores from all three major bureaus (Equifax, Experian, and TransUnion). This is called a &quot;Tri-Merge.&quot;
+                    Lenders may obtain scores from multiple bureaus. The next example illustrates one three-score method; confirm the actual score model and rules used for your loan.
                 </p>
                 <ul>
                     <li>Equifax FICO 5: 640</li>
@@ -59,7 +58,7 @@ export default function CreditScoreRequirementsPage() {
                     <li>TransUnion FICO 4: 680</li>
                 </ul>
                 <p>
-                    The lender throws out the highest score (700) and throws out the lowest score (640). They use the <strong>middle score (680)</strong> to determine your interest rate and loan eligibility. If you have a co-borrower (like a spouse), the lender looks at both of your middle scores, and they are forced to use the <strong>lowest of the two middle scores</strong> to price the loan.
+                    With this three-score example, the middle score is 680. Rules for multiple borrowers and purpose can differ: eligibility, underwriting and pricing may not all use the same representative score.
                 </p>
 
                 <hr className="my-10" />
@@ -80,7 +79,7 @@ export default function CreditScoreRequirementsPage() {
                     Conventional loans (backed by Fannie Mae and Freddie Mac) are much stricter because the government assumes less risk.
                 </p>
                 <ul>
-                    <li><strong>Minimum Score: 620</strong></li>
+                    <li><strong>No universal minimum:</strong> <a href="https://selling-guide.fanniemae.com/sel/b3-5.1-01/general-requirements-credit-scores">Fannie Mae’s guide</a> distinguishes DU casefiles, manual underwriting and government-loan delivery. A lender may also have its own requirements; a score alone is not an approval.</li>
                     <li><strong>Important Caveat:</strong> While 620 gets you in the door, Conventional loans employ massive &quot;Loan-Level Price Adjustments&quot; (LLPAs). This means a borrower with a 620 score will be hit with massive interest rate penalties and astronomical Private Mortgage Insurance (PMI) fees compared to someone with a 740 score. Often, a buyer with a 620 score is financially better off taking an FHA loan despite having to pay upfront Mortgage Insurance Premiums.</li>
                 </ul>
 
@@ -98,8 +97,7 @@ export default function CreditScoreRequirementsPage() {
                     USDA loans (which offer 0% down in rural areas) use an automated underwriting system called GUS.
                 </p>
                 <ul>
-                    <li><strong>640 Minimum:</strong> If your score is 640 or higher, you are run through the automated system for quick, easy approval.</li>
-                    <li><strong>Below 640:</strong> You can technically qualify, but it requires &quot;Manual Underwriting.&quot; A human must dig through every single transaction in your bank accounts to ensure you are safe, creating massive delays and a high chance of denial.</li>
+                    <li>The USDA guaranteed program does not set a universal minimum score. Lender requirements and the complete underwriting file affect the review.</li>
                 </ul>
 
                 <hr className="my-10" />
@@ -109,7 +107,7 @@ export default function CreditScoreRequirementsPage() {
                     <div>
                         <h3 className="text-xl font-bold text-navy-900 mt-0 mb-2">1. Slash Credit Card Utilization</h3>
                         <p className="mb-0 text-gray-600">
-                            The single fastest way to manipulate your FICO score is to drastically reduce your credit card utilization. If you have a $10,000 credit limit across all cards, and you owe $9,000, your score is tanking. Pay those cards down so the balances are below 30% of their limits (ideally below 10%). This can shoot your score up 30-50 points in 30 days.
+                            Reducing a large reported card balance can help lower utilization. Check when the issuer reports and avoid draining closing funds. No particular point improvement or timing is guaranteed.
                         </p>
                     </div>
 

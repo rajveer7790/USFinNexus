@@ -19,7 +19,7 @@ export const metadata: Metadata = {
         description: 'Official tax-free monthly rates by disability rating, plus spouse, child and parent additions and step-by-step examples.',
         url: URL,
         publishedTime: '2026-08-15',
-        modifiedTime: '2026-08-15',
+        modifiedTime: '2026-12-06',
         images: [{ url: IMAGE, width: 1200, height: 630, alt: 'Veteran and spouse reviewing disability compensation and household budget information together' }],
     },
     twitter: {
@@ -42,7 +42,7 @@ const faqs = [
 export default function VaDisabilityPayRates2026Page() {
     return (
         <main id="main-content" className="mx-auto max-w-5xl px-4 py-8 sm:px-6">
-            <ArticleSchema title="VA Disability Pay Rates 2026: Official Monthly Compensation Chart" description="Official 2026 VA disability compensation rates by rating, dependent additions, combined ratings, tax treatment and payment examples." url={URL} datePublished="2026-08-15" dateModified="2026-08-15" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['VA disability pay rates 2026', '2026 VA disability compensation rates', '100 VA disability pay 2026', 'VA disability pay chart', 'VA dependent rates 2026', 'Veterans disability benefits']} />
+            <ArticleSchema title="VA Disability Pay Rates 2026: Official Monthly Compensation Chart" description="Official 2026 VA disability compensation rates by rating, dependent additions, combined ratings, tax treatment and payment examples." url={URL} datePublished="2026-08-15" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['VA disability pay rates 2026', '2026 VA disability compensation rates', '100 VA disability pay 2026', 'VA disability pay chart', 'VA dependent rates 2026', 'Veterans disability benefits']} />
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((faq) => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) }) }} />
 
             <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: 'VA Disability Pay Rates 2026', item: '/blog/va-disability-pay-rates-2026' }]} />
@@ -62,7 +62,9 @@ export default function VaDisabilityPayRates2026Page() {
 
                     <aside className="not-prose my-8 rounded-2xl border border-amber-200 bg-amber-50 p-5 text-sm leading-6 text-amber-950">This guide is general benefits education, not legal, medical, tax or claims advice. VA decides ratings, service connection, effective dates, dependency and payment amounts. Use the figure in your VA decision or award letter and contact VA or an accredited representative about a specific claim.</aside>
 
-                    <h2>2026 VA disability pay chart: Veteran with no dependents</h2>
+                    <h2>Which table applies after December 1, 2026?</h2>
+<p>VA labels rates effective December 1, 2026 as <a href="https://www.va.gov/disability/compensation-rates/veteran-rates/">2027 rates</a>. Under that table, the monthly amount is $186.92 at 10%, $369.50 at 20% and $4,080.37 at 100% for a veteran with no dependents. The historical 2026 table below applies to the prior rate period; use the award’s benefit period and your dependency status rather than the calendar year when you looked up the rates.</p>
+<h2>2026 VA disability pay chart: Veteran with no dependents</h2>
                     <div className="not-prose my-6 overflow-x-auto rounded-2xl border border-slate-200">
                         <table className="w-full min-w-[620px] text-left text-sm"><thead className="bg-slate-950 text-white"><tr><th className="p-4">Combined rating</th><th className="p-4">Monthly payment</th><th className="p-4">Annualized amount</th></tr></thead><tbody className="divide-y divide-slate-200">
                             <tr><td className="p-4 font-semibold">10%</td><td className="p-4">$180.42</td><td className="p-4">$2,165.04</td></tr>
@@ -134,7 +136,7 @@ export default function VaDisabilityPayRates2026Page() {
 
                     <h2>Official sources</h2>
                     <ul>
-                        <li><a href="https://www.va.gov/disability/compensation-rates/veteran-rates/" target="_blank" rel="noopener noreferrer">VA: official 2026 Veterans disability compensation rate tables</a></li>
+                        <li><a href="https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2026/" target="_blank" rel="noopener noreferrer">VA: official 2026 Veterans disability compensation rate tables</a></li>
                         <li><a href="https://www.va.gov/disability/compensation-rates/" target="_blank" rel="noopener noreferrer">VA: factors that can affect compensation payments</a></li>
                         <li><a href="https://www.va.gov/disability/about-disability-ratings/" target="_blank" rel="noopener noreferrer">VA: disability ratings and combined-rating method</a></li>
                         <li><a href="https://www.va.gov/disability/eligibility/" target="_blank" rel="noopener noreferrer">VA: service-connected disability eligibility</a></li>

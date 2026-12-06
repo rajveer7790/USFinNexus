@@ -83,7 +83,7 @@ export default function BlogPost() {
                         The fastest way to reach your down payment goal is to radically lower the goalpost. The "20% rule" is the most damaging myth in real estate. While 20% eliminates Private Mortgage Insurance (PMI), the opportunity cost of waiting 10 years to save that much cash is catastrophic.
                     </p>
                     <p>
-                        If you wait five years to save an extra $50,000 to hit the 20% mark, the house you wanted will likely have appreciated by $100,000 in that same timeframe. You are saving cash to chase a moving target you can never catch.
+                        Prices and interest rates can rise or fall while you save. Compare the monthly payment, mortgage insurance, closing cash and remaining reserves under at least two down-payment amounts rather than assuming prices will outpace your savings.
                     </p>
 
                     <h3 className="text-2xl font-bold mt-8 mb-4">What Are the Real Down Payment Targets for First-Time Buyers?</h3>
@@ -109,7 +109,7 @@ export default function BlogPost() {
                         If you are actively saving for a house, your cash cannot sit in a traditional checking account earning 0.01% interest. That is financial negligence.
                     </p>
                     <p>
-                        Simultaneously, you cannot put your down payment fund into the S&P 500 or cryptocurrency. If the market crashes by 20% exactly when you find your dream house, your dream is dead. Money you need within a strict 1-to-3-year timeline must be legally protected from market volatility.
+                        Match the money to your purchase timeline. A share or crypto price can fall just before closing, so compare savings deposits and short maturities for the funds you need on a fixed date. Keep enough time for withdrawals and transfers.
                     </p>
 
                     <h3 className="text-2xl font-bold mt-8 mb-4">Where Should Your Down Payment Cash Live?</h3>
@@ -163,7 +163,7 @@ export default function BlogPost() {
                         <li className="flex items-start gap-3">
                             <ShieldCheck className="w-6 h-6 text-amber-500 shrink-0 mt-1" />
                             <div>
-                                <strong>Forgivable Grants:</strong> The state gives you a grant (e.g., $10,000) to cover the 3% down payment. If you simply live in the house for 3 to 5 years, the grant is entirely "forgiven." You never have to pay it back. It is free money from the government.
+                                <strong>Grants and forgivable loans:</strong> Confirm whether the assistance is a grant or a second lien. Check the written occupancy period, repayment trigger and what you would owe if you sell, move or refinance early.
                             </div>
                         </li>
                         <li className="flex items-start gap-3">

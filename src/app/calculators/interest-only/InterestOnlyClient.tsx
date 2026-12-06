@@ -14,7 +14,7 @@ export default function InterestOnlyClient() {
     const loanAmount = homePrice - downPayment;
 
     const result = useMemo(() => {
-        if (loanAmount <= 0) return null;
+        if (![homePrice, downPayment, interestRate, ioTerm, loanTerm].every(Number.isFinite) || loanAmount <= 0 || downPayment < 0 || interestRate <= 0 || ioTerm < 1 || ioTerm >= loanTerm || ![ioTerm, loanTerm].every(Number.isInteger) || loanTerm > 50) return null;
         try {
             return calcInterestOnly({
                 loanAmount,
@@ -23,7 +23,7 @@ export default function InterestOnlyClient() {
                 loanTermYears: loanTerm,
             });
         } catch { return null; }
-    }, [loanAmount, interestRate, ioTerm, loanTerm]);
+    }, [homePrice, downPayment, loanAmount, interestRate, ioTerm, loanTerm]);
 
     return (
         <div className="relative min-h-screen bg-white text-navy-900 pb-20">
@@ -43,7 +43,7 @@ export default function InterestOnlyClient() {
                     Interest-Only Loan Calculator
                 </h1>
                 <p className="text-gray-500 max-w-2xl font-medium text-lg">
-                    Calculate your payments during the interest-only period and see how much your payment will jump when the loan fully amortizes.
+                    Compare the interest-only payment with repayment of the full remaining balance over the shorter amortization term. This example holds the interest rate constant; your actual rate may adjust.
                 </p>
             </div>
 
@@ -165,7 +165,7 @@ export default function InterestOnlyClient() {
                                 <h3 className="text-xs font-black uppercase tracking-[0.3em] text-rose-500 mb-6">⚠ The Danger of Interest-Only</h3>
                                 <p className="text-sm text-gray-600 leading-relaxed">
                                     If you make minimum payments for the first {ioTerm} years, you build <strong>zero equity</strong> from payments.
-                                    In year {ioTerm + 1}, your payment will jump by {formatPercent(((result.amortizedMonthlyPayment - result.ioMonthlyPayment) / result.ioMonthlyPayment) * 100)}% to {formatCurrency(result.amortizedMonthlyPayment)}.
+                                    In year {ioTerm + 1}, your payment will jump by {formatPercent(((result.amortizedMonthlyPayment - result.ioMonthlyPayment) / result.ioMonthlyPayment) * 100)} to {formatCurrency(result.amortizedMonthlyPayment)}.
                                     You must be prepared to handle this &ldquo;payment shock&rdquo; or refinance/sell before phase 2 begins.
                                 </p>
                             </div>

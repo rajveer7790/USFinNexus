@@ -30,8 +30,10 @@ export default function GovLoanClient({ initialTab = 'fha', heading, compare = f
     const minDown = loanType === 'fha' ? 3.5 : 0;
     const effectiveDown = Math.min(100, Math.max(downPct, minDown));
 
+    const valid = [homePrice, downPct, rate, propTax, insurance].every(Number.isFinite)
+        && homePrice > 0 && downPct >= 0 && downPct < 100 && rate >= 0 && propTax >= 0 && insurance >= 0;
     const result = useMemo(() => {
-        if (homePrice <= 0 || rate <= 0) return null;
+        if (!valid) return null;
         return calcGovLoan({
             loanType, homePrice, downPaymentPercent: effectiveDown,
             annualInterestRate: rate, loanTermYears: term,
@@ -39,9 +41,9 @@ export default function GovLoanClient({ initialTab = 'fha', heading, compare = f
             vaFirstTimeUse: vaFirstTime, vaDisabilityExempt: vaDisability,
             financeUpfrontFee: financeFee,
         });
-    }, [loanType, homePrice, effectiveDown, rate, term, propTax, insurance, vaFirstTime, vaDisability, financeFee]);
+    }, [valid, loanType, homePrice, effectiveDown, rate, term, propTax, insurance, vaFirstTime, vaDisability, financeFee]);
 
-    const comparison = ['fha','va','usda'].map(type => ({type,down:type==='fha'?3.5:0,result:calcGovLoan({loanType:type as GovLoanType,homePrice,downPaymentPercent:type==='fha'?3.5:0,annualInterestRate:rate,loanTermYears:term,annualPropertyTax:propTax,annualInsurance:insurance,vaFirstTimeUse:vaFirstTime,vaDisabilityExempt:vaDisability})}));
+    const comparison = !compare || !valid ? [] : ['fha','va','usda'].map(type => ({type,down:type==='fha'?3.5:0,result:calcGovLoan({loanType:type as GovLoanType,homePrice,downPaymentPercent:type==='fha'?3.5:0,annualInterestRate:rate,loanTermYears:term,annualPropertyTax:propTax,annualInsurance:insurance,vaFirstTimeUse:vaFirstTime,vaDisabilityExempt:vaDisability})}));
     const activeTab = TABS.find(t => t.key === loanType)!;
 
     return (
@@ -86,8 +88,8 @@ export default function GovLoanClient({ initialTab = 'fha', heading, compare = f
                     ))}
                 </div>
 
-                            {compare && <section className="mx-auto max-w-6xl p-5 overflow-x-auto"><h2 className="text-xl font-bold mb-3">Same-price loan comparison</h2><table className="w-full text-sm"><caption>Same illustrative rate, tax and insurance; program eligibility and lender pricing differ. Conventional PMI uses an illustrative 0.5% of the base loan annually.</caption><thead><tr><th>Scenario</th>{comparison.map(x=><th key={x.type}>{x.type.toUpperCase()}</th>)}<th>Conventional 5% down</th></tr></thead><tbody><tr><th>Down payment</th>{comparison.map(x=><td key={x.type}>{formatCurrency(homePrice*x.down/100)}</td>)}<td>{formatCurrency(homePrice*.05)}</td></tr><tr><th>Starting monthly payment</th>{comparison.map(x=><td key={x.type}>{formatCurrency(x.result.totalMonthly)}</td>)}<td>{formatCurrency(calcMonthlyPI(homePrice*.95,rate,term)+propTax/12+insurance/12+homePrice*.95*.005/12)}</td></tr><tr><th>Financed upfront fee</th>{comparison.map(x=><td key={x.type}>{formatCurrency(x.result.upfrontFee)}</td>)}<td>None modeled</td></tr></tbody></table></section>}
-            <p className="mx-auto max-w-5xl p-3 text-sm">Insurance and guarantee fees are estimated using scheduled declining balances. FHA MIP generally lasts 11 years at original LTV of 90% or less, otherwise the mortgage term. Eligibility and exemptions require lender verification.</p>
+                            {compare && valid && <section className="mx-auto max-w-6xl p-5 overflow-x-auto"><h2 className="text-xl font-bold mb-3">Same-price loan comparison</h2><table className="w-full text-sm"><caption>Same illustrative rate, tax and insurance; this comparison always finances the upfront fees. The individual scenario below follows your cash/financing setting. Program eligibility and lender pricing differ. Conventional PMI uses an illustrative 0.5% of the base loan annually.</caption><thead><tr><th>Scenario</th>{comparison.map(x=><th key={x.type}>{x.type.toUpperCase()}</th>)}<th>Conventional 5% down</th></tr></thead><tbody><tr><th>Down payment</th>{comparison.map(x=><td key={x.type}>{formatCurrency(homePrice*x.down/100)}</td>)}<td>{formatCurrency(homePrice*.05)}</td></tr><tr><th>Starting monthly payment</th>{comparison.map(x=><td key={x.type}>{formatCurrency(x.result.totalMonthly)}</td>)}<td>{formatCurrency(calcMonthlyPI(homePrice*.95,rate,term)+propTax/12+insurance/12+homePrice*.95*.005/12)}</td></tr><tr><th>Financed upfront fee</th>{comparison.map(x=><td key={x.type}>{formatCurrency(x.result.upfrontFee)}</td>)}<td>None modeled</td></tr></tbody></table></section>}
+            <p className="mx-auto max-w-5xl p-3 text-sm">Insurance and guarantee fees are estimated using scheduled declining balances. FHA MIP generally lasts 11 years at original LTV of 90% or less, otherwise the mortgage term. Eligibility and exemptions require lender verification. See <a className="underline" href="https://www.va.gov/housing-assistance/home-loans/funding-fee-and-closing-costs/">the VA funding fee table</a> and <a className="underline" href="https://answers.hud.gov/FHA/s/article/What-is-the-FHA-Mortgage-Insurance-Premium-structure-for-forward-mortgage-loans">HUD’s FHA MIP table</a>.</p>{!valid && <p className="mx-auto max-w-5xl rounded-lg bg-amber-50 p-3 text-sm" role="status">Enter a positive home price, down payment below 100%, and nonnegative rate, tax and insurance.</p>}
 <div className="grid grid-cols-1 lg:grid-cols-5 gap-6 lg:gap-8">
                     {/* LEFT: Inputs */}
                     <div className="lg:col-span-2 space-y-6">

@@ -206,7 +206,8 @@ export default function BlogPost() {
                         Note: This rule applies to Conventional loans. FHA loans issued after 2013 with less than 10% down carry permanent Mortgage Insurance Premiums (MIP) that cannot be removed without refinancing into a Conventional loan.
                     </p>
 
-                    <h2 className="text-3xl font-bold mt-16 mb-6 text-navy-900">When Does Putting 20% Down Still Make Sense?</h2>
+                    <h2 className="text-2xl font-bold mt-12 mb-4">Compare cash left after closing</h2><p>On a $400,000 home, 3% is $12,000 and 20% is $80,000 before closing costs. Compare what remains for emergencies after both options, and ask for matching Loan Estimates with mortgage insurance and rate differences shown. The <a href="https://www.consumerfinance.gov/owning-a-home/prepare/determine-your-down-payment/">CFPB down-payment guide</a> explains why neither the down payment nor a lender’s minimum is the entire cash budget.</p>
+                <h2 className="text-3xl font-bold mt-16 mb-6 text-navy-900">When Does Putting 20% Down Still Make Sense?</h2>
 
                     <p>
                         We are not saying you <em>shouldn't</em> put 20% down if you have the means. A larger down payment still offers massive benefits:

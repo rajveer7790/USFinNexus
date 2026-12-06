@@ -32,9 +32,13 @@ export default function RetirementClient() {
 
     // Calculate growth
     const chartData = useMemo(() => {
+        if (![dCurrentAge, dRetireAge, dSavings, dContrib, dReturn, dInflation].every(Number.isFinite)
+            || !Number.isInteger(dCurrentAge) || !Number.isInteger(dRetireAge) || dCurrentAge < 18
+            || dRetireAge <= dCurrentAge || dRetireAge >= dLifeExp || dSavings < 0
+            || dContrib < 0 || dReturn <= -100 || dInflation <= -100) return [];
         let balance = dSavings;
         const realReturn = (1 + dReturn / 100) / (1 + dInflation / 100) - 1;
-        const monthlyRate = realReturn / 12;
+        const monthlyRate = Math.pow(1 + realReturn, 1 / 12) - 1;
         
         const data = [];
         for (let age = dCurrentAge; age <= dLifeExp; age++) {
@@ -120,7 +124,7 @@ export default function RetirementClient() {
         </div>
     );
 
-    const ResultsSection = (
+    const ResultsSection = !chartData.length ? <p role="status" className="rounded-xl border border-amber-200 bg-amber-50 p-4">Enter whole ages with retirement after your current age and before age 90, nonnegative savings and contributions, and return and inflation assumptions above −100%.</p> : (
         <div className="space-y-6">
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
                 <div className="glass-panel p-4 sm:p-6 border-l-4 border-l-[#0da6f2]">

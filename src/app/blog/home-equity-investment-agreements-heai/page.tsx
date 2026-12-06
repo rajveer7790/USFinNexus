@@ -65,6 +65,7 @@ export default function BlogPost() {
                     In 2026, Silicon Valley venture capital firms have perfected a controversial solution: <strong>The Home Equity Investment Agreement (HEAI)</strong>, also known as a Shared Equity Agreement. Companies like Point, Hometap, and Unison will give you hundreds of thousands of dollars today, with absolutely zero monthly payments. Here is exactly how they do it, and why it might cost you a fortune.
                 </p>
 
+                <h2 className="text-2xl font-bold mt-12 mb-4">What to ask before signing</h2><p>Request written payoff examples for an early exit, an unchanged home value and a drop in value. Compare them with the same cash amount from a HELOC or home equity loan. The <a href="https://www.consumerfinance.gov/data-research/research-reports/issue-spotlight-home-equity-contracts-market-overview/">CFPB’s review of home equity contracts</a> documents disputes over valuations and obstacles to first-mortgage refinancing.</p>
                 <h2 className="text-2xl font-bold mt-12 mb-4">How Does a HEAI Actually Work?</h2>
                 <p>
                     A HEAI is <strong>NOT a loan</strong>. There is no interest rate. There is no monthly payment. There is no Debt-to-Income (DTI) requirement.
@@ -79,7 +80,7 @@ export default function BlogPost() {
                     You take the $50,000. You pay off your debt. You continue living in your house as normal. You do not send Hometap a single monthly payment.
                 </p>
 
-                <h3 className="text-xl font-bold mt-8 mb-3">What Is the Payoff and the 10-Year Deadline?</h3>
+                <h3 className="text-xl font-bold mt-8 mb-3">How can a home equity contract come due?</h3>
                 <p>
                     The catch is the maturity deadline. Most HEAI contracts expire after 10 or 30 years. When the contract expires, or when you decide to sell the house, the investor must be paid.
                 </p>
@@ -119,7 +120,7 @@ export default function BlogPost() {
                     You do not actually have to sell your house to escape the contract.
                 </p>
                 <p>
-                    If you sign a 10-year HEAI, but in year five you get a massive promotion at work, you can simply "buy out" the investor. You hire an independent appraiser to value the home, calculate the investor's 15% share at today's price, and write them a check to legally terminate the contract and restore 100% of the equity back to your name.
+                    If the contract permits early settlement, request a written payoff illustration using the contract’s appraisal process, valuation adjustments, fees and any cap. Confirm who chooses the appraiser and whether the formula changes for an early payoff.
                 </p>
 
                 <hr className="my-10 border-gray-200" />
@@ -146,12 +147,12 @@ export default function BlogPost() {
 
                     <h3 className="text-2xl font-bold mt-8 mb-4 text-slate-800">What Does Selling Your Future Appreciation Mean?</h3>
                     <p className="text-slate-700 mb-4">
-                        An HEIA is not debt; it is an equity partnership. An investment firm gives you a lump sum of cash today (typically 10% to 20% of your home's value). In exchange, you grant them a percentage share of your home's future appreciation. When the term ends (usually 10 to 30 years), or when you sell the house, you must pay back the original lump sum PLUS their agreed-upon share of the home's increased value. If your home's value skyrockets, the effective "interest rate" you paid for that cash could far exceed the cost of a traditional loan.
+                        A home equity agreement pays some cash upfront in exchange for a future settlement tied to your home’s value. Contracts vary: some formulas use total value, others use appreciation or an adjusted starting value. Ask what lien or other security interest will be recorded, when repayment can be triggered, and whether later borrowing or refinancing is restricted.
                     </p>
 
                     <h3 className="text-2xl font-bold mt-8 mb-4 text-slate-800">What Is the No Monthly Payment Illusion?</h3>
                     <p className="text-slate-700 mb-4">
-                        The primary allure of an HEIA is that it carries zero monthly payments, preserving your monthly cash flow. This makes it highly attractive for retirees on fixed incomes or homeowners who cannot qualify for a HELOC due to high debt-to-income (DTI) ratios. However, you are simply deferring the massive financial burden to the end of the term. If you reach the end of the 10-year term and do not have the liquid cash to buy out the investor's massive equity stake, you will be forced to sell your home or execute a high-interest cash-out refinance to pay them off.
+                        Without monthly installments, the cost is deferred, not waived. If you cannot fund the settlement or qualify for financing, selling may be necessary. Confirm the actual term and triggers in the proposed agreement.
                     </p>
 
                     <h3 className="text-2xl font-bold mt-8 mb-4 text-slate-800">What Is the Risk Adjustment Premium (the Haircut)?</h3>
