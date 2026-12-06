@@ -2,8 +2,6 @@ import CalculatorGuide from '@/components/seo/CalculatorGuide';
 import CalculatorBenchmarks from '@/components/CalculatorBenchmarks';
 import type { Metadata } from 'next';
 import ContextualInternalLinks from '@/components/ContextualInternalLinks';
-import nextDynamic from 'next/dynamic';
-import CalculatorSkeleton from '@/components/ui/CalculatorSkeleton';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import WebApplicationSchema from '@/components/WebApplicationSchema';
 import PersonalLoanSeoContent from './PersonalLoanSeoContent';
@@ -60,6 +58,7 @@ export default function PersonalLoanPage() {
             <Breadcrumbs items={[{ name: 'Calculators', item: '/#calculators' }, { name: 'Personal Loan Calculator', item: '/calculators/personal-loan' }]} />
             <PersonalLoanClient />
 
+            <PersonalLoanSeoContent />
             <CalculatorGuide slug="personal-loan" />
             <SemrushIntentSection slug="personal-loan" />
             <CalculatorFAQ faqs={PERSONAL_LOAN_FAQS} title="Personal Loans — Frequently Asked Questions" />
