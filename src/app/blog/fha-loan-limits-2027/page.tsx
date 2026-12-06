@@ -15,17 +15,18 @@ const faqs = [
 ];
 export const metadata: Metadata = {
   title, description, alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-12-05', modifiedTime: '2026-12-05', images: [{ url: image, width: 1200, height: 630, alt }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-12-05', modifiedTime: '2026-12-06', images: [{ url: image, width: 1200, height: 630, alt }] },
   twitter: { card: 'summary_large_image', title, description, images: [{ url: image, alt }] },
 };
 export default function Page() {
   return <main className="mx-auto max-w-4xl px-4 py-8">
-    <ArticleSchema title={title} description={description} url={url} image={`https://usfinnexus.com${image}`} datePublished="2026-12-05" dateModified="2026-12-05" authorName="USFinNexus Editorial Team" />
+    <ArticleSchema title={title} description={description} url={url} image={`https://usfinnexus.com${image}`} datePublished="2026-12-05" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(({ question, answer }) => ({ '@type': 'Question', name: question, acceptedAnswer: { '@type': 'Answer', text: answer } })) }) }} />
     <article className="prose prose-slate max-w-none">
       <p>Published December 5, 2026 · USFinNexus Editorial Team</p>
       <h1>{title}</h1>
       <p>The 2027 FHA loan limit for a one-unit property starts at $556,010 in floor areas and reaches $1,283,100 at the ordinary high-cost ceiling. The update applies to FHA case numbers assigned on or after January 1, 2027. Check the property’s county and unit count before you use either figure in your purchase budget.</p>
+      <p><strong>Still using a 2026 case number?</strong> Start with the <Link href="/blog/fha-loan-limits-2026">2026 FHA county limits guide</Link>. Ask your lender for the actual assignment date if you are closing near January 1.</p>
       <EditorialImage src={image} width={1200} height={630} alt={alt} priority className="h-auto w-full rounded-2xl" />
 
       <h2>What changed from 2026 to 2027?</h2>
@@ -46,6 +47,8 @@ export default function Page() {
       <h3>Start with the property address and legal unit count</h3>
       <p>Open the loan-limit lookup linked from HUD’s announcement and select the year that applies to your FHA case. Use the state and county where the home is located. A search by the nearest big city can point you to a different county, especially if your search crosses municipal boundaries. Save the result and mark the row for the property’s unit count. Compare the actual county number with the amount you plan to borrow before asking a lender to price the loan.</p>
       <p>If the listing includes a converted basement, detached studio, or a space marketed as an in-law apartment, ask the lender how the property will be classified for the FHA file. Avoid entering two units in your worksheet simply because there are two kitchens or two doors. Ask which documents or appraisal findings will resolve the question. If your budget only works with the higher unit-count limit, get that classification clarified before treating the larger amount as available.</p>
+      <h3>Worked county lookup: a Queens duplex</h3>
+      <p>HUD’s <a href="https://www.hud.gov/sites/default/files/SFH/documents/FHA-2027-Areas-at-Ceiling.pdf">2027 ceiling-area table</a> lists a $1,642,875 two-unit limit for Queens County, New York. For an illustrative $1.40 million purchase with $70,000 down, the $1.33 million base loan is $312,875 below that duplex limit. That same loan is $46,900 above the $1,283,100 one-unit limit in the same county. Ask the lender to confirm the two-unit classification, applicable case year, upfront insurance and actual quoted terms. Passing the loan-limit check is not an approval.</p>
       <h3>Ask for the case assignment date in writing</h3>
       <p>The January 1 cutoff refers to the FHA case number assignment, so a January closing alone does not establish that the 2027 figures apply. Ask the lender whether a case number has been assigned and which set of limits it is using. If the lender is still working from the prior year’s limit, ask what options are available under FHA rules and what changing course would do to the contract deadline. Keep the <Link href="/blog/fha-loan-limits-2026">2026 FHA loan limits guide</Link> available for files still governed by that year’s limits.</p>
 

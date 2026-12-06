@@ -21,13 +21,13 @@ export const metadata: Metadata = {
   title: 'Social Security Earnings Test 2027: Work Limits',
   description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-23', modifiedTime: '2026-10-23', images: [{ url: image, width: 1200, height: 630, alt: 'Older professional reviewing work income and retirement benefit documents at a home office' }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-23', modifiedTime: '2026-12-06', images: [{ url: image, width: 1200, height: 630, alt: 'Older professional reviewing work income and retirement benefit documents at a home office' }] },
   twitter: { card: 'summary_large_image', title, description, images: [image] },
 };
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-23" dateModified="2026-10-23" authorName="USFinNexus Editorial Team" keywords={['Social Security earnings test 2027', 'how much can I earn on Social Security 2027', 'Social Security work limit 2027', '2027 taxable wage base']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-23" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" keywords={['Social Security earnings test 2027', 'how much can I earn on Social Security 2027', 'Social Security work limit 2027', '2027 taxable wage base']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <main className="mx-auto max-w-4xl px-4 py-8"><Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/social-security-earnings-test-2027' }]} />
       <article className="prose prose-slate max-w-none">
@@ -69,6 +69,13 @@ export default function Page() {
         <p>Social Security has a special monthly rule that can pay a full benefit for a month it considers you retired even when annual earnings exceed the annual limit. It is most relevant when someone stops a well-paid job midyear, starts benefits, and then earns no more than the applicable monthly amount in later months.</p>
         <p>Self-employed people can also face a substantial-services test, because reducing reported profit does not necessarily prove retirement from an actively operated business. Document hours, duties, management activity and when services were performed. Ask SSA whether the annual or monthly test will be used for the transition year before relying on an estimate.</p>
 
+        <h3>First-year worksheet: check each month separately</h3>
+        <p>Suppose you remain below full retirement age all year, earn $45,000 before retiring in June, and start benefits in July. In the year SSA applies the <a href="https://www.ssa.gov/benefits/retirement/planner/rule.html">special monthly rule</a>, $1,800 of July wages is below the $2,130 monthly amount, while $2,400 in August is above it. July may qualify as a retired month even though the year’s earnings exceed $25,560. August does not meet that monthly earnings condition. If self-employed, also confirm whether your services were substantial.</p>
+        <div className="overflow-x-auto"><table><caption>Illustrative first-year earnings tally</caption><thead><tr><th scope="col">Period</th><th scope="col">Counted earnings</th><th scope="col">What to check</th></tr></thead><tbody>
+          <tr><th scope="row">Before claiming</th><td>$45,000</td><td>Record for the annual earnings test.</td></tr>
+          <tr><th scope="row">July</th><td>$1,800</td><td>Check the special monthly rule and confirm retirement status with SSA.</td></tr>
+          <tr><th scope="row">August</th><td>$2,400</td><td>Above the illustrative monthly limit; ask SSA about withholding.</td></tr>
+        </tbody></table></div>
         <h2>Do not confuse three different Social Security numbers</h2>
         <p>The 2027 fact sheet contains several limits that answer different questions:</p>
         <ul>

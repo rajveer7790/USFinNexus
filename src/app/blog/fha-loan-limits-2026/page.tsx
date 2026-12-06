@@ -10,10 +10,10 @@ const URL = 'https://usfinnexus.com/blog/fha-loan-limits-2026';
 const IMAGE = 'https://usfinnexus.com/images/fha-loan-limits-2026.webp';
 
 export const metadata: Metadata = {
-    title: 'FHA Loan Limits 2026: County Limits, High-Cost Areas &',
+    title: '2026 FHA Loan Limits: Check Your County',
     description: 'Learn how FHA loan limits work in 2026, how to check your county maximum, what high-cost areas change, and how down payment, credit and debt affect approval.',
     alternates: { canonical: URL },
-    openGraph: { type: 'article', title: 'FHA Loan Limits 2026: County Limits, High-Cost Areas & Eligibility', description: 'A practical HUD-based guide to 2026 FHA mortgage limits, county lookup, down payment and qualification.', url: URL, publishedTime: '2026-09-09', modifiedTime: '2026-12-05', images: [{ url: IMAGE, width: 1200, height: 630, alt: 'First-time homebuyers reviewing an FHA mortgage loan-limit worksheet' }] },
+    openGraph: { type: 'article', title: 'FHA Loan Limits 2026: County Limits, High-Cost Areas & Eligibility', description: 'A practical HUD-based guide to 2026 FHA mortgage limits, county lookup, down payment and qualification.', url: URL, publishedTime: '2026-09-09', modifiedTime: '2026-12-06', images: [{ url: IMAGE, width: 1200, height: 630, alt: 'First-time homebuyers reviewing an FHA mortgage loan-limit worksheet' }] },
     twitter: { card: 'summary_large_image', title: 'FHA Loan Limits 2026', description: 'Check your county FHA maximum and understand how the limit affects your purchase budget.', images: [IMAGE] },
 };
 
@@ -28,11 +28,12 @@ const faqs = [
 
 export default function FhaLoanLimits2026Page() {
     return <main id="main-content" className="mx-auto max-w-5xl px-4 py-8 sm:px-6">
-        <ArticleSchema title="FHA Loan Limits 2026: County Limits, High-Cost Areas & Eligibility" description="A HUD-based guide to 2026 FHA mortgage limits, county lookup, down payment, property size and qualification." url={URL} datePublished="2026-09-09" dateModified="2026-12-05" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['FHA loan limits 2026', 'FHA county limits', 'FHA high cost limit', 'FHA mortgage amount', 'FHA loan calculator']} />
+        <ArticleSchema title="FHA Loan Limits 2026: County Limits, High-Cost Areas & Eligibility" description="A HUD-based guide to 2026 FHA mortgage limits, county lookup, down payment, property size and qualification." url={URL} datePublished="2026-09-09" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['FHA loan limits 2026', 'FHA county limits', 'FHA high cost limit', 'FHA mortgage amount', 'FHA loan calculator']} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((faq) => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) }) }} />
         <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: 'FHA Loan Limits 2026', item: '/blog/fha-loan-limits-2026' }]} />
         <article>
             <header className="mx-auto mb-8 max-w-4xl"><p className="text-sm font-black uppercase tracking-[0.2em] text-blue-700">Mortgage &amp; Home Buying • Published September 9, 2026</p><h1 className="mt-3 text-4xl font-black tracking-tight text-slate-950 sm:text-5xl">FHA Loan Limits 2026: How County Limits Affect Your Home-Buying Budget</h1><p className="mt-5 text-xl leading-relaxed text-slate-600">FHA limits are not one national number. Your county, property size and loan type determine the maximum base mortgage that an FHA-approved lender can insure.</p></header>
+            <p className="mx-auto mb-6 max-w-4xl rounded-lg bg-blue-50 p-4 text-slate-900"><strong>2026 reference:</strong> These limits apply to FHA case numbers assigned in 2026. For a case number assigned on or after January 1, 2027, see the <Link className="underline" href="/blog/fha-loan-limits-2027">2027 FHA county limits and case-number guide</Link>. A January closing does not by itself change the governing case year.</p>
             <div className="relative mb-10 aspect-[1200/630] overflow-hidden rounded-3xl"><Image src="/images/fha-loan-limits-2026.webp" alt="First-time homebuyers reviewing an FHA mortgage loan-limit worksheet" fill priority className="object-cover" sizes="(max-width: 1024px) 100vw, 960px" /></div>
             <div className="prose prose-slate mx-auto max-w-3xl prose-headings:font-black prose-a:text-blue-700">
                 <p><strong>Quick answer:</strong> The 2026 FHA loan limit is set by county and property size, not by a single nationwide cap. HUD publishes separate maximums for one-, two-, three- and four-unit homes, with higher limits in high-cost counties. Before making an offer, look up the exact county limit, then separate the purchase price, down payment, base FHA loan and financed upfront mortgage insurance. The <Link href="/calculators/fha">FHA Calculator</Link> and <Link href="/calculators/affordability">Home Affordability Calculator</Link> can help model the payment, but only HUD and an FHA-approved lender can confirm the applicable limit.</p>
@@ -69,7 +70,7 @@ export default function FhaLoanLimits2026Page() {
                 <h2>Official sources</h2>
                 <ul><li><a href="https://entp.hud.gov/idapp/html/hicostlook.cfm" target="_blank" rel="noopener noreferrer">HUD FHA Mortgage Limits lookup</a></li><li><a href="https://www.hud.gov/program_offices/housing/sfh/lender/origination/mortgage_limits" target="_blank" rel="noopener noreferrer">HUD FHA mortgage-limit information</a></li><li><a href="https://www.hud.gov/hud-partners/single-family" target="_blank" rel="noopener noreferrer">HUD Single Family Housing resources</a></li></ul>
                 <h2>Frequently asked questions</h2>{faqs.map((faq) => <section key={faq.question}><h3>{faq.question}</h3><p>{faq.answer}</p></section>)}
-            </div><div className="mx-auto mt-12 max-w-3xl"><AuthorBio updatedDate="September 9, 2026" /></div><ContextualInternalLinks currentSlug="fha-loan-limits-2026" showBlogs showCalculators />
+            </div><div className="mx-auto mt-12 max-w-3xl"><AuthorBio updatedDate="December 6, 2026" /></div><ContextualInternalLinks currentSlug="fha-loan-limits-2026" showBlogs showCalculators />
         </article>
     </main>;
 }

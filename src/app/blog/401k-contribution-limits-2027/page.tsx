@@ -23,13 +23,13 @@ const faqs = [
 
 export const metadata: Metadata = completeEditorialMetadata({
   title, description, alternates: { canonical: url },
-  openGraph: { type: 'article', locale: 'en_US', title, description, url, siteName: 'USFinNexus', publishedTime: date, modifiedTime: "2026-11-28", images: [{ url: image, width: 1200, height: 630, alt }] },
+  openGraph: { type: 'article', locale: 'en_US', title, description, url, siteName: 'USFinNexus', publishedTime: date, modifiedTime: '2026-12-06', images: [{ url: image, width: 1200, height: 630, alt }] },
   twitter: { card: 'summary_large_image', title, description, images: [{ url: image, alt }] },
 });
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-11-13" dateModified="2026-11-28" authorName="USFinNexus Editorial Team" keywords={['401k contribution limits 2027', '2027 401k catch-up', 'Roth catch-up wage threshold 2027', '401k payroll contribution']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-11-13" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" keywords={['401k contribution limits 2027', '2027 401k catch-up', 'Roth catch-up wage threshold 2027', '401k payroll contribution']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <div className="max-w-4xl mx-auto py-7 sm:py-9">
       <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/401k-contribution-limits-2027' }]} />
@@ -73,6 +73,8 @@ export default function Page() {
           <tr><td>60–63</td><td>$37,250</td><td>$1,432.69</td><td>$1,552.08</td><td>$3,104.17</td></tr></tbody>
         </table></div>
         <p>For a midyear change, subtract year-to-date employee deferrals from your target and divide the remainder by the eligible paychecks left. For example, an employee targeting $25,500 who has already deferred $12,000 and has 12 checks left would need $1,125 per check. Include any relevant deferrals from a former employer. Confirm how payroll handles its final-check cap, any plan-specific percentage limit and the timing of the employer match.</p>
+        <h3>What if payroll has 27 paydays?</h3>
+        <p>An under-50 worker targeting the $25,500 employee limit over 27 eligible checks would aim for about $944.44 per check, for $25,499.88 before any payroll adjustment. Using the 26-check amount of $980.77 would plan roughly $26,481 of deferrals, so check how payroll handles a final capped check. A 27th check does not increase the employee limit.</p>
         <h3>A percentage-based election</h3>
         <p>With an assumed $120,000 of evenly paid eligible annual salary, a 21.25% election produces $25,500 before rounding. That percentage will not produce the same total if eligible compensation is lower, bonuses use a separate election or a raise changes pay midyear. Recalculate after material payroll changes instead of leaving the percentage untouched until December.</p>
         <p>Use the <Link href="/calculators/paycheck">paycheck calculator</Link> for a clearly labeled estimate of cash-flow effects, checking its supported tax year and assumptions before relying on a result. The <Link href="/calculators/retirement">retirement calculator</Link> can compare long-term saving scenarios, but modeled growth is not a promised return and cannot establish your plan’s legal contribution allowance.</p>

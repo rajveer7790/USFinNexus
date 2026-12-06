@@ -15,12 +15,12 @@ const faqs = [
 ];
 export const metadata: Metadata = {
   title, description, alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-12-04', modifiedTime: '2026-12-04', images: [{ url: image, width: 1200, height: 630, alt }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-12-04', modifiedTime: '2026-12-06', images: [{ url: image, width: 1200, height: 630, alt }] },
   twitter: { card: 'summary_large_image', title, description, images: [{ url: image, alt }] },
 };
 export default function Page() {
   return <main className="mx-auto max-w-4xl px-4 py-8">
-    <ArticleSchema title={title} description={description} url={url} image={`https://usfinnexus.com${image}`} datePublished="2026-12-04" dateModified="2026-12-04" authorName="USFinNexus Editorial Team" />
+    <ArticleSchema title={title} description={description} url={url} image={`https://usfinnexus.com${image}`} datePublished="2026-12-04" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(({ question, answer }) => ({ '@type': 'Question', name: question, acceptedAnswer: { '@type': 'Answer', text: answer } })) }) }} />
     <article className="prose prose-slate max-w-none">
       <p>Published December 4, 2026 · USFinNexus Editorial Team</p>
@@ -33,6 +33,14 @@ export default function Page() {
       <p>Send your loan officer the date you expect to sign and ask which event must occur before the deadline. The lender can tell you whether its policy uses signing, closing, or funding and whether the projected date leaves enough room for the remaining work. Ask for the date as a calendar day and the cutoff in the relevant time zone. A tentative appointment is less useful than a status update that identifies who still needs to act.</p>
       <p>The <a href="https://www.consumerfinance.gov/ask-cfpb/what-is-a-lock-in-or-rate-lock-en-143/">Consumer Financial Protection Bureau’s rate lock guide</a> explains that the protection depends on timely closing and an unchanged application. Even with time left on the lock, a material change to the loan or application can affect the terms. Ask the lender to separate any change in your application from any change driven by the expiration itself.</p>
 
+      <h2>What to ask today</h2>
+      <div className="overflow-x-auto"><table>
+        <caption>Two paths when the lock deadline is close</caption>
+        <thead><tr><th scope="col">Lock status</th><th scope="col">First request</th><th scope="col">Confirm in writing</th></tr></thead>
+        <tbody><tr><th scope="row">Expires today</th><td>Ask for an extension before the lender’s cutoff.</td><td>Fee, retained terms, acceptance cutoff and new deadline.</td></tr>
+        <tr><th scope="row">Already expired</th><td>Ask whether reinstatement is offered and request a fresh same-scenario quote.</td><td>Rate, points, credits, cash to close and actual lock term. Do not assume prior terms still apply.</td></tr></tbody>
+      </table></div>
+      <blockquote>Please confirm my rate-lock expiration, including the time zone and required closing or funding milestone. For the same loan amount and term, please send the terms and cash to close for any available extension or reinstatement and for a new lock, along with the latest time each offer can be accepted.</blockquote>
       <h2>Get two quotes that you can compare</h2>
       <h3>Quote one covers an extension</h3>
       <p>Ask which terms remain in place, how many days are included, how the lender calculated the fee, and when you must accept. Then ask whether the quoted amount is due up front or at closing, what happens if the deal falls through, and whether an additional delay could trigger another charge. If the lender quotes the fee as part of a point, ask it to show the dollar amount and confirm the loan amount it used.</p>

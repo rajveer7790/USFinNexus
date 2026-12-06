@@ -25,7 +25,7 @@ export default function BlogPost() {
     return (
         <>
             <ArticleSchema title={title} description={description} url={canonical}
-                datePublished="2026-05-26" dateModified="2026-11-09" image={image.url} imageSize={image}
+                datePublished="2026-05-26" dateModified="2026-12-06" image={image.url} imageSize={image}
                 authorName={USFinNexusEditorialTeam.name} keywords={["Mortgage","Home Buying","Closing Costs","Loan Estimate"]} />
             <div className="max-w-4xl mx-auto px-4 py-7 sm:py-9">
                 <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: "Mortgage closing costs", item: '/blog/closing-costs-itemized-breakdown-2026' }]} />
@@ -58,7 +58,23 @@ export default function BlogPost() {
                     <p>A title search checks for recorded claims against the property. Lender’s title insurance protects the lender; an owner’s policy covers the buyer under its terms. When comparing quotes, check that both include the same policies and settlement services. A quote for the lender’s policy alone is not the same as a combined quote.</p>
                     <h2 id="section-what-are-prepaids-and-escrow-deposits-at-closing">Prepaids, escrow and cash to close</h2>
                     <p>Prepaids may include interest from your closing date to the start of your first payment period and an upfront insurance premium. The initial escrow deposit is separate: it sets aside money for bills such as property tax and insurance if your loan uses escrow. Moving the closing date can change these amounts without changing the lender’s origination fees.</p>
-                    <p><strong>Example:</strong> With a $40,000 down payment, $9,000 in closing costs, a $5,000 deposit you’ve already paid and a $2,000 seller credit, the simplified cash to close is $42,000. Your actual disclosure may include other credits and adjustments. Don’t add a credit twice if it is already reflected in your totals.</p>
+                    <h3>Worked Loan Estimate: closing costs vs. cash to close</h3>
+                    <p>These fictional amounts show how the parts of a <a href="https://www.consumerfinance.gov/owning-a-home/loan-estimate/">Loan Estimate</a> fit together. They do not represent a typical price or a lender quote.</p>
+                    <div className="overflow-x-auto"><table>
+                        <caption>Page 2 example, dollar amounts</caption>
+                        <thead><tr><th scope="col">Disclosure line</th><th scope="col">Example amount</th></tr></thead>
+                        <tbody>
+                            <tr><th scope="row">A: Origination charges</th><td>$2,000</td></tr>
+                            <tr><th scope="row">B: Services you cannot shop for</th><td>$750</td></tr>
+                            <tr><th scope="row">C: Services you can shop for</th><td>$1,750</td></tr>
+                            <tr><th scope="row">D: Total loan costs</th><td>$4,500</td></tr>
+                            <tr><th scope="row">E–H: Recording and taxes ($650), prepaids ($1,350), initial escrow ($1,500) and other costs ($1,000)</th><td>$4,500</td></tr>
+                            <tr><th scope="row">J: Total closing costs, no lender credit assumed</th><td>$9,000</td></tr>
+                            <tr><th scope="row">Down payment, less deposit already paid and seller credit</th><td>$40,000 − $5,000 − $2,000</td></tr>
+                            <tr><th scope="row">Estimated cash to close, no other adjustments</th><td>$42,000</td></tr>
+                        </tbody>
+                    </table></div>
+                    <p>Copy the same lines into the <Link href="/blog/loan-estimate-comparison-checklist-2026">Loan Estimate comparison worksheet</Link> for a competing offer. Don’t subtract a lender credit again if it already reduced the Section J total.</p>
                     <h2 id="section-what-government-taxes-are-due-at-mortgage-closing">Recording fees and transfer taxes</h2>
                     <p>Local recording charges and applicable transfer taxes can vary by jurisdiction and contract. Check the government charges on page 2 and ask who pays each item. A fee on a neighbor’s transaction isn’t a reliable estimate for a different property or closing agreement.</p>
                     <h2 id="section-advanced-closing-cost-negotiation-strategies">Compare offers before you sign</h2>
@@ -74,7 +90,7 @@ export default function BlogPost() {
                     <p>This article is for education only, not financial, tax, legal or lending advice.</p>
                 <ContextualInternalLinks currentSlug="closing-costs-itemized-breakdown-2026" />
             </article>
-                <AuthorBio author={USFinNexusEditorialTeam} updatedDate="November 9, 2026" />
+                <AuthorBio author={USFinNexusEditorialTeam} updatedDate="December 6, 2026" />
             </div>
 
 

@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { auditDiscovery } from './discovery-audit.mjs';
 
 const outDir = path.resolve('out');
 if (!fs.existsSync(outDir)) {
@@ -74,6 +75,8 @@ const findings = {
   sitemapBadUrls: [],
   sitemapCanonicalMismatches: [],
   sitemapNoindex: [],
+  discoveryIssues: [],
+  notFoundRobotsIssues: [],
   redirectedInternalLinks: [],
   missingPriorityLinks: [],
   oneIncomingInternalLink: [],
@@ -163,11 +166,16 @@ for (const file of routeFiles.values()) {
       findings.brokenInternalLinks.push({ route, href, target });
     }
   }
-  const noindex = [...html.matchAll(/<meta\b[^>]*>/gi)].some(([meta]) => {
+  const robots = [...html.matchAll(/<meta\b[^>]*>/gi)].flatMap(([meta]) => {
     const name = meta.match(/\bname=["']([^"']+)["']/i)?.[1]?.toLowerCase();
     const content = meta.match(/\bcontent=["']([^"']+)["']/i)?.[1]?.toLowerCase();
-    return ['robots', 'googlebot'].includes(name) && content?.split(/[\s,]+/).some(value => value === 'noindex' || value === 'none');
+    return ['robots', 'googlebot'].includes(name) && content ? content.split(/[\s,]+/) : [];
   });
+  const noindex = robots.includes('noindex') || robots.includes('none');
+  if (route === '/404') {
+    if (!noindex) findings.notFoundRobotsIssues.push('404 page lacks noindex');
+    if (robots.includes('index') || robots.includes('all')) findings.notFoundRobotsIssues.push('404 page explicitly permits indexing');
+  }
   pageInfo.set(route, { canonical, targets, mainTargets, noindex });
   for (const match of html.matchAll(/<img\b[^>]*src=["']([^"']+)["']/gi)) {
     const src = match[1];
@@ -208,6 +216,11 @@ if (fs.existsSync(sitemapPath)) {
     if (target && pageInfo.get(target)?.noindex) findings.sitemapNoindex.push(loc);
   }
 }
+
+findings.discoveryIssues = auditDiscovery(file => {
+  const full = path.join(outDir, file);
+  return fs.existsSync(full) ? fs.readFileSync(full, 'utf8') : undefined;
+}, pageInfo);
 
 const priorityLinks = [
   ['/calculators', '/calculators/paycheck'],
@@ -281,7 +294,7 @@ if (baselineArg) {
 fs.mkdirSync('reports', { recursive: true });
 fs.writeFileSync('reports/seo-audit.json', `${JSON.stringify({ counts, findings, ...(baseline ? { baseline } : {}) }, null, 2)}\n`);
 console.log(JSON.stringify(counts, null, 2));
-const blocking = ['emptyHtml', 'missingTitle', 'missingDescription', 'h1NotOne', 'missingCanonical', 'canonicalMismatch', 'duplicateH1Title', 'brokenInternalLinks', 'brokenInternalImages', 'invalidApplicationSchema', 'duplicateFaqSchema', 'sitemapBadUrls', 'sitemapCanonicalMismatches', 'sitemapNoindex', 'redirectedInternalLinks', 'missingPriorityLinks', 'depthOver3', 'missingHstsRule'];
+const blocking = ['emptyHtml', 'missingTitle', 'missingDescription', 'h1NotOne', 'missingCanonical', 'canonicalMismatch', 'duplicateH1Title', 'brokenInternalLinks', 'brokenInternalImages', 'invalidApplicationSchema', 'duplicateFaqSchema', 'sitemapBadUrls', 'sitemapCanonicalMismatches', 'sitemapNoindex', 'discoveryIssues', 'notFoundRobotsIssues', 'redirectedInternalLinks', 'missingPriorityLinks', 'depthOver3', 'missingHstsRule'];
 if (baseline) blocking.push('titleLikelyClipped', 'missingOpenGraphImage', 'brokenOpenGraphImages', 'thinBody', 'missingSourceLink');
 const blockingFindings = baseline ? baseline.newFindings : findings;
 if (blocking.some((key) => blockingFindings[key]?.length)) process.exitCode = 1;

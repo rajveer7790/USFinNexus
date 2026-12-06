@@ -2,8 +2,6 @@ import CalculatorBenchmarks from '@/components/CalculatorBenchmarks';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import ContextualInternalLinks from '@/components/ContextualInternalLinks';
-import nextDynamic from 'next/dynamic';
-import CalculatorSkeleton from '@/components/ui/CalculatorSkeleton';
 import MortgageSeoContentV2 from './MortgageSeoContentV2';
 
 import MortgageCalculatorClient from './MortgageCalculatorClient';
@@ -52,12 +50,12 @@ const MORTGAGE_FAQS = [
         answer: 'For covered conventional loans under the Homeowners Protection Act, a borrower can generally request PMI cancellation when the principal balance is scheduled to reach 80% of the original value, subject to statutory conditions. Automatic termination generally occurs at 78% when required conditions are met. FHA mortgage insurance follows different rules.',
     },
     {
-        question: 'What is the 2026 conforming loan limit?',
-        answer: 'The 2026 FHFA baseline conforming loan limit for a one-unit property in most of the United States is $832,750. The one-unit high-cost ceiling can reach $1,249,125, but the applicable limit depends on location.',
+        question: 'What are the 2026 and 2027 conforming loan limits?',
+        answer: 'For one-unit properties, the FHFA baseline is $832,750 in 2026 and $855,400 in 2027. The standard high-cost ceilings are $1,249,125 and $1,283,100, respectively. Check the applicable county limit and any special-area rules.',
     },
     {
-        question: 'What are the 2026 FHA one-unit loan limits?',
-        answer: 'HUD set the 2026 FHA one-unit national floor at $541,287 and the standard high-cost ceiling at $1,249,125. County-specific limits apply, and special statutory areas can follow different rules.',
+        question: 'What are the 2026 and 2027 FHA one-unit loan limits?',
+        answer: 'The one-unit floor and standard high-cost ceiling are $541,287 and $1,249,125 in 2026, and $556,010 and $1,283,100 for FHA case numbers assigned on or after January 1, 2027. Check the county and unit count, including any special-area rules.',
     },
 ];
 
@@ -68,12 +66,12 @@ export default function MortgagePage() {
                 name="Mortgage Calculator"
                 description="Estimate your monthly mortgage payment with principal, interest, taxes, insurance, PMI and HOA fees."
                 url="https://usfinnexus.com/calculators/mortgage"
-                dateModified="2026-08-09"
+                dateModified="2026-12-05"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/calculators' }, { name: 'Mortgage Calculator', item: '/calculators/mortgage' }]} />
-            <p className="text-xs text-gray-500 mt-1 mb-4">Reviewed August 9, 2026 &middot; 2026 FHFA and HUD loan limits referenced where applicable</p>
+            <p className="text-xs text-gray-500 mt-1 mb-4">Loan-limit guidance checked December 5, 2026</p>
             <MortgageCalculatorClient />
-            <p className="mx-auto my-4 max-w-4xl text-sm">The loan-limit indicators use 2026 figures. If you expect to close in 2027, check the <Link className="underline" href="/blog/2027-conforming-loan-limits">2027 conforming loan limits and county rules</Link> with your lender.</p>
+            <p className="mx-auto my-4 max-w-4xl text-sm">This calculator estimates payments. It does not determine loan eligibility. See the <Link className="underline" href="/blog/2027-conforming-loan-limits">2027 conforming loan limits</Link> and <Link className="underline" href="/blog/fha-loan-limits-2027">2027 FHA loan limits</Link>, then confirm the applicable limit with your lender.</p>
             <SemrushIntentSection slug="mortgage" />
             <MortgageSeoContentV2 />
             <section className="mx-auto my-10 max-w-4xl rounded-2xl border border-blue-100 bg-blue-50 p-6">
