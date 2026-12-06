@@ -36,7 +36,7 @@ export default function BlogPost() {
                 description="Compare Lender-Paid PMI (LPMI) and Borrower-Paid PMI (BPMI) in 2026. Learn the math behind higher interest rates vs monthly insurance premiums to see which saves you money."
                 url="https://usfinnexus.com/blog/lender-paid-pmi-vs-borrower-paid"
                 datePublished="2026-05-26"
-                dateModified="2026-05-26"
+                dateModified="2026-12-06"
                 authorName="USFinNexus Editorial Team"
                 keywords={['LPMI', 'BPMI', 'Mortgage Insurance', 'Interest Rate', 'Real Estate', '2026']}
             />
@@ -62,7 +62,7 @@ export default function BlogPost() {
                     </header>
 
                     <p className="lead text-2xl text-gray-700 mb-10 font-light leading-relaxed">
-                        If you are buying a home with less than a 20% down payment, your lender will force you to carry Private Mortgage Insurance (PMI). But they usually offer you two completely different ways to pay for it: Borrower-Paid or Lender-Paid.
+                        Many conventional mortgages require private mortgage insurance (PMI) when the down payment is below 20%. Requirements vary by loan program and lender. If both borrower-paid and lender-paid options are available, compare written quotes for the same loan amount and term.
                     </p>
 
                     <p>
@@ -88,8 +88,7 @@ export default function BlogPost() {
 
                     <h3 className="text-2xl font-bold mt-8 mb-4">What Is the Massive Advantage of BPMI?</h3>
                     <p>
-                        The defining characteristic of BPMI is that it is <strong>temporary</strong>. Under the federal Homeowners Protection Act, you have the legal right to cancel BPMI once your loan balance reaches 80% of the home's original value. If you don't ask, the lender is legally required to drop it automatically when it hits 78%.
-                    </p>
+                        For eligible loans covered by the Homeowners Protection Act, you can generally request borrower-paid PMI cancellation when the balance is scheduled to reach 80% of the home’s original value, or sooner if extra payments bring the balance to that level and you meet the conditions. Those conditions generally include a written request, current payments, a good payment history, and evidence of no junior liens or decline in value if required. Automatic termination generally occurs on the scheduled 78% date if the loan is current. High-risk or otherwise excluded loans can follow different rules. See the <a href="https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/">CFPB’s PMI cancellation guidance</a>.</p>
                     <p>
                         Because of this, you only pay BPMI during the riskiest years of the loan. Once you prove you have equity, the fee vanishes, and your monthly payment instantly drops by hundreds of dollars.
                     </p>
@@ -111,8 +110,7 @@ export default function BlogPost() {
                             <AlertTriangle className="w-6 h-6 shrink-0" /> The Massive Danger of LPMI: It is Permanent
                         </strong>
                         <p className="text-red-800 m-0">
-                            Because LPMI is baked directly into your interest rate, <strong>it never drops off.</strong> When you reach 20% equity, you cannot "cancel" an interest rate. You will continue paying that higher 6.75% rate for all 30 years unless you decide to pay the closing costs to completely refinance the loan.
-                        </p>
+                            The federal cancellation and termination provisions for borrower-paid PMI do not apply to lender-paid PMI. If your lender prices its coverage into a higher fixed rate, reaching 20% equity generally does not reduce that contract rate. Compare the cost of keeping the loan against selling, paying it off, or refinancing with a new loan. See the <a href="https://www.federalreserve.gov/frrs/regulations/section-6-disclosure-requirements-for-lender-paid-mortgage-insurance.htm">Federal Reserve’s lender-paid mortgage insurance disclosure rules</a>.</p>
                     </div>
 
                     <h2 className="text-3xl font-bold mt-16 mb-6 text-navy-900 flex items-center gap-3">

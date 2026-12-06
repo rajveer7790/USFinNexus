@@ -56,7 +56,7 @@ export const INDEX_SPOTLIGHT: Record<string, string[]> = {
     [B('loan-estimate-comparison-checklist-2026')]: [B('lender-quote-vs-online-calculator'), B('mortgage-points-buydown-calculator')],
     [B('mortgage-broker-fees')]: [B('lender-quote-vs-online-calculator'), B('assumable-mortgages-2026-strategy')],
     [B('excess-seller-credits-what-to-do-2026')]: [B('mortgage-points-buydown-calculator')],
-    [B('mortgage-recast-vs-refinance-2026')]: [B('should-i-refinance-2026'), B('pay-off-mortgage-early-strategy')],
+    [B('mortgage-recast-vs-refinance')]: [B('should-i-refinance-2026'), B('pay-off-mortgage-early-strategy')],
     [B('529-to-roth-ira-rollover-rules')]: [B('roth-ira-vs-401k-comparison-2026'), B('mega-backdoor-roth-ira-guide-2026')],
     [B('roth-conversion-tax-planning-2026')]: [B('mega-backdoor-roth-ira-guide-2026'), B('roth-ira-vs-401k-comparison-2026')],
     [B('tax-loss-harvesting-wash-sale-2026')]: [B('tax-loss-harvesting-calculator-strategy'), B('dividend-vs-growth-investing-2026')],

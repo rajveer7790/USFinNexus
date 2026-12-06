@@ -569,7 +569,7 @@ export default function MortgageCalculator({
                                     {summary.loanAmount > US_MORTGAGE_CONSTANTS.CONFORMING_LOAN_LIMIT && (
                                         <div className="mt-4 p-3 rounded-xl border border-amber-200 bg-amber-50">
                                             <p className="text-xs text-amber-800">
-                                                <strong>⚠️ Jumbo Loan:</strong> Loan amount {formatCurrency(summary.loanAmount)} exceeds the 2026 conforming loan limit of $832,750. Jumbo loans typically require higher credit scores and larger down payments.
+                                                <strong>Above the 2026 one-unit baseline:</strong> The loan amount {formatCurrency(summary.loanAmount)} exceeds $832,750. The conforming limit depends on the county and unit count. Check the <a href="https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-values-for-2026" className="underline">FHFA county limits</a> before classifying the loan.
                                             </p>
                                         </div>
                                     )}
@@ -582,17 +582,14 @@ export default function MortgageCalculator({
                                                 {summary.loanAmount <= US_MORTGAGE_CONSTANTS.FHA_FLOOR && summary.downPaymentPercent >= 3.5 ? <span className="text-green-600 font-bold">Compare FHA costs</span> : <span className="text-gray-500 font-bold">Check county limits</span>}
                                             </h3>
                                             <p className="text-xs text-gray-500">
-                                                FHA loans require 3.5% down and loan amounts under the floor. {summary.downPaymentPercent < 3.5 ? 'Increase down payment to 3.5%.' : ''}
+                                                FHA loan limits vary by county and property unit count. The floor is the lowest published area limit. Down payment and borrower eligibility depend on your loan and lender.
                                             </p>
                                         </div>
 
-                                        {/* VA Badge */}
-                                        <div className={`p-3 rounded-xl border ${summary.loanAmount <= US_MORTGAGE_CONSTANTS.VA_BASELINE ? 'border-blue-300 bg-blue-50' : 'border-gray-200 bg-gray-50'}`}>
-                                            <h3 className="text-xs font-bold mb-1 flex items-center gap-1">
-                                                {summary.loanAmount <= US_MORTGAGE_CONSTANTS.VA_BASELINE ? <span className="text-blue-600 font-bold">🎖️ VA Loan Eligible</span> : <span className="text-gray-500 font-bold">❌ VA Loan Ineligible</span>}
-                                            </h3>
+                                        <div className="rounded-xl border border-gray-200 bg-gray-50 p-3">
+                                            <h3 className="mb-1 text-xs font-bold">Check VA entitlement</h3>
                                             <p className="text-xs text-gray-500">
-                                                For eligible veterans, 0% down is allowed up to baseline.
+                                                Eligible borrowers with full entitlement have no VA county loan limit. With remaining entitlement, county limits can affect the guaranty and down payment. Check the <a href="https://www.va.gov/housing-assistance/home-loans/loan-limits/" className="underline">VA entitlement rules</a> and confirm lender approval separately.
                                             </p>
                                         </div>
                                     </div>
