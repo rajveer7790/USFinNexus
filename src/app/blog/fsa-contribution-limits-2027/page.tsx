@@ -24,14 +24,14 @@ export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', locale: 'en_US', title, description, url, siteName: 'USFinNexus', publishedTime: date, modifiedTime: date, images: [{ url: image, width: 1200, height: 630, alt }] },
+  openGraph: { type: 'article', locale: 'en_US', title, description, url, siteName: 'USFinNexus', publishedTime: date, modifiedTime: '2026-12-06', images: [{ url: image, width: 1200, height: 630, alt }] },
   twitter: { card: 'summary_large_image', title, description, images: [{ url: image, alt }] },
 };
 
 export default function FsaContributionLimits2027Page() {
   return (
     <>
-      <ArticleSchema title={title} description={description} url={url} image={image} datePublished={date} dateModified={date} authorName="USFinNexus Editorial Team" keywords={['FSA contribution limit 2027', '2027 Health FSA limit', 'FSA carryover 2027', 'flexible spending account limit 2027']} />
+      <ArticleSchema title={title} description={description} url={url} image={image} datePublished={date} dateModified="2026-12-06" authorName="USFinNexus Editorial Team" keywords={['FSA contribution limit 2027', '2027 Health FSA limit', 'FSA carryover 2027', 'flexible spending account limit 2027']} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((faq) => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) }) }} />
       <div className="max-w-4xl mx-auto py-7 sm:py-9">
         <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/fsa-contribution-limits-2027' }]} />
@@ -84,7 +84,12 @@ export default function FsaContributionLimits2027Page() {
           <p><a href="https://www.irs.gov/publications/p969">IRS Publication 969</a> explains that a Health FSA may instead provide a grace period of up to two and a half months after the end of the plan year for incurring eligible expenses. A plan generally cannot offer both a Health FSA carryover and a grace period for the same year.</p>
           <p>A runout period is only extra time to submit evidence for expenses incurred during the permitted service period. It does not move the service date. For example, a plan might require treatment by December 31 but allow claims through March 31. Buying an eligible item in February would not become a prior-year expense merely because the claims portal remains open.</p>
 
-          <h2 id="expenses">Which expenses can a Health FSA reimburse?</h2>
+          <div className="overflow-x-auto"><table><caption>Which Health FSA date controls?</caption><thead><tr><th scope="col">Plan feature</th><th scope="col">What it changes</th><th scope="col">What to verify</th></tr></thead><tbody>
+            <tr><th scope="row">Carryover</th><td>Makes some unused funds available in the next plan year.</td><td>Plan cap and when that balance becomes available.</td></tr>
+            <tr><th scope="row">Grace period</th><td>Extends the date to incur eligible expenses if adopted.</td><td>Last service date; up to 2½ months after plan-year end.</td></tr>
+            <tr><th scope="row">Runout period</th><td>Extends the time to submit claims, not the date to incur expenses.</td><td>Final claim-submission date and documentation.</td></tr>
+          </tbody></table></div>
+        <h2 id="expenses">Which expenses can a Health FSA reimburse?</h2>
           <p>Health FSAs commonly reimburse unreimbursed expenses that qualify as medical care, such as deductibles, copays, coinsurance, prescriptions, insulin, many over-the-counter medicines, menstrual-care products, dental treatment, eye exams, eyeglasses, contact lenses and certain medical equipment. The exact process and required documentation come from the plan administrator.</p>
           <p>General wellness purchases are not automatically medical care. Some services require a letter of medical necessity, and purely cosmetic procedures are generally ineligible. Health-insurance premiums are generally not reimbursable from a Health FSA. An expense cannot be reimbursed twice by insurance, an HSA, another FSA or another plan, and a tax-free reimbursed amount cannot also become an itemized medical deduction.</p>
           <p>The IRS <a href="https://www.irs.gov/individuals/frequently-asked-questions-about-medical-expenses-related-to-nutrition-wellness-and-general-health">medical-expense FAQ</a> distinguishes medical care from expenses that merely support general health. Save itemized receipts and explanations of benefits even when a payment card initially approves the transaction; card approval is not always final substantiation.</p>

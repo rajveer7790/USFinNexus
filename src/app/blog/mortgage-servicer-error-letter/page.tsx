@@ -20,13 +20,13 @@ export const metadata: Metadata = {
   title: 'Mortgage Servicer Error Letter: Regulation X Guide',
   description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-26', modifiedTime: '2026-10-26', images: [{ url: image, width: 1200, height: 630, alt: 'Homeowner comparing a mortgage statement with a written servicing dispute' }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-26', modifiedTime: '2026-12-06', images: [{ url: image, width: 1200, height: 630, alt: 'Homeowner comparing a mortgage statement with a written servicing dispute' }] },
   twitter: { card: 'summary_large_image', title, description, images: [image] },
 };
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-26" dateModified="2026-10-26" authorName="USFinNexus Editorial Team" keywords={['mortgage servicer error letter', 'notice of error mortgage', 'Regulation X mortgage dispute', 'request for information mortgage servicer']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-26" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" keywords={['mortgage servicer error letter', 'notice of error mortgage', 'Regulation X mortgage dispute', 'request for information mortgage servicer']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <main className="mx-auto max-w-4xl px-4 py-8">
       <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/mortgage-servicer-error-letter' }]} />
@@ -71,12 +71,17 @@ export default function Page() {
         <p>Write in your own words. A useful opening is: “I am writing about mortgage loan [masked identifier] for [property address]. I believe the following servicing error occurred.” Then state one numbered error per paragraph. Follow each with the supporting exhibit and requested correction.</p>
         <p>For an information request, identify the record rather than asking for “everything.” Examples include a complete payment transaction history for a stated period, an explanation of suspense-account activity, the escrow disbursement ledger, or the identity and contact information of the loan owner or assignee. Overbroad or repetitive requests can delay useful answers and may fall within rule exceptions.</p>
 
+        <h3>Copyable example: accepted payment not applied</h3>
+        <blockquote>On May 5, your records show receipt of my $2,150 mortgage payment for the May installment (Exhibit A, confirmation). The May statement shows it in suspense and lists the installment unpaid (Exhibit B). Please investigate how the payment was applied under my loan terms, correct any inaccurate entry or resulting fee, and send the written result and updated transaction history to [mailing address].</blockquote>
+        <p>Replace the fictional dates and amount with your records. Attach only relevant copies, and use the designated notice-of-error address if your servicer lists one.</p>
         <h2>Federal response timeline</h2>
         <div className="overflow-x-auto"><table><thead><tr><th scope="col">Milestone</th><th scope="col">Common federal period</th><th scope="col">Key qualification</th></tr></thead><tbody>
           <tr><th scope="row">Written acknowledgment</th><td>5 days</td><td>Excludes legal public holidays, Saturdays and Sundays</td></tr>
           <tr><th scope="row">Loan owner/assignee information</th><td>10 days</td><td>Applies to that specific information request</td></tr>
           <tr><th scope="row">Many error or information responses</th><td>30 days</td><td>Same excluded-day convention</td></tr>
-          <tr><th scope="row">Possible extension</th><td>Additional 15 days</td><td>Written extension notice and reasons generally required</td></tr>
+          <tr><th scope="row">Wrong payoff balance</th><td>7 days</td><td>Notice of an error in a payoff balance request; the ordinary extension does not apply.</td></tr>
+          <tr><th scope="row">Covered foreclosure notice, judgment or sale errors</th><td>Before sale or within 30 days, whichever is earlier</td><td>Affected notices received seven or fewer days before sale have special rules; seek qualified help promptly.</td></tr>
+          <tr><th scope="row">Possible extension</th><td>Additional 15 days</td><td>Only when permitted, with timely written notice and reasons. See <a href="https://www.consumerfinance.gov/rules-policy/regulations/1024/35/">Regulation X §1024.35(e)–(f)</a>.</td></tr>
         </tbody></table></div>
         <p>Some categories use different periods, and a servicer can avoid a separate acknowledgment by resolving and responding within the initial period. Count from receipt, not from when you started drafting. Delivery tracking helps establish that date but does not prove the contents; keep a complete copy of the signed package and its enclosure list.</p>
 

@@ -18,13 +18,13 @@ const faqs = [
 
 export const metadata: Metadata = completeEditorialMetadata({
   title, description, alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-12-01', modifiedTime: '2026-12-01', siteName: 'USFinNexus', images: [{ url: image, width: 1200, height: 630, alt }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-12-01', modifiedTime: '2026-12-06', siteName: 'USFinNexus', images: [{ url: image, width: 1200, height: 630, alt }] },
   twitter: { card: 'summary_large_image', title, description, images: [{ url: image, alt }] },
 });
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-12-01" dateModified="2026-12-01" authorName="USFinNexus Editorial Team" keywords={['401(k) contribution per paycheck', '401(k) payroll election', '2027 401(k) contribution limit']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-12-01" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" keywords={['401(k) contribution per paycheck', '401(k) payroll election', '2027 401(k) contribution limit']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <div className="mx-auto max-w-4xl px-4 py-8">
       <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/401k-contribution-per-paycheck' }]} />
@@ -61,6 +61,7 @@ export default function Page() {
         <p>When two jobs contribute to the same employee deferral limit, the new payroll system may only know what you contributed at the new job. Keep your final pay stub from the old employer and reconcile the employee traditional and Roth totals. The <a href="https://www.irs.gov/retirement-plans/how-much-salary-can-you-defer-if-youre-eligible-for-more-than-one-retirement-plan">IRS guidance on participating in more than one plan</a> explains which deferrals are combined and how to address excess contributions. For a practical check, write down your prior deferrals, the amount already taken at the new job and your projected deductions before approving the election.</p>
         <h3>Ask whether employer match follows each paycheck</h3>
         <p>A large early deduction can meet your annual savings target before the final paycheck. It may also leave later paychecks without employee contributions, which can reduce employer match in plans that calculate it each pay period. Ask whether the plan recalculates matching contributions at year-end and which conditions you must meet. Our <Link href="/blog/401k-true-up-match-2026">guide to 401(k) match true-ups</Link> shows what to look for in your plan documents. Check the match calculation separately from the account balance or vesting schedule.</p>
+        <p><strong>Illustration with no true-up:</strong> With $4,000 of eligible pay per check and a dollar-for-dollar match on the first 4%, the maximum match is $160 per covered check. If you stop contributing after check 20 of 26, you could miss $960 of match on the last six checks. This assumes no year-end true-up and that you otherwise qualify for the match.</p>
         <h3>Plan for a check with unusually low eligible pay</h3>
         <p>Suppose your pay varies between $2,500 and $4,000 and you want to average $350 per check. A 10% election would contribute $250 on the smaller check and $400 on the larger one. A $350 flat election would equal 14% on the smaller check and 8.75% on the larger one. If each check occurs once, the percentage election puts away $650 across the pair and the flat election puts away $700. The choice matters most when cash is tight on smaller checks or when eligible compensation varies across seasons.</p>
         <p>Write out the pay dates and the minimum take-home amount you need on each before choosing an election. Then mark months with unusual earnings or larger expenses. If your hours are unpredictable, use your recent lower-pay checks to test the proposed amount, and check whether the plan constrains fixed-dollar deductions. A schedule you can keep through a slow month can be easier to manage than frequent changes that arrive after payroll closes.</p>

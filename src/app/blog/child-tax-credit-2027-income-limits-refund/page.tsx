@@ -22,13 +22,13 @@ const faqs = [
 
 export const metadata: Metadata = completeEditorialMetadata({
   title, description, alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, siteName: 'USFinNexus', publishedTime: '2026-11-07', modifiedTime: '2026-11-07', images: [{ url: image, width: 1200, height: 630, alt: 'American family organizing household tax records for the 2027 Child Tax Credit' }] },
+  openGraph: { type: 'article', title, description, url, siteName: 'USFinNexus', publishedTime: '2026-11-07', modifiedTime: '2026-12-06', images: [{ url: image, width: 1200, height: 630, alt: 'American family organizing household tax records for the 2027 Child Tax Credit' }] },
   twitter: { card: 'summary_large_image', title, description, images: [image] },
 });
 
 export default function ChildTaxCredit2027Page() {
   return <main id="main-content" className="mx-auto max-w-5xl px-4 py-8 sm:px-6">
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-11-07" dateModified="2026-11-07" authorName="USFinNexus Editorial Team" keywords={['2027 child tax credit', 'child tax credit 2027 income limit', 'additional child tax credit 2027', '$2300 child tax credit', '2027 tax refund']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-11-07" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" keywords={['2027 child tax credit', 'child tax credit 2027 income limit', 'additional child tax credit 2027', '$2300 child tax credit', '2027 tax refund']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/child-tax-credit-2027-income-limits-refund' }]} />
     <article>
@@ -60,6 +60,7 @@ export default function ChildTaxCredit2027Page() {
         <p>For example, one qualifying child and $10,000 of earned income produces a preliminary earned-income amount of $1,125: 15% of the $7,500 above the threshold. That is below the $1,800 per-child cap. This illustration does not account for every Schedule 8812 rule, tax liability, phaseout or the alternative calculation that may apply to families with three or more qualifying children.</p>
         <p>A taxpayer with no federal income tax liability is therefore not automatically entitled to the full $2,300. Conversely, withholding and refundable credits can cause a refund even after the nonrefundable credit reduces tax. Keep the credit calculation separate from the refund calculation.</p>
 
+        <p><strong>Illustration: why the caps are not a refund quote.</strong> Assume one qualifying child, $10,000 of earned income, no tax liability available for the nonrefundable credit, and all applicable eligibility requirements met. The overall per-child credit cap is $2,300 and the refundable ceiling is $1,800. Under the regular earned-income calculation, 15% × ($10,000 − $2,500) is $1,125, below both caps. The example’s potential ACTC is $1,125, not $1,800 or $2,300. Use the applicable year’s <a href="https://www.irs.gov/forms-pubs/about-schedule-8812-form-1040">Schedule 8812</a> when filing.</p>
         <h2>Identification-number rules can determine eligibility</h2>
         <p>The Internal Revenue Code requires a qualifying Social Security number for the child, issued by the due date of the return and meeting the statute’s citizenship or work-authorization conditions. Current law also requires the taxpayer—or at least one spouse on a joint return—to include a qualifying Social Security number. An ITIN for the child does not satisfy the CTC child-SSN requirement.</p>
         <p>A dependent who does not qualify for the Child Tax Credit may sometimes qualify for the nonrefundable Credit for Other Dependents, but that credit has separate rules and a $500 maximum under current law. Do not claim both credits for the same dependent.</p>

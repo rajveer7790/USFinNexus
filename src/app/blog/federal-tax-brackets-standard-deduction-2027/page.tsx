@@ -38,7 +38,7 @@ const separate = [
 
 export const metadata: Metadata = completeEditorialMetadata({
   title, description, alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-11-06', modifiedTime: '2026-11-29', siteName: 'USFinNexus', images: [{ url: image, width: 1200, height: 630, alt: 'Taxpayer reviewing a 2027 federal tax bracket planning worksheet' }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-11-06', modifiedTime: '2026-12-06', siteName: 'USFinNexus', images: [{ url: image, width: 1200, height: 630, alt: 'Taxpayer reviewing a 2027 federal tax bracket planning worksheet' }] },
   twitter: { card: 'summary_large_image', title, description, images: [image] },
 });
 
@@ -48,7 +48,7 @@ function BracketTable({ rows, label }: { rows: string[][]; label: string }) {
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-11-06" dateModified="2026-11-29" authorName="USFinNexus Editorial Team" keywords={['2027 tax brackets', '2027 standard deduction', 'federal tax brackets 2027', 'IRS tax inflation adjustments 2027', '2027 tax rates']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-11-06" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" keywords={['2027 tax brackets', '2027 standard deduction', 'federal tax brackets 2027', 'IRS tax inflation adjustments 2027', '2027 tax rates']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <main className="mx-auto max-w-4xl px-4 py-8">
       <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/federal-tax-brackets-standard-deduction-2027' }]} />
@@ -60,6 +60,8 @@ export default function Page() {
 
         <aside className="not-prose my-8 rounded-2xl border border-blue-200 bg-blue-50 p-5 text-sm leading-6 text-blue-950"><strong>Bracket tables use taxable income—not salary or gross income.</strong> Taxable income is calculated after applicable adjustments and deductions. Credits are generally applied later, so a bracket alone cannot predict a refund.</aside>
 
+        <p><strong>Filing-year check:</strong> These brackets are for tax year 2027, generally filed in 2028. For a typical return filed in 2027 reporting 2026 income, use the <Link href="/blog/2026-federal-tax-brackets-standard-deduction">2026 tax brackets and deduction</Link>.</p>
+        <nav aria-label="2027 tax brackets by filing status"><a href="#brackets-single">Single</a> · <a href="#brackets-joint">Married filing jointly</a> · <a href="#brackets-head">Head of household</a> · <a href="#brackets-separate">Married filing separately</a></nav>
         <h2>Official 2027 standard deduction amounts</h2>
         <div className="overflow-x-auto"><table><thead><tr><th scope="col">Filing status</th><th scope="col">2027 standard deduction</th><th scope="col">Change from 2026</th></tr></thead><tbody>
           <tr><th scope="row">Single</th><td>$16,600</td><td>+$500</td></tr>
@@ -72,13 +74,13 @@ export default function Page() {
 
         <h2>2027 federal income tax brackets</h2>
         <p>The ranges below come from IRS Revenue Procedure 2026-35. Each table shows taxable income. The upper endpoint is shown in reader-friendly whole-dollar ranges; the legal calculation uses “over” and “not over” language.</p>
-        <h3>Single filers</h3>
+        <h3 id="brackets-single">Single filers</h3>
         <BracketTable rows={single} label="2027 brackets for single filers" />
-        <h3>Married filing jointly and qualifying surviving spouses</h3>
+        <h3 id="brackets-joint">Married filing jointly and qualifying surviving spouses</h3>
         <BracketTable rows={joint} label="2027 brackets for joint filers" />
-        <h3>Heads of household</h3>
+        <h3 id="brackets-head">Heads of household</h3>
         <BracketTable rows={head} label="2027 brackets for heads of household" />
-        <h3>Married filing separately</h3>
+        <h3 id="brackets-separate">Married filing separately</h3>
         <BracketTable rows={separate} label="2027 brackets for separate filers" />
 
         <h2>How marginal brackets actually work</h2>
@@ -95,6 +97,8 @@ export default function Page() {
         <p>At $70,000, subtract the $16,100 standard deduction in 2026 and $16,600 in 2027. That gives taxable income of $53,900 and $53,400, respectively. In 2026, tax the first $12,400 at 10%, the next $38,000 at 12%, and the remaining $3,500 at 22%. For 2027 the corresponding slices are $12,800, $39,225 and $1,375. See the <a href="https://www.irs.gov/newsroom/working-families-tax-cuts-individuals-and-workers">IRS 2026 thresholds</a> and the <a href="https://www.irs.gov/irb/2026-48_irb">IRS bulletin with the 2027 rate schedules</a>.</p>
         <p>Your paycheck and refund can change by different amounts. Compare projected annual liability with projected withholding and other tax payments. When filing in 2027 for tax year 2026, use the 2026 rules and the <Link href="/blog/2026-schedule-1a-filing-checklist">2026 filing records checklist</Link> if you are reviewing potential additional deductions. Use the <Link href="/calculators/income-tax">federal income tax calculator</Link> for supported tax years and review which deductions it includes before comparing results.</p>
 
+        <h3>Worked example: head of household with $70,000 of wages</h3>
+        <p>Assume the filer qualifies for head-of-household status, takes the $24,925 standard deduction, and has no other income or adjustments. Taxable income is $45,075. The first $18,250 is taxed at 10% ($1,825); the next $26,825 at 12% ($3,219). The marginal-rate estimate is <strong>$5,044 before credits</strong>. The filed result may differ from the estimate because of tax-table rounding and individual facts.</p>
         <h2>Why the 2027 thresholds moved—and what that means</h2>
         <p>The IRS adjusts many dollar limits for inflation each year. A higher bracket threshold does not mean Congress created a new tax rate, and it does not guarantee that every household&apos;s tax bill will fall. It means more taxable income can fit inside each existing band before the next marginal rate begins. A worker whose pay rises roughly with inflation may therefore avoid a purely inflation-driven jump into a higher band, a result sometimes described as reducing “bracket creep.”</p>
         <p>Your year-over-year result still depends on much more than the table. A raise, bonus, capital gain, retirement distribution, filing-status change, expiring credit, larger deduction or self-employment income can outweigh the inflation adjustment. Compare 2026 and 2027 using the same household assumptions before treating the difference as tax savings. Also separate ordinary income from long-term capital gains and qualified dividends, because those categories can use different rate schedules.</p>

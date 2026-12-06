@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useMemo, useDeferredValue, useTransition } from 'react';
+import React, { useState, useMemo, useEffect, useDeferredValue, useTransition } from 'react';
 import dynamic from 'next/dynamic';
 import { Loader2, TrendingDown, Info, MapPin } from 'lucide-react';
 
@@ -26,13 +26,14 @@ const MortgageCharts = dynamic(() => import('./MortgageCharts'), {
 import {
     calcMortgageSummary, calcAmortization, calcYearlyAmortization,
     formatCurrency, formatPercent, formatMonthYear,
-    type MortgageSummary, type AmortizationRow, US_MORTGAGE_CONSTANTS,
+    type MortgageSummary, type AmortizationRow,
 } from '@/lib/formulas';
 import { calcPMIRate } from '@/lib/formulas';
 import { getTaxEstimate, lookupMortgageZip } from '@/lib/taxEstimates';
 import { PMMS } from '@/lib/market-data';
 import DisclaimerBanner from '@/components/DisclaimerBanner';
 import DownloadButtons from '@/components/DownloadButtons';
+import { readMortgageShare } from './mortgageShare';
 
 const LOAN_TERMS = [10, 15, 20, 30];
 
@@ -88,6 +89,29 @@ export default function MortgageCalculator({
     const switchTab = (t: TabKey) => startTabTransition(() => setTab(t));
     const [showYearly, setShowYearly] = useState(true);
     const [amortFilter, setAmortFilter] = useState('all');
+
+    // Restore shared inputs after the static page hydrates. The URL only carries
+    // numerical assumptions, not ZIP or any lender/borrower eligibility data.
+    useEffect(() => {
+        const shared = readMortgageShare(new URLSearchParams(window.location.search));
+        if (!shared) return;
+        setHomePrice(shared.hp);
+        setDownDollar(shared.dd);
+        setDownPct(+(shared.dd / shared.hp * 100).toFixed(2));
+        setRate(shared.r);
+        if (LOAN_TERMS.includes(shared.t)) {
+            setTerm(shared.t);
+            setCustomTerm('');
+        } else {
+            setCustomTerm(String(shared.t));
+        }
+        if (shared.pt !== undefined) setPropTax(shared.pt);
+        if (shared.ins !== undefined) setInsurance(shared.ins);
+        if (shared.hoa !== undefined) setHoa(shared.hoa);
+        if (shared.em !== undefined) setExtraMonthly(shared.em);
+        if (shared.pmi !== undefined) setPmiOverride(shared.pmi);
+        setBiWeekly(shared.bw);
+    }, []);
 
     // Sync down payment ↔ percent
     const syncFromDollar = (val: number) => {
@@ -185,6 +209,7 @@ export default function MortgageCalculator({
     const formState = {
         hp: homePrice, dd: downDollar, r: rate, t: loanTermYears,
         pt: propTax, ins: insurance, hoa, em: extraMonthly,
+        bw: biWeekly, pmi: pmiOverride ?? '',
     };
 
     return (
@@ -556,7 +581,7 @@ export default function MortgageCalculator({
                                             ['Total Payments', formatCurrency(summary.totalPayments)],
                                             ['Total Interest', formatCurrency(summary.totalInterest)],
                                             ['Payoff Date', formatMonthYear(summary.payoffDate)],
-                                            ['Loan Category', summary.loanType.replace('_', ' ').toUpperCase()],
+                                            ['Loan eligibility', 'Not assessed'],
                                         ].map(([label, value]) => (
                                             <div key={String(label)} className="glass-panel p-3 text-center">
                                                 <p className="text-xs mb-1 text-gray-500 capitalize">{label}</p>
@@ -565,31 +590,23 @@ export default function MortgageCalculator({
                                         ))}
                                     </div>
 
-                                    {/* Conforming limit notice */}
-                                    {summary.loanAmount > US_MORTGAGE_CONSTANTS.CONFORMING_LOAN_LIMIT && (
-                                        <div className="mt-4 p-3 rounded-xl border border-amber-200 bg-amber-50">
-                                            <p className="text-xs text-amber-800">
-                                                <strong>Above the 2026 one-unit baseline:</strong> The loan amount {formatCurrency(summary.loanAmount)} exceeds $832,750. The conforming limit depends on the county and unit count. Check the <a href="https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-values-for-2026" className="underline">FHFA county limits</a> before classifying the loan.
-                                            </p>
-                                        </div>
-                                    )}
-
-                                    {/* Extended Badges Section */}
-                                    <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
-                                        {/* FHA Badge */}
-                                        <div className={`p-3 rounded-xl border ${summary.loanAmount <= US_MORTGAGE_CONSTANTS.FHA_FLOOR && summary.downPaymentPercent >= 3.5 ? 'border-green-300 bg-green-50' : 'border-gray-200 bg-gray-50'}`}>
-                                            <h3 className="text-xs font-bold mb-1 flex items-center gap-1">
-                                                {summary.loanAmount <= US_MORTGAGE_CONSTANTS.FHA_FLOOR && summary.downPaymentPercent >= 3.5 ? <span className="text-green-600 font-bold">Compare FHA costs</span> : <span className="text-gray-500 font-bold">Check county limits</span>}
-                                            </h3>
-                                            <p className="text-xs text-gray-500">
-                                                FHA loan limits vary by county and property unit count. The floor is the lowest published area limit. Down payment and borrower eligibility depend on your loan and lender.
-                                            </p>
-                                        </div>
-
+                                    <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-3">
                                         <div className="rounded-xl border border-gray-200 bg-gray-50 p-3">
-                                            <h3 className="mb-1 text-xs font-bold">Check VA entitlement</h3>
-                                            <p className="text-xs text-gray-500">
-                                                Eligible borrowers with full entitlement have no VA county loan limit. With remaining entitlement, county limits can affect the guaranty and down payment. Check the <a href="https://www.va.gov/housing-assistance/home-loans/loan-limits/" className="underline">VA entitlement rules</a> and confirm lender approval separately.
+                                            <h3 className="mb-1 text-xs font-bold text-gray-700">Conventional loan limits</h3>
+                                            <p className="text-xs text-gray-600">
+                                                An amount above the national baseline may still be conforming in a high-cost area. Check the <a className="font-semibold text-blue-700 underline" href="https://www.fhfa.gov/data/conforming-loan-limit">FHFA limit for your county, year and property size</a>.
+                                            </p>
+                                        </div>
+                                        <div className="rounded-xl border border-gray-200 bg-gray-50 p-3">
+                                            <h3 className="mb-1 text-xs font-bold text-gray-700">FHA loan limits</h3>
+                                            <p className="text-xs text-gray-600">
+                                                The national floor is the limit in lower-cost areas, not a national maximum. Check the <a className="font-semibold text-blue-700 underline" href="https://entp.hud.gov/idapp/html/hicostlook.cfm">HUD limit for your county, year and unit count</a>. Down payment and approval depend on qualification.
+                                            </p>
+                                        </div>
+                                        <div className="rounded-xl border border-gray-200 bg-gray-50 p-3">
+                                            <h3 className="mb-1 text-xs font-bold text-gray-700">VA loan entitlement</h3>
+                                            <p className="text-xs text-gray-600">
+                                                Full entitlement has no VA loan limit, subject to lender approval and appraisal. With remaining entitlement, the county limit and entitlement already used can affect the down payment. Review <a className="font-semibold text-blue-700 underline" href="https://www.va.gov/housing-assistance/home-loans/loan-limits/">VA entitlement and loan limits</a>.
                                             </p>
                                         </div>
                                     </div>

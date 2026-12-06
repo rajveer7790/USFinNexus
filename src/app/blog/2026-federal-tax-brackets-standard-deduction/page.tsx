@@ -20,7 +20,7 @@ export const metadata: Metadata = completeEditorialMetadata({
         description: 'IRS-verified 2026 tax brackets, standard deductions, examples and planning guidance for U.S. taxpayers.',
         url: URL,
         publishedTime: '2026-08-02',
-        modifiedTime: '2026-08-02',
+        modifiedTime: '2026-12-06',
         images: [{ url: IMAGE, width: 1200, height: 630, alt: 'American couple calculating their 2026 federal income tax at a home office desk' }],
     },
     twitter: {
@@ -66,7 +66,7 @@ export default function FederalTaxBrackets2026Page() {
                 description="An IRS-sourced guide to 2026 ordinary income tax brackets, standard deductions, marginal-rate math and withholding planning."
                 url={URL}
                 datePublished="2026-08-02"
-                dateModified="2026-08-02"
+                dateModified="2026-12-06"
                 authorName="USFinNexus Editorial Team"
                 image={IMAGE}
                 keywords={[
@@ -178,7 +178,16 @@ export default function FederalTaxBrackets2026Page() {
                     <p>For eligible heads of household, the 10% bracket ends at $17,700; the 12% bracket ends at $67,450; the 22% bracket ends at $105,700; the 24% bracket ends at $201,750; the 32% bracket ends at $256,200; and the 35% bracket ends at $640,600. Taxable income above $640,600 falls in the 37% bracket.</p>
                     <p>Head-of-household status is not simply an option for any unmarried parent. A taxpayer must satisfy marital-status, qualifying-person, household-cost and other federal rules. Custody agreements and dependency releases do not automatically transfer every filing-status benefit.</p>
 
-                    <h2>Marginal tax rate versus effective tax rate</h2>
+                    <h2>2026 federal tax brackets for married filing separately</h2>
+                    <p>The <a href="https://www.irs.gov/irb/2025-45_IRB">IRS 2026 rate schedule</a> sets the following thresholds per separate return. Do not use the single-filer top threshold: the 37% married-filing-separately bracket starts above $384,350 of taxable income.</p>
+                    <div className="overflow-x-auto"><table><thead><tr><th scope="col">Marginal rate</th><th scope="col">2026 taxable income</th></tr></thead><tbody>
+                      <tr><th scope="row">10%</th><td>Up to $12,400</td></tr><tr><th scope="row">12%</th><td>Over $12,400 to $50,400</td></tr>
+                      <tr><th scope="row">22%</th><td>Over $50,400 to $105,700</td></tr><tr><th scope="row">24%</th><td>Over $105,700 to $201,775</td></tr>
+                      <tr><th scope="row">32%</th><td>Over $201,775 to $256,225</td></tr><tr><th scope="row">35%</th><td>Over $256,225 to $384,350</td></tr>
+                      <tr><th scope="row">37%</th><td>Over $384,350</td></tr>
+                    </tbody></table></div>
+                    <p>For income received in tax year 2027, use the <Link href="/blog/federal-tax-brackets-standard-deduction-2027">2027 brackets and deduction guide</Link> instead.</p>
+        <h2>Marginal tax rate versus effective tax rate</h2>
                     <p>Your marginal rate is the rate applied to the next dollar of ordinary taxable income, assuming no other interaction. Your effective rate is total federal income tax divided by an income measure. Because the brackets are layered, the effective rate is normally lower than the top marginal rate shown on the return.</p>
                     <p><strong>Example:</strong> A single taxpayer has $80,000 of 2026 taxable income after deductions. The first $12,400 is taxed at 10%, the next $38,000—from $12,400 to $50,400—is taxed at 12%, and the remaining $29,600 is taxed at 22%. The preliminary ordinary-income tax is $1,240 + $4,560 + $6,512 = $12,312 before credits, additional taxes or preferential-rate income.</p>
                     <p>The taxpayer&apos;s marginal rate is 22%, but $12,312 divided by $80,000 is about 15.4%. A raise that adds another $1,000 of taxable income would generally add about $220 of ordinary federal income tax at that point—not cause all $81,000 to be taxed at 22%.</p>

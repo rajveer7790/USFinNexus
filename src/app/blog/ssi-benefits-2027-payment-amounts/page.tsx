@@ -21,13 +21,13 @@ const faqs = [
 
 export const metadata: Metadata = completeEditorialMetadata({
   title, description, alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-11-05', modifiedTime: '2026-11-05', siteName: 'USFinNexus', images: [{ url: image, width: 1200, height: 630, alt: 'Older adult and caregiver reviewing a monthly SSI household budget' }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-11-05', modifiedTime: '2026-12-06', siteName: 'USFinNexus', images: [{ url: image, width: 1200, height: 630, alt: 'Older adult and caregiver reviewing a monthly SSI household budget' }] },
   twitter: { card: 'summary_large_image', title, description, images: [image] },
 });
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-11-05" dateModified="2026-11-05" authorName="USFinNexus Editorial Team" keywords={['SSI benefits 2027', 'SSI payment amount 2027', '2027 SSI increase', 'SSI resource limit 2027', 'SSI payment December 31 2026']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-11-05" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" keywords={['SSI benefits 2027', 'SSI payment amount 2027', '2027 SSI increase', 'SSI resource limit 2027', 'SSI payment December 31 2026']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <main className="mx-auto max-w-4xl px-4 py-8">
       <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/ssi-benefits-2027-payment-amounts' }]} />
@@ -39,6 +39,7 @@ export default function Page() {
 
         <aside className="not-prose my-8 rounded-2xl border border-blue-200 bg-blue-50 p-5 text-sm leading-6 text-blue-950"><strong>Maximum does not mean expected payment.</strong> SSA subtracts countable income from the applicable federal amount, and some states add a supplement. Use the personalized SSA notice for the amount that applies to you.</aside>
 
+        <p><strong>Illustration:</strong> If SSA determines that an eligible individual has $200 in countable monthly income, and no living-arrangement adjustment or state supplement applies, the federal payment would be $1,029 − $200 = $829. Do not substitute $200 of gross wages for $200 of countable income; SSA applies different exclusions before that subtraction.</p>
         <h2>Official 2027 SSI amounts</h2>
         <p>SSA calculates the new federal payment standard by increasing the prior year&apos;s unrounded annual amount by the COLA, dividing by 12 and rounding down to the next lower whole dollar. The 3.6% adjustment moves the individual maximum from $994 in 2026 to $1,029 in 2027 and the eligible-couple maximum from $1,491 to $1,544.</p>
         <div className="overflow-x-auto"><table><thead><tr><th scope="col">Recipient category</th><th scope="col">2026 maximum</th><th scope="col">2027 maximum</th><th scope="col">Monthly change</th></tr></thead><tbody>

@@ -27,7 +27,7 @@ export const metadata: Metadata = {
 };
 
 export default function Page() { return <>
-  <ArticleSchema title={title} description={description} url={url} datePublished="2026-10-13" dateModified="2026-10-13" authorName="USFinNexus Editorial Team" image={image} keywords={['is HELOC interest tax deductible 2026', 'home equity loan interest deduction', 'HELOC tax deduction rules', 'HELOC renovation interest', 'Publication 936']} />
+  <ArticleSchema title={title} description={description} url={url} datePublished="2026-10-13" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" image={image} keywords={['is HELOC interest tax deductible 2026', 'home equity loan interest deduction', 'HELOC tax deduction rules', 'HELOC renovation interest', 'Publication 936']} />
   <main className="max-w-4xl mx-auto px-4 py-8"><Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/heloc-interest-tax-deductible-2026' }]} />
     <article className="prose prose-slate max-w-none">
       <p className="text-sm font-bold uppercase tracking-wider text-blue-700">Home Equity & Taxes · Reviewed October 13, 2026</p>
@@ -74,6 +74,13 @@ export default function Page() { return <>
       <p>Publication 936 includes allocation rules for mixed-use mortgages and how principal payments are applied among debt categories. This is not a simple “75% of every payment” assumption in every year. A tax preparer may need monthly balances and draw dates.</p>
       <p>To reduce confusion, use a dedicated bank account for project funds and pay contractors directly from that account. Avoid using the HELOC card for groceries or unrelated purchases. Download the transaction history before the lender's online retention period expires.</p>
 
+      <h3>Two-draw tracing ledger</h3>
+      <p>Assume both draws are secured by the home receiving the addition. This ledger records uses of proceeds; it does not calculate the interest deduction.</p>
+      <div className="overflow-x-auto"><table><caption>Illustrative HELOC records for the tax preparer</caption><thead><tr><th scope="col">Draw</th><th scope="col">Use</th><th scope="col">Evidence</th><th scope="col">First classification</th></tr></thead><tbody>
+      <tr><th scope="row">June 12: $45,000</th><td>Pay for a qualifying addition to the securing home</td><td>Signed scope, contractor invoice and matching bank transfer</td><td>Potential home acquisition debt, subject to applicable limits and other tests</td></tr>
+      <tr><th scope="row">July 8: $15,000</th><td>Pay off personal credit card balances</td><td>Draw record and credit card payoff statement</td><td>Personal-use debt; securing it with a home does not make the interest deductible</td></tr>
+      </tbody></table></div>
+      <p>Keep the draw dates, monthly balances, principal repayments and lender interest statement together. Form 1098 alone does not establish how either draw was used. Apply the <a href="https://www.irs.gov/publications/p936">IRS Publication 936 mixed-use and debt-limit rules</a> to the supported balances, not a fixed 75% shortcut.</p>
       <h2>Records to keep for a 2026 deduction</h2>
       <ul><li>Signed HELOC agreement and closing documents showing the secured property.</li><li>Form 1098 and year-end interest statements.</li><li>Every draw date, amount and destination.</li><li>Contracts, invoices, receipts and proof of payment.</li><li>Building permits, architectural plans and inspection records.</li><li>Bank statements linking HELOC draws to project payments.</li><li>Notes separating qualifying work from repairs or personal expenses.</li><li>Prior mortgage and refinance documents needed to calculate combined debt limits.</li></ul>
       <p>Keep records with the tax return under the retention period recommended for the situation. Renovation records can also help establish home basis when the property is sold, although basis rules are separate from the interest deduction.</p>

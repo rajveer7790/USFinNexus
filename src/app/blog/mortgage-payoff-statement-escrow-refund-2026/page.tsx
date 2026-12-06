@@ -20,13 +20,13 @@ const faqs = [
 export const metadata: Metadata = {
   title: 'Mortgage Payoff Statement & Escrow Refund 2026 Checklist', description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-21', modifiedTime: '2026-10-21', images: [{ url: image, width: 1200, height: 630, alt: 'Homeowner reviewing an unbranded mortgage payoff statement with calculator and house keys' }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-21', modifiedTime: '2026-12-06', images: [{ url: image, width: 1200, height: 630, alt: 'Homeowner reviewing an unbranded mortgage payoff statement with calculator and house keys' }] },
   twitter: { card: 'summary_large_image', title, description, images: [image] },
 };
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-21" dateModified="2026-10-21" authorName="USFinNexus Editorial Team" keywords={['mortgage payoff statement', 'escrow refund after mortgage payoff', 'mortgage payoff amount', 'what happens after paying off mortgage']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-21" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" keywords={['mortgage payoff statement', 'escrow refund after mortgage payoff', 'mortgage payoff amount', 'what happens after paying off mortgage']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <main className="mx-auto max-w-4xl px-4 py-8"><Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/mortgage-payoff-statement-escrow-refund-2026' }]} />
       <article className="prose prose-slate max-w-none">
@@ -49,6 +49,8 @@ export default function Page() {
           <tr><td className="border p-3">Track lien release</td><td className="border p-3">County record and returned original documents</td><td className="border p-3">State law and local process vary</td></tr>
         </tbody></table></div>
 
+        <h3>Copy these five dates into your payoff file</h3>
+        <ol><li><strong>Request received:</strong> enter the receipt date and save the tracking or delivery record.</li><li><strong>Payoff received in full:</strong> record the servicer’s confirmed receipt and posting dates separately.</li><li><strong>Refund:</strong> start the applicable count from payment in full, not the quote or wire send date. Under <a href="https://www.consumerfinance.gov/rules-policy/regulations/1024/34/">Regulation X §1024.34(b)</a> the default rule is 20 days excluding Saturdays, Sundays and legal public holidays, with a qualifying escrow-credit exception.</li><li><strong>Lien release:</strong> note the expected local recording date, then save the recorded instrument.</li><li><strong>Next tax and insurance due dates:</strong> check directly with the billers which charges were paid and which you now handle.</li></ol>
         <h2>Step 1: request the statement for the right payoff date</h2>
         <p>Send a written request through the channel the servicer specifies. Include the loan number, property address, borrower names, requested payoff date and authorized delivery information. If a title company, attorney or refinancing lender will request it, confirm the authorization the servicer requires. Save the request and proof of receipt.</p>
         <p>Regulation Z, <a href="https://www.consumerfinance.gov/rules-policy/regulations/1026/2024-01-01/36/">12 CFR 1026.36(c)(3)</a>, requires an accurate statement of the total outstanding balance needed to pay the obligation in full as of a specified date. “Accurate” matters: compare the statement with the most recent periodic statement and ask about unfamiliar line items before sending funds.</p>
