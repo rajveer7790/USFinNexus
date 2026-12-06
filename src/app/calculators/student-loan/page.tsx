@@ -2,8 +2,6 @@ import CalculatorGuide from '@/components/seo/CalculatorGuide';
 import CalculatorBenchmarks from '@/components/CalculatorBenchmarks';
 import type { Metadata } from 'next';
 import ContextualInternalLinks from '@/components/ContextualInternalLinks';
-import nextDynamic from 'next/dynamic';
-import CalculatorSkeleton from '@/components/ui/CalculatorSkeleton';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import WebApplicationSchema from '@/components/WebApplicationSchema';
 import SemrushIntentSection from '@/components/seo/SemrushIntentSection';
@@ -23,7 +21,7 @@ export const metadata: Metadata = {
     openGraph: {
         type: 'website',
         title: 'Student Loan Calculator: Monthly Payment & Interest',
-        description: 'See your exact student loan payoff date and how much extra payments save. Free calculator with PDF export.',
+        description: 'Estimate your payoff date and how extra payments can affect total interest.',
         url: 'https://usfinnexus.com/calculators/student-loan',
         images: [{ url: 'https://usfinnexus.com/images/og/student-loan.webp', width: 1200, height: 630, alt: 'Student Loan Calculator' }],
     },
@@ -38,15 +36,15 @@ export const metadata: Metadata = {
 const STUDENT_LOAN_FAQS = [
     {
         question: 'How exactly do extra payments work?',
-        answer: 'When you make an extra payment on a student loan, the entire extra amount goes directly to reducing the principal balance. This bypasses the interest schedule entirely, which means you will pay less total interest over the life of the loan and reach a $0 balance years ahead of schedule.',
+        answer: 'Payments typically cover accrued interest before reducing principal. Check how your servicer applies extra funds and whether you can direct them to a specific loan. Paying down principal sooner can reduce future interest.',
     },
     {
-        question: 'What is the "advance due date" trap?',
-        answer: 'Many student loan servicers will automatically take your extra payment and use it to push your next due date into the future. This does NOT help you pay off the loan faster. You must explicitly tell the servicer to apply the extra funds directly to the principal balance.',
+        question: 'Does an advanced due date tell me how my payment was allocated?',
+        answer: 'No. An advanced due date tells you when your next bill is due, not how much principal fell. Ask your servicer for its allocation rules, check the statement and keep paying on your planned schedule if you want faster payoff.',
     },
     {
         question: 'Should I refinance my Federal student loans?',
-        answer: 'Refinancing to a lower rate can mathematically save you money, but it is incredibly risky if you have Federal loans. By refinancing with a private lender, you permanently lose all federal protections, including Income-Driven Repayment (IDR), forbearance options, and Public Service Loan Forgiveness (PSLF).',
+        answer: 'Compare both the rate and the protections you would give up. Refinancing federal loans into private loans removes access to federal income-driven repayment and forgiveness programs for the refinanced balance.',
     },
 ];
 
@@ -60,6 +58,7 @@ export default function StudentLoanPage() {
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/#tools' }, { name: 'Student Loan', item: '/calculators/student-loan' }]} />
             <StudentLoanClient />
+            <StudentLoanSeoContent />
             <CalculatorGuide slug="student-loan" />
             <SemrushIntentSection slug="student-loan" />
             <p className="mx-auto mt-6 max-w-4xl rounded-xl border border-slate-200 bg-white p-4 text-sm text-slate-700">
