@@ -19,7 +19,7 @@ export const metadata: Metadata = {
         description: 'Official IRS thresholds for 2026 long-term gains, plus short-term rates, 3.8% NIIT, basis, losses and estimated-tax planning.',
         url: URL,
         publishedTime: '2026-08-09',
-        modifiedTime: '2026-08-09',
+        modifiedTime: '2026-12-06',
         images: [{ url: IMAGE, width: 1200, height: 630, alt: 'American investor reviewing 2026 capital gains tax records at a home office desk' }],
     },
     twitter: {
@@ -42,7 +42,7 @@ const faqs = [
 export default function CapitalGainsTaxRates2026Page() {
     return (
         <main id="main-content" className="mx-auto max-w-5xl px-4 py-8 sm:px-6">
-            <ArticleSchema title="Capital Gains Tax Rates 2026: Brackets, NIIT and Planning" description="An official IRS-source guide to the 2026 long-term capital-gains thresholds, holding periods, basis, losses and investment-income surtax." url={URL} datePublished="2026-08-09" dateModified="2026-08-09" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['capital gains tax rates 2026', '2026 long term capital gains brackets', 'capital gains tax calculator 2026', 'net investment income tax 2026', 'short term capital gains tax 2026', 'capital loss deduction']} />
+            <ArticleSchema title="Capital Gains Tax Rates 2026: Brackets, NIIT and Planning" description="An official IRS-source guide to the 2026 long-term capital-gains thresholds, holding periods, basis, losses and investment-income surtax." url={URL} datePublished="2026-08-09" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['capital gains tax rates 2026', '2026 long term capital gains brackets', 'capital gains tax calculator 2026', 'net investment income tax 2026', 'short term capital gains tax 2026', 'capital loss deduction']} />
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((faq) => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) }) }} />
 
             <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: 'Capital Gains Tax Rates 2026', item: '/blog/capital-gains-tax-rates-2026' }]} />
@@ -87,7 +87,8 @@ export default function CapitalGainsTaxRates2026Page() {
                     <h2>Your gain starts with adjusted basis—not sale proceeds</h2>
                     <p>A basic gain calculation is amount realized minus adjusted basis and selling costs. For a purchased investment, basis often begins with price plus certain acquisition costs. Reinvested taxable mutual-fund distributions may increase basis; failing to include them can cause the same economic income to be taxed twice.</p>
                     <p>Real estate basis can include eligible improvements and decrease for depreciation allowed or allowable. Brokerage statements may show covered-share basis, but older lots, transferred accounts and alternative assets can require records from the taxpayer. Review Form 1099-B and proposed Form 8949 entries before filing.</p>
-                    <h3>Specific identification can change the result</h3>
+                    <p><strong>Basis example:</strong> You paid $9,700 for an investment and $50 in eligible purchase commissions. You later sold it for $12,000 and paid a $25 selling fee. The net proceeds are $11,975, the adjusted basis is $9,750, and the gain before other adjustments is $2,225. Do not count the selling fee again if the broker’s reported proceeds are already net of it. See <a href="https://www.irs.gov/publications/p550">IRS Publication 550</a> for investment basis and sale records. For sales recognized in tax year 2027, see our <Link href="/blog/capital-gains-tax-brackets-2027">2027 capital gains thresholds</Link>.</p>
+        <h3>Specific identification can change the result</h3>
                     <p>If multiple lots of the same security were purchased at different prices, the lot sold matters. Specific identification generally requires timely instructions to the broker and confirmation. Default methods may apply when identification is not completed. Choosing a higher-basis lot can reduce the current gain, while a lower-basis lot can intentionally realize more income when the 0% band is available.</p>
 
                     <h2>When the 3.8% Net Investment Income Tax applies</h2>

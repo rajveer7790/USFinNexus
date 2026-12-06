@@ -23,13 +23,13 @@ const faqs = [
 
 export const metadata: Metadata = completeEditorialMetadata({
   title, description, alternates: { canonical: url },
-  openGraph: { type: 'article', locale: 'en_US', title, description, url, siteName: 'USFinNexus', publishedTime: date, modifiedTime: date, images: [{ url: image, width: 1200, height: 630, alt }] },
+  openGraph: { type: 'article', locale: 'en_US', title, description, url, siteName: 'USFinNexus', publishedTime: date, modifiedTime: '2026-12-06', images: [{ url: image, width: 1200, height: 630, alt }] },
   twitter: { card: 'summary_large_image', title, description, images: [{ url: image, alt }] },
 });
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-11-11" dateModified="2026-11-11" authorName="USFinNexus Editorial Team" keywords={['HSA and Medicare', 'when to stop HSA contributions', 'retroactive Medicare Part A', 'HSA excess contributions']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-11-11" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" keywords={['HSA and Medicare', 'when to stop HSA contributions', 'retroactive Medicare Part A', 'HSA excess contributions']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
       '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({
         '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer }
@@ -78,6 +78,8 @@ export default function Page() {
         </ul>
         <p>Those are 2026 example amounts, not 2027 limits or a personalized tax calculation. Build your own reconciliation with columns for the tax year, eligible months, coverage type, employer deposits, payroll deductions and direct contributions. Keep prior-year contributions in their designated tax year rather than automatically assigning every bank deposit to the calendar year it arrived.</p>
 
+        <h3>2027 illustration: subtract payroll and employer deposits</h3>
+        <p>Suppose an otherwise eligible person age 65 has self-only coverage and Medicare starts July 1, 2027, with no retroactive enrollment before July. Using the <a href="https://www.irs.gov/pub/irs-drop/rp-26-24.pdf">2027 self-only limit of $4,500</a> plus the $1,000 age-55 catch-up, the six-month prorated amount is $2,750. If employer deposits were $750 and employee contributions were $1,500, $500 remains under that illustrated annual ceiling. Confirm the effective date and check all contributions before depositing more; the maximum can change if Part A starts earlier.</p>
         <h2 id="payroll-checklist">Give payroll an instruction it can actually process</h2>
         <p>A benefits election and a payroll cutoff are not necessarily the same event. To reduce administrative surprises, ask the administrator to confirm these details in writing:</p>
         <ol>

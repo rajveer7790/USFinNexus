@@ -24,14 +24,14 @@ export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', locale: 'en_US', title, description, url, siteName: 'USFinNexus', publishedTime: date, modifiedTime: date, images: [{ url: image, width: 1200, height: 630, alt }] },
+  openGraph: { type: 'article', locale: 'en_US', title, description, url, siteName: 'USFinNexus', publishedTime: date, modifiedTime: '2026-12-06', images: [{ url: image, width: 1200, height: 630, alt }] },
   twitter: { card: 'summary_large_image', title, description, images: [{ url: image, alt }] },
 };
 
 export default function CapitalGainsTaxBrackets2027Page() {
   return (
     <>
-      <ArticleSchema title={title} description={description} url={url} image={image} datePublished={date} dateModified={date} authorName="USFinNexus Editorial Team" keywords={['capital gains tax brackets 2027', '2027 capital gains tax rate', '0 percent capital gains 2027', 'long term capital gains tax 2027']} />
+      <ArticleSchema title={title} description={description} url={url} image={image} datePublished={date} dateModified="2026-12-06" authorName="USFinNexus Editorial Team" keywords={['capital gains tax brackets 2027', '2027 capital gains tax rate', '0 percent capital gains 2027', 'long term capital gains tax 2027']} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((faq) => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) }) }} />
       <div className="max-w-4xl mx-auto py-7 sm:py-9">
         <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/capital-gains-tax-brackets-2027' }]} />
@@ -62,7 +62,9 @@ export default function CapitalGainsTaxBrackets2027Page() {
           </tbody></table></div>
           <p>“Begins above” means only the portion that exceeds the threshold moves into the 20% band; the entire gain does not automatically become 20%. Special categories can have different maximum rates, and state income tax is separate. Use the Qualified Dividends and Capital Gain Tax Worksheet or Schedule D Tax Worksheet required by the final 2027 instructions rather than multiplying every gain by one headline percentage.</p>
 
-          <h2 id="long-short">Long-term versus short-term gains</h2>
+          <h3>How the threshold moved from tax year 2026 to 2027</h3>
+          <p>Under the <a href="https://www.irs.gov/irb/2025-45_IRB">IRS 2026 thresholds</a>, the upper end of the 0% band was $49,450 for single filers and $98,900 for joint filers. For 2027, the respective limits are $51,050 and $102,100. The 15% ceiling also moves from $545,500 to $563,200 for single filers and from $613,700 to $633,600 for joint filers. Do not apply the new ceilings simply because a 2026 sale is reported on a return filed in 2027.</p>
+        <h2 id="long-short">Long-term versus short-term gains</h2>
           <p>The <a href="https://www.irs.gov/taxtopics/tc409">IRS capital-gains overview</a> generally classifies an asset as long term when it is held for more than one year before disposal. One year or less is generally short term. The counting convention and exceptions for inherited property, gifts, certain partnership interests, futures and other assets can change the answer.</p>
           <p>Net short-term gains are generally taxed at ordinary federal income-tax rates, not the 0%, 15% or 20% preferential schedule. Holding an appreciated asset for one additional day solely for tax reasons can still be a poor investment decision if price risk, concentration or liquidity has changed. Confirm the acquisition date and lot being sold before a trade, particularly when shares were purchased over multiple dates or reinvested dividends created many lots.</p>
 

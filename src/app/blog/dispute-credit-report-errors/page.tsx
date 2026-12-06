@@ -50,7 +50,7 @@ export const metadata: Metadata = {
     url,
     siteName: 'USFinNexus',
     publishedTime: date,
-    modifiedTime: date,
+    modifiedTime: '2026-12-06',
     images: [{ url: image, width: 1200, height: 630, alt }],
   },
   twitter: { card: 'summary_large_image', title, description, images: [{ url: image, alt }] },
@@ -65,7 +65,7 @@ export default function Page() {
         url={url}
         image={image}
         datePublished={date}
-        dateModified={date}
+        dateModified="2026-12-06"
         authorName="USFinNexus Editorial Team"
         keywords={[
           'how to dispute credit report errors',
@@ -97,7 +97,7 @@ export default function Page() {
             <p className="fn-article-deck">A precise dispute names the wrong item, explains why it is wrong and includes evidence. Send it to both the reporting company and the business that supplied the data.</p>
             <div className="fn-article-byline">
               <span>By <Link href="/about">USFinNexus Editorial Team</Link></span>
-              <span>Published and reviewed <time dateTime={date}>November 14, 2026</time></span>
+              <span>Updated <time dateTime="2026-12-06">December 6, 2026</time></span>
             </div>
           </header>
 
@@ -138,6 +138,8 @@ export default function Page() {
             <li>A numbered enclosure list so no document is ambiguous.</li>
           </ul>
           <p>For example, “Account 1234 is not mine; remove it” is clearer than “fix my report.” For a balance error, state the balance reported, the balance supported by the dated statement and the attached evidence. If several unrelated errors exist, number them and provide a separate explanation for each.</p>
+
+          <p><strong>Example evidence packet:</strong> Your report still lists a $400 balance for an account ending in 1234, but the lender’s newer statement shows $0. Save the report page, the statement and the payment confirmation. Identify the specific balance and report date, and ask the bureau and furnisher to investigate and correct the entry. Track each recipient’s delivery date and case number separately; compare the returned report to the original one. If the payment is recent, check when the lender last reported before assuming a reporting error.</p>
 
           <h2 id="online-or-mail">Online dispute or certified mail?</h2>
           <p>An online portal can provide immediate confirmation and upload capability. Save the confirmation screen, case number, documents uploaded and exact wording submitted. A mailed dispute can create a paper trail; the CFPB says consumers may use certified mail and request a return receipt. Use the current address shown on the bureau’s official website or your report rather than copying an address from an old article.</p>

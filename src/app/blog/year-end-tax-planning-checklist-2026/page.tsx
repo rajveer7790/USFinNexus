@@ -20,13 +20,13 @@ export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-28', modifiedTime: '2026-10-28', siteName: 'USFinNexus', images: [{ url: image, width: 1200, height: 630, alt: 'American couple organizing records for a 2026 year-end federal tax review' }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-28', modifiedTime: '2026-12-06', siteName: 'USFinNexus', images: [{ url: image, width: 1200, height: 630, alt: 'American couple organizing records for a 2026 year-end federal tax review' }] },
   twitter: { card: 'summary_large_image', title, description, images: [image] },
 };
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-28" dateModified="2026-10-28" authorName="USFinNexus Editorial Team" keywords={['year end tax planning checklist 2026', '2026 tax checklist', 'tax moves before December 31 2026', '2027 tax filing preparation', 'estimated tax January 2027']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-28" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" keywords={['year end tax planning checklist 2026', '2026 tax checklist', 'tax moves before December 31 2026', '2027 tax filing preparation', 'estimated tax January 2027']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <main className="mx-auto max-w-4xl px-4 py-8">
       <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/year-end-tax-planning-checklist-2026' }]} />
@@ -48,6 +48,12 @@ export default function Page() {
         </ol>
         <p>Our <Link href="/calculators/income-tax">federal income tax calculator</Link> can provide an educational estimate, but it cannot model every credit, alternative minimum tax item, business rule or state return. Use the result as a question generator, then reconcile it with current IRS forms or a qualified tax professional.</p>
 
+        <div className="overflow-x-auto"><table><caption>Tax-year 2026 actions across the calendar</caption><thead><tr><th scope="col">Date to verify</th><th scope="col">Action</th></tr></thead><tbody>
+          <tr><th scope="row">Employer’s last change cutoff</th><td>Ask payroll whether a revised W-4 or deferral election can still affect a 2026 paycheck.</td></tr>
+          <tr><th scope="row">December 31, 2026</th><td>Check which moves must be completed by year end, including distributions, eligible gifts and 2026 payroll deferrals where applicable.</td></tr>
+          <tr><th scope="row">January 15, 2027</th><td>Check the fourth estimated installment for tax year 2026.</td></tr>
+          <tr><th scope="row">February 1, 2027</th><td>If relying on the early-filing exception instead, finish filing the 2026 return and pay its full balance by this date under the <a href="https://www.irs.gov/pub/irs-pdf/f1040es.pdf">2026 Form 1040-ES instructions</a>.</td></tr>
+        </tbody></table></div>
         <h2>1. Check withholding before the last payrolls</h2>
         <p>Federal income tax is pay-as-you-go. The IRS recommends checking withholding after changes such as marriage, divorce, a birth or adoption, a job change, retirement, a home purchase, a second job or a material shift in investment or self-employment income. A refund is not automatically proof that withholding was ideal; it may mean too much cash was unavailable during the year. A balance due is not automatically a penalty, but it deserves a calculation.</p>
         <p>Use the official <a href="https://www.irs.gov/individuals/tax-withholding-estimator">IRS Tax Withholding Estimator</a> with recent pay statements and a reasonable full-year projection. If an adjustment is needed, give the employer a new Form W-4 and ask when payroll can implement it. A late-December form cannot change paychecks already issued.</p>

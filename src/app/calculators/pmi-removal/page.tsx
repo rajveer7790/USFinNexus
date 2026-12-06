@@ -28,7 +28,7 @@ const faqs = [
 ];
 export default function PmiRemovalPage() {
  return <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6">
- <WebApplicationSchema name={title} description={description} url={url} dateModified="2026-11-17" />
+ <WebApplicationSchema name={title} description={description} url={url} dateModified="2026-12-06" />
  <Breadcrumbs items={[{ name: 'Calculators', item: '/calculators' }, { name: 'PMI Removal Calculator', item: '/calculators/pmi-removal' }]} />
  <header className="mx-auto mb-8 max-w-4xl">
  <p className="text-sm font-semibold">Reviewed <time dateTime="2026-11-17">November 17, 2026</time> · USFinNexus Editorial Team</p>
@@ -58,11 +58,14 @@ export default function PmiRemovalPage() {
  <h2>Extra payments versus refinancing to remove PMI</h2>
  <p>Extra principal can reduce the actual balance toward the request target without replacing the mortgage. Use the <Link href="/calculators/extra-payment">extra-payment calculator</Link> to model amortization, then confirm that the servicer posts the amount to principal. Keep emergency reserves and other high-interest debt in the decision.</p>
  <p>A refinance can change PMI eligibility but also changes rate, term, fees and total interest. Compare the full payment and closing costs with the <Link href="/calculators/refinance">refinance calculator</Link>. Removing a modest PMI premium does not automatically justify replacing a lower-rate loan.</p>
+ <h2>Compare a valuation fee with the PMI you might avoid</h2>
+ <p>Suppose your servicer confirms an acceptable valuation costs $400 and, if approved, cancellation might happen three billed months before scheduled termination. At $200 per month, the fee-only benefit would be $200 ($600 avoided minus $400). With only one billed month avoided, the fee would exceed potential savings by $200. This is a fee comparison, not a promise that either date applies.</p>
+ <p>If you must also pay down principal, treat that as cash moved into home equity, not as a valuation fee or free cash. Confirm the amount, payment timing, and approval conditions in writing before using emergency savings.</p>
  <h2>PMI removal checklist and request outline</h2>
  <ul><li>Collect the mortgage statement, original appraisal or closing records, PMI disclosure and amortization schedule.</li><li>Ask whether the loan has borrower-paid PMI and identify the investor.</li><li>Request the servicer's written original-value and current-value cancellation procedures.</li><li>Confirm payment-history, lien and valuation requirements and any cost.</li><li>Submit the request through a verified servicing channel and retain a dated copy.</li><li>Continue payments and check the first statement after written approval.</li></ul>
  <p>A practical request says: “Please review my loan for borrower-requested PMI cancellation. Please confirm the original value, current principal balance, scheduled cancellation and automatic termination dates, and any payment-history, valuation or lien documentation required.” Send account identifiers securely to your servicer, not to this website.</p>
  <p>FHA annual MIP does not follow these 80%/78% rules. See the <Link href="/calculators/fha">FHA mortgage insurance calculator</Link>. For a conventional payment breakdown use the <Link href="/calculators/mortgage">mortgage calculator</Link>, and read the <Link href="/blog/pmi-explained-cost-removal-2026">PMI cost and removal guide</Link> for background.</p>
- <p><strong>Educational estimate:</strong> CFPB and Fannie Mae guidance checked November 17, 2026. Your note, insurance arrangement, investor rules and applicable law control. This is not a servicing instruction, lending offer or cancellation approval. <Link href="/methodology">Read our methodology</Link>.</p>
+ <p><strong>Educational estimate:</strong> CFPB and Fannie Mae guidance checked December 6, 2026. Your note, insurance arrangement, investor rules and applicable law control. This is not a servicing instruction, lending offer or cancellation approval. <Link href="/methodology">Read our methodology</Link>.</p>
  </article>
  <CalculatorFAQ faqs={faqs} title="PMI removal FAQs" />
  <ContextualInternalLinks currentSlug="pmi-removal" showBlogs showCalculators />

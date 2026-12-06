@@ -1,6 +1,15 @@
 import Link from 'next/link';
+import { calcMonthlyPI, formatCurrency } from '@/lib/formulas';
 
 export default function RefinanceSeoContentV2() {
+    const scenarios = [
+        { label: 'Keep current loan', rate: 6.75, years: 20, cost: 0 },
+        { label: 'Refinance, same payoff horizon', rate: 6.0, years: 20, cost: 4500 },
+        { label: 'Refinance, reset to 30 years', rate: 6.0, years: 30, cost: 4500 },
+    ].map(({ label, rate, years, cost }) => {
+        const payment = calcMonthlyPI(300000, rate, years);
+        return { label, payment, cost, total: payment * years * 12 + cost };
+    });
     return <section className="bg-white border-t border-gray-100 py-10 mt-6" aria-labelledby="refinance-guide">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 prose prose-lg prose-blue">
             <h2 id="refinance-guide">How to compare refinance savings and closing costs</h2>
@@ -17,12 +26,16 @@ export default function RefinanceSeoContentV2() {
             <h3>Compare the remaining term before restarting a long loan</h3>
             <p>A mortgage with 20 years remaining and a new 30-year mortgage have different repayment endpoints. Lowering the monthly payment can improve cash flow while adding years of interest. Use the “Match remaining term” control to compare a new loan over the current remaining duration, then compare it with a longer term. Decide whether the payment difference is worth the additional commitment.</p>
             <p>The lifetime comparison here uses the entered current payment multiplied by months remaining versus the modeled new payment over the new term, plus entered costs. It is not a present-value or after-tax analysis. A holding-period comparison also needs the remaining balances at sale, because a payment-only calculation can overlook differences in equity. Use the <Link href="/calculators/amortization">amortization schedule calculator</Link> to inspect those balances.</p>
+            <h3>Same balance, different payoff date</h3>
+            <p>On a $300,000 remaining balance, compare a current 6.75% loan with 20 years left against a fixed 6.00% refinance with $4,500 in upfront costs.</p>
+            <div className="overflow-x-auto"><table><caption>Principal and interest plus stated upfront cost; amounts rounded for display</caption><thead><tr><th scope="col">Scenario</th><th scope="col">Monthly P&amp;I</th><th scope="col">Upfront fee</th><th scope="col">Total remaining cash paid</th></tr></thead><tbody>{scenarios.map(row => <tr key={row.label}><th scope="row">{row.label}</th><td>{formatCurrency(row.payment)}</td><td>{formatCurrency(row.cost)}</td><td>{formatCurrency(row.total)}</td></tr>)}</tbody></table></div>
+            <p>The 30-year reset has the lowest payment, but in this example it has the highest total cash paid. The table excludes escrow, taxes, insurance, and the time value of money. If you might exit earlier, compare the Loan Estimate&apos;s <a href="https://www.consumerfinance.gov/owning-a-home/compare/compare-loan-estimates/">five-year costs</a> or model the remaining balances at your own horizon.</p>
             <h3>“No closing cost” does not mean costs disappear</h3>
-            <p><a href="https://www.consumerfinance.gov/ask-cfpb/is-there-such-a-thing-as-a-no-cost-or-no-closing-loan-or-refinancing-en-141/">CFPB guidance explains that costs may be offset through a higher rate or added to the loan</a>. Compare the actual offers rather than assigning zero cost from the marketing label. Financing costs also changes the balance being financed; this tool does not automatically add entered closing costs to principal.</p>
+            <p><a href="https://www.consumerfinance.gov/ask-cfpb/is-there-such-a-thing-as-a-no-cost-or-no-closing-loan-or-refinancing-en-141/">CFPB guidance explains that costs may be offset through a higher rate or added to the loan</a>. Compare the actual offers rather than assigning zero cost from the marketing label. Financing costs also change the balance being financed; this tool does not automatically add entered closing costs to principal.</p>
             <p>This calculator uses the current balance for the replacement-loan principal. It does not separately model cash-out proceeds, financed fees, investment opportunity cost, taxes or changing escrow bills. If the replacement principal differs materially, request a complete lender comparison or use additional payment and balance calculations. Our <Link href="/blog/refinancing-costs-2026-breakdown">refinancing-cost guide</Link> explains the categories to reconcile.</p>
             <h3>Run more than one scenario before deciding</h3>
             <ul><li>Test the quoted term against the current remaining term.</li><li>Compare paying points with a lender-credit offer using their actual rates and fees.</li><li>Review the shortest and longest periods you realistically expect to keep the loan.</li><li>Keep an emergency reserve after closing rather than judging only the monthly saving.</li></ul>
-            <p>For related decisions, compare <Link href="/blog/mortgage-recast-vs-refinance">recasting versus refinancing</Link> or estimate discount-point payback with the <Link href="/calculators/points-buydown">points calculator</Link>. <span data-nosnippet="">Reviewed November 13, 2026. Educational estimates, not a lender offer, approval or individualized financial advice.</span></p>
+            <p>For related decisions, compare <Link href="/blog/mortgage-recast-vs-refinance">recasting versus refinancing</Link> or estimate discount-point payback with the <Link href="/calculators/points-buydown">points calculator</Link>. <span data-nosnippet="">Updated December 6, 2026. Educational estimates, not a lender offer, approval or individualized financial advice.</span></p>
         </div>
     </section>;
 }

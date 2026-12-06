@@ -30,7 +30,7 @@ export default function PostComponent() {
                 description="Avoid Private Mortgage Insurance without draining your savings. Explore Lender-Paid PMI, Piggyback loans, and special zero-down programs."
                 url="https://usfinnexus.com/blog/no-pmi-mortgages-down-payment"
                 datePublished="2026-05-26"
-                dateModified="2026-05-26"
+                dateModified="2026-12-06"
                 authorName="USFinNexus Editorial Team"
                 keywords={['no PMI mortgage', 'avoid PMI', 'lender paid PMI']}
             />
@@ -78,14 +78,12 @@ export default function PostComponent() {
                         This is the most common way to avoid PMI on a standard conventional loan without a 20% down payment.
                     </p>
                     <p>
-                        With Lender-Paid Mortgage Insurance (LPMI), the bank literally pays the insurance premium on your behalf. In exchange, the bank increases your interest rate slightly—usually by 0.25% to 0.50%—to recoup their costs.
-                    </p>
+                        With lender-paid mortgage insurance, the lender pays the insurance premium and can pass that cost into the rate or other pricing. Compare same-day, written quotes rather than assuming a standard rate increase.</p>
 
                     <div className="bg-slate-50 p-6 rounded-2xl border border-slate-200 my-8 shadow-sm">
                         <h3 className="text-xl font-bold mb-4 text-navy-900 border-b pb-2">What Is the Catch with LPMI?</h3>
                         <p className="text-sm text-slate-700 m-0">
-                            Normal PMI drops off automatically once you reach 20% equity in the home. But because LPMI is permanently baked into your interest rate, that higher rate lasts for the entire 30-year life of the loan. You can only get rid of the higher rate by refinancing. LPMI is best for buyers who plan to sell or refinance within 5 to 7 years.
-                        </p>
+                            For covered borrower-paid PMI, you can generally request cancellation at 80% of original value if conditions are met, and automatic termination generally applies at the scheduled 78% point if current. Borrowers cannot cancel lender-paid insurance under the same rule. Reaching a balance threshold does not reset the note rate. Compare an expected holding period rather than assuming a future refinance.</p>
                     </div>
 
                     <h2 className="text-3xl font-bold mt-16 mb-6 text-navy-900 flex items-center gap-3">
@@ -97,10 +95,10 @@ export default function PostComponent() {
                         If you are an active-duty service member, a veteran, or an eligible surviving spouse, you have access to the most powerful mortgage product in America: The VA Loan.
                     </p>
                     <p>
-                        VA loans are guaranteed by the Department of Veterans Affairs. Because the government is backing the loan, banks do not require Private Mortgage Insurance. Better yet, the VA allows for a <strong>0% down payment</strong>. You can buy a $500,000 home with zero cash out of pocket and pay absolutely no PMI.
+                        VA loans are guaranteed by the Department of Veterans Affairs. Because the government is backing the loan, banks do not require Private Mortgage Insurance. Better yet, the VA allows for a <strong>0% down payment</strong>. A qualifying purchase may have no down payment or monthly PMI, but closing expenses, an appraisal gap or remaining entitlement can still affect cash due.
                     </p>
                     <p>
-                        <em>Note: While there is no PMI, VA loans do charge a one-time upfront "Funding Fee," which is usually rolled into the loan balance. This fee is waived entirely for veterans with a service-connected disability.</em>
+                        <em>Note: While there is no PMI, VA loans do charge a one-time upfront "Funding Fee," which is usually rolled into the loan balance. Some borrowers qualify for an exemption; verify your status with the VA and lender before closing.</em>
                     </p>
 
                     <h2 className="text-3xl font-bold mt-16 mb-6 text-navy-900 flex items-center gap-3">
@@ -132,6 +130,9 @@ export default function PostComponent() {
                         </Link>
                     </div>
 
+                    <h3 className="text-xl font-bold mt-8 mb-4">What can change after closing?</h3>
+                    <p>For borrower-paid PMI, keep the scheduled 80% and 78% dates and ask the servicer about the conditions. For lender-paid coverage, compare the rate premium over the expected time you hold the loan. For a piggyback, check the second lien’s rate reset, possible balloon and refinance consent or payoff terms. No separate PMI charge does not establish a lower total cost.</p>
+                    <p>Sources: <a href="https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/">CFPB cancellation timing</a>, <a href="https://www.federalreserve.gov/frrs/regulations/section-6-disclosure-requirements-for-lender-paid-mortgage-insurance.htm">lender-paid disclosure requirements</a> and <a href="https://www.consumerfinance.gov/ask-cfpb/what-is-a-piggyback-second-mortgage-en-1955/">CFPB second-lien guidance</a>.</p>
                     <h2 className="text-3xl font-bold mt-16 mb-6 text-navy-900">What Are Specialized Physician Loans?</h2>
 
                     <p>

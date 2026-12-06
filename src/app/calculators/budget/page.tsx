@@ -48,7 +48,7 @@ const BUDGET_FAQS = [
     },
     {
         question: 'What if my rent is more than 50% of my income?',
-        answer: 'In expensive 2026 housing markets, this is very common. If your "Needs" bucket hits 60%, do not reduce your savings. Instead, you must pull the extra 10% out of your "Wants" bucket, temporarily operating on a stricter 60/20/20 rule until you can increase your income.',
+        answer: 'Start with actual essential bills and required minimums. You can reduce flexible spending, adjust the savings target temporarily, or change the plan as costs or income change. The 50/30/20 shares are a guide, not a requirement.',
     },
 ];
 
@@ -59,6 +59,7 @@ export default function BudgetPage() {
                 name="50/30/20 Budget Calculator 2026"
                 description="Free monthly budget planner using the 50/30/20 rule. Categorize spending and find savings opportunities."
                 url="https://usfinnexus.com/calculators/budget"
+                dateModified="2026-12-06"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/#calculators' }, { name: 'Budget Planner', item: '/calculators/budget' }]} />
             <BudgetClient />

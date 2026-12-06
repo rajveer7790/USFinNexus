@@ -50,7 +50,7 @@ export const metadata: Metadata = {
     url,
     siteName: 'USFinNexus',
     publishedTime: date,
-    modifiedTime: date,
+    modifiedTime: '2026-12-06',
     images: [{ url: image, width: 1200, height: 630, alt }],
   },
   twitter: { card: 'summary_large_image', title, description, images: [{ url: image, alt }] },
@@ -65,7 +65,7 @@ export default function Page() {
         url={url}
         image={image}
         datePublished={date}
-        dateModified={date}
+        dateModified="2026-12-06"
         authorName="USFinNexus Editorial Team"
         keywords={[
           'Roth IRA income limits 2027',
@@ -134,14 +134,15 @@ export default function Page() {
           <p>The table is a screening tool, not a contribution authorization. Your actual maximum is the smallest amount allowed after applying the combined IRA limit, compensation limit and Roth income reduction. Custodian software may accept a transfer without knowing your full tax-year income, filing status or contributions held elsewhere.</p>
 
           <h2 id="income-bands">Full, reduced or zero direct Roth contribution</h2>
-          <h3>Single and head-of-household filers</h3>
+          <p><strong>Pick the applicable row before using the worksheet:</strong> <a href="#roth-single">single / head of household</a> · <a href="#roth-joint">married filing jointly</a> · <a href="#roth-separate">married filing separately after living together</a>. Use the applicable <a href="https://www.irs.gov/publications/p590a">IRS Publication 590-A worksheet</a> for the reduced contribution, not a payroll MAGI estimate. It must also reflect compensation and traditional IRA contributions for the same year.</p>
+          <h3 id="roth-single">Single and head-of-household filers</h3>
           <p>If 2027 Roth IRA MAGI is below $158,000, the income phase-out by itself does not reduce the general contribution limit. From $158,000 up to—but not including—$173,000, the maximum direct contribution is reduced. At $173,000 or more, the direct Roth IRA contribution limit is zero. A married person filing separately who did not live with a spouse at any time during the year generally uses this same range.</p>
-          <h3>Married filing jointly</h3>
+          <h3 id="roth-joint">Married filing jointly</h3>
           <p>For married couples filing jointly and qualifying surviving spouses, the phase-out begins at $250,000 and ends at $260,000. Below $250,000, the income range does not reduce the general limit. Inside the range, the allowed amount is partial. At $260,000 or more, no direct Roth contribution is allowed.</p>
-          <h3>Married filing separately after living together</h3>
+          <h3 id="roth-separate">Married filing separately after living together</h3>
           <p>The special $0-to-$10,000 range applies when someone files married filing separately and lived with a spouse at any time during the year. Even a relatively small positive Roth IRA MAGI can reduce the allowance, and the direct-contribution limit reaches zero at $10,000. Do not apply the single-filer range merely because two separate returns are filed.</p>
 
-          <h2 id="magi">Why MAGI—not salary—controls the phase-out</h2>
+        <h2 id="magi">Why MAGI—not salary—controls the phase-out</h2>
           <p>The IRS defines Roth IRA MAGI through a tax-specific calculation. It starts from adjusted gross income and applies specified adjustments. Depending on the return, items involving an IRA deduction, student-loan interest, excluded savings-bond interest, foreign earned income or housing amounts, adoption benefits and conversion income can affect the calculation. The current <a href="https://www.irs.gov/publications/p590a">Publication 590-A</a> explains the method and provides the worksheet framework; use the version for the contribution year when it becomes available.</p>
           <p>A job offer stating $160,000 of salary therefore does not answer the eligibility question on its own. Bonuses, self-employment income, investment activity, deductible adjustments and a spouse’s income on a joint return may change MAGI. Conversely, a high gross-income figure may include amounts treated differently in the Roth calculation. Estimate late in the year, then verify using the final tax information before assuming an automatic monthly contribution was fully permitted.</p>
 

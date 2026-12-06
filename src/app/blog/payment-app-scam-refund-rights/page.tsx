@@ -20,18 +20,18 @@ export const metadata: Metadata = {
   title: 'Payment App Scam Refunds: Rights & First-Hour Checklist',
   description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-25', modifiedTime: '2026-10-25', images: [{ url: image, width: 1200, height: 630, alt: 'Consumer checking a payment-app transaction before sending money' }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-25', modifiedTime: '2026-12-06', images: [{ url: image, width: 1200, height: 630, alt: 'Consumer checking a payment-app transaction before sending money' }] },
   twitter: { card: 'summary_large_image', title, description, images: [image] },
 };
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-25" dateModified="2026-10-25" authorName="USFinNexus Editorial Team" keywords={['payment app scam refund', 'sent money to scammer what to do', 'unauthorized P2P transfer Regulation E', 'payment app fraud rights']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-25" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" keywords={['payment app scam refund', 'sent money to scammer what to do', 'unauthorized P2P transfer Regulation E', 'payment app fraud rights']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <main className="mx-auto max-w-4xl px-4 py-8">
       <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/payment-app-scam-refund-rights' }]} />
       <article className="prose prose-slate max-w-none">
-        <p className="text-sm font-semibold text-blue-700">Consumer banking · Published and reviewed October 25, 2026 · USFinNexus Editorial Team</p>
+        <p className="text-sm font-semibold text-blue-700">Consumer banking · Updated December 6, 2026 · USFinNexus Editorial Team</p>
         <h1>{title}</h1>
         <p className="lead"><strong>Quick answer:</strong> Contact the payment app and the linked bank or card issuer immediately. State whether you made the payment yourself after being deceived or whether someone else accessed your account and initiated it. Ask to stop or reverse the transfer, secure the account, obtain case numbers and preserve every message. That authorized-versus-unauthorized distinction can change which federal protections apply, but a fraud report should be made in either case.</p>
         <figure><img src="/images/payment-app-scam-refund-rights.webp" width="1200" height="630" alt="Consumer checking a payment-app transaction before sending money" className="h-auto w-full rounded-2xl" /><figcaption>Original AI-generated editorial image. The phone interface and payment card are generic and contain no real account data.</figcaption></figure>
@@ -45,6 +45,8 @@ export default function Page() {
           <tr><th scope="row">Wrong amount or duplicate transfer</th><td>Describe the expected and actual transaction</td><td>App and bank; identify it as a transaction error, not identity theft</td></tr>
           <tr><th scope="row">Card or phone was lost</th><td>State when you discovered the loss and first unauthorized use</td><td>Disable access and notify the issuer immediately</td></tr>
         </tbody></table></div>
+
+        <p><strong>Who pressed send matters.</strong> If a caller tricked you into sharing a one-time code and then the caller initiated the transfer, say so: the CFPB explains that fraudulently obtaining access information does not by itself make a later fraudster-initiated transfer authorized. Also identify the funding source: give the app and the bank the linked-account or debit transaction details, and contact the card issuer directly if a credit card was charged. Different facts and payment methods can lead to different procedures.</p>
 
         <h2>The first-hour checklist</h2>
         <ol>

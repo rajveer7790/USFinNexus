@@ -64,7 +64,7 @@ export default function DtiPage() {
                 name="Debt-to-Income Ratio Calculator"
                 description="Calculate recurring monthly debt as a percentage of gross monthly income."
                 url="https://usfinnexus.com/calculators/dti"
-                dateModified="2026-12-01"
+                dateModified="2026-12-06"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/calculators' }, { name: 'Debt-to-Income Ratio Calculator', item: '/calculators/dti' }]} />
             <p className="text-xs text-gray-500 mt-1 mb-4">Reviewed August 9, 2026 &middot; Current CFPB General Qualified Mortgage rule reflected</p>

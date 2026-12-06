@@ -26,14 +26,14 @@ export const metadata: Metadata = completeEditorialMetadata({
   title,
   description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', locale: 'en_US', title, description, url, siteName: 'USFinNexus', publishedTime: date, modifiedTime: date, images: [{ url: image, width: 1200, height: 630, alt }] },
+  openGraph: { type: 'article', locale: 'en_US', title, description, url, siteName: 'USFinNexus', publishedTime: date, modifiedTime: '2026-12-06', images: [{ url: image, width: 1200, height: 630, alt }] },
   twitter: { card: 'summary_large_image', title, description, images: [{ url: image, alt }] },
 });
 
 export default function AcaPremiumTaxCredit2027Page() {
   return (
     <>
-      <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-11-16" dateModified="2026-11-16" authorName="USFinNexus Editorial Team" keywords={['ACA premium tax credit 2027', '2027 Marketplace subsidy income limits', '2027 federal poverty level health insurance', '2027 Marketplace tax credit eligibility']} />
+      <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-11-16" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" keywords={['ACA premium tax credit 2027', '2027 Marketplace subsidy income limits', '2027 federal poverty level health insurance', '2027 Marketplace tax credit eligibility']} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((faq) => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) }) }} />
 
       <div className="max-w-4xl mx-auto py-7 sm:py-9">
@@ -100,7 +100,8 @@ export default function AcaPremiumTaxCredit2027Page() {
           <h2 id="examples">Two simplified 2027 examples</h2>
           <h3>One person at 250% FPL</h3>
           <p>For one person in the contiguous states, 250% of the $15,960 guideline is $39,900. The 250%–300% band begins at an 8.66% applicable percentage. A rough starting expected contribution at the band boundary is $39,900 × 8.66%, or about $3,455 annually. The Marketplace&apos;s actual calculation uses precise percentages, benchmark premiums, monthly eligibility and rounding rules, so this illustration is not a quote.</p>
-          <h3>Family of four near the upper limit</h3>
+          <p><strong>Finish the 2027 calculation:</strong> Suppose the eligible person in the example has a $6,000 annual benchmark premium and qualifies for all 12 months. Subtract the illustrative $3,455 expected contribution: the result is about $2,545 in potential annual premium tax credit before applicable limits, or about $212 per month. If the benchmark instead costs $3,300, this comparison produces no credit. The benchmark is the local second-lowest-cost Silver plan; it is not necessarily the plan you enroll in. Use the <a href="https://www.healthcare.gov/see-plans/">official Marketplace plan preview</a> for local prices.</p>
+        <h3>Family of four near the upper limit</h3>
           <p>A family of four at $130,000 is below the $132,000 general 400% ceiling for the contiguous states and D.C. Income alone does not guarantee a credit. At 300%–400% FPL, the applicable percentage is 10.22%; if the benchmark premium is not greater than the expected household contribution, the calculated credit may be zero. Employer coverage or other minimum essential coverage can also make family members ineligible.</p>
 
           <h2 id="deadlines">2027 Marketplace enrollment dates</h2>

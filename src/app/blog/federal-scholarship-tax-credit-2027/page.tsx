@@ -22,13 +22,13 @@ export const metadata: Metadata = {
   title: metaTitle,
   description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', publishedTime: '2026-10-09', modifiedTime: '2026-12-04', title: metaTitle, description, url, siteName: 'USFinNexus', images: [{ url: image, width: 1200, height: 630, alt: 'Family reviewing scholarship documents, a tax form and education savings' }] },
+  openGraph: { type: 'article', publishedTime: '2026-10-09', modifiedTime: '2026-12-06', title: metaTitle, description, url, siteName: 'USFinNexus', images: [{ url: image, width: 1200, height: 630, alt: 'Family reviewing scholarship documents, a tax form and education savings' }] },
   twitter: { card: 'summary_large_image', title: metaTitle, description, images: [image] }
 };
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} datePublished="2026-10-09" dateModified="2026-12-04" authorName="USFinNexus Editorial Team" image={image} keywords={['federal scholarship tax credit 2027', '$1700 scholarship tax credit', 'Scholarship Granting Organization donation', 'SGO tax credit 2027']} />
+    <ArticleSchema title={title} description={description} url={url} datePublished="2026-10-09" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" image={image} keywords={['federal scholarship tax credit 2027', '$1700 scholarship tax credit', 'Scholarship Granting Organization donation', 'SGO tax credit 2027']} />
     <main className="max-w-4xl mx-auto px-4 py-8">
       <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/federal-scholarship-tax-credit-2027' }]} />
       <article className="prose prose-slate max-w-none">
@@ -41,6 +41,7 @@ export default function Page() {
         <h3>What to verify before you give</h3>
         <p>A charity’s portal registration is an initial step. For a planned contribution, verify the organization’s listing for the applicable year and ask what receipt and donor information it will provide. If your employer offers payroll giving, ask which organization receives the funds, when it receives them, and whose contribution will be documented. An enrollment form alone does not establish that a qualified contribution was made. See our <Link href="/blog/tax-withholding-w4-2026">guide to checking federal payroll withholding</Link> to keep your paycheck planning separate from the contribution decision.</p>
 
+        <p><strong>Check two lists in this order:</strong> Confirm that the relevant state appears on the <a href="https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states">dated IRS participating-state list</a>. Then confirm that the specific organization is approved for the contribution year using information from the <a href="https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc">IRS program hub</a> or the participating state. A state opting in, an organization registering in a portal, and the organization appearing on an approved list are different steps. If you cannot establish the last step, do not assume that a pledge or payment qualifies.</p>
         <h2>What the new scholarship credit does</h2>
         <p>The federal program is designed to encourage cash gifts to nonprofit organizations that award scholarships for eligible elementary and secondary education expenses. Rather than giving the tax benefit directly for tuition paid by a family, the credit is connected to a qualified contribution made to an eligible SGO. The organization, state participation and contribution documentation therefore matter as much as the dollar amount.</p>
         <p>A tax credit generally reduces federal income tax dollar for dollar, while a deduction reduces taxable income. That makes the new credit potentially more valuable than an equal-sized deduction, but it is nonrefundable. If your federal income-tax liability is below the otherwise allowable credit, the credit does not create a refund by itself. Proposed rules generally allow unused eligible amounts to carry forward for up to five years.</p>

@@ -10,9 +10,10 @@ export default function DtiClient() {
     const [student,setStudent]=useState(250);
     const [cards,setCards]=useState(100);
     const [monthlyDebt, setMonthlyDebt] = useState(500);
-    const frontEnd=grossIncome>0?housing/grossIncome*100:0;
+    const validIncome = Number.isFinite(grossIncome) && grossIncome > 0;
+    const frontEnd = validIncome ? housing / grossIncome * 100 : null;
 
-    const dti = grossIncome > 0 ? ((monthlyDebt+housing+auto+student+cards) / grossIncome) * 100 : 0;
+    const dti = validIncome ? ((monthlyDebt+housing+auto+student+cards) / grossIncome) * 100 : 0;
 
     const getStatus = () => {
         if (dti <= 28) return { label: 'Low DTI', color: 'text-emerald-500', border: 'border-emerald-500/30', bg: 'bg-emerald-500/5', icon: CheckCircle, advice: 'Your current recurring debt is low relative to gross monthly income. Actual mortgage qualification still depends on the loan program, housing payment, credit, assets and lender underwriting.' };
@@ -51,26 +52,26 @@ export default function DtiClient() {
 
                 <div className="space-y-6">
                     <div className="glass-card p-10">
-                        <div className="space-y-6">{[{id:"dti-housing",label:"Proposed housing PITI + HOA",v:housing,set:setHousing},{id:"dti-auto",label:"Auto loan payments",v:auto,set:setAuto},{id:"dti-student",label:"Student loan payments",v:student,set:setStudent},{id:"dti-cards",label:"Credit card minimums",v:cards,set:setCards}].map(f=><label key={f.id} htmlFor={f.id} className="block"><span className="input-label">{f.label}</span><input id={f.id} type="number" min={0} value={f.v} onChange={e=>f.set(Math.max(0,+e.target.value))} className="glass-input" /></label>)}<p className="text-sm">Front-end housing DTI: {frontEnd.toFixed(1)}%. The total DTI below includes housing, auto, student loans, cards and other debt; avoid counting an obligation twice.</p>
+                        <div className="space-y-6">{[{id:"dti-housing",label:"Proposed housing PITI + HOA",v:housing,set:setHousing},{id:"dti-auto",label:"Auto loan payments",v:auto,set:setAuto},{id:"dti-student",label:"Student loan payments",v:student,set:setStudent},{id:"dti-cards",label:"Credit card minimums",v:cards,set:setCards}].map(f=><label key={f.id} htmlFor={f.id} className="block"><span className="input-label">{f.label}</span><input id={f.id} type="number" min={0} value={f.v} onChange={e=>f.set(Math.max(0,+e.target.value))} className="glass-input" /></label>)}<p className="text-sm">Front-end housing DTI: {frontEnd === null ? 'Not calculated' : frontEnd.toFixed(1) + '%'}. The total DTI below includes housing, auto, student loans, cards and other debt; avoid counting an obligation twice.</p>
                             <div>
                                 <label htmlFor="dti-gross-monthly-income-before-taxes" className="input-label">Gross Monthly Income (Before Taxes)</label>
                                 <div className="relative group">
                                     <span className="absolute left-4 top-1/2 -translate-y-1/2 z-10 text-base font-semibold text-gray-500 group-focus-within:text-[#0da6f2] transition-colors">$</span>
-                                    <input id="dti-gross-monthly-income-before-taxes" type="number" value={grossIncome || ''} onChange={(e) => setGrossIncome(Number(e.target.value))} className="glass-input pl-8" />
+                                    <input id="dti-gross-monthly-income-before-taxes" type="number" min={0} value={grossIncome || ''} onChange={(e) => setGrossIncome(Number(e.target.value))} className="glass-input pl-8" />
                                 </div>
                             </div>
                             <div>
                                 <label htmlFor="dti-other-monthly-debt-payments" className="input-label">Other Monthly Debt Payments</label>
-                                <p className="text-xs text-gray-400 mb-3 font-medium">Include recurring obligations such as auto loans, student loans and required minimum debt payments. For mortgage underwriting, the exact debts counted can depend on program rules.</p>
+                                <p className="text-xs text-gray-400 mb-3 font-medium">Enter only recurring debts not already listed above. The exact obligations counted can vary by program.</p>
                                 <div className="relative group">
                                     <span className="absolute left-4 top-1/2 -translate-y-1/2 z-10 text-base font-semibold text-gray-500 group-focus-within:text-[#0da6f2] transition-colors">$</span>
-                                    <input id="dti-other-monthly-debt-payments" type="number" value={monthlyDebt || ''} onChange={(e) => setMonthlyDebt(Number(e.target.value))} className="glass-input pl-8" />
+                                    <input id="dti-other-monthly-debt-payments" type="number" min={0} value={monthlyDebt || ''} onChange={(e) => setMonthlyDebt(Math.max(0, Number(e.target.value)))} className="glass-input pl-8" />
                                 </div>
                             </div>
                         </div>
                     </div>
 
-                    <div className={`glass-card p-4 sm:p-6 text-center border-2 ${status.border}`}>
+                    {validIncome ? <div className={`glass-card p-4 sm:p-6 text-center border-2 ${status.border}`}>
                         <div className={`inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-black uppercase tracking-widest mb-8 ${status.bg} ${status.color}`}><StatusIcon size={12} />{status.label}</div>
                         <div className={`text-4xl sm:text-5xl font-black tracking-tighter mb-2 tabular-nums ${status.color}`}>{dti.toFixed(1)}%</div>
                         <p className="text-xs font-black uppercase tracking-[0.3em] text-gray-400 mb-10">Your DTI Ratio</p>
@@ -81,7 +82,7 @@ export default function DtiClient() {
                             <div className="flex justify-between text-xs font-black uppercase tracking-widest text-gray-500 mt-2"><span>0%</span><span>28%</span><span>36%</span><span>43%</span><span>60%+</span></div>
                         </div>
                         <p className={`text-sm font-semibold leading-relaxed ${status.color}`}>{status.advice}</p>
-                    </div>
+                    </div> : <p role="status" className="glass-card p-4">Enter positive gross monthly income to calculate DTI.</p>}
 
                     <div className="glass-card p-8">
                         <h3 className="text-xs font-black uppercase tracking-[0.3em] text-gray-400 mb-4">Planning Benchmarks — Not Approval Limits</h3>

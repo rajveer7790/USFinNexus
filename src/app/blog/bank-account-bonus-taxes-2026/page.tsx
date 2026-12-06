@@ -18,16 +18,16 @@ const faqs = [
 export const metadata: Metadata = {
   title: 'Bank Account Bonus Taxes 2026: 1099-INT & Net Value', description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-24', modifiedTime: '2026-10-24', images: [{ url: image, width: 1200, height: 630, alt: 'Saver organizing illustrative bank statements and a tax-record envelope beside a calculator' }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-24', modifiedTime: '2026-12-06', images: [{ url: image, width: 1200, height: 630, alt: 'Saver organizing illustrative bank statements and a tax-record envelope beside a calculator' }] },
   twitter: { card: 'summary_large_image', title, description, images: [image] },
 };
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-24" dateModified="2026-10-24" authorName="USFinNexus Editorial Team" keywords={['bank account bonus taxes', 'checking account bonus 1099 INT', 'bank bonus without 1099', 'after tax bank bonus']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-24" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" keywords={['bank account bonus taxes', 'checking account bonus 1099 INT', 'bank bonus without 1099', 'after tax bank bonus']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <main className="mx-auto max-w-4xl px-4 py-8"><Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/bank-account-bonus-taxes-2026' }]} />
       <article className="prose prose-slate max-w-none">
-        <p className="text-sm font-semibold text-blue-700">Consumer banking and taxes · Published and reviewed October 24, 2026 · USFinNexus Editorial Team</p>
+        <p className="text-sm font-semibold text-blue-700">Consumer banking and taxes · Updated December 6, 2026 · USFinNexus Editorial Team</p>
         <h1>{title}</h1>
         <p className="lead"><strong>Quick answer:</strong> Treat a bank-account cash bonus as a potential tax item, not automatically tax-free spending money. Check how the bank classifies the payment, keep the offer and credit record, and compare the after-tax reward with fees and interest you give up. A missing tax form does not by itself make taxable income disappear.</p>
         <figure><img src="/images/bank-account-bonus-taxes-2026.webp" width="1200" height="630" alt="Saver organizing illustrative bank statements and a tax-record envelope beside a calculator" className="h-auto w-full rounded-2xl" /><figcaption>Original AI-generated editorial image. Documents are illustrative and contain no real customer details.</figcaption></figure>
@@ -63,6 +63,7 @@ export default function Page() {
         <h2>Which tax year does the payment belong to?</h2>
         <p>For an ordinary cash-basis taxpayer, interest is generally income when received or made available without the relevant restrictions; the <a href="https://www.irs.gov/taxtopics/tc403">IRS explains availability and timing in Topic 403</a>. The account-opening date alone does not settle the question. An account opened in December can produce a bonus credit in the next calendar year.</p>
         <p>Record the actual posting date and when the payment became available. Do not assume an offer’s waiting period is identical to a restriction on an already credited payment. If a bonus was reversed, corrected or paid across years, keep both transaction records and ask the bank how it will report the events. A tax professional can help resolve a timing dispute or repayment issue without guessing.</p>
+        <p><strong>Year-end example:</strong> You open the account in December 2026; a $300 deposit reward is credited and first available without restriction in January 2027. On those facts, it generally belongs to 2027, not 2026. If the bank’s 2027 form combines it with $25 of interest and reports $325, reconcile the $325 rather than importing it and adding the $300 twice. Check <a href="https://www.irs.gov/publications/p550">IRS Publication 550</a> and the bank records if the posted and available dates differ.</p>
         <h2>A small recordkeeping system makes filing easier</h2>
         <p>Create one row per offer with the institution, account identifier’s last few digits, enrollment date, expected reward, actual payment, fees and document location. Avoid storing full account numbers or Social Security numbers in an unprotected shared spreadsheet. Keep the original statements in the bank’s secure portal or your own protected records.</p>
         <p>When tax documents arrive, compare them with the ledger before importing them into tax software. A bank may combine ordinary account interest and a bonus into one reported amount. Do not enter the form total and then add the same bonus again as a second income item. Conversely, do not omit a separate payment merely because another account’s form has arrived.</p>
