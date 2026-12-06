@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     openGraph: {
         type: 'article', title: 'Medicare Open Enrollment 2027: Dates, Choices and Checklist',
         description: 'A practical guide to comparing Medicare Advantage, Part D and Original Medicare coverage for 2027 before the December 7 deadline.',
-        url: URL, publishedTime: '2026-09-04', modifiedTime: '2026-12-01',
+        url: URL, publishedTime: '2026-09-04', modifiedTime: '2026-12-06',
         images: [{ url: IMAGE, width: 1200, height: 630, alt: 'Older couple comparing health plan documents and household costs for 2027 Medicare Open Enrollment' }],
     },
     twitter: { card: 'summary_large_image', title: 'Medicare Open Enrollment 2027: Complete Checklist', description: 'Official dates and a plan-comparison checklist for Medicare coverage effective January 1, 2027.', images: [IMAGE] },
@@ -24,6 +24,7 @@ export const metadata: Metadata = {
 
 const faqs = [
     { question: 'When is Medicare Open Enrollment for 2027 coverage?', answer: 'Medicare Open Enrollment runs from October 15 through December 7, 2026. Plan changes submitted by December 7 generally take effect January 1, 2027.' },
+    { question: 'What happens if I miss the December 7 Medicare Open Enrollment deadline?', answer: 'If your plan continues and you remain eligible, your coverage generally renews. If you are already in Medicare Advantage, you may have a one-change window from January 1 through March 31. If your plan is ending or another qualifying event applies, check with Medicare about a Special Enrollment Period and its effective date.' },
     { question: 'What can I change during Medicare Open Enrollment?', answer: 'You can join, drop or switch a Medicare Advantage plan; switch between Original Medicare and Medicare Advantage; or join, drop or switch a stand-alone Medicare drug plan when eligible. The right option depends on your current coverage.' },
     { question: 'Do I have to re-enroll in Medicare every year?', answer: 'Usually not. Coverage generally renews if the plan continues and you remain eligible, but costs, drug coverage, provider networks and benefits may change. Review the Annual Notice of Change and compare 2027 options even if you are satisfied now.' },
     { question: 'Is the 2027 Part D base beneficiary premium my actual premium?', answer: 'No. CMS set the 2027 national base beneficiary premium at $41.33, but that figure is a statutory input used in plan-premium calculations. Actual plan premiums vary by plan and location and may also be affected by income-related surcharges.' },
@@ -34,12 +35,12 @@ const faqs = [
 export default function MedicareOpenEnrollment2027Page() {
     return (
         <main id="main-content" className="mx-auto max-w-5xl px-4 py-8 sm:px-6">
-            <ArticleSchema title="Medicare Open Enrollment 2027: Dates, Choices and Complete Checklist" description="Official 2027 Medicare Open Enrollment dates, coverage choices and a practical checklist for comparing costs, formularies, pharmacies and provider networks." url={URL} datePublished="2026-09-04" dateModified="2026-12-01" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['Medicare Open Enrollment 2027', 'Medicare enrollment dates 2026', 'Medicare Advantage 2027', 'Medicare Part D 2027', 'Medicare plan comparison', 'Medicare Annual Notice of Change']} />
+            <ArticleSchema title="Medicare Open Enrollment 2027: Dates, Choices and Complete Checklist" description="Official 2027 Medicare Open Enrollment dates, coverage choices and a practical checklist for comparing costs, formularies, pharmacies and provider networks." url={URL} datePublished="2026-09-04" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['Medicare Open Enrollment 2027', 'Medicare enrollment dates 2026', 'Medicare Advantage 2027', 'Medicare Part D 2027', 'Medicare plan comparison', 'Medicare Annual Notice of Change']} />
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((faq) => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) }) }} />
             <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: 'Medicare Open Enrollment 2027', item: '/blog/medicare-open-enrollment-2027' }]} />
             <article>
                 <header className="mx-auto mb-8 max-w-4xl">
-                    <p className="text-sm font-black uppercase tracking-[0.2em] text-blue-700">Retirement • Published September 4, 2026</p>
+                    <p className="text-sm font-black uppercase tracking-[0.2em] text-blue-700">Retirement • Updated December 6, 2026</p>
                     <h1 className="mt-3 text-4xl font-black tracking-tight text-slate-950 sm:text-5xl">Medicare Open Enrollment 2027: Dates, Choices and Complete Checklist</h1>
                     <p className="mt-5 text-xl leading-relaxed text-slate-600">Your current plan can renew with different costs, drugs, pharmacies or providers. Compare the full 2027 package—not just the premium—before the December 7 deadline.</p>
                 </header>
@@ -49,6 +50,10 @@ export default function MedicareOpenEnrollment2027Page() {
                 <div className="prose prose-slate mx-auto max-w-3xl prose-headings:font-black prose-a:text-blue-700">
                     <p><strong>Quick answer:</strong> Medicare Open Enrollment for 2027 coverage runs from <strong>October 15 through December 7, 2026</strong>. Changes generally take effect January 1, 2027. Starting October 1, compare your current plan&apos;s Annual Notice of Change with 2027 options in Medicare Plan Compare, checking total annual cost, covered drugs, pharmacies, provider networks and authorization rules before switching.</p>
                     <aside className="not-prose my-8 rounded-2xl border border-amber-200 bg-amber-50 p-5 text-sm leading-6 text-amber-950">This article provides general educational information, not medical, insurance, legal or individualized financial advice. Medicare plan availability, premiums, networks, formularies and assistance rules vary by person and location. Confirm current details with Medicare, the plan and a qualified counselor before changing coverage.</aside>
+
+                    <h2>What to do by December 7, or if you miss it</h2>
+                    <p>Before submitting a change, verify your prescriptions, pharmacy and clinicians for the exact 2027 plan, then save the submission confirmation. <a href="https://www.medicare.gov/health-drug-plans/open-enrollment">Medicare’s open enrollment instructions</a> say the plan must receive your request by December 7 for January 1 coverage.</p>
+                    <p>If the deadline passes, start with your situation. An existing Medicare Advantage enrollee may qualify for the <a href="#medicare-advantage-window">January through March Medicare Advantage window</a>. If your plan is ending, check your nonrenewal notice and the <Link href="/blog/medicare-advantage-plan-not-renewing-2027">Medicare Advantage nonrenewal guide</Link> for the separate steps. If you are keeping a continuing plan, check the January premium and drug costs in your <Link href="/calculators/budget">monthly budget calculator</Link>.</p>
 
                     <h2>2027 Medicare Open Enrollment dates</h2>
                     <div className="not-prose my-6 overflow-x-auto rounded-2xl border border-slate-200">
@@ -85,7 +90,7 @@ export default function MedicareOpenEnrollment2027Page() {
                     <p>For Medicare Advantage, check the online directory and call both the plan and the provider office. Ask whether the specific clinician and facility will be in network for the exact plan—not merely for the same insurance company—in 2027. Keep notes with the date, representative and confirmation number. Provider participation can change, so verify again before scheduled care.</p>
 
                     <h3>4. Add premiums and expected cost sharing</h3>
-                    <p>Compare Part B, plan premiums, deductibles, copays, coinsurance and drug costs. The standard Part B premium is paid separately by most beneficiaries even when a Medicare Advantage plan advertises a $0 additional premium. See the <Link href="/blog/medicare-part-b-premium-deductible-2026">2026 Part B premium and deductible guide</Link> for the current-year baseline; CMS will announce 2027 Part B amounts separately.</p>
+                    <p>Compare Part B, plan premiums, deductibles, copays, coinsurance and drug costs. The standard Part B premium is paid separately by most beneficiaries even when a Medicare Advantage plan advertises a $0 additional premium. See the <Link href="/blog/medicare-part-b-premium-2027-what-to-know">final 2027 Part B premium and deductible figures</Link> to update your comparison.</p>
                     <p>Use a low-, typical- and high-use scenario. Include recurring visits and prescriptions, then test a year with a hospitalization, outpatient therapy or advanced imaging. Medicare Advantage plans set an annual out-of-pocket maximum for covered Part A and Part B services, while Original Medicare alone does not have one.</p>
 
                     <h3>5. Inspect prior authorization and referral rules</h3>
@@ -138,7 +143,7 @@ export default function MedicareOpenEnrollment2027Page() {
                     </ol>
                     <p>If an enrollment confirmation does not match the request, contact the plan and Medicare promptly. Document every call. Do not wait until a prescription refill or scheduled procedure exposes an enrollment problem.</p>
 
-                    <h2>Medicare Advantage Open Enrollment is different</h2>
+                    <h2 id="medicare-advantage-window">Medicare Advantage Open Enrollment is different</h2>
                     <p>From January 1 through March 31, a person already enrolled in Medicare Advantage can generally make one change: switch to another Medicare Advantage plan or return to Original Medicare and, if applicable, join a separate drug plan. That period does not let a person with Original Medicare join Medicare Advantage or switch between stand-alone Part D plans.</p>
                     <p>Do not rely on the later window as a substitute for careful fall comparison. Medigap access can still be a separate issue, and a drug-plan change may not be available in the way expected. Use the October 15–December 7 period to make a complete decision with current 2027 information.</p>
 
