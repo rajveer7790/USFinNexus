@@ -20,18 +20,18 @@ export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-30', modifiedTime: '2026-12-06', siteName: 'USFinNexus', images: [{ url: image, width: 1200, height: 630, alt: 'Couple reviewing a bank account closure notice and updating payments' }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-30', modifiedTime: '2026-12-07', siteName: 'USFinNexus', images: [{ url: image, width: 1200, height: 630, alt: 'Couple reviewing a bank account closure notice and updating payments' }] },
   twitter: { card: 'summary_large_image', title, description, images: [image] },
 };
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-30" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" keywords={['bank closed my account what to do', 'bank account closed without notice', 'debanking 2026', 'checking account closure', 'bank closed account with money']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-30" dateModified="2026-12-07" authorName="USFinNexus Editorial Team" keywords={['bank closed my account what to do', 'bank account closed without notice', 'debanking 2026', 'checking account closure', 'bank closed account with money']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <main className="mx-auto max-w-4xl px-4 py-8">
       <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/bank-closed-account-what-to-do' }]} />
       <article className="prose prose-slate max-w-none">
-        <p className="text-sm font-semibold text-blue-700">Banking · Updated December 6, 2026 · USFinNexus Editorial Team</p>
+        <p className="text-sm font-semibold text-blue-700">Banking · Updated December 7, 2026 · USFinNexus Editorial Team</p>
         <h1>{title}</h1>
         <p className="lead"><strong>Answer first:</strong> If a bank closes your account, protect cash flow before arguing about the reason. Verify the notice through the bank&apos;s official number, ask how and when the remaining balance will be returned, open a replacement account, reroute direct deposits, stop or move automatic payments, and preserve every record. Then request the bank&apos;s written explanation and use the correct regulator or consumer-report dispute process.</p>
         <figure><img src="/images/bank-closed-account-what-to-do.webp" width="1200" height="630" alt="Couple reviewing a bank account closure notice and updating payments" className="h-auto w-full rounded-2xl" /><figcaption>Original editorial photograph. Screens and papers contain no real customer data and no bank branding.</figcaption></figure>
@@ -74,9 +74,11 @@ export default function Page() {
 
         <h2>Check specialty consumer reports when a new bank says no</h2>
         <p>Deposit-account history can be reported to specialty consumer reporting companies. That is different from the three nationwide credit bureaus used for most loans. If a bank denies a new account based on a consumer report, the adverse-action notice should identify the reporting company and explain how to obtain a copy.</p>
+        <p><strong>Request the report promptly.</strong> If the denial was based on the report, request a free copy from the company named in the notice within 60 days of receiving it. This right under <a href="https://uscode.house.gov/us/usc/119-118/t15/s1681j/">the Fair Credit Reporting Act</a> is separate from the free report you can request from a nationwide specialty reporting company every 12 months.</p>
         <p>The CFPB maintains a <a href="https://www.consumerfinance.gov/consumer-tools/credit-reports-and-scores/consumer-reporting-companies/">list of consumer reporting companies</a>. Request your file directly from the company named in the notice. If information is inaccurate or incomplete, dispute it with both the reporting company and the financial institution that furnished it. Send copies of closure letters, statements, proof of paid balances and identity documents through the company&apos;s secure process.</p>
         <p>An accurate negative record is not removed merely because it is inconvenient. Focus a dispute on a specific factual error: wrong balance, wrong identity, duplicate record, incorrect date or failure to show payment.</p>
 
+        <p>If you need an account while a dispute is pending, ask an insured bank or credit union about a <a href="https://www.consumerfinance.gov/ask-cfpb/what-is-a-second-chance-bank-account-and-who-is-it-for-en-2153/">second-chance or lower-risk checking account</a>. Compare monthly fees, overdraft rules, direct deposit and bill payment before opening it. Availability and approval vary.</p>
         <h2>Where to file the complaint</h2>
         <h3>Start with the bank</h3>
         <p>Use the bank&apos;s executive or formal complaint channel and obtain a case number. A branch conversation can help, but a written record is easier to escalate. State the outcome you seek and a reasonable response date.</p>

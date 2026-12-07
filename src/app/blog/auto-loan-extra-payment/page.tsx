@@ -23,13 +23,13 @@ const faqs = [
 
 export const metadata: Metadata = completeEditorialMetadata({
   title, description, alternates: { canonical: url },
-  openGraph: { type: 'article', locale: 'en_US', title, description, url, siteName: 'USFinNexus', publishedTime: date, modifiedTime: date, images: [{ url: image, width: 1200, height: 630, alt }] },
+  openGraph: { type: 'article', locale: 'en_US', title, description, url, siteName: 'USFinNexus', publishedTime: date, modifiedTime: '2026-12-07', images: [{ url: image, width: 1200, height: 630, alt }] },
   twitter: { card: 'summary_large_image', title, description, images: [{ url: image, alt }] },
 });
 
 export default function AutoLoanExtraPaymentPage() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-11-23" dateModified="2026-11-23" authorName="USFinNexus Editorial Team" keywords={['auto loan extra payment', 'car loan early payoff', 'pay off car loan early', 'auto loan interest savings', 'principal-only car payment']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-11-23" dateModified="2026-12-07" authorName="USFinNexus Editorial Team" keywords={['auto loan extra payment', 'car loan early payoff', 'pay off car loan early', 'auto loan interest savings', 'principal-only car payment']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <div className="max-w-4xl mx-auto py-7 sm:py-9"><Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/auto-loan-extra-payment' }]} />
       <article className="prose prose-slate max-w-none">
@@ -71,11 +71,11 @@ export default function AutoLoanExtraPaymentPage() {
         <h2>How to calculate your own early payoff</h2>
         <ol>
           <li><strong>Find the current principal balance.</strong> Do not use the original purchase price or the next statement balance without checking what it represents.</li>
-          <li><strong>Record the APR, scheduled payment and remaining months.</strong> Use the contract and current statement, not a remembered dealer quote.</li>
+          <li><strong>Record the note interest rate, scheduled payment and remaining months.</strong> Use the rate the contract applies to your balance for amortization. Use APR, which can include certain fees, to compare financing offers. If the two rates differ, do not substitute APR for the note rate in the payoff formula.</li>
           <li><strong>Confirm the interest method.</strong> Ask whether the loan uses daily or monthly simple interest or precomputed interest.</li>
           <li><strong>Test sustainable extra amounts.</strong> Compare $50, $100 and $200 rather than assuming the largest payment will fit every month.</li>
           <li><strong>Request an official payoff quote.</strong> A payoff quote can include interest through a stated date and any permitted fees.</li>
-          <li><strong>Verify posting.</strong> Check the next statement to ensure the principal fell as expected and the due date was not merely advanced.</li>
+          <li><strong>Verify posting.</strong> Check the next statement to ensure the principal fell as expected and note separately whether the next due date changed.</li>
         </ol>
         <p>A calculator estimates the schedule. It cannot interpret your contract, state law or servicer system. If your statement is unclear, ask for a written explanation of the allocation and retain the response.</p>
 
@@ -89,6 +89,7 @@ export default function AutoLoanExtraPaymentPage() {
 
         <h2>Principal-only payment versus advancing the due date</h2>
         <p>Some servicers treat an overpayment as an early installment and move the next due date forward. That may still reduce principal, but it can behave differently from a clearly designated principal-only payment. Continue making scheduled payments unless the lender confirms otherwise; skipping because the portal says “no payment due” may slow the payoff plan.</p>
+        <p><strong>Check principal and the due date separately.</strong> A later due date does not prove the extra money went only toward a future bill. For example, <a href="https://www.wellsfargo.com/auto-loans/make-payments/">Wells Fargo Auto says</a> an eligible overpayment can reduce principal and also be credited toward the next payment. Your own servicer may handle it differently. Compare the posted principal reduction with your receipt before changing your payment schedule.</p>
         <h3>A practical verification checklist</h3>
         <ul>
           <li>Use the lender&apos;s stated channel for additional principal.</li>

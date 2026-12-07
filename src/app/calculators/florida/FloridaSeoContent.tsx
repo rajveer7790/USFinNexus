@@ -6,7 +6,7 @@ export default function FloridaSeoContent() {
         <section className="bg-white border-t border-gray-100 py-10 mt-6">
             <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 prose prose-lg prose-blue">
                 <h2 className="text-3xl font-black text-navy-900 mb-6">
-                    Buying in Florida: The Insurance Crisis and HOAs
+                    Budgeting for a Florida Mortgage
                 </h2>
                 <p className="lead text-xl text-gray-600">Estimate your Florida mortgage payment with a property-specific insurance quote, local tax estimate and HOA or condo dues. Wind or flood insurance may need its own budget line.</p>
                 <h3 className="text-2xl font-bold mt-10 mb-4 text-navy-800">Before closing: verify wind, flood and condo costs</h3>
@@ -20,16 +20,16 @@ export default function FloridaSeoContent() {
                 
                 <div className="space-y-6 mt-6">
                     <div>
-                        <h4 className="text-lg font-bold text-navy-900 mb-2">Can I afford these sky-high HOA fees?</h4>
+                        <h4 className="text-lg font-bold text-navy-900 mb-2">How should I budget for HOA or condo dues?</h4>
                         <p className="text-gray-600">
-                            Florida is famous for massive gated communities and condo associations. You must manually input the expected &quot;HOA Fee /mo&quot; into our calculator. Remember, mortgage lenders strictly include HOA fees when calculating your Debt-to-Income (DTI) ratio. A $500/month condo fee will severely reduce the maximum purchase price you qualify for.
+                            Enter recurring association dues in the monthly HOA field. A $500 monthly condo fee adds $500 to the housing budget before any separate special assessment. Ask the association about existing or pending assessments, and confirm what the lender will count toward qualification.
                         </p>
                     </div>
 
                     <div>
                         <h4 className="text-lg font-bold text-navy-900 mb-2">Are there closing costs for buyers in Florida?</h4>
                         <p className="text-gray-600">
-                            Yes. Most prominently, Florida charges a Documentary Stamp Tax (&quot;Doc Stamps&quot;) on mortgages. It is calculated at $0.35 per $100 of the mortgage amount. Check out our <Link href="/calculators/closing-costs" className="text-blue-600 hover:underline">Closing Costs Calculator</Link> to estimate cash needed at closing, then confirm it with your lender.
+                            The Florida Department of Revenue lists a <a href="https://floridarevenue.com/taxes/taxesfees/Pages/doc_stamp.aspx">mortgage documentary stamp tax</a> of $0.35 per $100 or fraction of the secured amount. A separate <a href="https://floridarevenue.com/taxes/taxesfees/Pages/nonrecurring_intangible_tax.aspx">nonrecurring intangible tax</a> can apply at $0.002 per dollar of the taxable amount secured by Florida real estate. On an illustrative $320,000 mortgage fully secured by Florida real estate with no exemptions, those two charges are $1,120 and $640, or $1,760 combined. This does not include deed taxes, other closing charges or monthly expenses. Use the <Link href="/calculators/closing-costs" className="text-blue-600 hover:underline">Closing Costs Calculator</Link> and confirm applicable amounts and who pays with the lender or closing agent.
                         </p>
                     </div>
                 </div>

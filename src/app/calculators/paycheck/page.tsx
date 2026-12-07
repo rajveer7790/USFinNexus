@@ -12,7 +12,7 @@ export const metadata: Metadata = { title, description, alternates: { canonical:
 
 export default function PaycheckPage() {
     return <div className="max-w-6xl mx-auto px-4 py-10">
-        <WebApplicationSchema name="Salary Paycheck Calculator" description={description} url={url} dateModified="2026-12-01" />
+        <WebApplicationSchema name="Salary Paycheck Calculator" description={description} url={url} dateModified="2026-12-07" />
         <Breadcrumbs items={[{ name: 'Calculators', item: '/calculators' }, { name: 'Paycheck Calculator', item: '/calculators/paycheck' }]} />
         <p className="text-sm font-semibold text-sky-700">2026 U.S. W-2 payroll estimator</p>
         <h1 className="mt-2 text-3xl sm:text-5xl font-black">Salary Paycheck Calculator: Take-Home Pay</h1>
@@ -40,7 +40,7 @@ export default function PaycheckPage() {
         </section>
         <section className="mt-10 space-y-3 max-w-3xl">
             <h2 className="text-2xl font-bold">How is take-home pay calculated?</h2>
-            <p>Subtract withholding and payroll deductions from gross pay. This tool applies IRS Publication 15-T Worksheet 1A to regular wages and uses same-employer year-to-date FICA wages for Social Security and Additional Medicare thresholds.</p>
+            <p>Subtract withholding and payroll deductions from gross pay. This tool applies IRS Publication 15-T Worksheet 1A to regular wages and uses same-employer wage totals before the modeled check. For example, if your Medicare wages are already $199,500 this year, a paycheck with $2,000 of Medicare wages crosses the withholding threshold: 0.9% on $1,500 adds $13.50 to the regular $29.00 Medicare withholding. The employer’s $200,000 withholding threshold is not the filing-status threshold used to determine the tax on your federal return.</p>
             <p>Hourly pay assumes the entered hours for 52 paid weeks, without overtime or unpaid leave. A traditional 401(k) reduces modeled federal income-tax wages, but not FICA wages. The tool assumes eligible Section 125 HSA, health FSA and health premiums reduce both wage bases. It does not enforce plan contribution limits or calculate bonuses, self-employment taxes, state benefits, reciprocity or final tax liability.</p>
             <p>Official sources: <a className="underline" href="https://www.irs.gov/publications/p15t">IRS Publication 15-T</a>, <a className="underline" href="https://www.irs.gov/publications/p15">Publication 15</a> and <a className="underline" href="https://www.irs.gov/publications/p15b">Publication 15-B</a>. For a different planning question, use the <Link className="underline" href="/calculators/income-tax">federal income tax calculator</Link> or the <Link className="underline" href="/calculators/budget">monthly budget calculator</Link>.</p>
             <p>Not sure what to enter for federal withholding? See the <Link className="underline" href="/blog/tax-withholding-w4-2026">Form W-4 and paycheck withholding guide</Link> for where to find these amounts and when to review your form.</p>

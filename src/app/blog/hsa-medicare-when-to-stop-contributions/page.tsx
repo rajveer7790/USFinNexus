@@ -86,7 +86,7 @@ export default function Page() {
           <li><strong>Employee deductions:</strong> Identify the final paycheck with an HSA deduction, not just the final month of work.</li>
           <li><strong>Employer deposits:</strong> Ask whether scheduled, annual or delayed employer funding remains pending and how it is attributed to a tax year.</li>
           <li><strong>Direct deposits:</strong> Review any recurring transfer you set up with the HSA custodian outside payroll.</li>
-          <li><strong>Reconciliation:</strong> Compare the payroll ledger with the HSA transaction history and keep a copy of any correction confirmation.</li>
+          <li><strong>Reconciliation:</strong> Compare the payroll ledger with the HSA transaction history and keep a copy of any correction confirmation. Form W-2 box 12 code W generally already combines employer HSA deposits and your pre-tax payroll contributions through a cafeteria plan. Do not add those payroll deductions a second time when starting from code W; reconcile direct contributions and any amounts designated for another tax year separately.</li>
         </ol>
         <p>Use a dollar total as well as a stop date. If you have contributed close to your revised limit already, merely switching off future deductions may not solve the existing excess. Conversely, a contribution posted later is not automatically impermissible if it is properly designated for an earlier eligible tax year and within that year’s limit. Ask the custodian and preparer how to document the designation.</p>
 

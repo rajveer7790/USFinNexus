@@ -42,6 +42,7 @@ export interface PaycheckInputs {
     section125: number;
     postTax: number;
     ytdFicaWages: number;
+    ytdMedicareWages?: number;
     stateTax?: number;
     localTax: number;
 }
@@ -58,7 +59,7 @@ export function calcPaycheck(input: PaycheckInputs) {
     const federal = money(Math.max(0, annualTentative - input.credits) / input.periods + input.extraFederal);
     const socialSecurity = money(Math.max(0, Math.min(ficaWages, 184500 - input.ytdFicaWages)) * .062);
     const medicare = money(ficaWages * .0145);
-    const additionalMedicare = money(Math.min(ficaWages, Math.max(0, input.ytdFicaWages + ficaWages - 200000)) * .009);
+    const additionalMedicare = money(Math.min(ficaWages, Math.max(0, (input.ytdMedicareWages ?? input.ytdFicaWages) + ficaWages - 200000)) * .009);
     const deductions = money(input.section125 + input.retirement + input.postTax);
     const beforeState = money(gross - deductions - federal - socialSecurity - medicare - additionalMedicare - input.localTax);
     const net = input.stateTax === undefined ? undefined : money(beforeState - input.stateTax);

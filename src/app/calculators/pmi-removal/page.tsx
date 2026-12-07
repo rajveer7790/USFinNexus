@@ -28,17 +28,17 @@ const faqs = [
 ];
 export default function PmiRemovalPage() {
  return <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6">
- <WebApplicationSchema name={title} description={description} url={url} dateModified="2026-12-06" />
+ <WebApplicationSchema name={title} description={description} url={url} dateModified="2026-12-07" />
  <Breadcrumbs items={[{ name: 'Calculators', item: '/calculators' }, { name: 'PMI Removal Calculator', item: '/calculators/pmi-removal' }]} />
  <header className="mx-auto mb-8 max-w-4xl">
- <p className="text-sm font-semibold">Reviewed <time dateTime="2026-11-17">November 17, 2026</time> · USFinNexus Editorial Team</p>
+ <p className="text-sm font-semibold">Reviewed <time dateTime="2026-12-07">December 7, 2026</time> · USFinNexus Editorial Team</p>
  <h1 className="mt-3 text-3xl font-black tracking-tight text-slate-950 sm:text-5xl">PMI Removal Calculator</h1>
  <p className="mt-4 text-lg leading-relaxed text-slate-600"><strong>Quick answer:</strong> Eligible conventional borrowers can generally request PMI cancellation at 80% of original value. Automatic termination generally uses the scheduled 78% point, with current-payment requirements. Calculate the balance target and current premium below—not a guaranteed cancellation date.</p>
  </header>
  <PmiRemovalClient />
  <article className="prose prose-slate mx-auto mt-10 max-w-3xl">
  <h2>How to use the PMI cancellation calculator</h2>
- <ol><li>Enter original value from the purchase or refinance records, not a current listing estimate.</li><li>Enter unpaid principal from the latest mortgage statement.</li><li>Enter the annual dollar PMI premium; multiply the monthly premium by 12 if needed.</li><li>Review original-value LTV, the 80% target balance, principal above that target and current monthly PMI.</li><li>Ask the servicer for written cancellation requirements and its scheduled termination date.</li></ol>
+ <ol><li>Enter original value from the purchase or refinance records, not a current listing estimate. Enter an original home value above $0 before using the result.</li><li>Enter unpaid principal from the latest mortgage statement.</li><li>Enter the annual dollar PMI premium; multiply the monthly premium by 12 if needed.</li><li>Review original-value LTV, the 80% target balance, principal above that target and current monthly PMI.</li><li>Ask the servicer for written cancellation requirements and its scheduled termination date.</li></ol>
  <p>The tool uses current balance ÷ original value × 100 for LTV. The 80% target is original value × 0.80; principal above target is the current balance minus that amount, floored at zero. Annual PMI ÷ 12 estimates the monthly premium that could stop after approved cancellation. Taxes and homeowners insurance do not disappear when PMI ends.</p>
  <h2>80% request, 78% automatic termination and midpoint: different rules</h2>
  <p>The <a href="https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/">CFPB explains the Homeowners Protection Act paths</a> for many covered single-family principal-residence mortgages closed on or after July 29, 1999. Special high-risk loans and other exceptions can differ.</p>
@@ -65,7 +65,7 @@ export default function PmiRemovalPage() {
  <ul><li>Collect the mortgage statement, original appraisal or closing records, PMI disclosure and amortization schedule.</li><li>Ask whether the loan has borrower-paid PMI and identify the investor.</li><li>Request the servicer's written original-value and current-value cancellation procedures.</li><li>Confirm payment-history, lien and valuation requirements and any cost.</li><li>Submit the request through a verified servicing channel and retain a dated copy.</li><li>Continue payments and check the first statement after written approval.</li></ul>
  <p>A practical request says: “Please review my loan for borrower-requested PMI cancellation. Please confirm the original value, current principal balance, scheduled cancellation and automatic termination dates, and any payment-history, valuation or lien documentation required.” Send account identifiers securely to your servicer, not to this website.</p>
  <p>FHA annual MIP does not follow these 80%/78% rules. See the <Link href="/calculators/fha">FHA mortgage insurance calculator</Link>. For a conventional payment breakdown use the <Link href="/calculators/mortgage">mortgage calculator</Link>, and read the <Link href="/blog/pmi-explained-cost-removal-2026">PMI cost and removal guide</Link> for background.</p>
- <p><strong>Educational estimate:</strong> CFPB and Fannie Mae guidance checked December 6, 2026. Your note, insurance arrangement, investor rules and applicable law control. This is not a servicing instruction, lending offer or cancellation approval. <Link href="/methodology">Read our methodology</Link>.</p>
+ <p><strong>Educational estimate:</strong> CFPB and Fannie Mae guidance checked December 7, 2026. Your note, insurance arrangement, investor rules and applicable law control. This is not a servicing instruction, lending offer or cancellation approval. <Link href="/methodology">Read our methodology</Link>.</p>
  </article>
  <CalculatorFAQ faqs={faqs} title="PMI removal FAQs" />
  <ContextualInternalLinks currentSlug="pmi-removal" showBlogs showCalculators />

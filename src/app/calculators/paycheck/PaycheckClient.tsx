@@ -36,7 +36,7 @@ export default function PaycheckClient() {
     const result = calcPaycheck({
         gross, periods, filing, multipleJobs, section125, stateTax,
         otherIncome: n('other'), w4Deductions: n('deductions'), credits: n('credits'), extraFederal: n('extra'),
-        retirement: n('retirement'), postTax: n('postTax'), ytdFicaWages: n('ytd'), localTax: n('local'),
+        retirement: n('retirement'), postTax: n('postTax'), ytdFicaWages: values.ytdSocialSecurity ?? n('ytdMedicare'), ytdMedicareWages: values.ytdMedicare, localTax: n('local'),
     });
     const valid = gross > 0 && result.deductions <= result.gross;
 
@@ -62,12 +62,14 @@ export default function PaycheckClient() {
                     {field('Qualified health FSA per paycheck ($)', 'fsa')}
                     {field('Qualified pre-tax health premium per paycheck ($)', 'insurance')}
                     {field('After-tax deductions per paycheck ($)', 'postTax')}
-                    {field('Year-to-date FICA wages before this check ($)', 'ytd')}
+                    {field('YTD Medicare wages before this check ($)', 'ytdMedicare')}
+                    {field('YTD Social Security wages (if different) ($)', 'ytdSocialSecurity', 'Same as Medicare wages')}
                     {field('W-4 Step 3: annual credits ($)', 'credits')}
                     {field('W-4 Step 4(a): annual other income ($)', 'other')}
                     {field('W-4 Step 4(b): annual deductions ($)', 'deductions')}
                     {field('W-4 Step 4(c): extra tax per paycheck ($)', 'extra')}
                 </div>
+                <p className="mt-3 text-sm text-slate-600">Use same-employer Medicare wages through your previous check, not the capped Social Security amount. Enter the Social Security figure separately if it differs. If you leave Medicare blank, the estimate uses the Social Security figure for both; entering a capped amount there may understate Additional Medicare withholding.</p>
                 <label className="flex gap-2 mt-4 text-sm"><input type="checkbox" checked={multipleJobs} onChange={e => setMultipleJobs(e.target.checked)} />Use the checked Step 2(c) schedule from my W-4</label>
             </details>
         </div>
