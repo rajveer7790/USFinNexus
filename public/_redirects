@@ -13,6 +13,7 @@
 /refinance-calculator /calculators/refinance 301
 /pmi-removal /calculators/pmi-removal 301
 /calculators/points /calculators/points-buydown 301
+/calculators/fire /calculators/fire-planner 301
 /mortgage-calculator/ /calculators/mortgage 301
 /piti-mortgage-calculator /calculators/mortgage 301
 /pmi-calculator /calculators/pmi-removal 301
