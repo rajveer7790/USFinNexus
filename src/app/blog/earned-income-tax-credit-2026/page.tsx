@@ -131,6 +131,7 @@ export default function EarnedIncomeTaxCredit2026Page() {
                     <p>Under the PATH Act, the IRS cannot issue a refund containing EITC before mid-February. That statutory hold applies to the entire refund, not only the EITC portion. It does not guarantee payment on a specific February date.</p>
                     <p>E-filing, direct deposit and an accurate return are generally the fastest route. Mismatched wage data, duplicate dependent claims, identity verification, missing Schedule EIC information or paper filing can add time. Track an accepted return with the official IRS “Where&apos;s My Refund?” tool and avoid giving personal information to unsolicited callers.</p>
 
+                    <p>E-filed your 2026 return and claimed the EITC? Check the <Link href="/blog/irs-tax-refund-schedule-2027">estimated refund timeline for the 2027 filing season</Link>.</p>
                     <h2>Official sources</h2>
                     <ul>
                         <li><a href="https://www.irs.gov/irb/2025-45_IRB" target="_blank" rel="noopener noreferrer">IRS Revenue Procedure 2025-32: 2026 EITC amounts and phaseouts</a></li>

@@ -194,6 +194,7 @@ export default function ChildTaxCredit2026Page() {
                         </Link>
                     </div>
 
+                    <p>Claimed the refundable portion on your 2026 return? Check the <Link href="/blog/irs-tax-refund-schedule-2027">estimated refund timeline for the 2027 filing season</Link>.</p>
                     <h2>Divorced, separated and unmarried parents</h2>
                     <p>Two taxpayers cannot claim the same child for CTC. The custodial parent generally has the stronger dependency claim, but a qualifying release using Form 8332 can allow the noncustodial parent to claim specified dependent-related benefits. The release does not transfer every tax benefit; head-of-household status, Earned Income Tax Credit and dependent-care benefits can follow different rules.</p>
                     <p>When no valid release resolves competing claims, federal tie-breaker rules consider parent status, the child&apos;s residence and adjusted gross income. A state custody order or agreement may allocate tax benefits between parents, but the federal return still needs the documentation required by federal law.</p>

@@ -21,9 +21,13 @@ export const metadata: Metadata = completeEditorialMetadata({
 
 const DAY = 86400000;
 const fmt = (d: Date) => d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
-// Mondays from the expected late-January opening through the April 15, 2027 deadline week.
-const weeks = Array.from({ length: 12 }, (_, i) => new Date(Date.UTC(2027, 0, 25) + i * 7 * DAY));
-const rows = weeks.map(start => ({ start, by: new Date(start.getTime() + 21 * DAY), eitc: start.getTime() < Date.UTC(2027, 1, 15) }));
+// Illustrative Monday-to-Sunday acceptance windows through the regular filing deadline.
+const deadline = Date.UTC(2027, 3, 15);
+const weeks = Array.from({ length: 12 }, (_, i) => Date.UTC(2027, 0, 25) + i * 7 * DAY);
+const rows = weeks.map(start => {
+  const end = Math.min(start + 6 * DAY, deadline);
+  return { start: new Date(start), end: new Date(end), day21Start: new Date(start + 21 * DAY), day21End: new Date(end + 21 * DAY) };
+});
 
 const faqs: [string, string][] = [
   ['When will the IRS start accepting 2026 tax returns in 2027?', 'The IRS had not announced the 2027 opening date as of December 7, 2026. It usually opens in late January; the 2026 filing season opened on January 26, 2026. You can prepare your return before then, and tax software will send it once the IRS starts accepting returns.'],
@@ -71,7 +75,7 @@ export default function Page() {
       modified="2026-12-07"
       image={image}
       alt={alt}
-      answer={<>Most people who <strong>e-file and choose direct deposit get their refund within 21 days</strong> after the IRS accepts the return. Paper returns take <strong>6 weeks or more</strong>. If you claim the EITC or Additional Child Tax Credit, the law holds your whole refund until <strong>mid-February</strong>, and most early filers are paid in <strong>early March</strong>. The 2026 tax return deadline is <strong>Thursday, April 15, 2027</strong>.</>}
+      answer={<>Most people who <strong>e-file and choose direct deposit get their refund within 21 days</strong> after the IRS accepts the return. Paper returns take <strong>6 weeks or more</strong>. If you claim the EITC or Additional Child Tax Credit, the law holds your whole refund until <strong>mid-February</strong>, and <strong>early March is a planning estimate</strong> based on the prior filing season, not an official 2027 payment date. The 2026 tax return deadline is <strong>Thursday, April 15, 2027</strong>.</>}
       faqs={faqs}
     >
       <h2>What are the key 2027 tax season dates?</h2>
@@ -92,19 +96,19 @@ export default function Page() {
       </div>
 
       <h2>When will I get my refund? Estimated dates by filing week</h2>
-      <p>The IRS does not publish a refund calendar. The table below applies its rule that most e-filed refunds arrive within 21 days. The clock starts when the IRS <em>accepts</em> your return, which is usually within a day or two of sending it. For example, if your return is accepted on Monday, February 8, a direct deposit should arrive by about March 1.</p>
+      <p>The IRS does not publish a refund calendar. The table below applies its rule that most e-filed refunds arrive within 21 days. Use the date the IRS accepts your e-filed return, not the date you send it. For example, Monday, February 8 plus 21 calendar days is March 1; Sunday, February 14 plus 21 days is March 7. Those are planning checkpoints, not deposit dates.</p>
       <div className="overflow-x-auto">
         <table className="text-sm [&_td]:whitespace-nowrap [&_th]:whitespace-nowrap [&_thead_th]:!whitespace-normal [&_thead_th]:align-bottom [&_td]:!px-1.5 [&_th]:!px-1.5">
-          <thead><tr><th scope="col">Accepted week of (Mon)</th><th scope="col">Refund by</th><th scope="col">EITC / ACTC</th></tr></thead>
-          <tbody>{rows.map(r => <tr key={r.start.toISOString()}><th scope="row">{fmt(r.start)}</th><td>{fmt(r.by)}</td><td>{r.eitc ? 'Early March' : 'No extra hold'}</td></tr>)}</tbody>
+          <thead><tr><th scope="col">IRS accepts e-filed return</th><th scope="col">21-day checkpoints (no EITC or ACTC)</th></tr></thead>
+          <tbody>{rows.map(r => <tr key={r.start.toISOString()}><th scope="row">{fmt(r.start)}–{fmt(r.end)}</th><td>{fmt(r.day21Start)}–{fmt(r.day21End)}</td></tr>)}</tbody>
         </table>
       </div>
-      <p className="text-sm">Estimates only. Weekend and bank holidays can add a day or two; Presidents Day is Monday, February 15, 2027. Returns that need corrections or extra review take longer.</p>
+      <p className="text-sm">The first row is illustrative: actual acceptance depends on the announced opening date. This is not a window in which your refund is guaranteed to arrive. If you claim the EITC or ACTC, use the IRS tracker rather than this table. A bank holiday or additional review can change your timing.</p>
 
       <h2>How long does each filing method take?</h2>
       <WaitChart />
       <ul>
-        <li><strong>E-file with direct deposit:</strong> the fastest option. The IRS issues more than nine out of ten refunds in less than 21 days.</li>
+        <li><strong>E-file with direct deposit:</strong> the fastest option. The IRS says most refunds are issued in fewer than 21 days, but some take longer.</li>
         <li><strong>EITC or ACTC claims:</strong> held until mid-February by law, even if you file on the first day.</li>
         <li><strong>Paper return:</strong> 6 weeks or more from the day the IRS receives it, and Where&apos;s My Refund only shows it after about 4 weeks.</li>
         <li><strong>Paper checks:</strong> the IRS began phasing them out on September 30, 2025, so plan to give bank details on your return.</li>
@@ -126,11 +130,11 @@ export default function Page() {
       <ol>
         <li>Wait for every W-2 and 1099 before filing, so you do not need to amend.</li>
         <li>E-file and choose direct deposit, and double-check the routing and account numbers.</li>
-        <li>Check credits you may qualify for, such as the <Link href="/blog/earned-income-tax-credit-2027-income-limits">EITC</Link>, the <Link href="/blog/child-tax-credit-2027-income-limits-refund">Child Tax Credit</Link> and the new deductions on <Link href="/blog/2026-schedule-1a-filing-checklist">Schedule 1-A</Link>.</li>
+        <li>Check credits you may qualify for, such as the <Link href="/blog/earned-income-tax-credit-2026">2026 EITC</Link>, the <Link href="/blog/child-tax-credit-2026">2026 Child Tax Credit</Link> and the new deductions on <Link href="/blog/2026-schedule-1a-filing-checklist">Schedule 1-A</Link>.</li>
         <li>If your income is modest, file free through <Link href="/blog/free-tax-preparation-vita-tce-2027">VITA, TCE or IRS Free File</Link>.</li>
-        <li>Estimate your result first with our <Link href="/calculators/income-tax">income tax calculator</Link>, using the <Link href="/blog/federal-tax-brackets-standard-deduction-2027">current tax brackets and standard deduction</Link>.</li>
+        <li>Estimate your result first with our <Link href="/calculators/income-tax">income tax calculator</Link>, selecting tax year 2026 and checking the <Link href="/blog/2026-federal-tax-brackets-standard-deduction">2026 tax brackets and standard deduction</Link>. Compare the estimate with withholding and any refundable credits; the calculator is not an IRS refund tracker.</li>
       </ol>
-      <p>If you expect to owe instead, see your options for an <Link href="/blog/irs-tax-payment-plan-2026">IRS payment plan</Link>. A large refund also means too much was withheld; you can adjust it with our <Link href="/calculators/paycheck">paycheck calculator</Link>.</p>
+      <p>If you expect to owe instead, see your options for an <Link href="/blog/irs-tax-payment-plan-2026">IRS payment plan</Link>. A large refund may reflect excess withholding, refundable credits or both. If withholding is the cause, estimate its effect with our <Link href="/calculators/paycheck">paycheck calculator</Link>.</p>
       <p className="text-sm">Sources: <a href="https://www.irs.gov/refunds">IRS refunds</a>, <a href="https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/when-to-expect-your-refund-if-you-claimed-the-earned-income-tax-credit-or-additional-child-tax-credit">IRS: refunds with the EITC or ACTC</a>, <a href="https://www.irs.gov/newsroom/irs-opens-2026-filing-season">IRS opens 2026 filing season</a>, <a href="https://www.irs.gov/newsroom/what-the-irs-phaseout-of-paper-checks-means-for-you">IRS paper check phaseout</a>, <a href="https://www.irs.gov/pub/irs-pdf/p509.pdf">IRS Publication 509</a>.</p>
     </ReviewedGuide>
   );

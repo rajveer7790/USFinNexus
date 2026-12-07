@@ -228,6 +228,7 @@ export default function FederalTaxBrackets2026Page() {
                     </ol>
                     <p>Employees can use the IRS Tax Withholding Estimator before filing a new Form W-4. Self-employed people may need Form 1040-ES and quarterly payments. A calculator is a planning aid; it does not determine safe-harbor eligibility or replace the actual return.</p>
 
+                    <p>Expecting a refund after filing your 2026 return? Check the <Link href="/blog/irs-tax-refund-schedule-2027">estimated refund timeline for the 2027 filing season</Link>.</p>
                     <h2>Official sources</h2>
                     <ul>
                         <li><a href="https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill" target="_blank" rel="noopener noreferrer">IRS: 2026 inflation adjustments, tax rates and standard deduction</a></li>
