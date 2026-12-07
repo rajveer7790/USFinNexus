@@ -127,4 +127,13 @@ export const AUDIT_INCOMING_LINKS: Record<string, EditorialLink[]> = {
     { before: 'For a nearby northeast market, open ', anchor: 'the New Jersey mortgage calculator', href: '/calculators/new-jersey', after: '.' },
     { before: 'For a second New York-area scenario, review ', anchor: 'the New York mortgage calculator', href: '/calculators/new-york', after: '.' },
   ],
+ 'earned-income-tax-credit-2027-income-limits': [
+  item('EITC refunds are held until mid-February by law; see ', 'the estimated 2027 IRS refund schedule', 'irs-tax-refund-schedule-2027', ' for when most early filers are paid.'),
+ ],
+ 'child-tax-credit-2027-income-limits-refund': [
+  item('If you claim the Additional Child Tax Credit, check ', 'the 2027 IRS refund schedule', 'irs-tax-refund-schedule-2027', ' for the February hold and expected deposit dates.'),
+ ],
+ 'federal-tax-brackets-standard-deduction-2027': [
+  item('Expecting money back next spring? See ', 'when 2027 tax refunds are likely to arrive', 'irs-tax-refund-schedule-2027', '.'),
+ ],
 };

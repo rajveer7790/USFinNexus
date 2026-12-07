@@ -52,6 +52,7 @@ export default function Page() {
         <li>Identify each eligible amount and keep a note explaining how you reconciled records with overlapping totals.</li>
         <li>Check the final IRS form and instructions for filing status, income limitations and any information the schedule requests.</li>
         <li>Review the completed return before submitting and save the filed version with the documents that support the amounts.</li>
+        <li>After you e-file, check the <Link href="/blog/irs-tax-refund-schedule-2027">estimated 2027 IRS refund schedule</Link> to see when a refund should arrive.</li>
       </ol>
       <p>If you use a preparer, share the supporting worksheet along with the documents and flag amounts you could not reconcile. A short note such as “changed jobs in August” or “loan moved to a new servicer in June” can help explain why there are multiple records for one deduction. If you prepare your own return, keep the same notes so you can trace the total later.</p>
       <h3>Use a reconciliation note when totals differ</h3>
