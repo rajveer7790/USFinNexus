@@ -15,7 +15,7 @@ export const metadata: Metadata = completeEditorialMetadata({
   title,
   description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', url, title, description, siteName: 'USFinNexus', images: [{ url: `https://usfinnexus.com${image}`, width: 1200, height: 630, alt }] },
+  openGraph: { type: 'article', url, title, description, siteName: 'USFinNexus', publishedTime: '2026-11-29', modifiedTime: '2026-12-08', images: [{ url: `https://usfinnexus.com${image}`, width: 1200, height: 630, alt }] },
   twitter: { card: 'summary_large_image', title, description, images: [`https://usfinnexus.com${image}`] },
 });
 
@@ -33,7 +33,7 @@ export default function Page() {
       description={description}
       path={path}
       published="2026-11-29"
-      modified="2026-11-29"
+      modified="2026-12-08"
       image={image}
       alt={alt}
       answer={<>The Fed meets <strong>December 8-9, 2026</strong>, with the target range at <strong>3.75% to 4%</strong>. This preview was written before the decision. If variable rates rise by 0.25 percentage point, interest on a $50,000 balance would increase by about <strong>$10.42 a month</strong>.</>}
@@ -63,6 +63,10 @@ export default function Page() {
 
       <h2>What about credit cards?</h2>
       <p>Most card agreements describe how a variable APR follows an index. The extra cost per month is small next to the interest already charged on a carried balance, so a payoff plan matters more than one meeting. Use the <Link href="/calculators/credit-card">credit card calculator</Link> to compare payments.</p>
+
+      <h3>What the December 7 consumer-credit report tells cardholders</h3>
+      <p>The <a href="https://www.federalreserve.gov/releases/g19/20261207/">Federal Reserve’s December 7 G.19 report</a> estimated that October revolving consumer credit fell at a seasonally adjusted annual rate of 2.6%, following a revised 13.4% rise in September. Total consumer credit rose at a 1.4% annual rate in October, down from a revised 6.0% in September. Nonrevolving credit rose at a 2.8% annual rate in October. The October readings are preliminary.</p>
+      <p>These are changes in outstanding borrowing expressed at annual rates. They do not measure changes in card APRs, and the October data predate both holiday spending and the December rate decision. For your next statement, use the APR and balance shown by your issuer. If you have multiple cards, compare how an extra payment changes your payoff date in the <Link href="/blog/credit-card-payoff-calculator-strategies">credit card payoff strategies guide</Link>.</p>
 
       <h2>Should you open or break a CD?</h2>
       <p>Banks set CD yields themselves and may price in expected moves early. An existing fixed-rate CD does not change. Before breaking one for a higher yield, compare the penalty with the extra interest in our <Link href="/blog/cd-early-withdrawal-break-even">CD break-even guide</Link>.</p>
