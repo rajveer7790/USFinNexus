@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = completeEditorialMetadata({
-    title: 'How to Calculate a Monthly Mortgage Payment - Formula &',
+    title: 'Monthly Mortgage Payment Formula with Example',
     description: 'Stop relying on black-box calculators. Learn the exact mathematical formula to calculate your monthly mortgage payment by hand, and see what the banks hide in PITI.',
     openGraph: {
         title: 'How to Calculate a Monthly Mortgage Payment (Step-by-Step)',
@@ -29,7 +29,7 @@ export default function PostComponent() {
                 description="Learn the exact mathematical formula to calculate your monthly mortgage payment."
                 url="https://usfinnexus.com/blog/how-to-calculate-monthly-mortgage-payment"
                 datePublished="2026-05-26"
-                dateModified="2026-05-26"
+                dateModified="2026-12-07"
                 authorName="USFinNexus Editorial Team"
                 keywords={['mortgage formula', 'PITI', 'calculate mortgage by hand']}
             />
@@ -143,30 +143,29 @@ export default function PostComponent() {
                         <h3 className="text-xl font-bold mb-4 text-emerald-900 border-b border-emerald-200 pb-2">Step 1: Define the Variables</h3>
                         <ul className="space-y-2 mb-6 text-emerald-800">
                             <li><strong>P:</strong> $500,000 - $100,000 = <strong>$400,000</strong></li>
-                            <li><strong>i:</strong> 6.5% / 12 = 0.5416% per month. Convert to decimal = <strong>0.005416</strong></li>
+                            <li><strong>i:</strong> 6.5% / 12 ≈ 0.541667% per month. As a decimal, <strong>0.005416667</strong> (keep full precision for the calculation).</li>
                             <li><strong>n:</strong> 30 years × 12 months = <strong>360</strong></li>
                         </ul>
 
                         <h4 className="text-xl font-bold mb-4 text-emerald-900 border-b border-emerald-200 pb-2">Step 2: Calculate the Numerator</h4>
                         <p className="text-emerald-800 font-mono text-sm mb-4">
                             i(1 + i)^n <br/>
-                            = 0.005416 × (1 + 0.005416)^360 <br/>
-                            = 0.005416 × (1.005416)^360 <br/>
-                            = 0.005416 × 6.991 <br/>
-                            <strong>= 0.03786</strong>
+                            ≈ 0.005416667 × (1.005416667)^360 <br/>
+                            ≈ 0.005416667 × 6.991798 <br/>
+                            <strong>≈ 0.037872239</strong>
                         </p>
 
                         <h4 className="text-xl font-bold mb-4 text-emerald-900 border-b border-emerald-200 pb-2">Step 3: Calculate the Denominator</h4>
                         <p className="text-emerald-800 font-mono text-sm mb-4">
                             (1 + i)^n - 1 <br/>
-                            = (1.005416)^360 - 1 <br/>
-                            = 6.991 - 1 <br/>
-                            <strong>= 5.991</strong>
+                            ≈ (1.005416667)^360 - 1 <br/>
+                            ≈ 6.991798 - 1 <br/>
+                            <strong>≈ 5.991798</strong>
                         </p>
 
                         <h4 className="text-xl font-bold mb-4 text-emerald-900 border-b border-emerald-200 pb-2">Step 4: Solve for M</h4>
                         <p className="text-emerald-800 font-mono text-sm mb-0">
-                            M = $400,000 × (0.03786 / 5.991) <br/>
+                            M ≈ $400,000 × (0.037872239 / 5.991798) <br/>
                             M = $400,000 × 0.00632068 <br/>
                             <strong>M = $2,528.27</strong>
                         </p>
@@ -240,7 +239,7 @@ export default function PostComponent() {
                         The most powerful lever in the mortgage equation is the interest rate (the <strong>i</strong> variable). Small decimal changes in the rate result in massive swings in your purchasing power over 30 years.
                     </p>
                     <p>
-                        On a $400,000 loan, a 1% difference in the interest rate (from 6% to 7%) increases your monthly payment by roughly <strong>$260</strong>. Over the life of a 30-year loan, that 1% difference will cost you an extra <strong>$93,600</strong> in pure interest paid to the bank.
+                        On a $400,000 loan, a one-percentage-point increase from 6% to 7% raises monthly principal and interest from $2,398.20 to $2,661.21, a difference of <strong>$263.01 per month</strong>. If you hold each 30-year loan to maturity and make all scheduled payments, the higher rate adds about <strong>$94,683 in interest</strong>.
                     </p>
                     <p>
                         This is why calculating the math correctly, locking in the lowest possible rate, and understanding exactly what the bank is charging you is critical to building long-term wealth.

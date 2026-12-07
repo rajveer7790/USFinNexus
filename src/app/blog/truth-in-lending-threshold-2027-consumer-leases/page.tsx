@@ -125,7 +125,7 @@ export default function Page() {
       <p>The Regulation M commentary says it includes nonrefundable amounts you must pay the lessor. It excludes the residual value or purchase-option price, and amounts passed to third parties, such as taxes, license and registration fees. So it is not necessarily the same as the total of payments on your lease form.</p>
 
       <h2>How do the 2026 and 2027 amounts compare in practice?</h2>
-      <p>Consider these examples. Each assumes a consumer purpose, no home as collateral and no private education loan.</p>
+      <p>Consider these examples. All assume a consumer purpose. Only the home equity line is secured by real property; none is a private education loan.</p>
       <div className="overflow-x-auto">
         <table className={tableClass}>
           <caption>Illustrative amounts under each year&apos;s threshold</caption>
@@ -134,6 +134,7 @@ export default function Page() {
             <tr><th scope="row">$70,000 auto loan</th><td>Covered</td><td>Covered</td></tr>
             <tr><th scope="row">$75,000 auto loan</th><td>Exempt</td><td>Covered</td></tr>
             <tr><th scope="row">$76,300 personal loan</th><td>Exempt</td><td>Covered</td></tr>
+            <tr><th scope="row">36-month vehicle lease with a $75,000 total contractual obligation</th><td>Exempt</td><td>Covered</td></tr>
             <tr><th scope="row">$80,000 boat loan</th><td>Exempt</td><td>Exempt</td></tr>
             <tr><th scope="row">$90,000 home equity line</th><td>Covered</td><td>Covered</td></tr>
           </tbody>
@@ -142,7 +143,7 @@ export default function Page() {
       <p>&quot;Covered&quot; means the federal rule generally applies. &quot;Exempt&quot; means the dollar exemption is available. State law, other federal laws and a lender&apos;s own practices can still give you disclosures on an exempt loan.</p>
 
       <h3>Does the date you sign matter?</h3>
-      <p>Yes. For leases, the commentary says the threshold in effect at <strong>consummation</strong>, when you become contractually bound, controls, and a lease that started out exempt stays exempt after a later increase. For open-end accounts, an account can qualify through a firm commitment above the threshold, but if the creditor cuts that commitment below the amount then in effect, the account stops being exempt. If you plan to sign a large deal in late December, ask which year&apos;s figure the creditor will use.</p>
+      <p>Yes. For leases, the commentary says the threshold in effect at <strong>consummation</strong>, when you become contractually bound, controls, and a lease that started out exempt stays exempt after a later increase. For open-end accounts, an account can qualify through a firm commitment above the threshold, but if the exemption is based on that firm written commitment and the creditor reduces it to or below the threshold then in effect, that basis for exemption ends. An exemption based instead on the initial extension of credit follows a different rule; see the <a href="https://www.consumerfinance.gov/rules-policy/regulations/1026/3/">official Regulation Z commentary</a>. If you plan to sign a large deal in late December, ask which year&apos;s figure the creditor will use.</p>
 
       <h2>Who writes the rules for car dealers?</h2>
       <p>Both agencies publish the same amount, but they cover different businesses. The CFPB&apos;s versions sit in 12 CFR parts 1026 and 1013. The Federal Register notice explains that the Fed keeps Truth in Lending rulemaking authority for certain motor vehicle dealers under section 1029 of the Dodd-Frank Act, so the Board&apos;s own Regulation Z still applies to them.</p>

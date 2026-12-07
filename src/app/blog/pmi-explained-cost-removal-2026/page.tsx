@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = completeEditorialMetadata({
-    title: "PMI Explained: What It Is, How Much It Costs, and When It",
+    title: "Private Mortgage Insurance (PMI): Cost and Removal",
     description: 'Private Mortgage Insurance (PMI) explained for 2026. Learn exactly how much PMI costs, who it protects, and the strategies you can use to avoid paying it.',
     alternates: { canonical: 'https://usfinnexus.com/blog/pmi-explained-cost-removal-2026' },
     openGraph: {
@@ -36,7 +36,7 @@ export default function BlogPost() {
                 description="Private Mortgage Insurance (PMI) explained for 2026. Learn exactly how much PMI costs, who it protects, and the strategies you can use to avoid paying it."
                 url="https://usfinnexus.com/blog/pmi-explained-cost-removal-2026"
                 datePublished="2026-05-26"
-                dateModified="2026-12-06"
+                dateModified="2026-12-07"
                 authorName="USFinNexus Editorial Team"
                 keywords={['PMI', 'Mortgage Insurance', 'Avoid PMI', 'Home Buying', 'Real Estate', '2026']}
             />
@@ -118,13 +118,13 @@ export default function BlogPost() {
                         <div className="bg-blue-50 p-6 rounded-xl border border-blue-200">
                             <h3 className="font-bold text-xl mb-3 text-blue-900">Conventional PMI</h3>
                             <p className="text-blue-800 text-sm m-0">
-                                PMI applies to conventional loans backed by Fannie Mae or Freddie Mac. The biggest advantage of PMI is that it is <strong>temporary</strong>. By federal law (the HPA), it must be canceled once you reach 20% equity in the home.
+                                PMI applies to conventional loans backed by Fannie Mae or Freddie Mac. The biggest advantage of PMI is that it is <strong>temporary</strong>. For covered borrower-paid PMI, reaching 80% of original value can qualify for borrower-requested cancellation, subject to conditions. Automatic termination generally uses the scheduled 78% date if you are current.
                             </p>
                         </div>
                         <div className="bg-amber-50 p-6 rounded-xl border border-amber-200">
                             <h4 className="font-bold text-xl mb-3 text-amber-900">FHA MIP</h4>
                             <p className="text-amber-800 text-sm m-0">
-                                MIP applies to government-backed FHA loans. If you put down less than 10%, FHA MIP is <strong>permanent</strong>. It lasts for the entire 30-year life of the loan. The only way to remove FHA MIP is to refinance into a completely new conventional loan.
+                                MIP applies to government-backed FHA loans. For most FHA loans with case numbers assigned on or after June 3, 2013, annual MIP generally lasts for the mortgage term if original loan-to-value exceeds 90%, or for 11 years if it is 90% or less. Verify duration under the <a href="https://www.hud.gov/hudclips/handbooks/housing">HUD FHA handbook</a> and your loan documents.
                             </p>
                         </div>
                     </div>
@@ -145,7 +145,7 @@ export default function BlogPost() {
 
                     <h3 className="text-2xl font-bold mt-8 mb-4">2. Lender-Paid PMI (LPMI)</h3>
                     <p>
-                        With LPMI, the lender pays the PMI company on your behalf. In exchange, the lender charges you a slightly higher interest rate on your mortgage (e.g., 7.25% instead of 7.00%). The advantage is that your monthly payment might be lower, and the higher interest is tax-deductible. The disadvantage is that the higher rate is permanent for the life of the loan, whereas standard PMI eventually drops off.
+                        With LPMI, the lender pays the PMI company on your behalf. In exchange, the lender charges you a slightly higher interest rate on your mortgage (e.g., 7.25% instead of 7.00%). The advantage is that your monthly payment might be lower. Any tax treatment depends on qualified mortgage-interest and itemization rules. The disadvantage is that the higher rate is permanent for the life of the loan, whereas standard PMI eventually drops off.
                     </p>
 
                     <h3 className="text-2xl font-bold mt-8 mb-4">3. VA Loans (Military Only)</h3>
@@ -171,7 +171,7 @@ export default function BlogPost() {
                         <li className="flex items-start gap-3">
                             <ShieldCheck className="w-6 h-6 text-emerald-500 shrink-0 mt-1" />
                             <div>
-                                <strong>Request Cancellation (80% LTV):</strong> You can write to your lender and request PMI cancellation the day your loan balance drops to 80% of the home's original purchase price.
+                                <strong>Request Cancellation (80% LTV):</strong> You can write to your lender and request PMI cancellation the day your loan balance drops to 80% of the home’s original value (generally the lower of the purchase price or original appraisal for a purchase loan).
                             </div>
                         </li>
                         <li className="flex items-start gap-3">

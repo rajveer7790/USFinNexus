@@ -31,7 +31,7 @@ export default function PostComponent() {
                 description="Learn the exact math and strategies to pay off a 30-year mortgage in 10 years or less."
                 url="https://usfinnexus.com/blog/pay-off-mortgage-early-strategy"
                 datePublished="2026-05-26"
-                dateModified="2026-05-26"
+                dateModified="2026-12-07"
                 authorName="USFinNexus Editorial Team"
                 keywords={['mortgage payoff', 'extra payments', 'finance strategy']}
             />
@@ -61,14 +61,14 @@ export default function PostComponent() {
                     </header>
 
                     <p className="lead text-2xl text-gray-700 mb-10 font-light leading-relaxed">
-                        A 30-year mortgage is an incredible tool for buying a home, but it is also a wealth-destroying machine. By the time you make your final payment in Year 30, you will have paid hundreds of thousands of dollars in pure interest to the bank.
+                        To estimate a 10-year payoff, calculate the payment needed to retire your current balance over 120 months at your existing note rate. Compare it with your required principal-and-interest payment. Extra principal can shorten repayment without a refinance if the servicer applies it correctly.
                     </p>
 
                     <p>
                         The most common advice to pay off a house fast is to refinance into a 15-year mortgage. But what if you don't want to pay $5,000 in closing costs? What if you want the flexibility to fall back on lower payments if you lose your job?
                     </p>
                     <p>
-                        You don't need to refinance. You can artificially turn your 30-year mortgage into a 10-year mortgage today, entirely on your own terms. Here is the exact math and strategy to do it.
+                        Extra payments change the projected payoff, not the contractual minimum. Keep making the full required payment on time and review the note for any prepayment terms.
                     </p>
 
                     <hr className="my-10" />
@@ -91,9 +91,9 @@ export default function PostComponent() {
                     <div className="bg-slate-50 p-8 rounded-2xl border border-slate-200 my-8 shadow-sm">
                         <h3 className="text-xl font-bold mb-4 text-navy-900 border-b pb-2">Example: The $300,000 Mortgage at 6.5%</h3>
                         <ul className="space-y-4 m-0 text-slate-800">
-                            <li><strong>Standard Plan:</strong> You pay $1,896 every month for 30 years. You will pay <strong>$382,600</strong> in total interest.</li>
-                            <li><strong>The $500 Strategy:</strong> You add an extra $500 to the principal every month (paying $2,396 total). You will pay off the loan in <strong>17 years and 6 months</strong> and save about <strong>$179,760</strong> in interest.</li>
-                            <li><strong>The 10-Year Target:</strong> To kill the loan in exactly 10 years, you must pay <strong>$3,406</strong> a month. You will save about <strong>$273,861</strong> in interest.</li>
+                            <li><strong>Standard Plan:</strong> You pay $1,896.20 in monthly principal and interest for 30 years. Modeled total interest is <strong>$382,633</strong> in total interest.</li>
+                            <li><strong>The $500 Strategy:</strong> You add an extra $500 to the principal every month (about $2,396.20 in principal and interest plus extra principal). The model pays off in <strong>17 years and 6 months</strong> and saves about <strong>$179,759</strong> in interest.</li>
+                            <li><strong>The 10-Year Target:</strong> The modeled payment over 120 months is <strong>$3,406.44</strong>, about $1,510.24 above the regular principal and interest. Modeled interest savings are about <strong>$273,861</strong> in interest.</li>
                         </ul>
                     </div>
 
@@ -109,7 +109,7 @@ export default function PostComponent() {
                         Instead of paying your mortgage once a month, you divide your normal payment in half and pay it every two weeks. Because there are 52 weeks in a year, you will make 26 half-payments. That equals <strong>13 full payments a year</strong> instead of 12.
                     </p>
                     <p>
-                        The payoff impact depends on the interest rate, remaining term and how the servicer handles partial payments. Ask whether it holds each half payment until there is a full installment; do not miss the required monthly due date.<strong>4.5 to 5.5 years</strong> off your 30-year mortgage and save you tens of thousands in interest.
+                        There is no standard number of years saved. Ask how the servicer applies partial payments, or keep the required monthly schedule and model an extra one-twelfth of monthly principal and interest each month. The two posting schedules need not produce identical results.
                     </p>
 
                     <h2 className="text-3xl font-bold mt-16 mb-6 text-navy-900 flex items-center gap-3">
@@ -147,7 +147,7 @@ export default function PostComponent() {
                         This is the most critical part of this entire guide: <strong>You must instruct the bank how to apply the extra money.</strong>
                     </p>
                     <p>
-                        If your payment is $2,000 and you mail the bank a check for $3,000, many banks will <em>not</em> apply the extra $1,000 to the principal. Instead, they will apply it to "Next Month's Interest" or place it in an unapplied suspense account. This completely destroys the strategy and benefits the bank.
+                        Ask your servicer how to designate an overpayment as extra principal and how it handles partial payments. Confirm the posting on the next statement; making an overpayment does not replace future scheduled installments.
                     </p>
                     <p>
                         When paying online, you must specifically find the box labeled <strong>"Apply to Principal"</strong> or <strong>"Extra Principal"</strong> and type the extra amount there.

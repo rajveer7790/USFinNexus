@@ -20,11 +20,11 @@ export default function HomeownerTaxDeductionsBlog() {
         <>
 
             <ArticleSchema
-                title="Every Homeowner Tax Deduction You Can Claim in 2026"
+                title="Homeowner Tax Deductions for 2026"
                 description="IRS-verified guide to tax-year 2026 SALT, mortgage-interest, mortgage-insurance and enhanced senior-deduction rules."
                 url="https://usfinnexus.com/blog/homeowner-tax-deductions-2026"
                 datePublished="2026-04-08"
-                dateModified="2026-12-06"
+                dateModified="2026-12-07"
                 authorName="USFinNexus Editorial Team"
                 keywords={['homeowner tax deductions 2026', 'SALT deduction 2026', 'PMI tax deductible', 'mortgage interest deduction', 'senior homeowner deduction', 'tax filing 2026', 'property tax deduction']}
             />
@@ -38,12 +38,12 @@ export default function HomeownerTaxDeductionsBlog() {
                             Taxes & Financial Planning
                         </span>
                         <h1 className="text-4xl md:text-5xl font-black mb-6 text-navy-900 leading-tight">
-                            Every Homeowner Tax Deduction You Can Claim in 2026
+                            Homeowner Tax Deductions for 2026
                         </h1>
                         <div className="flex items-center text-sm text-gray-600 gap-4">
                             <span className="font-semibold text-blue-700">By {USFinNexusEditorialTeam.name}</span>
                             <span>·</span>
-                            <span>Tax year 2026 • Updated December 6, 2026</span>
+                            <span>Tax year 2026 • Updated December 7, 2026</span>
                             <span>·</span>
                             <span>15 min read</span>
                         </div>
@@ -127,16 +127,16 @@ export default function HomeownerTaxDeductionsBlog() {
                     </h2>
 
                     <p>
-                        This is the undisputed heavyweight champion of homeowner tax breaks. You can deduct the interest you pay on your mortgage debt up to a massive <strong>$750,000</strong> principal balance (or $375,000 if married filing separately).
+                        If you itemize, you may be able to deduct interest on qualifying home acquisition debt secured by a qualified home. For most qualifying debt incurred after December 15, 2017, the combined limit is <strong>$750,000</strong> ($375,000 if married filing separately). It is a limit on eligible debt, not a deduction amount.
                     </p>
                     <p>
-                        <em>Note: This $750,000 limit applies to loans taken out after December 15, 2017. If your mortgage predates that cutoff, you are grandfathered into the old $1 million limit.</em>
+                        Some older qualifying debt is subject to different limits. Check the origination, refinance and use-of-proceeds rules in <a href="https://www.irs.gov/publications/p936">IRS Publication 936</a> rather than assuming a loan is grandfathered based on its date alone.
                     </p>
 
                     <div className="bg-purple-50 p-6 rounded-xl border border-purple-200 my-8">
                         <strong className="block text-purple-900 mb-2">How it works in practice:</strong>
                         <p className="text-purple-800 m-0">
-                            If you have a $400,000 mortgage at a 6.5% interest rate, you are paying roughly $25,800 in pure interest during your first full year. That entire $25,800 amount is deductible. If you are in the 24% tax bracket, that single deduction saves you $6,192 in real tax dollars. Your mortgage lender will mail you (and the IRS) <strong>Form 1098</strong> each January showing the exact, down-to-the-penny amount of mortgage interest you paid during the prior year.
+                            A $400,000, 30-year loan at 6.5% accrues roughly $25,900 of interest over its first 12 scheduled payments. That is not the amount of tax saved. Compare your total eligible itemized deductions with your standard deduction. Check Form 1098 if issued and reconcile the reported interest with your records and the federal limits.
                         </p>
                     </div>
 
@@ -195,10 +195,7 @@ export default function HomeownerTaxDeductionsBlog() {
                         The enhanced deduction is up to <strong>$6,000 per eligible person</strong>, or up to $12,000 on a joint return when both spouses qualify. It phases out above $75,000 of modified adjusted gross income for single filers and $150,000 for joint filers.
                     </p>
                     <p>
-                        <strong>The Requirements:</strong>
-                        <br/>- You must be 65 or older.
-                        <br/>- You must have owned and lived in the home as your primary residence for at least 5 of the last 8 years.
-                        <br/>- You must take the standard deduction (you cannot claim this if you itemize).
+                        <strong>No homeownership or standard-deduction requirement:</strong> You must be age 65 or older by year-end and have a valid Social Security number. If married, file jointly to claim this deduction. Review the <a href="https://www.irs.gov/newsroom/check-your-eligibility-for-the-new-enhanced-deduction-for-seniors">IRS eligibility rules</a> and applicable Schedule 1-A instructions.
                     </p>
 
                     <h2 className="text-3xl font-bold mt-16 mb-6 text-navy-900 flex items-center gap-3">

@@ -16,7 +16,7 @@ export default function RentalPropertyClient() {
 
     const [annualTaxes, setAnnualTaxes] = useState<number>(3600);
     const [annualInsurance, setAnnualInsurance] = useState<number>(1200);
-    const [monthlyHoa] = useState<number>(0);
+    const [monthlyHoa, setMonthlyHoa] = useState<number>(0);
 
     const [closingCosts, setClosingCosts] = useState<number>(6000);
     const [repairCosts, setRepairCosts] = useState<number>(10000); // Initial rehab
@@ -133,6 +133,10 @@ export default function RentalPropertyClient() {
                                 <label htmlFor="rentalproperty-annual-ins" className="block text-sm font-medium text-gray-700 mb-1">Annual Ins ($)</label>
                                 <input id="rentalproperty-annual-ins" type="number" value={annualInsurance} onChange={(e) => setAnnualInsurance(Number(e.target.value))} className="w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500" />
                             </div>
+                        </div>
+                        <div>
+                            <label htmlFor="rentalproperty-monthly-hoa" className="block text-sm font-medium text-gray-700 mb-1">Monthly HOA or association dues ($)</label>
+                            <input id="rentalproperty-monthly-hoa" type="number" min={0} step="0.01" value={monthlyHoa} onChange={(e) => setMonthlyHoa(Math.max(0, Number(e.target.value) || 0))} className="w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500" />
                         </div>
                         <div className="grid grid-cols-2 gap-4">
                             <div>

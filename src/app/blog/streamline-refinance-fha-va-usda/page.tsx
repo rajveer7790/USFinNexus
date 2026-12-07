@@ -30,7 +30,7 @@ export default function PostComponent() {
                 description="Bypass appraisals, skip income verification, and secure a lower rate in weeks using a Streamline Refinance."
                 url="https://usfinnexus.com/blog/streamline-refinance-fha-va-usda"
                 datePublished="2026-05-26"
-                dateModified="2026-05-26"
+                dateModified="2026-12-07"
                 authorName="USFinNexus Editorial Team"
                 keywords={['streamline refinance', 'fha streamline', 'va irrrl']}
             />
@@ -98,7 +98,7 @@ export default function PostComponent() {
                                 <Clock className="w-6 h-6 text-blue-600 shrink-0 mt-1" />
                                 <div>
                                     <strong>Speed</strong><br/>
-                                    Because there is no appraisal to wait for and minimal underwriting, a streamline refinance can often close in 2 to 3 weeks.
+                                    Ask the lender for a written closing schedule and the required documentation; the timeline depends on the transaction.
                                 </div>
                             </li>
                         </ul>
@@ -134,8 +134,8 @@ export default function PostComponent() {
                     <h3 className="text-2xl font-bold mt-8 mb-4">What Are the VA IRRRL Rules?</h3>
                     <ul className="space-y-2">
                         <li>For an <a href="https://www.va.gov/housing-assistance/home-loans/loan-types/interest-rate-reduction-loan/">IRRRL</a>, compare the written net tangible benefit, seasoning and fee recoupment calculation. Rate and product-change tests depend on the transaction.</li>
-                        <li>You do not have to currently occupy the home. (If you bought it as a primary residence but later PCS'd and rented it out, you can still use the IRRRL).</li>
-                        <li>The VA Funding Fee for an IRRRL is heavily discounted to just 0.5% (and waived entirely for disabled veterans).</li>
+                        <li>You must certify that you currently live in or previously lived in the home. Moving out does not remove the other VA eligibility requirements.</li>
+                        <li>The <a href="https://www.va.gov/housing-assistance/home-loans/funding-fee-and-closing-costs/">VA funding fee</a> for an IRRRL is generally 0.5% unless an official exemption applies. Ask the lender to verify both the fee and your exemption status.</li>
                     </ul>
 
                     <div className="my-10 p-6 bg-gradient-to-r from-blue-900 to-indigo-900 rounded-xl text-white shadow-lg">
@@ -157,7 +157,7 @@ export default function PostComponent() {
                     </p>
 
                     <p>
-                        For Streamlined-Assist, the $50 monthly benefit compares principal, interest and the monthly annual-fee component. Compare like with like rather than including escrow changes as savings.<strong>$50 a month</strong>. If the math does not show at least $50 in savings, the USDA will reject the application.
+                        For USDA Streamlined-Assist, the required monthly benefit is at least $50 based on principal, interest and the applicable monthly annual fee—not changes in taxes or homeowners insurance. Ask the lender to show the old and new amounts on the same basis.
                     </p>
 
                     <h3 className="text-2xl font-bold mt-8 mb-4">What Are the USDA Streamline Rules?</h3>

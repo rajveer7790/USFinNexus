@@ -223,13 +223,15 @@ export default function ClosingCostsClient() {
                             {/* Cash needed */}
                             <div className="glass-card p-8">
                                 <h3 className="text-xs font-black uppercase tracking-[0.3em] text-gray-400 mb-6">
-                                    Total Cash Needed to Close
+                                    Cash-to-close breakdown
                                 </h3>
                                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                                     {[
                                         ['Down Payment', formatCurrency(homePrice * downPct / 100)],
                                         ['Closing Costs', formatCurrency(result.buyerTotal)],
-                                        ['Total Cash', formatCurrency(homePrice * downPct / 100 + result.buyerTotal)],
+                                        ['Credits', formatCurrency(-(quote.credits ?? 0))],
+                                        ['Deposit already paid', formatCurrency(-(quote.deposit ?? 0))],
+                                        ['Cash to close after credits and deposit', formatCurrency(result.cashToClose)],
                                     ].map(([l, v]) => (
                                         <div key={String(l)} className="p-3 rounded-xl text-center" style={{ background: 'var(--color-bg-secondary)' }}>
                                             <p className="text-xs mb-0.5" style={{ color: 'var(--color-text-muted)' }}>{l}</p>
@@ -245,6 +247,11 @@ export default function ClosingCostsClient() {
                                 [
                                     ...result.buyerItems.map(i => ['Buyer', i.category, i.label, i.amount.toFixed(2)]),
                                     ...result.sellerItems.map(i => ['Seller', i.category, i.label, i.amount.toFixed(2)]),
+                                    ['Buyer', 'Cash to close', 'Down payment', (homePrice - loanAmount).toFixed(2)],
+                                    ['Buyer', 'Cash to close', 'Buyer closing costs before credits', result.buyerTotal.toFixed(2)],
+                                    ['Buyer', 'Cash to close', 'Credits', (-(quote.credits ?? 0)).toFixed(2)],
+                                    ['Buyer', 'Cash to close', 'Deposit already paid', (-(quote.deposit ?? 0)).toFixed(2)],
+                                    ['Buyer', 'Cash to close', 'Net estimated cash to close', result.cashToClose.toFixed(2)],
                                 ],
                                 `USFinNexus-ClosingCosts-${state}.csv`
                             )} className="btn-outline w-full">

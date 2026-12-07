@@ -167,14 +167,14 @@ export default function DebtPayoffClient() {
                                 <p className="text-2xl font-black text-rose-400">
                                     {avalanche.remainingBalance > .01 ? 'Not paid off' : `${Math.floor(avalanche.totalMonths / 12)}y ${avalanche.totalMonths % 12}m`}
                                 </p>
-                                <p className="text-xs mt-3 font-bold uppercase tracking-widest text-gray-500">Interest: {formatCurrency(avalanche.totalInterest)}</p>
+                                <p className="text-xs mt-3 font-bold uppercase tracking-widest text-gray-500">{avalanche.remainingBalance > .01 ? 'Interest in first 50 years' : 'Total interest'}: {formatCurrency(avalanche.totalInterest)}</p>
                             </div>
                             <div className="text-center glass-panel p-6 bg-[#0da6f2]/5 border-[#0da6f2]/20">
                                 <p className="text-xs font-black uppercase tracking-[0.3em] text-[#0da6f2] mb-3">Snowball</p>
                                 <p className="text-2xl font-black text-[#0da6f2]">
                                     {snowball.remainingBalance > .01 ? 'Not paid off' : `${Math.floor(snowball.totalMonths / 12)}y ${snowball.totalMonths % 12}m`}
                                 </p>
-                                <p className="text-xs mt-3 font-bold uppercase tracking-widest text-gray-500">Interest: {formatCurrency(snowball.totalInterest)}</p>
+                                <p className="text-xs mt-3 font-bold uppercase tracking-widest text-gray-500">{snowball.remainingBalance > .01 ? 'Interest in first 50 years' : 'Total interest'}: {formatCurrency(snowball.totalInterest)}</p>
                             </div>
                         </div>
 

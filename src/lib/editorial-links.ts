@@ -51,6 +51,16 @@ export const EDITORIAL_LINKS: Record<string, EditorialLink[]> = {
  * page, which avoids adding the same sitewide link block to every article.
  */
 export const AUDIT_INCOMING_LINKS: Record<string, EditorialLink[]> = {
+  fha: [
+    item('Considering a purchase with the seller’s existing FHA loan? Check ', 'how an assumable mortgage handles the cash gap and lender approval', 'assumable-mortgages-2026-strategy', '.'),
+  ],
+  heloc: [
+    item('If an older homeowner is comparing ways to use home equity, review ', 'the trade-offs and repayment events of a reverse mortgage', 'reverse-mortgage-hecm-pros-cons-2026', ' before comparing it with a HELOC.'),
+  ],
+  'investing-during-geopolitical-conflict-2026': [
+    item('If your portfolio includes property, compare ', 'how energy costs and local demand can affect real estate', 'global-conflict-real-estate-impact-2026', ' rather than assuming all markets move together.'),
+  ],
+
   mortgage: [
     item('If a low appraisal changes the deal, review ', 'the appraisal-contingency options', 'appraisal-contingency-low-appraisal', '.'),
     { before: 'For a state-specific payment scenario, open ', anchor: 'the Colorado mortgage calculator', href: '/calculators/colorado', after: '.' },
@@ -63,6 +73,7 @@ export const AUDIT_INCOMING_LINKS: Record<string, EditorialLink[]> = {
     { before: 'Before choosing a payment target, read ', anchor: 'the first-time homebuyer guide', href: '/guides/first-time-homebuyer-guide', after: '.' },
     { before: 'Compare the result with ', anchor: 'state home-affordability data', href: '/data/home-affordability-by-state', after: '.' },
     { before: 'For a different term, compare ', anchor: '15-year and 30-year mortgage costs', href: '/guides/15-vs-30-year-mortgage', after: '.' },
+    item('If the down payment is the constraint, compare ', 'first-time buyer grants and forgivable loans', 'first-time-homebuyer-programs-grants-2026', ' before counting on assistance.'),
   ],
   'income-tax': [
     { before: 'For a deduction-specific example, read ', anchor: 'the permanent QBI deduction update', href: '/articles/2026-tax-changes-20-percent-qbi-deduction-permanent', after: '.' },

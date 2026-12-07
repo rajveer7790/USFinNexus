@@ -38,19 +38,19 @@ export const metadata: Metadata = {
 const RENTAL_FAQS = [
     {
         question: 'What is a good Cap Rate for a rental property?',
-        answer: 'A "good" Cap Rate typically ranges from 5% to 10%, but it heavily depends on the market. Properties in high-appreciation, low-risk areas (like prime locations in major cities) often have lower cap rates (4-6%). Properties in higher-risk or lower-appreciation areas may offer higher cap rates (8-12%+).',
+        answer: 'There is no universal good cap rate. Compare similar properties using the same assumptions for rent, vacancy, operating expenses and reserves. This calculator divides annual operating income after reserves by the purchase price. It excludes financing.',
     },
     {
         question: 'What is a good Cash-on-Cash Return?',
-        answer: 'Many real estate investors aim for a Cash-on-Cash return of 8% to 12% or higher. This metric tells you how hard your initial invested cash is working for you during the first year of ownership.',
+        answer: 'There is no universal target. This tool divides annual cash flow after principal, interest and reserves by modeled cash invested upfront. The first-year estimate does not include appreciation, income taxes or future rent changes.',
     },
     {
         question: 'How do I estimate CapEx and Maintenance?',
-        answer: 'CapEx (Capital Expenditures) covers big-ticket replacements like a new roof, HVAC, or appliances. Maintenance covers smaller, routine fixes. A conservative estimate is setting aside 5% to 10% of gross rent for CapEx, and another 5% to 10% for Maintenance.',
+        answer: 'Use separate estimates for routine repairs and major replacements. Start with the age and expected costs of large components, and use quotes or property records where available. A reserve is a planning input, not automatically a current tax deduction.',
     },
     {
         question: 'Should I use a property manager?',
-        answer: 'Property managers typically charge 8% to 12% of collected rent. If you live far from the property or want a truly passive investment, the fee is usually worth it. If you house-hack or live locally and want to maximize cash flow, managing it yourself saves money but costs time.',
+        answer: 'Ask for a written quote. Check whether the percentage applies to collected or scheduled rent and whether leasing, renewals and maintenance coordination cost extra. Enter recurring fees and avoid double-counting costs.',
     }
 ];
 
@@ -65,9 +65,13 @@ export default function RentalPropertyPage() {
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/#calculators' }, { name: 'Rental Property Calculator', item: '/calculators/rental-property' }]} />
             <h1 className="sr-only">Rental Property Calculator</h1>
-            <p className="text-xs text-gray-500 mt-1 mb-4">Last updated: March 2026</p>
+            <p className="text-xs text-gray-500 mt-1 mb-4">Last reviewed: December 7, 2026</p>
             <RentalPropertyClient />
 
+            <section className="prose prose-slate mx-auto my-8 max-w-3xl">
+                <h2>How do HOA dues affect the estimate?</h2>
+                <p>On a $300,000 property, $150 in monthly dues reduces modeled monthly cash flow by $150 and annual operating income by $1,800. All else equal, the displayed cap rate falls by 0.60 percentage points. Do not enter a separate assessment again if you already included it elsewhere. This is a cash-flow estimate, not taxable profit; see <a href="https://www.irs.gov/publications/p527">IRS Publication 527</a> for rental expense and improvement rules.</p>
+            </section>
             <CalculatorGuide slug="rental-property" />
             <SemrushIntentSection slug="rental-property" />
             <ContextualInternalLinks currentSlug="rental-property" showBlogs showCalculators />

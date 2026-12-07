@@ -31,7 +31,7 @@ export default function PostComponent() {
                 description="Compare points, lender credits and the break-even period before choosing a mortgage rate."
                 url="https://usfinnexus.com/blog/mortgage-points-buydown-calculator"
                 datePublished="2026-05-26"
-                dateModified="2026-09-10"
+                dateModified="2026-12-07"
                 authorName="USFinNexus Editorial Team"
                 keywords={['mortgage points', 'discount points', 'interest rate buydown']}
             />
@@ -92,7 +92,7 @@ export default function PostComponent() {
                     </h2>
 
                     <p>
-                        The "Break-Even Point" is the exact month in the future where the monthly savings from the lower interest rate finally exceed the upfront cash you paid at closing.
+                        A simple cash-flow break-even estimate divides the extra upfront points by the monthly payment savings. It is not a full comparison of costs at sale or refinancing.
                     </p>
                     <p>
                         Let's run a real-world scenario for a <strong>$400,000 loan</strong> on a 30-year fixed mortgage.
@@ -115,16 +115,16 @@ export default function PostComponent() {
 
                         <div className="bg-emerald-50 p-4 rounded-lg border border-emerald-200 mt-6">
                             <h4 className="font-bold text-emerald-900 mb-2">The Break-Even Math:</h4>
-                            <p className="text-sm text-emerald-800 mb-2">Monthly Savings = $2,661 - $2,528 = <strong>$133 per month</strong></p>
-                            <p className="text-sm text-emerald-800">Break-Even = $8,000 ÷ $133 = <strong>60 Months (5 Years)</strong></p>
+                            <p className="text-sm text-emerald-800 mb-2">Monthly Savings = $2,661.21 - $2,528.27 = <strong>$132.94 per month</strong></p>
+                            <p className="text-sm text-emerald-800">Simple cash-flow break-even = $8,000 ÷ $132.94 ≈ <strong>60.2 months</strong>; month 61 is the first full payment month ahead.</p>
                         </div>
                     </div>
 
                     <p>
-                        <strong>The Verdict:</strong> If you buy this house and sell it (or refinance it) in Year 3, you made a terrible financial decision. You paid $8,000 upfront but only saved $4,788 in monthly payments. You lost over $3,000.
+                        <strong>The Verdict:</strong> If you leave after 36 payments, you have saved about $4,786 in scheduled payments, less than the $8,000 fee. Also compare the payoff balances before deciding which quote wins.
                     </p>
                     <p>
-                        However, if you live in this house for 10 years, buying the points was brilliant. By Year 10, you have saved nearly $16,000 in monthly payments on an $8,000 investment.
+                        After 120 payments, the modeled payment savings are about $15,953 before subtracting points, accounting for balances, or valuing the cash you paid upfront.
                     </p>
 
                     <div className="my-10 p-6 bg-gradient-to-r from-blue-900 to-indigo-900 rounded-xl text-white shadow-lg">
@@ -153,7 +153,7 @@ export default function PostComponent() {
                         </li>
                         <li>
                             <strong className="text-xl">2. You think interest rates are going to drop soon.</strong><br/>
-                            If current rates are at 7%, and economists predict they will drop to 5.5% next year, buying points today is throwing money away. You are paying $8,000 to get a 6.5% rate today, when you could just wait a year, refinance for free into a 5.5% rate, and keep your $8,000.
+                            Test a refinance scenario before the break-even month, but do not count on lower rates, future qualification, or a cost-free refinance. Lender credits may reduce upfront costs in exchange for a different rate.
                         </li>
                         <li>
                             <strong className="text-xl">3. This is a "starter home."</strong><br/>
@@ -161,7 +161,7 @@ export default function PostComponent() {
                         </li>
                     </ul>
 
-                    <h2 className="text-2xl font-bold mt-12 mb-4">Check what happens if you leave before break-even</h2><p>Using the illustrated $133 monthly savings, selling or refinancing after 36 payments saves about $4,788 in payments against $8,000 paid upfront, a $3,212 shortfall on this simple cash-flow measure. It does not account for a different remaining balance, taxes or investment returns. <a href="https://www.consumerfinance.gov/ask-cfpb/how-should-i-use-lender-credits-and-points-also-called-discount-points-en-136/">Compare written Loan Estimates at the same lock duration</a> and request the expected total costs over more than one holding period.</p>
+                    <h2 className="text-2xl font-bold mt-12 mb-4">Check what happens if you leave before break-even</h2><p>At month 36, the lower-rate example also owes about $1,239 less in principal. Even after combining that payoff difference with about $4,786 in payment savings, the upfront $8,000 still leaves a roughly $1,975 shortfall before other fees, taxes or the time value of money. <a href="https://www.consumerfinance.gov/ask-cfpb/how-should-i-use-lender-credits-and-points-also-called-discount-points-en-136/">Compare written Loan Estimates at the same lock duration</a> and request the expected total costs over more than one holding period.</p>
                 <h2 className="text-3xl font-bold mt-16 mb-6 text-navy-900">What about "Negative Points" (Lender Credits)?</h2>
 
                     <p>

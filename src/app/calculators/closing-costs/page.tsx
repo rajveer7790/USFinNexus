@@ -71,6 +71,11 @@ export default function ClosingCostsPage() {
                 <p>Suppose you buy a $400,000 home with $80,000 down and $8,000 in buyer closing costs before credits. If you have a $2,000 eligible seller credit and a $5,000 earnest-money deposit already paid, your estimated cash to close is <strong>$81,000</strong> ($80,000 + $8,000 − $2,000 − $5,000), assuming no other adjustments.</p>
                 <p>Compare your lender’s <a href="https://www.consumerfinance.gov/owning-a-home/loan-estimate/">Loan Estimate, page 2</a> with the <a href="https://www.consumerfinance.gov/owning-a-home/closing-disclosure/">Closing Disclosure, page 3</a>. Don’t subtract a credit twice if it’s already in the totals. Need a down payment target? Use the <Link href="/calculators/down-payment">down payment savings calculator</Link>.</p>
             </section>
+            <section className="prose prose-slate mx-auto my-8 max-w-3xl">
+                <h2>Where the numbers appear on a Loan Estimate</h2>
+                <p>Compare lender origination charges in Section A, services you cannot shop for in B and services you can shop for in C. Taxes and government fees are in E, prepaids in F, initial escrow in G, and other costs in H. Section J combines loan and other costs after lender credits; use the separate cash-to-close calculation for down payment, deposits and other adjustments. See the <a href="https://www.consumerfinance.gov/owning-a-home/compare/compare-loan-estimates/">CFPB Loan Estimate comparison</a>.</p>
+                <p>A state transfer tax estimate is not a closing quote. California cities can impose local amounts; for example, <a href="https://www.sf.gov/information/transfer-tax">San Francisco has its own transfer tax schedule</a>. Use the property jurisdiction and the buyer portion from your written quote. Seller commissions shown here are illustrative assumptions, not fixed rates; compare them with your written compensation agreements.</p>
+            </section>
             <SemrushIntentSection slug="closing-costs" />
             <CalculatorFAQ faqs={CLOSING_COSTS_FAQS} title="Closing Cost Calculator FAQs" />
         <ContextualInternalLinks currentSlug="closing-costs" showBlogs showCalculators />

@@ -997,6 +997,7 @@ export function calcDebtPayoff(
 
     // Clone balances
     const balances = debts.map(d => Math.max(0, d.balance));
+    const annualRates = debts.map(d => Number.isFinite(d.rate) ? Math.max(0, d.rate) : 0);
     const monthlyBudget = Math.max(0, extraMonthly) + debts.reduce((s, d, i) => s + (balances[i] > 0.01 ? Math.max(0, d.minPayment) : 0), 0);
     const schedule: DebtPayoffMonth[] = [];
     const payoffOrder: string[] = [];
@@ -1016,12 +1017,12 @@ export function calcDebtPayoff(
 
         const sorted = [...activeIndices].sort((a, b) => {
             if (strategy === 'snowball') return balances[a] - balances[b];
-            return debts[b].rate - debts[a].rate;
+            return annualRates[b] - annualRates[a];
         });
 
         // Pay minimums first
         for (const idx of activeIndices) {
-            const rate = debts[idx].rate / 100 / 12;
+            const rate = annualRates[idx] / 100 / 12;
             const interest = balances[idx] * rate;
             const minPay = Math.min(Math.max(0, debts[idx].minPayment), balances[idx] + interest);
             const principal = minPay - interest;

@@ -29,7 +29,7 @@ export default function BlogPost() {
             description="Learn how assumptions work, including eligibility, equity-gap funding, servicer approval, fees and timelines."
             url="https://usfinnexus.com/blog/assumable-mortgages-2026-strategy"
             datePublished="2026-05-26"
-            dateModified="2026-12-06"
+            dateModified="2026-12-07"
             authorName="USFinNexus Editorial Team"
             keywords={['Assumable Mortgage', 'FHA', 'VA', 'Interest Rates', '2026']}
         />
@@ -124,10 +124,10 @@ export default function BlogPost() {
 
                 <h3 className="text-xl font-bold mt-8 mb-3">Can You Take Out a Second Mortgage to Cover the Equity Gap?</h3>
                 <p>
-                    If you don't have the cash, you must take out a "Second Mortgage" (often a HELOC or a specialized assumption gap loan) at current market rates (e.g., 8% or 9%) to pay the seller their $200,000 equity.
+                    A second loan can cover some of the equity gap only if the first-loan program, servicer and second lender permit it. Ask about lien position, combined loan-to-value, qualifying payments and fees before relying on this option.
                 </p>
                 <p>
-                    You now have two payments: a $300,000 payment at 2.5%, and a $200,000 payment at 8.5%. You must mathematically calculate the "blended rate" to ensure that the combined payments are actually cheaper than just taking out a brand new $400,000 loan at 6.5%.
+                    Compare actual payments and payoff balances at the same purchase price and cash down, not a blended rate. For a $500,000 purchase with $50,000 cash before closing costs, a $300,000 assumption at 2.5% with 25 years remaining plus a $150,000 second loan at 8.5% for 15 years totals about $2,823 a month in principal and interest. A new $450,000 loan at 6.5% over 30 years costs about $2,844 a month. That $21 initial gap leaves room for fees and different holding periods to change the comparison. Rates and terms are examples, not quotes.
                 </p>
 
                 <h2 className="text-2xl font-bold mt-12 mb-4">What Is the Hidden Trap With VA Entitlement in Loan Assumptions?</h2>

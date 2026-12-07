@@ -29,7 +29,7 @@ export default function BlogPost() {
             description="The VA Loan is the most powerful mortgage in America. Learn how veterans can buy a house with $0 down and zero PMI."
             url="https://usfinnexus.com/blog/va-loan-benefits-2026-military-guide"
             datePublished="2026-05-26"
-            dateModified="2026-12-06"
+            dateModified="2026-12-07"
             authorName="USFinNexus Editorial Team"
             keywords={['Military', 'Mortgage', 'Home Buying', '2026']}
         />
@@ -78,7 +78,7 @@ export default function BlogPost() {
                     In the civilian world, if you buy a house with less than 20% down, the bank financially punishes you by forcing you to pay <strong>Private Mortgage Insurance (PMI)</strong>. This useless fee can add $200 to $400 to your monthly mortgage bill, and it does absolutely nothing but protect the bank.
                 </p>
                 <p>
-                    Because the federal government explicitly guarantees VA loans, the bank is already protected. Therefore, the VA loan completely outlaws PMI. Even though you are putting 0% down, you will never pay a single dollar in monthly mortgage insurance, keeping your monthly payment incredibly cheap.
+                    VA purchase loans do not require monthly mortgage insurance. Financing the upfront funding fee, if it applies, can still increase your loan balance and interest; taxes and insurance are separate.
                 </p>
 
                 <h2 className="text-2xl font-bold mt-12 mb-4">What Is the VA Funding Fee?</h2>
@@ -90,7 +90,7 @@ export default function BlogPost() {
                     <li><strong>Subsequent Use (0% Down):</strong> If you use the VA loan a second or third time, the fee increases to 3.3%.</li>
                 </ul>
                 <p>
-                    You do not have to pay this fee in cash. Almost all veterans simply roll the $8,600 into the total mortgage balance (borrowing $408,600 instead of $400,000) and pay it off slowly over 30 years.
+                    You can generally finance the funding fee or pay it at closing. On the example above, financing increases principal from $400,000 to $408,600; compare the additional interest against the cash you need to close. The <a href="https://www.va.gov/housing-assistance/home-loans/funding-fee-and-closing-costs/">VA fee schedule and exemptions</a> apply to the specific loan.
                 </p>
                 <p>
                     <em>Check the actual exemption with VA or your lender. Qualifying circumstances include some borrowers receiving or entitled to service-connected disability compensation and eligible surviving spouses receiving Dependency and Indemnity Compensation. Exempt borrowers still pay applicable closing costs and interest.</em> <a href="https://www.va.gov/housing-assistance/home-loans/funding-fee-and-closing-costs/">VA’s fee and exemption guidance</a>.
@@ -100,11 +100,11 @@ export default function BlogPost() {
                     <div className="flex gap-4">
                         <Home className="w-6 h-6 shrink-0 text-blue-600 mt-1" />
                         <div>
-                            <h3 className="font-bold mb-2">The Ultimate Loophole: Multi-Family Housing</h3>
+                            <h3 className="font-bold mb-2">Using a VA loan for an owner-occupied multi-unit home</h3>
                             <p className="text-sm m-0 text-gray-700">
                                 You do not have to use your VA loan on a single-family house. The VA legally allows you to use your 0% down benefit to buy an entire <strong>4-unit apartment building (Quadplex)</strong>.
                                 <br/><br/>
-                                As long as you physically live in one of the units as your primary residence, you can rent out the other three units to tenants. Their rent will completely cover your mortgage, allowing you to live for free and instantly become a real estate investor without spending a single dollar on a down payment.
+                                The veteran must meet owner-occupancy and other program requirements. Vacancy and repairs can reduce rental cash flow, and the lender decides which rent may count toward qualification. Do not budget on rent covering the whole payment or assume the purchase requires no cash. See <a href="https://www.va.gov/housing-assistance/home-loans/loan-types/purchase-loan/">VA purchase-loan eligibility</a>.
                             </p>
                         </div>
                     </div>
@@ -134,7 +134,7 @@ export default function BlogPost() {
 
 
 
-                <AuthorBio author={USFinNexusEditorialTeam} updatedDate="May 26, 2026" />
+                <AuthorBio author={USFinNexusEditorialTeam} updatedDate="December 7, 2026" />
             </div>
             <ContextualInternalLinks currentSlug="va-loan-benefits-2026-military-guide" />
 

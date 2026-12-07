@@ -23,7 +23,7 @@ export default function UnclaimedMoneyGuideBlog() {
             description="Step-by-step guide to finding unclaimed money, forgotten 401(k) accounts, pension benefits, and lost bank accounts using free government databases."
             url="https://usfinnexus.com/blog/usa-people-search-finance"
             datePublished="2026-02-24"
-            dateModified="2026-12-06"
+            dateModified="2026-12-07"
             authorName="USFinNexus Editorial Team"
         />
         <div className="max-w-4xl mx-auto px-4 py-7 sm:py-9">
@@ -199,7 +199,7 @@ export default function UnclaimedMoneyGuideBlog() {
                         <div>
                             <h3 className="font-bold mb-2 text-base text-amber-900">Avoid Unclaimed Money Scams</h3>
                             <ul className="text-sm space-y-1 text-amber-800 m-0 list-disc pl-4">
-                                <li>Legitimate claim services are always free. Any site charging upfront fees is a scam.</li>
+                                <li>You can search and claim directly through the appropriate agency for free. A fee request is a reason to verify the sender and the official process, not proof on its own. Start at <a href="https://www.usa.gov/unclaimed-money">USA.gov’s agency directory</a>; do not submit identity documents to a link from an unexpected message.</li>
                                 <li>&ldquo;Heir hunter&rdquo; services that take a percentage are legal but unnecessary - claim directly yourself.</li>
                                 <li>Never provide your bank account number or pay fees to &ldquo;release&rdquo; a claim.</li>
                                 <li>All official databases end in .gov - bookmark them directly.</li>
@@ -264,7 +264,7 @@ export default function UnclaimedMoneyGuideBlog() {
 
 
 
-                <AuthorBio author={USFinNexusEditorialTeam} updatedDate="December 6, 2026" />
+                <AuthorBio author={USFinNexusEditorialTeam} updatedDate="December 7, 2026" />
             </div>
             <ContextualInternalLinks currentSlug="usa-people-search-finance" />
             </article>

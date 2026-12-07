@@ -31,7 +31,7 @@ export default function BlogPost() {
             description="Learn how an FHA-insured reverse mortgage works, who qualifies, and why the $1,283,100 maximum claim amount for 2027 is not the cash you can borrow."
             url="https://usfinnexus.com/blog/reverse-mortgage-hecm-pros-cons-2026"
             datePublished="2026-05-26"
-            dateModified="2026-12-06"
+            dateModified="2026-12-07"
             authorName="USFinNexus Editorial Team"
             keywords={['Reverse Mortgage', 'Home Equity Conversion Mortgage', 'HECM Limit', '2027']}
         />
@@ -114,7 +114,7 @@ export default function BlogPost() {
                     FHA-insured HECMs are generally <strong>non-recourse</strong>. The lender cannot normally collect a shortfall from the borrower’s or heirs’ other assets.
                 </p>
                 <p>
-                    If a federally insured HECM is due, the appraised value is $400,000 and the balance is $600,000, <a href="https://www.consumerfinance.gov/ask-cfpb/with-a-reverse-mortgage-loan-can-my-heirs-keep-or-sell-my-home-after-i-die-en-242/">CFPB guidance</a> explains that heirs generally need not pay more than 95% of the appraisal, or $380,000 in this example. Contact the servicer quickly about timelines, appraisal and any eligible non-borrowing spouse protections.
+                    If a federally insured HECM is due, the appraised value is $400,000 and the balance is $600,000, <a href="https://www.consumerfinance.gov/ask-cfpb/with-a-reverse-mortgage-loan-can-my-heirs-keep-or-sell-my-home-after-i-die-en-242/">CFPB guidance</a> explains that heirs who sell the home can generally satisfy the loan by selling it for at least 95% of the appraised value, or $380,000 in this example. The sale threshold is not a general statement of what heirs must pay to keep the home. Ask the servicer about the required payoff and timeline for keeping or selling the property and any eligible non-borrowing spouse protections.
                 </p>
 
                 <h2 className="text-2xl font-bold mt-12 mb-4">How to decide whether a HECM fits</h2>
