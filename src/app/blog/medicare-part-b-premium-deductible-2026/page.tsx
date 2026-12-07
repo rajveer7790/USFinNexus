@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     openGraph: {
         type: 'article', title: 'Medicare Part B Premium and Deductible for 2026',
         description: 'Understand the $202.90 standard premium, $283 deductible, usual 20% coinsurance, higher-income charges and help with costs.',
-        url: URL, publishedTime: '2026-09-02', modifiedTime: '2026-12-06',
+        url: URL, publishedTime: '2026-09-02', modifiedTime: '2026-12-07',
         images: [{ url: IMAGE, width: 1200, height: 630, alt: 'Older couple reviewing their 2026 Medicare Part B costs and household health-care budget' }],
     },
     twitter: { card: 'summary_large_image', title: 'Medicare Part B Costs 2026: Premium and Deductible', description: 'A CMS-sourced guide to standard Part B costs, IRMAA, enrollment penalties and cost-help programs.', images: [IMAGE] },
@@ -34,12 +34,12 @@ const faqs = [
 export default function MedicarePartBPremiumDeductible2026Page() {
     return (
         <main id="main-content" className="mx-auto max-w-5xl px-4 py-8 sm:px-6">
-            <ArticleSchema title="Medicare Part B Premium and Deductible 2026: Complete Cost Guide" description="CMS-sourced guide to the 2026 Part B standard premium, annual deductible, common coinsurance, IRMAA, late enrollment penalties and help with costs." url={URL} datePublished="2026-09-02" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['Medicare Part B premium 2026', 'Medicare Part B deductible 2026', 'Medicare costs 2026', 'Part B coinsurance 2026', 'Part B late enrollment penalty', 'Medicare Savings Program 2026']} />
+            <ArticleSchema title="Medicare Part B Premium and Deductible 2026: Complete Cost Guide" description="CMS-sourced guide to the 2026 Part B standard premium, annual deductible, common coinsurance, IRMAA, late enrollment penalties and help with costs." url={URL} datePublished="2026-09-02" dateModified="2026-12-07" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['Medicare Part B premium 2026', 'Medicare Part B deductible 2026', 'Medicare costs 2026', 'Part B coinsurance 2026', 'Part B late enrollment penalty', 'Medicare Savings Program 2026']} />
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((faq) => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) }) }} />
             <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: 'Medicare Part B Costs 2026', item: '/blog/medicare-part-b-premium-deductible-2026' }]} />
             <article>
                 <header className="mx-auto mb-8 max-w-4xl">
-                    <p className="text-sm font-black uppercase tracking-[0.2em] text-blue-700">Medicare • Updated December 6, 2026</p>
+                    <p className="text-sm font-black uppercase tracking-[0.2em] text-blue-700">Medicare • Updated December 7, 2026</p>
                     <h1 className="mt-3 text-4xl font-black tracking-tight text-slate-950 sm:text-5xl">Medicare Part B Premium and Deductible 2026: Complete Cost Guide</h1>
                     <p className="mt-5 text-xl leading-relaxed text-slate-600">The standard premium is only the first line of a Part B budget. Understand the deductible, coinsurance, income surcharge and enrollment rules before estimating annual cost.</p>
                 </header>
@@ -78,7 +78,7 @@ export default function MedicarePartBPremiumDeductible2026Page() {
 
                     <h2>Who pays more than $202.90 in 2026?</h2>
                     <p>Some beneficiaries pay an income-related monthly adjustment amount, or IRMAA, on top of the standard premium. For 2026, the first higher-income tier begins above modified adjusted gross income of $109,000 for an individual return or $218,000 for a joint return. CMS says income-related amounts affect roughly 8% of people with Part B.</p>
-                    <p>Social Security generally uses federal tax-return information supplied by the IRS. A life-changing event such as marriage, divorce, death of a spouse, work stoppage or loss of income-producing property may support a request for a new determination when an older return no longer reflects current income. Read the separate <Link href="/blog/medicare-irmaa-brackets-2026">2026 Medicare IRMAA brackets guide</Link> for all tiers and the appeal process; this guide focuses on standard Part B costs.</p>
+                    <p>Social Security generally uses federal tax-return information from two years earlier, so the 2026 determination usually uses 2024 modified adjusted gross income. Check the tax year and filing status shown on the notice. A life-changing event such as marriage, divorce, death of a spouse, work stoppage or loss of income-producing property may support a request for a new determination when an older return no longer reflects current income. Read the separate <Link href="/blog/medicare-irmaa-brackets-2026">2026 Medicare IRMAA brackets guide</Link> for all tiers and the appeal process; this guide focuses on standard Part B costs.</p>
                     <p>Retirement-account withdrawals and capital gains can affect modified adjusted gross income. Coordinate large conversions or distributions with the <Link href="/blog/required-minimum-distributions-2026">2026 RMD guide</Link> and tax advice, especially when income is near an IRMAA boundary.</p>
 
                     <h2>Part B late enrollment penalty in 2026</h2>
@@ -111,6 +111,7 @@ export default function MedicarePartBPremiumDeductible2026Page() {
                     </ol>
                     <p>Keep a reserve for care that Original Medicare does not routinely cover, such as most long-term custodial care and many routine dental, vision and hearing expenses. A good plan separates fixed premiums from unpredictable service costs and reevaluates plan choices during the appropriate enrollment window.</p>
 
+                    <p>Check the year before combining these figures. Start with the standard premium on the <a href="https://www.medicare.gov/basics/costs/medicare-costs">official Medicare costs page</a>, check any income surcharge or late penalty against your own notice, and keep service costs and other plan premiums on separate lines.</p>
                     <h2>Common Part B cost mistakes</h2>
                     <ul>
                         <li>Treating the $283 deductible as a monthly expense.</li>

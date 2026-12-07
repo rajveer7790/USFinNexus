@@ -7,6 +7,7 @@ export default function BudgetSeoContent() {
         <h3>Example: $3,600 in take-home pay</h3>
         <p>The starting targets are $1,800 in needs, $1,080 in wants and $720 for savings or extra debt payments. If your essential bills and required debt payments total $2,160 instead, the three targets cannot all hold. One feasible 60/25/15 split is $2,160, $900 and $540; pick numbers that actually cover your obligations.</p>
         <h3>Check your cash flow before settling on percentages</h3>
+        <p>If $4,500 reaches your bank after $300 for health insurance and $200 for retirement, budget $4,500 and omit both deductions for a cash-flow view. To include both deductions in the split, enter $5,000 in income, $300 under needs and $200 under savings. Either way, the money left for other expenses is the same.</p>
         <ol><li>Use actual take-home deposits and include essentials and required minimum payments once.</li>
         <li>Divide irregular costs by the months until due, and set money aside before scheduling extra debt or savings transfers.</li>
         <li>Mark paydays and due dates on a calendar. A monthly surplus can still leave a shortfall before the next payday.</li></ol>

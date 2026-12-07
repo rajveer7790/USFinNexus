@@ -93,8 +93,9 @@ export default function PointsBuyDownClient() {
                                 {[
                                     ['Monthly Savings', formatCurrency(result.monthlySavings), result.monthlySavings > 0],
                                     ['Points Cost', formatCurrency(result.pointsCost), false],
-                                    ['Break-Even Point', result.breakEvenMonths === Infinity ? 'Never' : `${result.breakEvenMonths} months (${(result.breakEvenMonths / 12).toFixed(1)} years)`, null],
-                                    ['Total Interest Saved (life)', formatCurrency(result.totalInterestSaved), result.totalInterestSaved > 0],
+                                    ['Simple payment break-even', result.pointsCost === 0 ? 'Not applicable' : result.breakEvenMonths > termYears * 12 ? 'Not reached within the term' : `${result.breakEvenMonths} months (${(result.breakEvenMonths / 12).toFixed(1)} years)`, null],
+                                    ['Gross interest saved over the term', formatCurrency(result.totalInterestSaved), result.totalInterestSaved > 0],
+                                    ['Interest saved less points over the term', formatCurrency(result.totalInterestSaved - result.pointsCost), result.totalInterestSaved - result.pointsCost >= 0],
                                 ].map(([label, value, isPositive]) => (
                                     <div key={String(label)} className="result-row">
                                         <span className="result-label">{label}</span>
@@ -103,7 +104,7 @@ export default function PointsBuyDownClient() {
                                 ))}
                             </div>
 
-                            {result.breakEvenMonths !== Infinity && result.breakEvenMonths <= termYears * 12 && (
+                            {result.pointsCost > 0 && result.breakEvenMonths <= termYears * 12 && (
                                 <div className="mt-4 p-3 rounded-xl" style={{ background: 'rgba(0,200,83,0.06)', border: '1px solid #00C853' }}>
                                     <p className="text-xs font-bold" style={{ color: '#00C853' }}>
                                         Simple payment break-even: {result.breakEvenMonths} months

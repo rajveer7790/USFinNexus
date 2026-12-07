@@ -46,7 +46,7 @@ export default function GiftEstateTax2027Page() {
         <p>The exclusion is measured separately for each donor and each recipient during the calendar year. One donor could give $20,000 to each of three children in 2027—a total of $60,000—without those gifts using the donor’s lifetime exclusion, assuming they are present-interest gifts and no special valuation issue applies.</p>
         <p>The annual exclusion generally requires the recipient to have a present interest: the immediate right to use, possess or enjoy the property. A future interest placed in a trust may not qualify unless the trust is structured to provide a qualifying present interest. Trust gifts are therefore not a do-it-yourself extension of the cash-gift rule.</p>
         <h3>Example: one parent gives $35,000</h3>
-        <p>If one parent gives an adult child $35,000 in cash during 2027, the first $20,000 may fit within the annual exclusion. The remaining $15,000 is a taxable gift for federal gift-tax accounting. The donor would generally file Form 709 and apply $15,000 of available lifetime exclusion. If the donor has ample exclusion remaining, no current gift-tax payment may be due.</p>
+        <p>If one parent gives an adult child $35,000 in cash during 2027 and made no prior gifts to the same recipient that year, the first $20,000 generally qualifies for the annual exclusion. The remaining $15,000 is a taxable gift for federal gift-tax accounting. The donor would generally file Form 709 and apply $15,000 of available lifetime exclusion. If the donor has ample exclusion remaining, no current gift-tax payment may be due.</p>
         <h3>Example: gifts to several recipients</h3>
         <p>If the same donor gives $20,000 to a child and $20,000 to a grandchild, each transfer can have its own annual exclusion. The limit is not $20,000 total for the donor’s entire year.</p>
 
@@ -69,7 +69,7 @@ export default function GiftEstateTax2027Page() {
 
         <h2>When Form 709 may be required</h2>
         <p>A donor commonly files Form 709 when gifts to one recipient exceed the annual exclusion, when spouses elect gift splitting, when a future-interest gift is made or when certain generation-skipping transfers occur. Filing can be required even when no gift tax is payable.</p>
-        <p>The return is generally due with the donor’s individual income-tax return deadline for the following year, but it is a separate return. An income-tax filing extension can extend Form 709 in some circumstances; payment rules and special extensions should be checked separately. For a 2027 gift, use the 2027 Form 709 and instructions when the IRS releases them.</p>
+        <p>Form 709 is a separate return generally due April 15 of the year after the gift, subject to weekend, holiday and other applicable rules. An extension to file does not automatically extend the time to pay any gift tax. Check the <a href="https://www.irs.gov/instructions/i709">IRS Form 709 instructions</a> for filing and payment deadlines. For a 2027 gift, use the 2027 Form 709 and instructions when the IRS releases them.</p>
 
         <h3>When reporting does not automatically mean paying</h3>
         <div className="overflow-x-auto"><table><thead><tr><th scope="col">2027 example</th><th scope="col">Form 709 check</th><th scope="col">Federal gift-tax effect</th></tr></thead><tbody>

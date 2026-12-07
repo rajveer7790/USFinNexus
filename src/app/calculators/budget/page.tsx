@@ -40,7 +40,7 @@ const BUDGET_FAQS = [
     },
     {
         question: 'Do I use my gross income or net income for the 50/30/20 rule?',
-        answer: 'You must always use your net (after-tax) income. If you make $100,000 a year before taxes, but your actual take-home pay is only $70,000, you base your 50/30/20 calculations strictly on the $70,000 that hits your bank account.',
+        answer: 'For a cash-flow budget, use take-home deposits and leave payroll deductions out of your expense buckets. To compare after-tax income including payroll benefits or retirement savings, add those deductions back to income and enter them once in their matching buckets. Do not add back income taxes.',
     },
     {
         question: 'Does paying off a credit card count as a Need or Savings?',

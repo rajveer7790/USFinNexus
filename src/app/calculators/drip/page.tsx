@@ -1,15 +1,10 @@
-import CalculatorBenchmarks from '@/components/CalculatorBenchmarks';
 import type { Metadata } from 'next';
-import ContextualInternalLinks from '@/components/ContextualInternalLinks';
-import nextDynamic from 'next/dynamic';
-import CalculatorSkeleton from '@/components/ui/CalculatorSkeleton';
 import DripSeoContent from './DripSeoContent';
 
 import DripClient from './DripClient';
 import CalculatorFAQ from '@/components/CalculatorFAQ';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import WebApplicationSchema from '@/components/WebApplicationSchema';
-import SemrushIntentSection from '@/components/seo/SemrushIntentSection';
 
 export const dynamic = 'force-static';
 export const revalidate = 86400;
@@ -48,7 +43,7 @@ const DRIP_FAQS = [
     },
     {
         question: 'Do I have to pay taxes if I reinvest my dividends?',
-        answer: 'Yes. Unless the stock is held inside a tax-advantaged retirement account (like an IRA or 401k), the IRS treats reinvested dividends the exact same as cash dividends. You will owe taxes on them in the year they are paid.',
+        answer: 'In a taxable brokerage account, reinvesting usually does not change whether a dividend is taxable. Qualified dividends may be taxed at lower rates; some distributions have different tax treatment. A retirement account can change when and how tax is due.',
     }
 ];
 
@@ -59,16 +54,14 @@ export default function DripPage() {
                 name="Dividend Reinvestment (DRIP) Forecaster"
                 description="Calculate the compound growth of your dividend investing portfolio over time."
                 url="https://usfinnexus.com/calculators/drip"
-                dateModified="2026-03-01"
+                dateModified="2026-12-07"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/#calculators' }, { name: 'DRIP Forecaster', item: '/calculators/drip' }]} />
             <h1 className="sr-only">DRIP Calculator: Dividend Reinvestment Growth</h1>
-            <p className="text-xs text-gray-500 mt-1 mb-4">Last updated: March 2026</p>
+            <p className="text-xs text-gray-500 mt-1 mb-4">Last updated: December 7, 2026</p>
             <DripClient />
             <DripSeoContent />
-            <SemrushIntentSection slug="drip" />
-            <CalculatorFAQ faqs={DRIP_FAQS} title="Dividend Investing — Frequently Asked Questions" />
-        <ContextualInternalLinks currentSlug="drip" showBlogs showCalculators />
-        <CalculatorBenchmarks slug="drip" /></div>
+                <CalculatorFAQ faqs={DRIP_FAQS} title="Dividend Investing — Frequently Asked Questions" />
+        </div>
     );
 }

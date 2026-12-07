@@ -15,11 +15,11 @@ export const metadata: Metadata = {
     alternates: { canonical: URL },
     openGraph: {
         type: 'article', title: 'FAFSA 2027–28: Opening Date, Deadlines and Complete Checklist',
-        description: 'Prepare for the 2027–28 FAFSA with the official launch timeline, required accounts, contributor rules, 2025 tax information and next steps.',
+        description: 'File the 2027–28 FAFSA with the official deadlines, required accounts, contributor rules, 2025 tax information and next steps.',
         url: URL, publishedTime: '2026-09-04', modifiedTime: '2026-12-06',
         images: [{ url: IMAGE, width: 1200, height: 630, alt: 'College-bound student and parent preparing financial records for the 2027–28 FAFSA at home' }],
     },
-    twitter: { card: 'summary_large_image', title: 'FAFSA 2027–28: Dates and Checklist', description: 'Official opening timeline, deadlines, contributor rules and a practical filing checklist for 2027–28 financial aid.', images: [IMAGE] },
+    twitter: { card: 'summary_large_image', title: 'FAFSA 2027–28: Dates and Checklist', description: 'Current filing deadlines, contributor rules and a practical filing checklist for 2027–28 financial aid.', images: [IMAGE] },
 };
 
 const faqs = [
@@ -41,19 +41,18 @@ export default function FAFSA202728Page() {
                 <header className="mx-auto mb-8 max-w-4xl">
                     <p className="text-sm font-black uppercase tracking-[0.2em] text-blue-700">Education • Updated December 6, 2026</p>
                     <h1 className="mt-3 text-4xl font-black tracking-tight text-slate-950 sm:text-5xl">FAFSA 2027–28: Opening Date, Deadlines and Complete Checklist</h1>
-                    <p className="mt-5 text-xl leading-relaxed text-slate-600">A mistake-free FAFSA starts before the form opens. Use this official-source guide to choose the right award year, prepare contributors and records, and protect access to limited aid.</p>
+                    <p className="mt-5 text-xl leading-relaxed text-slate-600">The 2027–28 FAFSA is open. Choose the right award year, gather your contributor and tax records, and check each school’s priority deadline before submitting.</p>
                 </header>
                 <div className="relative mb-10 aspect-[1200/630] overflow-hidden rounded-3xl">
                     <Image src="/images/fafsa-2027-28.webp" alt="College-bound student and parent preparing financial records for the 2027–28 FAFSA at home" fill priority className="object-cover" sizes="(max-width: 1024px) 100vw, 960px" />
                 </div>
                 <div className="prose prose-slate mx-auto max-w-3xl prose-headings:font-black prose-a:text-blue-700">
-                    <p><strong>Quick answer:</strong> The <strong>2027–28 FAFSA is open to everyone and launched September 23, 2026</strong>. It covers attendance from July 1, 2027, through June 30, 2028 and asks about 2025 federal tax information. The federal deadline is June 30, 2028, but state and college deadlines can be much earlier, so prepare accounts and contributor information now and submit as soon as practical.</p>
+                    <p><strong>Quick answer:</strong> The <strong>2027–28 FAFSA is open to everyone; the Department of Education announced public availability on September 23, 2026</strong>. It covers attendance from July 1, 2027, through June 30, 2028 and asks about 2025 federal tax information. The federal deadline is June 30, 2028, but state and college deadlines can be much earlier, so prepare accounts and contributor information now and submit as soon as practical.</p>
                     <aside className="not-prose my-8 rounded-2xl border border-amber-200 bg-amber-50 p-5 text-sm leading-6 text-amber-950">This article is general educational and financial information, not individualized financial-aid, tax or legal advice. Deadlines, documentation and institutional aid rules vary. Confirm requirements with StudentAid.gov, your state agency and each school&apos;s financial-aid office.</aside>
 
                     <h2>FAFSA 2027–28 dates at a glance</h2>
                     <div className="not-prose my-6 overflow-x-auto rounded-2xl border border-slate-200">
                         <table className="w-full min-w-[720px] text-left text-sm"><thead className="bg-slate-950 text-white"><tr><th className="p-4">Milestone</th><th className="p-4">Official timing</th><th className="p-4">What to do</th></tr></thead><tbody className="divide-y divide-slate-200">
-                            <tr><td className="p-4 font-semibold">Early access</td><td className="p-4">Testing before wide release</td><td className="p-4">Use the official access page; do not pay for access</td></tr>
                             <tr><td className="p-4 font-semibold">Available to everyone</td><td className="p-4">September 23, 2026</td><td className="p-4">Submit after all required sections and signatures are complete</td></tr>
                             <tr><td className="p-4 font-semibold">Aid period</td><td className="p-4">July 1, 2027–June 30, 2028</td><td className="p-4">Choose this form only for terms in that award year</td></tr>
                             <tr><td className="p-4 font-semibold">Federal deadline</td><td className="p-4">June 30, 2028</td><td className="p-4">Treat earlier state and school deadlines as controlling</td></tr>
@@ -125,7 +124,7 @@ export default function FAFSA202728Page() {
 
                     <h2>Official sources</h2>
                     <ul>
-                        <li><a href="https://www.ed.gov/about/news/press-release/us-department-of-education-announces-earliest-fafsa-launch-program-history-second-consecutive-year" target="_blank" rel="noopener noreferrer">U.S. Department of Education: September 23 public launch</a></li>
+                        <li><a href="https://www.ed.gov/about/news/press-release/us-department-of-education-announces-earliest-fafsa-launch-program-history-second-consecutive-year" target="_blank" rel="noopener noreferrer">U.S. Department of Education: September 23 announcement of public availability</a></li>
                         <li><a href="https://studentaid.gov/apply-for-aid/fafsa/filling-out" target="_blank" rel="noopener noreferrer">Federal Student Aid: filling out the correct FAFSA form</a></li>
                         <li><a href="https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines" target="_blank" rel="noopener noreferrer">Federal Student Aid: 2027–28 deadlines</a></li>
                         <li><a href="https://studentaid.gov/articles/things-you-need-for-fafsa/" target="_blank" rel="noopener noreferrer">Federal Student Aid: FAFSA records checklist and tax-data consent</a></li>

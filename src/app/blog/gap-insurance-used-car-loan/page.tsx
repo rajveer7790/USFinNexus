@@ -32,7 +32,7 @@ export default function Page() {
     <article className="prose prose-slate max-w-none">
       <p>Published December 7, 2026 · USFinNexus Editorial Team</p>
       <h1>{title}</h1>
-      <p>Consider GAP coverage on a used car if your loan payoff could exceed the insurance settlement after a covered total loss and the shortfall would strain your budget. Get a payoff quote and estimate the car’s current value first. Then compare the amount at risk with the price, limits and exclusions of each GAP offer.</p>
+      <p>Consider GAP coverage on a used car if your loan payoff could exceed the insurance settlement after a covered theft or total loss and the shortfall would strain your budget. GAP does not make up the difference when you voluntarily sell or trade in the car. Get a payoff quote and estimate the car’s current value first. Then compare the amount at risk with the price, limits and exclusions of each GAP offer.</p>
       <EditorialImage src={image} width={1200} height={630} alt={alt} priority className="h-auto w-full rounded-2xl" />
 
       <h2>Start with the payoff and the likely settlement</h2>
@@ -54,7 +54,7 @@ export default function Page() {
         </tbody>
       </table></div>
       <p>In the middle row, a hypothetical agreement that pays the full $3,200 before the deductible would leave $500 of the loan unpaid. In the last row, a hypothetical contract paying at most $5,000 would leave at least $3,000 unpaid even if the claim otherwise qualifies. Use the written benefit calculation for the offer you receive. The <a href="https://www.federalreserve.gov/econres/feds/files/2022062pap.pdf">Federal Reserve’s research on GAP protection</a> discusses the types of deductions that can affect the covered balance.</p>
-      <p>Use the <Link href="/calculators/auto-loan">auto loan calculator</Link> to compare how a different down payment or loan term changes your monthly payment and total interest. If a trade-in contributes to the balance, the <Link href="/blog/car-trade-in-value-auto-loan">car trade-in value and auto loan guide</Link> walks through comparing the dealer’s offer with your old payoff before signing.</p>
+      <p>If you plan to sell or trade rather than file a covered claim, compare your options for an <Link href="/blog/negative-equity-upside-down-car-loan">upside-down car loan</Link>. Use the <Link href="/calculators/auto-loan">auto loan calculator</Link> to compare how a different down payment or loan term changes your monthly payment and total interest. If a trade-in contributes to the balance, the <Link href="/blog/car-trade-in-value-auto-loan">car trade-in value and auto loan guide</Link> walks through comparing the dealer’s offer with your old payoff before signing.</p>
 
       <h2>Compare the contract and the cost together</h2>
       <h3>Check what can still be due after a GAP claim</h3>
