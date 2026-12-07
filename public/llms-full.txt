@@ -80,6 +80,7 @@ M = P*r/(1-(1+r)^(-n)); at zero interest M=P/n. DTI=monthly debt/gross monthly i
 - [Washington Mortgage Calculator](https://usfinnexus.com/calculators/washington) — Free Washington mortgage calculator for principal, interest, property taxes, insurance, PMI and HOA. Enter local costs for a realistic 2026 PITI estimate.
 
 ## Editorial library
+- https://usfinnexus.com/blog/used-car-prices-november-2026
 - https://usfinnexus.com/blog/gap-insurance-used-car-loan
 
 - https://usfinnexus.com/blog/estimated-tax-payment-january-15-2027
