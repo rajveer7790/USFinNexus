@@ -63,14 +63,14 @@ export default function AutoLoanPage() {
                 name="Auto Loan Calculator"
                 description="Estimate monthly car payments, total interest and amortization using vehicle and loan assumptions."
                 url="https://usfinnexus.com/calculators/auto-loan"
-                dateModified="2026-12-06"
+                dateModified="2026-12-07"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/calculators' }, { name: 'Auto Loan Calculator', item: '/calculators/auto-loan' }]} />
             <AutoLoanClient />
 
             <section className="mx-auto mt-8 max-w-4xl space-y-4 text-slate-800">
                 <h2 className="text-2xl font-bold">How do you calculate an auto loan payment?</h2>
-                <p><strong>Amount financed</strong> is the vehicle price plus taxes and fees you roll into the loan, minus your down payment and trade-in equity. The monthly payment is <strong>P &times; r &divide; (1 &minus; (1 + r)<sup>&minus;n</sup>)</strong>, where P is the amount financed, r is the annual contract interest rate divided by 12 and n is the number of months.</p>
+                <p><strong>Amount financed</strong> in this estimate is the vehicle price plus estimated sales tax, minus your cash down payment and trade-in equity. Title, registration, dealer fees and optional add-ons are not included. If your quote finances those items, compare its disclosed amount financed and payment with this estimate rather than adding the fees to the vehicle price, which can change the modeled sales tax. The monthly payment is <strong>P &times; r &divide; (1 &minus; (1 + r)<sup>&minus;n</sup>)</strong>, where P is the amount financed, r is the annual contract interest rate divided by 12 and n is the number of months.</p>
                 <p><strong>Trade-in equity</strong> is what the dealer pays for your old car minus what you still owe. An $8,000 trade-in with a $10,000 payoff has $2,000 of negative equity. If the lender rolls it into the new loan, it adds $2,000 to the amount financed. That payoff is not an extra sales-tax credit. The calculator can estimate tax with or without a trade-in allowance; fees are not included. See the <a className="underline" href="https://www.consumerfinance.gov/ask-cfpb/should-i-trade-in-my-car-if-its-not-paid-off-en-2045/">CFPB trade-in guidance</a>.</p>
                 <p>For example, $30,000 financed at an 8% fixed rate for 60 months is about <strong>{usd(calcMonthlyPI(30000, 8, 5))} a month</strong>, with about {usd(calcMonthlyPI(30000, 8, 5) * 60 - 30000)} of interest over the full term.</p>
                 <h3 className="text-xl font-bold">Does a trade-in lower sales tax?</h3>

@@ -53,7 +53,10 @@ export default function CanadaHubPage() {
                 <div className="rounded-2xl bg-gray-50 p-5">
                     <ShieldCheck className="text-red-700" />
                     <h2 className="mt-3 font-black text-slate-900">Primary-source rules</h2>
-                    <p className="mt-2 text-sm text-gray-600">Check federal rules and CMHC premium guidance. The purchase calculator separates the contract payment from the stress-test estimate.</p>
+                    <p className="mt-2 text-sm text-gray-600">
+                        For uninsured mortgages subject to <a className="underline" href="https://www.osfi-bsif.gc.ca/en/supervision/financial-institutions/banks/minimum-qualifying-rate-uninsured-mortgages">OSFI’s minimum qualifying rate</a>, use the higher of the contract rate plus 2 percentage points or 5.25%. At a 4.50% contract rate, that means qualifying at 6.50%. The mortgage payment still uses the 4.50% contract rate.
+                    </p>
+                    <p className="mt-2 text-sm text-gray-600">If mortgage default insurance applies, see <a className="underline" href="https://www.cmhc-schl.gc.ca/consumers/home-buying/mortgage-loan-insurance-for-consumers/cmhc-mortgage-loan-insurance-cost">CMHC’s premium table</a>.</p>
                 </div>
                 <div className="rounded-2xl bg-gray-50 p-5">
                     <Home className="text-red-700" />

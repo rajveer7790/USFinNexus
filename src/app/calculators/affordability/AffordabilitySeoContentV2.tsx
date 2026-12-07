@@ -8,12 +8,13 @@ export default function AffordabilitySeoContentV2() {
                 <p>A home affordability calculator estimates a price range from your gross income, recurring monthly debt, down payment, mortgage rate, loan term, property taxes and other housing costs. The result is a planning estimate rather than a lender preapproval.</p>
 
                 <h3>What do the 28% and 43% scenarios mean?</h3>
-                <p>USFinNexus shows a conservative scenario using 28% for housing and 36% for all debt, and a stretch scenario using 43% for all debt because these percentages are familiar planning references. They are <strong>not universal mortgage approval rules</strong>. The CFPB&apos;s current General Qualified Mortgage definition no longer uses the former fixed 43% DTI cap; it uses price-based thresholds. Loan programs, automated underwriting and individual lenders may apply different DTI requirements.</p>
+                <p>USFinNexus shows a conservative scenario using 28% for housing and 36% for all debt, and a stretch scenario using 43% for all debt because these percentages are familiar planning references. They are <strong>not universal mortgage approval rules</strong>. The <a href="https://www.consumerfinance.gov/rules-policy/final-rules/qualified-mortgage-definition-under-truth-in-lending-act-regulation-z-general-qm-loan-definition/">CFPB General Qualified Mortgage rule</a> replaced the former fixed 43% DTI cap with price-based thresholds. Loan programs, automated underwriting and individual lenders may apply different DTI requirements.</p>
 
                 <h3>What changes how much home you can afford?</h3>
                 <ul>
                     <li><strong>Interest rate:</strong> at the same loan amount and term, a higher rate raises the required payment. At the same payment budget, it lowers the principal you can borrow.</li>
                     <li><strong>Down payment:</strong> a larger down payment reduces the amount financed and can change mortgage-insurance costs.</li>
+                    <li><strong>Find the tighter budget:</strong> Compare 28% of gross monthly income with 36% of gross monthly income minus recurring non-housing debt. The smaller amount sets the conservative housing budget; if the smaller amount is zero or negative, the scenario has no room for a new payment.</li>
                     <li><strong>Property taxes and insurance:</strong> these can materially change the monthly housing budget even when principal and interest are unchanged.</li>
                     <li><strong>Existing debts:</strong> required monthly obligations reduce the room available in a total-debt scenario.</li>
                     <li><strong>Loan program:</strong> conventional, FHA, VA and USDA underwriting rules differ.</li>

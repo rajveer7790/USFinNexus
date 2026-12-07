@@ -36,7 +36,7 @@ export const metadata: Metadata = {
 const FIRE_FAQS = [
     {
         question: 'What is the 4% Rule?',
-        answer: 'The 4% rule is a rule of thumb used to determine a safe withdrawal rate for retirement. It suggests that you can withdraw 4% of your investment portfolio in your first year of retirement, and then adjust that amount for inflation each year, without running out of money for at least 30 years. It is based on the Trinity Study.',
+        answer: 'The 4% rule is a historical planning reference: withdraw 4% of the starting portfolio in year one, then adjust the dollar amount for inflation. It does not guarantee 30 years of income. Returns, their timing, expenses and retirement length matter.',
     },
     {
         question: 'Is the 4% rule still safe in 2026?',
@@ -44,7 +44,7 @@ const FIRE_FAQS = [
     },
     {
         question: 'What does "Real Investment Return" mean?',
-        answer: '"Real return" is your investment return minus inflation. Historically, the S&P 500 has returned about 10% annually before inflation. With average inflation around 3%, the "real" return is roughly 7%. Using real returns allows you to calculate everything in today\'s dollars.',
+        answer: 'Convert nominal return to real return with (1 + nominal return) / (1 + inflation) − 1. A hypothetical 10% nominal return and 3% inflation produce about 6.80% real return. Check whether the calculator expects nominal or real inputs so you do not adjust twice.',
     },
     {
         question: 'How do I speed up my FIRE timeline?',

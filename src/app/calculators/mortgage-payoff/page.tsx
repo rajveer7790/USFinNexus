@@ -62,7 +62,7 @@ export default function MortgagePayoffPage() {
                     Confirm that your loan has no prepayment penalty, maintain an emergency reserve, and tell the servicer to apply the additional amount to principal. Paying a mortgage by credit card usually adds fees or cash-advance risk and is not the same as making an extra principal payment.
                 </p>
                 <p>
-                    Also compare the <Link href="/calculators/amortization">amortization calculator</Link>, the <Link href="/blog/pay-off-mortgage-early-strategy">mortgage payoff strategy guide</Link>, and the <Link href="/blog/pay-off-mortgage-early-strategy">payoff-versus-investing guide</Link>.
+                    Also compare the <Link href="/calculators/amortization">amortization calculator</Link>, the <Link href="/blog/pay-off-mortgage-early-strategy">mortgage payoff strategy guide</Link>, and the <Link href="/blog/mortgage-recast-vs-refinance">recast-versus-refinance guide</Link> if you want a lower required payment rather than an earlier payoff. See the <a href="https://www.consumerfinance.gov/ask-cfpb/how-does-paying-down-a-mortgage-work-en-1943/">CFPB explanation of principal and interest</a> to understand where your regular payment goes.
                 </p>
             </article>
         <ContextualInternalLinks currentSlug="mortgage-payoff" showBlogs showCalculators />

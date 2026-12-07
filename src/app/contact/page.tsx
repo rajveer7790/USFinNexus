@@ -63,6 +63,7 @@ export default function ContactPage() {
                     <ul className="list-disc pl-5 space-y-1 mt-2">
                         <li><strong>Are your calculators really free?</strong> Yes! All our core calculators and tools are 100% free with no hidden fees.</li>
                         <li><strong>Do you sell my data?</strong> Core calculators do not ask you to submit a lender lead. See our <Link href="/privacy">Privacy Policy</Link> for advertising, hosting logs and information you choose to share.</li>
+                        <li><strong>How can I check a result before reporting it?</strong> Compare your inputs with our <Link className="underline" href="/methodology">calculator formulas, assumptions and sources</Link>. In your report, describe the smallest non-sensitive example that reproduces the difference.</li>
                         <li><strong>Can I suggest a new calculator?</strong> We welcome suggestions! Please email us your ideas.</li>
                     </ul>
                 </section>

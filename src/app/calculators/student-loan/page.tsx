@@ -55,6 +55,7 @@ export default function StudentLoanPage() {
                 name="Student Loan Payoff Calculator"
                 description="Calculate your student loan payoff schedule and see how much interest you save with extra payments."
                 url="https://usfinnexus.com/calculators/student-loan"
+                dateModified="2026-12-07"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/#tools' }, { name: 'Student Loan', item: '/calculators/student-loan' }]} />
             <StudentLoanClient />

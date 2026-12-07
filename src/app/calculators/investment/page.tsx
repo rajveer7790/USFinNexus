@@ -6,7 +6,6 @@ import nextDynamic from 'next/dynamic';
 import CalculatorSkeleton from '@/components/ui/CalculatorSkeleton';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import WebApplicationSchema from '@/components/WebApplicationSchema';
-import InvestmentSeoContent from './InvestmentSeoContent';
 import CalculatorFAQ from '@/components/CalculatorFAQ';
 import SemrushIntentSection from '@/components/seo/SemrushIntentSection';
 
@@ -59,6 +58,10 @@ export default function InvestmentPage() {
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/#tools' }, { name: 'Compound Interest', item: '/calculators/investment' }]} />
             <InvestmentClient />
+            <section className="mx-auto my-5 max-w-4xl text-sm" aria-labelledby="compound-example">
+                <h2 id="compound-example" className="text-lg font-semibold">Worked example: compounding without new deposits</h2>
+                <p>At an assumed 6% nominal annual return compounded monthly, $10,000 grows to $18,193.97 in 10 years: $10,000 × (1 + 0.06 ÷ 12)<sup>120</sup>. This assumes no additional deposits, fees, taxes or withdrawals. The compounding frequency sets how the rate is applied; the deposit input is monthly regardless of that setting. The example is not a forecast.</p>
+            </section>
 
             <CalculatorGuide slug="investment" />
             <SemrushIntentSection slug="investment" />

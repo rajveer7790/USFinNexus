@@ -5,18 +5,18 @@ export default function FirePlannerSeoContent() {
         <article className="prose prose-emerald max-w-none mt-12 bg-white p-8 rounded-xl shadow-sm border border-gray-100">
             <h2 className="text-2xl font-bold text-gray-900 mt-0">Understanding Your FIRE (Financial Independence, Retire Early) Number</h2>
             <p className="text-gray-600">
-                The FIRE movement is built on a simple premise: save aggressively, invest wisely, and reach a point where your investments generate enough income to cover your living expenses for the rest of your life. This free FIRE Timeline Planner helps you calculate exactly how much money you need to save and how many years it will take to get there.
+                The FIRE movement is built on a simple premise: save aggressively, invest wisely, and reach a point where your investments generate enough income to cover your living expenses for the rest of your life. This free FIRE Timeline Planner helps you estimate a savings target and timeline from your spending, contributions and assumed real return.
             </p>
 
             <h3 className="text-xl font-semibold text-gray-800 mt-8">The 4% Rule and Your FIRE Number</h3>
             <p className="text-gray-600">
-                Your "FIRE Number" is the total portfolio value required to sustain your lifestyle. It is traditionally calculated using the <strong>4% Rule</strong> (also known as the Safe Withdrawal Rate). The rule states that if you withdraw 4% of your portfolio in your first year of retirement, and adjust that amount for inflation each subsequent year, your money is highly likely to last 30+ years.
+                Your FIRE number divides the annual spending your portfolio must cover by an assumed initial withdrawal rate. The <strong>4% rule</strong> is a historical reference, not an assurance that savings last 30 years or longer.
             </p>
             <p className="font-medium text-gray-800 bg-gray-50 p-4 rounded border-l-4 border-emerald-500">
                 Formula: Annual Expenses × 25 = Your FIRE Number (Assuming a 4% Withdrawal Rate)
             </p>
             <p className="text-gray-600">
-                If you want to be more conservative (e.g., planning for a 50-year retirement or assuming lower market returns), you might choose a 3% or 3.5% withdrawal rate, which requires multiplying your expenses by 33.3 or 28.5, respectively.
+                If you want to be more conservative (e.g., planning for a 50-year retirement or assuming lower market returns), you might choose a 3% or 3.5% withdrawal rate, which requires multiplying your expenses by about 33.3 or 28.6, respectively. At $40,000 of portfolio-funded annual spending, that means about $1.33 million at 3%, $1.14 million at 3.5% or $1 million at 4%.
             </p>
 
             <h3 className="text-xl font-semibold text-gray-800 mt-8">The Most Important Metric: Your Savings Rate</h3>
@@ -24,10 +24,8 @@ export default function FirePlannerSeoContent() {
                 When it comes to retiring early, your investment return matters, but your <strong>Savings Rate</strong> is the true accelerator. 
             </p>
             <ul className="list-disc pl-6 text-gray-600 mt-2 space-y-2">
-                <li>A 10% savings rate means it will take roughly 51 years to retire.</li>
-                <li>A 30% savings rate cuts that time to 28 years.</li>
-                <li>A 50% savings rate drops it to just 17 years.</li>
-                <li>A 70% savings rate means you can retire in under 9 years!</li>
+                <li>Keep your starting balance and return assumption fixed when comparing two savings rates.</li>
+                <li>Model a lower return and higher spending separately to see how the estimate changes.</li>
             </ul>
 
             <h3 className="text-xl font-semibold text-gray-800 mt-8">Types of FIRE</h3>

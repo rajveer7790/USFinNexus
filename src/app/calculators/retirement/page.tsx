@@ -35,7 +35,7 @@ export const metadata: Metadata = {
 const RETIREMENT_FAQS = [
     {
         question: 'What is the 4% Rule?',
-        answer: 'The 4% Rule is a retirement benchmark stating that if you invest your money in a balanced portfolio (like 60% stocks and 40% bonds), you can withdraw 4% of the total balance in your first year of retirement. You then adjust that dollar amount for inflation every year, and theoretically, your money will last for at least 30 years without running out.',
+        answer: 'The 4% rule is a historical planning reference: withdraw 4% of the starting portfolio in year one, then adjust the dollar amount for inflation. It does not guarantee 30 years of income. Returns, their timing, expenses and retirement length matter.',
     },
     {
         question: 'How do I calculate my FIRE number?',
@@ -43,7 +43,7 @@ const RETIREMENT_FAQS = [
     },
     {
         question: 'Why should I use an inflation-adjusted return rate?',
-        answer: 'Because a million dollars today will buy significantly less 30 years from now. If the stock market historically returns 10%, but inflation averages 3%, your "real" return is 7%. Using 7% in the calculator ensures the final number shown is represented in today’s purchasing power, making it much easier to understand your future wealth.',
+        answer: 'Convert nominal return to real return with (1 + nominal return) / (1 + inflation) − 1. A hypothetical 10% nominal return and 3% inflation produce about 6.80% real return. Check whether the calculator expects nominal or real inputs so you do not adjust twice.',
     },
 ];
 

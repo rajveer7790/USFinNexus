@@ -153,7 +153,7 @@ export default function RetirementClient() {
     return (
         <CalculatorLayout
             title="Retirement Calculator"
-            description="Visualize your path to financial freedom. Adjust your contributions, expected returns, and inflation to see exactly what you need to retire comfortably."
+            description="Visualize your path to financial freedom. Adjust your contributions, expected returns, and inflation to compare projected retirement balances under different assumptions."
             inputs={InputSection}
             results={ResultsSection}
         />

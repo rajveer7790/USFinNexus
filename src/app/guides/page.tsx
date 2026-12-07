@@ -35,8 +35,17 @@ export default function GuidesPage() {
                 </p>
             </header>
 
+            <nav className="fn-card mb-6 p-5" aria-labelledby="homebuying-steps">
+                <h2 id="homebuying-steps" className="mb-3 text-lg font-bold">Start at your stage of the purchase</h2>
+                <ol className="grid gap-3 text-sm sm:grid-cols-3">
+                    <li><strong>1. Prepare:</strong> <Link className="underline" href="/guides/first-time-homebuyer-guide">Start with the first-time buyer guide</Link> and <Link className="underline" href="/calculators/affordability">estimate your budget</Link>.</li>
+                    <li><strong>2. Compare:</strong> <Link className="underline" href="/guides/15-vs-30-year-mortgage">Compare a 15-year and 30-year mortgage</Link> on the same loan amount.</li>
+                    <li><strong>3. Close:</strong> <Link className="underline" href="/calculators/closing-costs">Estimate closing costs</Link> and compare your estimate with the lender’s figures.</li>
+                </ol>
+            </nav>
+
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                {[...ALL_GUIDES].sort((a,b) => Number(a.category === "Cross-Border") - Number(b.category === "Cross-Border")).map((guide) => (
+                {[...ALL_GUIDES].sort((a,b) => Number(a.category === 'Compliance') - Number(b.category === 'Compliance')).map((guide) => (
                     <Link href={`/guides/${guide.slug}`} key={guide.slug} className="fn-card group flex flex-col h-full overflow-hidden">
                         <div className="p-6 flex flex-col flex-1">
                             <div className="flex items-center gap-2 mb-4">

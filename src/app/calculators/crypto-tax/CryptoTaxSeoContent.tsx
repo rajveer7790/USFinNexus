@@ -5,17 +5,18 @@ export default function CryptoTaxSeoContent() {
         <article className="prose prose-orange max-w-none mt-12 bg-white p-8 rounded-xl shadow-sm border border-gray-100">
             <h2 className="text-2xl font-bold text-gray-900 mt-0">How Cryptocurrency is Taxed in the US</h2>
             <p className="text-gray-600">
-                In the United States, the IRS treats cryptocurrency as <strong>property</strong>, not currency, for tax purposes. This means that every time you sell, trade, or dispose of crypto, it is a taxable event subject to Capital Gains tax. Our free Crypto Tax Estimator helps you calculate your potential federal tax liability.
+                In the United States, the IRS treats cryptocurrency as <strong>property</strong>, not currency, for tax purposes. A sale, exchange or purchase made with crypto generally realizes a gain or loss if the asset is held for investment. A reportable disposition does not always result in tax. Our free Crypto Tax Estimator helps you calculate your potential federal tax liability.
             </p>
 
             <h3 className="text-xl font-semibold text-gray-800 mt-8">What is a Taxable Event in Crypto?</h3>
-            <p className="text-gray-600">You owe taxes on your cryptocurrency when you:</p>
+            <p className="text-gray-600">Common reportable dispositions include:</p>
             <ul className="list-disc pl-6 text-gray-600 mt-2 space-y-2">
                 <li><strong>Sell crypto for fiat currency</strong> (like USD).</li>
-                <li><strong>Trade one crypto for another crypto</strong> (e.g., trading Bitcoin for Ethereum). This is a common trap-you owe taxes on the gains of the Bitcoin you traded away, even if you never cashed out to a bank account!</li>
-                <li><strong>Use crypto to buy goods or services.</strong> If you buy a coffee with Bitcoin, you technically "sold" the Bitcoin to buy the coffee, triggering capital gains.</li>
+                <li><strong>Trade one crypto for another crypto</strong> (e.g., trading Bitcoin for Ethereum). Reconcile the U.S. dollar value and adjusted basis even if you did not cash out to a bank account.</li>
+                <li><strong>Use crypto to buy goods or services.</strong> If you buy a coffee with Bitcoin, you technically "sold" the Bitcoin to buy the coffee, which may produce a gain or a loss.</li>
             </ul>
 
+            <p>Example: $800 of net short-term gains and $300 of net long-term losses leave $500 of net short-term gains before considering other return items. Enter gains and losses, not gross proceeds. Moving assets between your own wallets generally is not a sale. See the <a href="https://www.irs.gov/filing/digital-assets">IRS digital assets guide</a>.</p>
             <h3 className="text-xl font-semibold text-gray-800 mt-8">Short-Term vs. Long-Term Capital Gains</h3>
             <p className="text-gray-600">The length of time you hold your cryptocurrency dictates your tax rate:</p>
 

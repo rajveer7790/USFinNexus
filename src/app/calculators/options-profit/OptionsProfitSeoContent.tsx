@@ -34,7 +34,7 @@ export default function OptionsProfitSeoContent() {
             <h3 className="text-xl font-semibold text-gray-800 mt-8">What is a Break-Even Point?</h3>
             <p className="text-gray-600">
                 Because you pay (or receive) a premium for an option, the stock hitting the strike price does not mean you are profitable. 
-                For example, if you buy a Call option with a $150 strike price and pay $3.00 in premium, your break-even point at expiration is $153.00. The stock must rise above $153 for you to make a profit.
+                For example, if you buy a Call option with a $150 strike price and pay $3.00 in premium, your break-even point at expiration is $153.00. The stock must finish above $153 for a profit at expiration. With one 100-share contract and no fees, the same call loses $300 at $150, breaks even at $153 and earns $200 at $155. For a short position, the expiration chart does not model early assignment.
             </p>
 
             <div className="bg-red-50 p-4 border border-red-200 mt-8 rounded text-sm text-red-800">
