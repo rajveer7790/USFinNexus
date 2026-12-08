@@ -42,6 +42,11 @@ export default function Page() {
       <h2>What has the Fed said so far?</h2>
       <p>On October 28 the Committee <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm">held the range at 3.75% to 4%</a> in a 10-2 vote. Both dissenting members preferred a 0.25 percentage point increase. The <a href="https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm">meeting minutes</a> say almost all participants judged that further increases would likely be appropriate under their baseline outlooks. A signal is not a decision. The <a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm">Fed calendar</a> lists the December meeting. The November consumer price report is <a href="https://www.bls.gov/schedule/news_release/cpi.htm">scheduled for December 10</a>, after the decision.</p>
 
+      <h2>What did the December 8 labor-cost report show?</h2>
+      <p>The <a href="https://www.bls.gov/news.release/prod2.nr0.htm">December 8 Bureau of Labor Statistics revision</a> put third-quarter nonfarm business productivity growth at 4.9% annualized, up from the preliminary 3.6%. Unit labor costs fell 2.0% annualized after the preliminary estimate showed a 0.7% decline. Over the four quarters through the third quarter, unit labor costs rose 1.8%.</p>
+      <p>Unit labor costs measure compensation per unit of output. They can fall even when hourly compensation rises if output per hour grows faster. That was the case in this revision. The report describes costs across nonfarm businesses, so it cannot tell you how much your paycheck, credit card APR or mortgage quote will change. For the separate employment and pay measures, see the <Link href="/blog/november-2026-jobs-report-fed-december">November jobs report breakdown</Link>.</p>
+      <p>If you carry a variable-rate balance, compare scenarios using the current APR on your statement and the index terms in your agreement. The <Link href="/calculators/credit-card">credit card payoff calculator</Link> lets you see how repayment changes under different APRs and monthly payments while you wait for an actual rate update.</p>
+
       <h2>How much would a variable-rate balance cost?</h2>
       <div className="overflow-x-auto">
         <table>
