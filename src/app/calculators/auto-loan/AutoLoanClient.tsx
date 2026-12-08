@@ -86,6 +86,8 @@ export default function AutoLoanClient() {
                             {[24, 36, 48, 60, 72, 84].map(t => (
                                 <button
                                     key={t}
+                                    type="button"
+                                    aria-pressed={termMonths === t}
                                     onClick={() => setTermMonths(t)}
                                     className={`px-3 py-2 min-h-[36px] rounded-lg text-xs font-semibold border transition-all ${termMonths === t ? 'text-white border-transparent' : 'border-current'}`}
                                     style={{ background: termMonths === t ? 'var(--color-navy)' : 'transparent', color: termMonths === t ? 'white' : 'var(--color-text-muted)' }}
@@ -108,7 +110,7 @@ export default function AutoLoanClient() {
                                 {[
                                     ['Loan Amount', formatCurrency(result.loanAmount)],
                                     ['Total Interest', formatCurrency(result.totalInterest)],
-                                    ['Total Cost (With Net Trade-In)', formatCurrency(result.totalCost)],
+                                    ['Loan Payments Plus Cash Down', formatCurrency(result.totalCost - breakdown.netTradeEquity)],
                                 ].map(([l, v]) => (
                                     <div key={String(l)} className="p-3 rounded-xl text-center" style={{ background: 'var(--color-bg-secondary)' }}>
                                         <p className="text-xs mb-0.5" style={{ color: 'var(--color-text-muted)' }}>{l}</p>
@@ -123,6 +125,7 @@ export default function AutoLoanClient() {
                                 <div className="flex justify-between gap-2"><dt>Cash down payment</dt><dd>{formatCurrency(downPayment, 2)}</dd></div>
                                 <div className="flex justify-between gap-2"><dt>Net trade-in equity (value minus payoff)</dt><dd>{formatCurrency(breakdown.netTradeEquity, 2)}</dd></div>
                                 <div className="flex justify-between gap-2 border-t pt-2 font-bold"><dt>Amount financed</dt><dd>{formatCurrency(result.loanAmount, 2)}</dd></div>
+                                <div className="flex justify-between gap-2"><dt>Total cost including net trade-in equity</dt><dd>{formatCurrency(result.totalCost, 2)}</dd></div>
                             </dl>
                             {breakdown.netTradeEquity < 0 && <p className="mb-4 text-sm text-amber-800">The estimate rolls {formatCurrency(-breakdown.netTradeEquity, 2)} of negative equity into this loan. Confirm the lender permits it and compare the added interest.</p>}
                             <button onClick={handleCSV} className="btn-outline w-full mb-4">

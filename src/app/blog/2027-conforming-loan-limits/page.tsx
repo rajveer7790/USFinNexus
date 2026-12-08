@@ -1,16 +1,18 @@
 import Link from 'next/link';
+import LoanLimitCheck from '@/app/calculators/mortgage/LoanLimitCheck';
 import { StoryPage, storyMetadata, type Story } from '../_components/StoryPage';
 
-const title = "2027 Conforming Loan Limits: $855,400 Baseline";
-const description = "See the 2027 conforming loan limits, where county caps differ, and how to compare down payments and lender quotes near the jumbo cutoff.";
+const title = '2027 Conforming Loan Limits Calculator: Check Your Loan';
+const description = 'Check a 2027 conforming loan against the FHFA county limit. See the $855,400 baseline, Manhattan example, and what changes near the jumbo cutoff.';
 const story: Story = { ...{"slug":"2027-conforming-loan-limits","title":"2027 Conforming Loan Limits: $855,400 Baseline","description":"See the 2027 conforming loan limits, where county caps differ, and how to compare down payments and lender quotes near the jumbo cutoff.","category":"Mortgage","alt":"Suburban American homes with autumn trees at sunrise","faq":[["What is the 2027 conforming loan limit?","The baseline limit for a one-unit property is $855,400 in most of the United States. The ceiling for designated high-cost areas is $1,283,100, with separate statutory limits for Alaska, Hawaii, Guam and the U.S. Virgin Islands."],["Does the limit apply to the home price?","The conforming limit applies to the original loan amount. Subtract the down payment from the purchase price to estimate the base mortgage, then confirm the final original principal and county limit with your lender."],["Can I use the 2027 limit for a December closing?","Ask the lender which limit it will underwrite and how it plans to deliver the loan. Fannie Mae’s new limits generally depend on delivery or pool issue timing on or after January 1, 2027. A December closing date alone does not settle the question."]]}, title, description };
 
-export const metadata = storyMetadata(story, '2026-11-25', '2026-12-01');
+export const metadata = storyMetadata(story, '2026-11-25', '2026-12-08');
 
 export default function Page() {
   return (
-    <StoryPage story={story} datePublished="2026-11-25" dateModified="2026-12-01">
+    <StoryPage story={story} datePublished="2026-11-25" dateModified="2026-12-08">
       <p><strong>Quick answer:</strong> FHFA announced a $855,400 baseline conforming loan limit for one-unit homes for 2027, up $22,650 from 2026. The one-unit ceiling in designated high-cost areas rises to $1,283,100. Check the county and number of units before comparing quotes, especially if you expect to close near year-end or need to borrow just above the 2026 limit.</p>
+      <div className="not-prose"><LoanLimitCheck /></div>
       <h2>What FHFA changed on November 24</h2>
       <p>The <a href="https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027">November 24 FHFA announcement</a> sets the loan limits that apply to mortgages Fannie Mae and Freddie Mac can acquire in 2027. The one-unit national baseline was $832,750 for 2026. FHFA used the change between the third quarters of 2025 and 2026 in its nominal, seasonally adjusted expanded-data house price index to set the new threshold. The agency reports a 2.72% increase in that measure. Individual home prices can move differently from the national index.</p>
       <p>In designated high-cost areas the one-unit limit can exceed the baseline, with a standard high-cost ceiling of $1,283,100. A county can have a limit between these values. Alaska, Hawaii, Guam and the U.S. Virgin Islands use special statutory rules. FHFA reports a one-unit baseline of $1,283,100 and a ceiling of $1,924,650 for those areas. Use the official county table for the actual property rather than assuming the highest figure applies across a state.</p>
@@ -45,6 +47,8 @@ export default function Page() {
       </table></div>
       <p>Going from $144,600 to $200,000 down uses another $55,400 in cash. If your lender quotes mortgage insurance on the smaller down payment, compare its cost with the interest saved on the smaller loan and the cash you would give up. Ask for both Loan Estimates and replace the assumed costs with the actual numbers. If your own minimum cash reserve is $30,000, the $200,000 example would fall $20,000 short even before moving costs. The reserve is a household assumption, and the lender may use separate underwriting requirements. See our <Link href="/blog/jumbo-mortgages-over-loan-limit">jumbo mortgage guide</Link> if your preferred cash contribution leaves you above the county limit.</p>
       <h3>How to read the county table</h3>
+      <p>Use the <Link href="/calculators/mortgage#loan-limit-check">2027 loan-limit calculator</Link> to compare your loan with a verified county limit. The built-in New York County example is for Manhattan, not New York State as a whole.</p>
+      <p>New York County’s 2027 one-unit conforming limit is $1,224,750. A $1,250,000 loan on a one-unit Manhattan property is $25,250 over that local limit, even though it is below the ordinary nationwide high-cost ceiling.</p>
       <p>Open the county list linked from the <a href="https://www.fhfa.gov/data/conforming-loan-limit">FHFA conforming loan limit page</a>. Identify the county or equivalent jurisdiction from the property records and choose the correct unit column. A mailing address can be ambiguous near a county line. If you are looking at a property with a separate living area, ask the lender how it will classify the property before choosing a unit column. Check the heading for the applicable year, particularly when a lender or agent sends you a screenshot.</p>
       <h2>How to compare two quotes near the cutoff</h2>
       <p>Request a conforming quote when eligible and an alternative for the amount you actually want to borrow. Keep the property, closing assumptions, term and quote date consistent. Write down the note rate, points, lender credits, cash to close and the monthly principal-and-interest amount. If the quoted down payments differ, calculate the loan amount and available cash after closing for both. A quote with a lower rate might require more upfront cash, while another may preserve cash at the cost of a larger balance.</p>

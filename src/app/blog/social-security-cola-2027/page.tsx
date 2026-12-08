@@ -1,12 +1,13 @@
+import ColaEstimate from './ColaEstimate';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import ReviewedGuide from '@/components/ReviewedGuide';
-const title = "Social Security COLA 2027: Confirmed 3.6% Increase and Payment Planning";
-const metadataTitle = "Social Security COLA 2027: 3.6% Increase";
+const title = "2027 Social Security COLA Calculator: Estimate Your 3.6% Increase";
+const metadataTitle = "2027 Social Security COLA Calculator: 3.6% Increase";
 const description = "SSA confirms a 3.6% Social Security COLA for 2027. Compare gross benefit and estimated bank deposit changes after the standard Medicare Part B premium.";
 const url = 'https://usfinnexus.com/blog/social-security-cola-2027';
 const image = '/images/social-security-cola-2027.webp';
-export const metadata: Metadata = { title: metadataTitle, description, alternates: { canonical: url }, openGraph: { title: metadataTitle, description, url, type: 'article', publishedTime: '2026-09-12', modifiedTime: '2026-11-28', images: [{ url: image, width: 1200, height: 630 }] }, twitter: { card: 'summary_large_image', title: metadataTitle, description, images: [image] } };
+export const metadata: Metadata = { title: metadataTitle, description, alternates: { canonical: url }, openGraph: { title: metadataTitle, description, url, type: 'article', publishedTime: '2026-09-12', modifiedTime: '2026-12-08', images: [{ url: image, width: 1200, height: 630 }] }, twitter: { card: 'summary_large_image', title: metadataTitle, description, images: [image] } };
 export default function Page() {
  const faqs: [string,string][] = [
  ['What is the official Social Security COLA for 2027?', 'SSA has confirmed a 3.6% cost-of-living adjustment for 2027. Earlier forecasts and this article’s original pre-announcement discussion have been superseded by the official announcement.'],
@@ -16,12 +17,12 @@ export default function Page() {
  ['How much of a $72 COLA increase is left after the standard Part B premium rises?', 'About $65.50 a month in this example. Subtract the $6.50 increase in the standard Part B premium from the $72 gross increase. This assumes the standard premium is withheld in both years and every other deduction stays the same.'],
  ['Do I have to pay someone to apply for the COLA?', 'No. Eligible benefit adjustments are handled by SSA. Do not pay an unsolicited caller or share account credentials to unlock a cost-of-living increase.']
  ];
- return <ReviewedGuide title={title} description={description} path="/blog/social-security-cola-2027" published="2026-09-12" modified="2026-11-28" image={image} alt="Retired couple reviewing their household budget and Social Security paperwork" faqs={faqs} answer={<>The 2027 Social Security COLA is officially 3.6%. It applies to December 2026 benefits normally paid in January 2027. Multiply your current gross benefit by 1.036 for a rough estimate, then check your SSA notice for deductions and the actual payment.</>}>
+ return <ReviewedGuide title={title} description={description} path="/blog/social-security-cola-2027" published="2026-09-12" modified="2026-12-08" image={image} alt="Retired couple reviewing their household budget and Social Security paperwork" faqs={faqs} answer={<>The 2027 Social Security COLA is officially 3.6%. It applies to December 2026 benefits normally paid in January 2027. Multiply your current gross benefit by 1.036 for a rough estimate, then check your SSA notice for deductions and the actual payment.</>}>
  <p><strong>Correction and update, October 17, 2026:</strong> This article originally explained the announcement timeline before the final figure was available. SSA has now announced the adjustment. The old “not announced” language has been removed from the article, its description and its FAQ answers.</p>
  <h2>What SSA has confirmed</h2>
  <p>The <a href="https://www.ssa.gov/cola/factsheets/2027.html">SSA 2027 COLA fact sheet</a> confirms a 3.6% increase. Its estimated average retired-worker benefit rises from $2,095 to $2,170. That average describes a population; it is not a flat dollar increase promised to every retiree.</p>
  <p>The same fact sheet lists 2027 federal SSI payment standards of $1,029 for an individual and $1,544 for a couple. SSI is a separate, means-tested program. A maximum federal standard should not be read as an award to every recipient.</p>
- <h2>Calculate the change using your gross benefit</h2>
+ <h2>2027 Social Security COLA calculator</h2><ColaEstimate />
  <p>Use the benefit before deductions as the starting point. Multiplying the bank deposit instead can mix the benefit adjustment with Medicare premiums or withholding. The following calculations are examples using exactly 3.6%; SSA’s official rounding and your personal circumstances control the actual amount.</p>
  <div className="overflow-x-auto"><table><thead><tr><th>Illustrative current gross benefit</th><th>3.6% increase</th><th>Estimated new gross benefit</th></tr></thead><tbody>
  <tr><td>$1,500</td><td>$54</td><td>$1,554</td></tr><tr><td>$2,000</td><td>$72</td><td>$2,072</td></tr><tr><td>$2,500</td><td>$90</td><td>$2,590</td></tr><tr><td>$3,000</td><td>$108</td><td>$3,108</td></tr>

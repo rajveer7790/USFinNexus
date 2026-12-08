@@ -1,3 +1,4 @@
+import LoanLimitCheck from "@/app/calculators/mortgage/LoanLimitCheck";
 import CalculatorBenchmarks from '@/components/CalculatorBenchmarks';
 import type { Metadata } from 'next';
 import Link from 'next/link';
@@ -73,6 +74,7 @@ export default function MortgagePage() {
             <MortgageCalculatorClient heading="Mortgage Calculator with Taxes, Insurance and PMI" />
             <p className="mx-auto my-4 max-w-4xl text-sm">This calculator estimates payments. It does not determine loan eligibility. See the <Link className="underline" href="/blog/2027-conforming-loan-limits">2027 conforming loan limits</Link> and <Link className="underline" href="/blog/fha-loan-limits-2027">2027 FHA loan limits</Link>, then confirm the applicable limit with your lender.</p>
             <SemrushIntentSection slug="mortgage" />
+            <LoanLimitCheck />
             <MortgageSeoContentV2 />
             <section className="mx-auto my-10 max-w-4xl rounded-2xl border border-blue-100 bg-blue-50 p-6">
                 <h2 className="text-xl font-bold text-slate-950">Plan beyond the first payment</h2>

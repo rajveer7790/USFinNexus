@@ -10,10 +10,13 @@ export default function DtiClient() {
     const [student,setStudent]=useState(250);
     const [cards,setCards]=useState(100);
     const [monthlyDebt, setMonthlyDebt] = useState(500);
-    const validIncome = Number.isFinite(grossIncome) && grossIncome > 0;
+    const totalDebt = housing + auto + student + cards + monthlyDebt;
+    const rawDti = totalDebt / grossIncome * 100;
+    const validIncome = Number.isFinite(grossIncome) && grossIncome > 0 && Number.isFinite(rawDti);
     const frontEnd = validIncome ? housing / grossIncome * 100 : null;
-
-    const dti = validIncome ? ((monthlyDebt+housing+auto+student+cards) / grossIncome) * 100 : 0;
+    const dti = validIncome ? rawDti : 0;
+    const roomAt36 = grossIncome * 0.36 - totalDebt;
+    const dollars = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 2, minimumFractionDigits: 2 });
 
     const getStatus = () => {
         if (dti <= 28) return { label: 'Low DTI', color: 'text-emerald-500', border: 'border-emerald-500/30', bg: 'bg-emerald-500/5', icon: CheckCircle, advice: 'Your current recurring debt is low relative to gross monthly income. Actual mortgage qualification still depends on the loan program, housing payment, credit, assets and lender underwriting.' };
@@ -52,7 +55,7 @@ export default function DtiClient() {
 
                 <div className="space-y-6">
                     <div className="glass-card p-10">
-                        <div className="space-y-6">{[{id:"dti-housing",label:"Proposed housing PITI + HOA",v:housing,set:setHousing},{id:"dti-auto",label:"Auto loan payments",v:auto,set:setAuto},{id:"dti-student",label:"Student loan payments",v:student,set:setStudent},{id:"dti-cards",label:"Credit card minimums",v:cards,set:setCards}].map(f=><label key={f.id} htmlFor={f.id} className="block"><span className="input-label">{f.label}</span><input id={f.id} type="number" min={0} value={f.v} onChange={e=>f.set(Math.max(0,+e.target.value))} className="glass-input" /></label>)}<p className="text-sm">Front-end housing DTI: {frontEnd === null ? 'Not calculated' : frontEnd.toFixed(1) + '%'}. The total DTI below includes housing, auto, student loans, cards and other debt; avoid counting an obligation twice.</p>
+                        <div className="space-y-6">{[{id:"dti-housing",label:"Proposed housing PITI + HOA",v:housing,set:setHousing},{id:"dti-auto",label:"Auto loan payments",v:auto,set:setAuto},{id:"dti-student",label:"Student loan payments",v:student,set:setStudent},{id:"dti-cards",label:"Credit card minimums",v:cards,set:setCards}].map(f=><label key={f.id} htmlFor={f.id} className="block"><span className="input-label">{f.label}</span><input id={f.id} type="number" min={0} value={f.v} onChange={e=>f.set(Math.max(0,+e.target.value))} className="glass-input" /></label>)}<p className="text-sm">Front-end housing DTI: {frontEnd === null ? 'Not calculated' : frontEnd.toFixed(1) + '%'}. The total DTI below includes housing, auto, student loans, cards and other debt. If you are modeling a move that replaces your current housing payment, enter the proposed amount and do not also include the payment it replaces.</p>
                             <div>
                                 <label htmlFor="dti-gross-monthly-income-before-taxes" className="input-label">Gross Monthly Income (Before Taxes)</label>
                                 <div className="relative group">
@@ -71,8 +74,9 @@ export default function DtiClient() {
                         </div>
                     </div>
 
-                    {validIncome ? <div className={`glass-card p-4 sm:p-6 text-center border-2 ${status.border}`}>
+                    {validIncome ? <div aria-live="polite" className={`glass-card p-4 sm:p-6 text-center border-2 ${status.border}`}>
                         <div className={`inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-black uppercase tracking-widest mb-8 ${status.bg} ${status.color}`}><StatusIcon size={12} />{status.label}</div>
+                        <p className="mb-4 text-sm text-slate-700">Your entered monthly housing and debt payments total <strong>{dollars.format(totalDebt)}</strong>. That is <strong>{dollars.format(Math.abs(roomAt36))} {roomAt36 < 0 ? "above" : "below"}</strong> the illustrative 36% total-debt budget. This is a planning comparison, not a lender limit.</p>
                         <div className={`text-4xl sm:text-5xl font-black tracking-tighter mb-2 tabular-nums ${status.color}`}>{dti.toFixed(1)}%</div>
                         <p className="text-xs font-black uppercase tracking-[0.3em] text-gray-400 mb-10">Your DTI Ratio</p>
                         <div className="mb-8">

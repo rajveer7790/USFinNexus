@@ -1,10 +1,11 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import LoanLimitCheck from '@/app/calculators/mortgage/LoanLimitCheck';
 import ArticleSchema from '@/components/ArticleSchema';
 import EditorialImage from '@/components/EditorialImage';
 
-const title = '2027 FHA Loan Limits by County: What Changed';
-const description = 'Compare 2027 FHA mortgage limits with 2026, check your county and unit count, and see when the January 1 case-number rule applies.';
+const title = '2027 FHA Loan Limits Calculator: County Limit Check';
+const description = 'Compare your FHA base loan with a verified 2027 county limit. See the $556,010 floor, high-cost ceiling, and case-number timing.';
 const url = 'https://usfinnexus.com/blog/fha-loan-limits-2027';
 const image = '/images/fha-loan-limits-2027.webp';
 const alt = 'A bungalow and a duplex on an American residential street';
@@ -15,12 +16,12 @@ const faqs = [
 ];
 export const metadata: Metadata = {
   title, description, alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-12-05', modifiedTime: '2026-12-06', images: [{ url: image, width: 1200, height: 630, alt }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-12-05', modifiedTime: '2026-12-08', images: [{ url: image, width: 1200, height: 630, alt }] },
   twitter: { card: 'summary_large_image', title, description, images: [{ url: image, alt }] },
 };
 export default function Page() {
   return <main className="mx-auto max-w-4xl px-4 py-8">
-    <ArticleSchema title={title} description={description} url={url} image={`https://usfinnexus.com${image}`} datePublished="2026-12-05" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" />
+    <ArticleSchema title={title} description={description} url={url} image={`https://usfinnexus.com${image}`} datePublished="2026-12-05" dateModified="2026-12-08" authorName="USFinNexus Editorial Team" />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(({ question, answer }) => ({ '@type': 'Question', name: question, acceptedAnswer: { '@type': 'Answer', text: answer } })) }) }} />
     <article className="prose prose-slate max-w-none">
       <p>Published December 5, 2026 · USFinNexus Editorial Team</p>
@@ -29,8 +30,9 @@ export default function Page() {
       <p><strong>Still using a 2026 case number?</strong> Start with the <Link href="/blog/fha-loan-limits-2026">2026 FHA county limits guide</Link>. Ask your lender for the actual assignment date if you are closing near January 1.</p>
       <EditorialImage src={image} width={1200} height={630} alt={alt} priority className="h-auto w-full rounded-2xl" />
 
+      <div className="not-prose"><LoanLimitCheck fha /></div>
       <h2>What changed from 2026 to 2027?</h2>
-      <p>HUD announced the 2027 limits on December 4, 2026. The one-unit floor rose from $541,287 to $556,010, a gain of $14,723. The ordinary one-unit high-cost ceiling rose from $1,249,125 to $1,283,100, a gain of $33,975. Those changes describe the national endpoints. Your own county can have a different limit between them. The limits govern FHA-insured forward mortgages, including the type of FHA loan used to buy a home. <a href="https://www.hud.gov/news/hud-no-26-103">HUD’s 2027 announcement</a> · <a href="https://www.hud.gov/news/hud-no-25-145">HUD’s 2026 announcement</a></p>
+      <p>HUD announced the 2027 limits in early December 2026. The one-unit floor rose from $541,287 to $556,010, a gain of $14,723. The ordinary one-unit high-cost ceiling rose from $1,249,125 to $1,283,100, a gain of $33,975. Those changes describe the national endpoints. Your own county can have a different limit between them. The limits govern FHA-insured forward mortgages, including the type of FHA loan used to buy a home. <a href="https://www.hud.gov/news/hud-no-26-103">HUD’s 2027 announcement</a> · <a href="https://www.hud.gov/news/hud-no-25-145">HUD’s 2026 announcement</a></p>
       <table>
         <caption>2027 FHA forward mortgage limits by unit count, in U.S. dollars</caption>
         <thead><tr><th scope="col">Property</th><th scope="col">Low-cost floor</th><th scope="col">Ordinary high-cost ceiling</th></tr></thead>
@@ -44,6 +46,7 @@ export default function Page() {
       <p>Alaska, Hawaii, Guam, and the U.S. Virgin Islands have separately adjusted forward limits. HUD also announced a $1,283,100 maximum claim amount for Home Equity Conversion Mortgages, a type of reverse mortgage. Although that number matches the ordinary one-unit forward ceiling, it serves a different program. A buyer using a forward mortgage should look up the forward limit for the property rather than using the reverse-mortgage amount.</p>
 
       <h2>How to find the FHA limit for a specific property</h2>
+      <p>Use the <Link href="/calculators/fha#loan-limit-check">2027 loan-limit calculator</Link> to compare your loan with a verified county limit. The built-in New York County example is for Manhattan, not New York State as a whole.</p>
       <h3>Start with the property address and legal unit count</h3>
       <p>Open the loan-limit lookup linked from HUD’s announcement and select the year that applies to your FHA case. Use the state and county where the home is located. A search by the nearest big city can point you to a different county, especially if your search crosses municipal boundaries. Save the result and mark the row for the property’s unit count. Compare the actual county number with the amount you plan to borrow before asking a lender to price the loan.</p>
       <p>If the listing includes a converted basement, detached studio, or a space marketed as an in-law apartment, ask the lender how the property will be classified for the FHA file. Avoid entering two units in your worksheet simply because there are two kitchens or two doors. Ask which documents or appraisal findings will resolve the question. If your budget only works with the higher unit-count limit, get that classification clarified before treating the larger amount as available.</p>

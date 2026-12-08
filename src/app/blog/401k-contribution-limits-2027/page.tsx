@@ -1,3 +1,4 @@
+import DeferralEstimate from './DeferralEstimate';
 import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 import { completeEditorialMetadata } from '@/lib/editorial-metadata';
 import type { Metadata } from 'next';
@@ -6,7 +7,7 @@ import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import EditorialImage from '@/components/EditorialImage';
 
-const title = '2027 401(k) Limits: $25,500 and Catch-Up Rules';
+const title = '2027 401(k) Limit Calculator: $25,500 and Catch-Up';
 const description = 'See the new 2027 401(k) limits, age-based catch-ups, $75,000 overall cap, Roth catch-up wage threshold and practical paycheck contribution examples.';
 const url = 'https://usfinnexus.com/blog/401k-contribution-limits-2027';
 const image = 'https://usfinnexus.com/images/401k-contribution-limits-2027.webp';
@@ -34,11 +35,13 @@ export default function Page() {
     <div className="max-w-4xl mx-auto py-7 sm:py-9">
       <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/401k-contribution-limits-2027' }]} />
       <article className="prose prose-slate max-w-none">
-        <header className="fn-article-head"><span className="fn-article-kicker">Retirement &amp; workplace benefits</span><h1>{title}</h1><p className="fn-article-deck">The IRS announced higher workplace retirement limits on November 12. Here is how to turn the new numbers into a realistic 2027 payroll election.</p><div className="fn-article-byline"><span>By <Link href="/about">USFinNexus Editorial Team</Link></span><span>Published <time dateTime={date}>November 13, 2026</time> · Updated <time dateTime="2026-11-28">November 28, 2026</time></span></div></header>
+        <header className="fn-article-head"><span className="fn-article-kicker">Retirement &amp; workplace benefits</span><h1>{title}</h1><p className="fn-article-deck">The IRS announced higher workplace retirement limits on November 12. Here is how to turn the new numbers into a realistic 2027 payroll election.</p><div className="fn-article-byline"><span>By <Link href="/about">USFinNexus Editorial Team</Link></span><span>Published <time dateTime={date}>November 13, 2026</time> · Updated <time dateTime="2026-12-08">December 8, 2026</time></span></div></header>
         <figure><EditorialImage src="/images/401k-contribution-limits-2027.webp" alt={alt} width={1200} height={630} priority sizes="(min-width: 1050px) 790px, 100vw" className="w-full h-auto rounded-xl my-5" /><figcaption>Original AI-generated editorial illustration of workplace retirement planning.</figcaption></figure>
         <p><strong>Quick answer:</strong> The 2027 employee 401(k) limit is $25,500. With an eligible catch-up, the usual age-50-plus total is $34,000; for people attaining ages 60 through 63 during 2027, it can reach $37,250. The separate employee-plus-employer annual-additions ceiling is generally $75,000 before eligible catch-ups, subject to compensation and plan rules. These limits apply to 2027, not to remaining 2026 paychecks.</p>
         <p>A higher ceiling is useful only if your payroll election, household budget and employer plan fit together. Before increasing a percentage, check which limit you qualify for, whether bonuses count as eligible compensation and how the employer match works throughout the year. A plan can restrict contributions below the tax-law maximum. Treat the national figures as boundaries for planning, not a guarantee that your employer will accept every possible contribution type.</p>
 
+        <h2>2027 401(k) limit calculator</h2>
+        <DeferralEstimate />
         <h2 id="new-limits">What changed for 2027</h2>
         <p>The <a href="https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500">IRS announcement dated November 12, 2026</a> raises the general employee limit from $24,500 in 2026 to $25,500 in 2027. The standard age-50 catch-up rises from $8,000 to $8,500. The special age-60-through-63 catch-up increases from $11,250 to $11,750. These are different age-based pathways, not three allowances everyone can stack together.</p>
         <ul><li><strong>Under 50:</strong> up to $25,500 in ordinary employee elective deferrals.</li><li><strong>Age 50 or older, outside the special age band:</strong> up to $34,000 including the $8,500 catch-up.</li><li><strong>Attaining age 60, 61, 62 or 63 during 2027:</strong> up to $37,250 including the higher $11,750 catch-up.</li></ul>
