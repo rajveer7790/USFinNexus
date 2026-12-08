@@ -5,8 +5,8 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 
 const url='https://usfinnexus.com/blog/loan-estimate-comparison-checklist-2026';
 const image='https://usfinnexus.com/images/loan-estimate-comparison-checklist-2026.webp';
-const title='Free Loan Estimate Comparison Worksheet and Template';
-const description='A practical CFPB-based checklist for comparing mortgage Loan Estimates, checking rate locks, fees, cash to close and lender credits before you choose a loan.';
+const title='Loan Estimate Comparison Worksheet: Free PDF and CSV';
+const description='Compare up to three mortgage Loan Estimates side by side with a free PDF or CSV worksheet. Check rate locks, lender fees, cash to close and lender credits.';
 const exampleRows = [
  ['Estimated cash to close', 87200, 89200],
  ['Page 3: In 5 Years, total paid', 133200, 131900],

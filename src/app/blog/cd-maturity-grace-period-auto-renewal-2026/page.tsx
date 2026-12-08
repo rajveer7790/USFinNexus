@@ -16,7 +16,7 @@ const faqs = [
   { question: 'Is a higher CD APY always the best choice?', answer: 'No. Compare the term, access restrictions, penalties, deposit insurance and when you need the money. A slightly higher annual yield can be less useful if it locks away a near-term bill or emergency reserve.' },
 ];
 export const metadata: Metadata = {
-  title: 'CD Maturity & Grace Period 2026: Avoid an Unwanted Renewal', description,
+  title: 'CD Grace Period 2026: What to Do Before Your CD Renews', description,
   alternates: { canonical: url },
   openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-17', modifiedTime: '2026-12-06', images: [{ url: image, width: 1200, height: 630, alt: 'Saver reviewing envelopes beside a calendar and hourglass before a CD maturity deadline' }] },
   twitter: { card: 'summary_large_image', title, description, images: [image] },
