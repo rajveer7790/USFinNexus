@@ -14,6 +14,8 @@ import AutoLoanClient from './AutoLoanClient';
 import { calcMonthlyPI } from '@/lib/formulas';
 
 const usd = (n: number) => '$' + Math.round(n).toLocaleString('en-US');
+const usdCents = (n: number) => n.toLocaleString('en-US', { style: 'currency', currency: 'USD' });
+const addOnMonthlyCost = calcMonthlyPI(1500, 8, 5);
 
 export const dynamic = 'force-static';
 export const revalidate = 86400;
@@ -77,6 +79,9 @@ export default function AutoLoanPage() {
                 <p>It depends on the transaction and state. On a $30,000 vehicle with an $8,000 trade-in and a $10,000 old-loan payoff, the taxable price is $22,000 if the full trade-in allowance applies and $30,000 if it does not. The $2,000 of negative equity affects the amount financed, not the tax base. For example, an eligible Texas dealer trade-in generally reduces the taxable price; a California dealer trade-in generally does not. Confirm the taxable amount and applicable rate on your buyer’s order. See the <a className="underline" href="https://comptroller.texas.gov/taxes/publications/96-254/mv-sales.php">Texas Comptroller</a> and <a className="underline" href="https://cdtfa.ca.gov/taxes-and-fees/applying-tax-sales-purchases-faq.htm">California tax agency</a>.</p>
                 <h3 className="text-xl font-bold">48 vs. 72 months on the same loan</h3>
                 <p>For $30,000 at the same 8% fixed rate, 48 months costs about <strong>{usd(calcMonthlyPI(30000, 8, 4))} a month</strong> and {usd(calcMonthlyPI(30000, 8, 4) * 48 - 30000)} in interest. At 72 months, the monthly payment falls to <strong>{usd(calcMonthlyPI(30000, 8, 6))}</strong>, but total interest rises to {usd(calcMonthlyPI(30000, 8, 6) * 72 - 30000)}. Fees and changes in the rate are excluded. Use the <a className="underline" href="https://www.consumerfinance.gov/ask-cfpb/how-do-i-compare-auto-loan-offers-what-should-i-look-at-besides-the-monthly-payment-en-753/">CFPB offer comparison checklist</a> and the <Link className="underline" href="/blog/auto-loan-calculator-car-affordability">car affordability guide</Link> to compare dealer and lender quotes.</p>
+                <h3 className="text-xl font-bold">What a $1,500 add-on costs when financed</h3>
+                <p>Suppose the vehicle deal already requires a $30,000 loan, and the dealer offers an optional $1,500 service contract. If you roll exactly $1,500 into the loan at the same 8% rate for 60 months, the payment rises from <strong>{usdCents(calcMonthlyPI(30000, 8, 5))}</strong> to <strong>{usdCents(calcMonthlyPI(31500, 8, 5))}</strong>. The add-on costs <strong>{usdCents(addOnMonthlyCost * 60)}</strong> over the scheduled term, including <strong>{usdCents(addOnMonthlyCost * 60 - 1500)}</strong> in interest. This illustration excludes any separate tax or fee on the add-on.</p>
+                <p>Get written versions of the same offer with and without optional products. Compare the out-the-door price, trade-in payoff, cash due at signing, amount financed, APR and total of payments before signing. The <a className="underline" href="https://www.consumerfinance.gov/ask-cfpb/what-is-a-truth-in-lending-disclosure-for-an-auto-loan-en-787/">CFPB’s Truth-in-Lending guide</a> explains how to read the financing disclosures. This calculator does not add dealer fees or optional products automatically, so use the written amount financed to reconcile a quote.</p>
                 <h3 className="text-xl font-bold">Car payment table: 60-month loan</h3>
                 <div className="overflow-x-auto rounded-xl border border-slate-200 bg-white">
                     <table className="w-full text-sm [&_th]:p-2 [&_td]:p-2 [&_th]:text-left [&_tr]:border-b [&_td]:whitespace-nowrap">

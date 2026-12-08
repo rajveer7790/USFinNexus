@@ -48,6 +48,9 @@ export default function MortgageSeoContentV2() {
                     <li><strong>Refinancing:</strong> include closing costs and calculate a break-even period instead of comparing rates alone.</li>
                 </ul>
 
+                <h3>Compare the five-year cost of two Loan Estimates</h3>
+                <p>The page 3 <em>In 5 years</em> comparison gives total scheduled principal, interest, mortgage insurance and loan costs, followed by principal paid. Subtract the second figure from the first. For example, $130,000 paid minus $25,000 in principal is $105,000 in borrowing costs; $127,000 paid minus $20,000 in principal is $107,000. The offer with less paid has the higher borrowing cost here because it pays down less principal.</p>
+                <p>Use the same loan term, loan amount and lock period for a fair comparison. Check cash to close and the full monthly payment separately; the five-year borrowing cost is not a complete housing budget. See the <a href="https://www.consumerfinance.gov/owning-a-home/compare/compare-loan-estimates/">CFPB Loan Estimate comparison guide</a>.</p>
                 <h3>Related mortgage calculators</h3>
                 <p>
                     Continue with the <Link href="/calculators/refinance">Mortgage Refinance Calculator</Link>, <Link href="/calculators/amortization">Mortgage Amortization Calculator</Link>, <Link href="/calculators/closing-costs">Closing Cost Calculator</Link>, <Link href="/calculators/down-payment">Down Payment Calculator</Link> or <Link href="/calculators/fha-va-usda">FHA, VA &amp; USDA Loan Calculator</Link>.
