@@ -15,12 +15,12 @@ const faqs = [
 ];
 export const metadata: Metadata = {
   title, description, alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-12-04', modifiedTime: '2026-12-06', images: [{ url: image, width: 1200, height: 630, alt }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-12-04', modifiedTime: '2026-12-09', images: [{ url: image, width: 1200, height: 630, alt }] },
   twitter: { card: 'summary_large_image', title, description, images: [{ url: image, alt }] },
 };
 export default function Page() {
   return <main className="mx-auto max-w-4xl px-4 py-8">
-    <ArticleSchema title={title} description={description} url={url} image={`https://usfinnexus.com${image}`} datePublished="2026-12-04" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" />
+    <ArticleSchema title={title} description={description} url={url} image={`https://usfinnexus.com${image}`} datePublished="2026-12-04" dateModified="2026-12-09" authorName="USFinNexus Editorial Team" />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(({ question, answer }) => ({ '@type': 'Question', name: question, acceptedAnswer: { '@type': 'Answer', text: answer } })) }) }} />
     <article className="prose prose-slate max-w-none">
       <p>Published December 4, 2026 · USFinNexus Editorial Team</p>
@@ -70,6 +70,14 @@ export default function Page() {
       <h2>What to do if the closing date moves again</h2>
       <p>Find out what is still outstanding, who owns it, and when the lender expects it to clear. An appraisal correction and a seller signature call for different follow-up. Ask the lender and the closing team to email the next checkpoint. If the new date is uncertain, request prices for two plausible extension lengths and confirm whether paying for a shorter one could leave you facing a second fee.</p>
       <p>If you have a purchase contract, look for any separate deadlines governing financing or closing. Ask your real estate agent or attorney how a delay affects those dates and what needs to be documented. The lender’s rate-lock extension and the seller’s agreement to move the closing date are separate conversations. Save the written approvals with the updated quotes so you can reconcile the final paperwork.</p>
+
+      <h2>Could a government shutdown delay your mortgage closing?</h2>
+      <p>Current federal funding runs through Friday, December 11, 2026. As of December 9, the House Appropriations Committee has <a href="https://appropriations.house.gov/news/press-releases/committee-releases-bipartisan-measure-keep-government-open-enact-two-full-year">proposed a bill</a> that would extend funding to March 19, 2027. It is not law until both chambers pass it and the President signs it. Most closings with private lenders keep moving during a shutdown, but a step that depends on a federal office can slow down. If your closing is near that date, ask your lender two questions:</p>
+      <ol>
+        <li><strong>Which step in my file could be held up by a shutdown?</strong> In past funding gaps, the steps that slowed most often were IRS tax transcript checks, USDA loan guarantee approvals, new flood insurance policies through the National Flood Insurance Program, and employment checks for federal workers.</li>
+        <li><strong>If that step stalls, what would a lock extension cost?</strong> Ask for the price of a 7-day and a 15-day extension in writing, and who pays if the delay is not your fault.</li>
+      </ol>
+      <p>If none of those steps applies to your loan, a shutdown is unlikely to be the reason your closing moves. Check <a href="https://www.congress.gov/">Congress.gov</a> for the bill&apos;s status before your closing week.</p>
 
       <h2>Frequently asked questions</h2>
       {faqs.map(({ question, answer }) => <div key={question}><h3>{question}</h3><p>{answer}</p></div>)}
