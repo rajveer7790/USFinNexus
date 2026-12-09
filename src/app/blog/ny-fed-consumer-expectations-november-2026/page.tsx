@@ -18,7 +18,7 @@ export const metadata: Metadata = completeEditorialMetadata({
   description,
   authors: [{ name: 'USFinNexus Editorial Team', url: 'https://usfinnexus.com/about' }],
   alternates: { canonical: url },
-  openGraph: { type: 'article', url, title, description, siteName: 'USFinNexus', publishedTime: '2026-12-09', modifiedTime: '2026-12-09', images: [{ url: `https://usfinnexus.com${image}`, width: 1200, height: 630, alt }] },
+  openGraph: { type: 'article', url, title, description, siteName: 'USFinNexus', publishedTime: '2026-12-09', modifiedTime: '2026-12-10', images: [{ url: `https://usfinnexus.com${image}`, width: 1200, height: 630, alt }] },
   twitter: { card: 'summary_large_image', title, description, images: [`https://usfinnexus.com${image}`] },
 });
 
@@ -86,7 +86,7 @@ export default function Page() {
       description={description}
       path={path}
       published="2026-12-09"
-      modified="2026-12-09"
+      modified="2026-12-10"
       image={image}
       alt={alt}
       answer={<>The New York Fed&apos;s <strong>November 2026 Survey of Consumer Expectations</strong>, released December 7, showed median <strong>year-ahead inflation expectations falling to 3.5%</strong> from 3.9% in October. Three-year expectations eased to <strong>3.2%</strong> and five-year expectations held at <strong>3.0%</strong>. Gas price expectations dropped to 2.6%, but the expected chance of <strong>losing a job rose to 15.4%</strong>, the highest since March 2025, and more households said credit is harder to get.</>}
@@ -129,10 +129,10 @@ export default function Page() {
         </table>
       </div>
       <p>The expected chance of missing a minimum debt payment in the next three months fell 1.4 points to 12.4%, below its 12-month average of 12.7%. But more households said credit is <strong>harder to get</strong> than a year ago, and fewer expect it to get easier. Fewer people also expect savings account rates to be higher in a year: that probability fell to 29.5% from 31.6%.</p>
-      <p>Expected spending growth of 5.4% is 2.4 points above expected income growth of 3.0%. For example, consider a household that spends $4,000 a month: 5.4% more spending would add about $216 a month, while 3.0% more income on a $4,000 take-home check adds about $120. The gap is what tends to come out of savings or go onto a card.</p>
+      <p>Expected spending growth of 5.4% is 2.4 points above expected income growth of 3.0%. For example, consider a household that spends $4,000 a month: 5.4% more spending would add about $216 a month, while 3.0% more income on a $4,000 take-home check adds about $120. That leaves a $96 monthly gap before any spending changes. Enter your own take-home pay and recurring expenses in the <Link href="/calculators/budget">monthly budget calculator</Link> and compare your current budget with one using your actual rent, insurance and grocery estimates.</p>
 
       <h2>How does this connect to the December 9 Fed decision?</h2>
-      <p>The Federal Open Market Committee meets December 8 and 9, 2026, after <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm">holding the federal funds target range at 3.75% to 4%</a> on October 28. Consumer expectations are one input among many, alongside jobs, PCE inflation and spending data. This survey does not tell anyone what the Committee will decide. For payment examples on HELOCs, cards and CDs under different outcomes, see our <Link href="/blog/fed-december-2026-decision-heloc-cards-cds">December Fed decision guide</Link>.</p>
+      <p>The survey measures what households expected in November. On December 9, the <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm">Federal Reserve raised its target range to 4.00%–4.25%</a>. For examples of how a quarter-point change in your account rate could affect borrowing costs, see our <Link href="/blog/fed-december-2026-decision-heloc-cards-cds">December Fed decision guide</Link>.</p>
 
       <h2>What should your household check now?</h2>
       <ul>
