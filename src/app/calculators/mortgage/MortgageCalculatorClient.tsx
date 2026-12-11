@@ -398,7 +398,7 @@ export default function MortgageCalculator({
                                 type="text"
                                 inputMode="numeric"
                                 className="glass-input"
-                                placeholder="e.g., 78701"
+                                placeholder={initialState === 'NY' ? 'e.g., 10001' : initialState === 'CA' ? 'e.g., 90210' : initialState === 'TX' || !initialState ? 'e.g., 78701' : '5-digit ZIP'}
                                 value={zip}
                                 onChange={e => handleZipChange(e.target.value.replace(/\D/g, '').slice(0, 5))}
                                 maxLength={5}

@@ -15,7 +15,7 @@ export const metadata: Metadata = completeEditorialMetadata({
   title,
   description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', url, title, description, siteName: 'USFinNexus', publishedTime: '2026-11-29', modifiedTime: '2026-12-10', images: [{ url: `https://usfinnexus.com${image}`, width: 1200, height: 630, alt }] },
+  openGraph: { type: 'article', url, title, description, siteName: 'USFinNexus', publishedTime: '2026-11-29', modifiedTime: '2026-12-11', images: [{ url: `https://usfinnexus.com${image}`, width: 1200, height: 630, alt }] },
   twitter: { card: 'summary_large_image', title, description, images: [`https://usfinnexus.com${image}`] },
 });
 
@@ -33,7 +33,7 @@ export default function Page() {
       description={description}
       path={path}
       published="2026-11-29"
-      modified="2026-12-10"
+      modified="2026-12-11"
       image={image}
       alt={alt}
       answer={<>On December 9, 2026, the Fed raised its target range by 0.25 percentage point to <strong>4.00%–4.25%</strong>. If your lender passes through the full increase, a steady $50,000 variable-rate balance would accrue about <strong>$10.42 more interest per month</strong>. Check your agreement for the reset date and rate caps.</>}
@@ -41,7 +41,9 @@ export default function Page() {
     >
       <h2>What changed on December 9?</h2>
       <p>At 2 p.m. ET on December 9, the Federal Open Market Committee <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm">raised the federal funds target range by 0.25 percentage point to 4% to 4.25%</a> in a 12-0 vote. The <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm">implementation note</a> sets the new rates effective December 10, including 4.15% interest on reserve balances and a 4.25% discount rate. The statement says inflation &quot;remains elevated&quot; and that the increase will help return inflation to the 2% goal. It gives no explicit signal about the next meeting. The <Link href="/blog/fed-dot-plot-december-2026-rate-projections">December 2026 dot plot</Link> released the same day puts the median end-2027 rate at 4.6%.</p>
-      <p>The move followed the October 28 meeting, when the Committee <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm">held the range at 3.75% to 4%</a> in a 10-2 vote, with both dissenters preferring an increase. The <a href="https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm">October minutes</a> said almost all participants expected further increases would likely be appropriate. The November consumer price report is <a href="https://www.bls.gov/schedule/news_release/cpi.htm">scheduled for December 10</a>, after the decision.</p>
+      <p>The move followed the October 28 meeting, when the Committee <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm">held the range at 3.75% to 4%</a> in a 10-2 vote, with both dissenters preferring an increase. The <a href="https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm">October minutes</a> said almost all participants expected further increases would likely be appropriate.</p>
+      <h2>What did the December 10 inflation report show?</h2>
+      <p>The <a href="https://www.bls.gov/news.release/archives/cpi_12102026.htm">BLS November CPI release</a> came out one day after the Fed decision. Headline CPI fell 0.1% from October after seasonal adjustment, but was still 3.7% higher than a year earlier before seasonal adjustment. Core CPI, which excludes food and energy, rose 0.2% for the month and 2.9% over 12 months. A monthly decline does not mean prices fell over the year, and these numbers do not tell you when your lender will reset your APR.</p>
 
       <h2>What did the December 8 labor-cost report show?</h2>
       <p>The <a href="https://www.bls.gov/news.release/prod2.nr0.htm">December 8 Bureau of Labor Statistics revision</a> put third-quarter nonfarm business productivity growth at 4.9% annualized, up from the preliminary 3.6%. Unit labor costs fell 2.0% annualized after the preliminary estimate showed a 0.7% decline. Over the four quarters through the third quarter, unit labor costs rose 1.8%.</p>

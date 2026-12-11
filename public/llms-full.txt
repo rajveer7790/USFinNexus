@@ -18,7 +18,7 @@ M = P*r/(1-(1+r)^(-n)); at zero interest M=P/n. DTI=monthly debt/gross monthly i
 
 ## Canonical U.S. calculator catalog
 
-- [Mortgage Calculator with Taxes, Insurance and PMI](https://usfinnexus.com/calculators/mortgage) — Free mortgage calculator: see your monthly payment with property tax, insurance, PMI and HOA, plus a full amortization schedule. No sign-up, nothing stored.
+- [Mortgage Calculator with Taxes, Insurance and PMI](https://usfinnexus.com/calculators/mortgage) — Estimate your monthly mortgage payment with taxes, insurance, PMI and HOA fees. Adjust your down payment, compare loan terms and see your payoff schedule.
 - [How Much House Can I Afford in 2027? Calculator](https://usfinnexus.com/calculators/affordability) — Estimate how much house you can afford in 2027 with conventional 28/36, FHA 31/43 or VA 41% DTI guides, plus income, debts, down payment and taxes.
 - [Mortgage Refinance Break-Even Calculator](https://usfinnexus.com/calculators/refinance) — Find your refinance break-even month, monthly savings and lifetime interest change, with discount points, rolled-in closing costs and term-reset checks.
 - [Rent vs. Buy Calculator](https://usfinnexus.com/calculators/rent-vs-buy) — Compare renting and buying with your own rent, mortgage, maintenance, closing-cost and investment assumptions. Explore equity and year-end break-even scenarios.
@@ -51,7 +51,7 @@ M = P*r/(1-(1+r)^(-n)); at zero interest M=P/n. DTI=monthly debt/gross monthly i
 - [California Mortgage Calculator](https://usfinnexus.com/calculators/california) — Estimate California mortgage PITI with editable property tax, insurance and HOA inputs. Check Prop 13 reassessment and county loan limits separately.
 - [Texas Mortgage Calculator](https://usfinnexus.com/calculators/texas) — Estimate Texas principal, interest, property taxes, insurance and HOA fees. Use local tax data and check homestead eligibility separately.
 - [Florida Mortgage Calculator](https://usfinnexus.com/calculators/florida) — Estimate Florida mortgage payments with editable property taxes, insurance and HOA costs. Verify wind and flood coverage separately.
-- [FHA Mortgage Calculator with MIP](https://usfinnexus.com/calculators/fha) — FHA mortgage calculator: monthly payment with 1.75% upfront and 0.50%–0.55% annual MIP, 3.5% down, and 2027 HUD limits of $556,010 to $1,283,100.
+- [FHA Mortgage Calculator with MIP](https://usfinnexus.com/calculators/fha) — Estimate your FHA monthly payment with taxes, homeowners insurance and FHA mortgage insurance. Compare down payments and check your 2027 county loan limit.
 - [VA Loan Calculator: Funding Fee & Residual Income](https://usfinnexus.com/calculators/va) — Calculate VA funding fees for first or subsequent use, the disability exemption and down payment tiers, then check VA residual income by region.
 - [Options Profit Calculator: Call, Put & Breakeven Payoff](https://usfinnexus.com/calculators/options-profit) — Calculate option profit and loss at expiration for long and short calls and puts: breakeven price, max profit, max loss and a payoff chart. Free, no login.
 - [PMI Removal Calculator](https://usfinnexus.com/calculators/pmi-removal) — Calculate current LTV, the balance needed to request PMI removal and monthly PMI savings. Compare 80% cancellation with scheduled 78% termination.
@@ -72,7 +72,7 @@ M = P*r/(1-(1+r)^(-n)); at zero interest M=P/n. DTI=monthly debt/gross monthly i
 - [Illinois Mortgage Calculator](https://usfinnexus.com/calculators/illinois) — Free Illinois mortgage calculator for principal, interest, property taxes, insurance, PMI and HOA. Enter local costs for a property-specific PITI estimate.
 - [Massachusetts Mortgage Calculator](https://usfinnexus.com/calculators/massachusetts) — Free Massachusetts mortgage calculator for principal, interest, property taxes, insurance, PMI and HOA. Enter local costs for a property-specific PITI estimate.
 - [New Jersey Mortgage Calculator](https://usfinnexus.com/calculators/new-jersey) — Free New Jersey mortgage calculator for principal, interest, property taxes, insurance, PMI and HOA. Enter local costs for a property-specific PITI estimate.
-- [New York Mortgage Calculator](https://usfinnexus.com/calculators/new-york) — Estimate a New York mortgage payment with property tax, co-op or condo charges and HOA, check the 2027 Manhattan loan limit and the 1% mansion tax at $1M.
+- [New York Mortgage Calculator](https://usfinnexus.com/calculators/new-york) — Estimate a New York mortgage payment with taxes and condo or co-op charges, check the 2027 Manhattan loan limit and compare one-time closing taxes separately.
 - [North Carolina Mortgage Calculator](https://usfinnexus.com/calculators/north-carolina) — Free North Carolina mortgage calculator for principal, interest, property taxes, insurance, PMI and HOA. Enter local costs for a property-specific PITI estimate.
 - [Ohio Mortgage Calculator](https://usfinnexus.com/calculators/ohio) — Free Ohio mortgage calculator for principal, interest, property taxes, insurance, PMI and HOA. Enter local costs for a property-specific PITI estimate.
 - [Pennsylvania Mortgage Calculator](https://usfinnexus.com/calculators/pennsylvania) — Free Pennsylvania mortgage calculator for principal, interest, property taxes, insurance, PMI and HOA. Enter local costs for a property-specific PITI estimate.
