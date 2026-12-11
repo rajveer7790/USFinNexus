@@ -14,19 +14,19 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: '2026 Crypto Tax Calculator: Bitcoin & Capital Gains',
-    description: 'Estimate your 2026 cryptocurrency capital gains taxes. Calculate short-term vs long-term gains for Bitcoin, Ethereum, and altcoins under IRS rules. Free crypto tax estimator.',
+    title: 'Crypto Tax Calculator 2026-2027: Capital Gains & 3.8% NIIT',
+    description: 'Estimate 2026 or 2027 crypto capital gains tax: short- vs long-term rates, Head of Household, the 3.8% NIIT and the $3,000 loss limit. Form 1099-DA notes.',
     alternates: { canonical: 'https://usfinnexus.com/calculators/crypto-tax' },
     openGraph: {
         type: 'website',
-        title: 'Crypto Tax Calculator 2026 — Bitcoin & Crypto Capital Gains',
+        title: 'Crypto Tax Calculator 2026-2027: Capital Gains & 3.8% NIIT',
         description: 'Estimate your 2026 crypto capital gains taxes. Short-term vs long-term rates under current IRS rules.',
         url: 'https://usfinnexus.com/calculators/crypto-tax',
         images: [{ url: 'https://usfinnexus.com/icon-512.png', width: 512, height: 512, alt: 'Crypto Tax Calculator 2026 — USFinNexus' }],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Crypto Tax Calculator 2026 | Bitcoin Capital Gains',
+        title: 'Crypto Tax Calculator 2026-2027: Capital Gains & 3.8% NIIT',
         description: 'How much tax do you owe on your crypto gains? Short vs long-term capital gains estimated instantly.',
         images: ['https://usfinnexus.com/icon-512.png'],
     },
@@ -58,11 +58,11 @@ export default function CryptoTaxPage() {
                 name="Crypto Capital Gains Tax Estimator"
                 description="Estimate your cryptocurrency taxes instantly. Free US federal capital gains tax calculator."
                 url="https://usfinnexus.com/calculators/crypto-tax"
-                dateModified="2026-12-06"
+                dateModified="2026-12-10"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/#calculators' }, { name: 'Crypto Tax Estimator', item: '/calculators/crypto-tax' }]} />
-            <h1 className="sr-only">Crypto Tax Calculator</h1>
-            <p className="text-xs text-gray-500 mt-1 mb-4">Last updated: December 6, 2026</p>
+            <h1 className="text-3xl sm:text-4xl font-black tracking-tight text-navy-900 mt-4">Crypto Tax Calculator 2026–2027: Capital Gains &amp; 3.8% NIIT</h1>
+            <p className="text-xs text-gray-500 mt-1 mb-4">Last updated: December 10, 2026</p>
             <CryptoTaxClient />
             <CryptoTaxSeoContent />
             <CalculatorFAQ faqs={CRYPTO_FAQS} title="Cryptocurrency Taxes — Frequently Asked Questions" />

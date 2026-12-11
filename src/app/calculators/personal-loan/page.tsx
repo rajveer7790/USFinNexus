@@ -14,11 +14,11 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: 'Personal Loan Calculator: Monthly Payment & Interest',
-    description: 'Personal loan calculator for monthly payment, total interest and payoff schedule, with a payment table and how APR differs from the rate.',
+    title: 'Personal Loan Calculator with Origination Fee & True APR',
+    description: 'Calculate a personal loan payment, origination fee, net cash received and estimated APR, with total interest and a full payoff schedule. Free, no login.',
     openGraph: {
         type: 'website',
-        title: 'Personal Loan Calculator: Monthly Payment & Interest',
+        title: 'Personal Loan Calculator with Origination Fee & True APR',
         description: 'Calculate your monthly personal loan payment, total interest cost, and full payoff schedule. Works for debt consolidation and general loans. Free, no signup.',
         url: 'https://usfinnexus.com/calculators/personal-loan',
         images: [{ url: 'https://usfinnexus.com/images/og/personal-loan.webp', width: 1200, height: 630, alt: 'Personal Loan Calculator' }],
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     alternates: { canonical: 'https://usfinnexus.com/calculators/personal-loan' },
     twitter: {
         card: 'summary_large_image',
-        title: 'Personal Loan Calculator: Monthly Payment & Interest',
+        title: 'Personal Loan Calculator with Origination Fee & True APR',
         description: 'Calculate personal loan monthly payments, total interest, and compare APRs. Free personal loan estimator.',
         images: ['https://usfinnexus.com/images/og/personal-loan.webp'],
     },

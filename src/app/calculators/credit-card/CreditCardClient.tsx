@@ -16,6 +16,9 @@ export default function CreditCardClient() {
     const [extra, setExtra] = useState(150);
     const [floor, setFloor] = useState(25);
     const [percent, setPercent] = useState(1);
+    const [targetMonths, setTargetMonths] = useState(24);
+    const [btFee, setBtFee] = useState(3);
+    const [btMonths, setBtMonths] = useState(15);
     const { calculation, minimum, accelerated } = useMemo(() => {
         const minimumPayment = (b: number, interest: number) => Math.max(floor, b * percent / 100 + interest);
         return {
@@ -25,6 +28,21 @@ export default function CreditCardClient() {
         };
     }, [balance, interestRate, monthlyPayment, extra, floor, percent]);
     const duration = (months: number) => `${Math.floor(months / 12)}y ${months % 12}m`;
+    const targetPayment = useMemo(() => {
+        const n = Math.max(1, Math.round(targetMonths)); const r = interestRate / 1200;
+        return r === 0 ? balance / n : balance * r / (1 - (1 + r) ** -n);
+    }, [balance, interestRate, targetMonths]);
+    const transfer = useMemo(() => {
+        const fee = balance * Math.max(0, btFee) / 100;
+        let remaining = balance + fee; let interest = 0; let months = 0;
+        while (remaining > 0.005 && months < 600) {
+            const i = months < btMonths ? 0 : Math.round(remaining * interestRate / 12) / 100;
+            const pay = Math.min(remaining + i, monthlyPayment);
+            if (pay <= i) break;
+            remaining = Math.max(0, remaining + i - pay); interest += i; months++;
+        }
+        return { fee, interest, months, paidOff: remaining <= 0.005, cost: fee + interest };
+    }, [balance, btFee, btMonths, interestRate, monthlyPayment]);
 
     const InputSection = (
         <div className="glass-card p-4 sm:p-6 space-y-6">
@@ -99,6 +117,21 @@ export default function CreditCardClient() {
                 <p>Minimum plus extra: <strong>{accelerated.paidOff ? `${duration(accelerated.months)} · ${formatCurrency(accelerated.totalInterest)} interest` : 'Not paid off in the model'}</strong></p>
                 {minimum.paidOff && accelerated.paidOff && <p><strong>{duration(minimum.months - accelerated.months)} sooner</strong> · {formatCurrency(minimum.totalInterest - accelerated.totalInterest)} interest saved</p>}
                 <Link href="/calculators/debt-payoff" className="underline text-sky-700">Compare snowball and avalanche for multiple debts</Link>
+            </section>
+            <section className="glass-card p-5 space-y-3">
+                <h2 className="text-lg font-bold">Pay off by a target date</h2>
+                <LabeledInput label="Months to be debt-free" type="number" value={targetMonths} onChange={e => setTargetMonths(Math.max(1, Math.min(360, Math.round(+e.target.value))))} />
+                <p>To clear {formatCurrency(balance)} at {interestRate}% APR in {targetMonths} months, pay <strong>{formatCurrency(targetPayment)}</strong> a month ({formatCurrency(targetPayment * targetMonths - balance)} total interest), assuming no new charges.</p>
+            </section>
+            <section className="glass-card p-5 space-y-3">
+                <h2 className="text-lg font-bold">Keep this card or move to a 0% balance transfer?</h2>
+                <div className="grid gap-3 sm:grid-cols-2">
+                    <LabeledInput label="Transfer fee (%)" type="number" value={btFee} onChange={e => setBtFee(Math.max(0, Math.min(10, +e.target.value)))} />
+                    <LabeledInput label="0% intro period (months)" type="number" value={btMonths} onChange={e => setBtMonths(Math.max(0, Math.min(36, Math.round(+e.target.value))))} />
+                </div>
+                <p>Same {formatCurrency(monthlyPayment)} payment. Current card: <strong>{calculation.paidOff ? `${formatCurrency(calculation.totalInterest)} interest, ${duration(calculation.months)}` : 'not paid off'}</strong>. Transfer: <strong>{transfer.paidOff ? `${formatCurrency(transfer.cost)} fee + interest, ${duration(transfer.months)}` : 'not paid off'}</strong>.</p>
+                {calculation.paidOff && transfer.paidOff && <p className={transfer.cost < calculation.totalInterest ? 'text-emerald-700 font-semibold' : 'text-amber-800 font-semibold'}>{transfer.cost < calculation.totalInterest ? `The transfer saves about ${formatCurrency(calculation.totalInterest - transfer.cost)}.` : `The transfer costs about ${formatCurrency(transfer.cost - calculation.totalInterest)} more; the fee outweighs the interest saved.`}</p>}
+                <p className="text-xs text-slate-600">After the intro period this model applies your current APR to any remaining balance; the new card&apos;s regular APR can be higher. Transfers usually need good credit, and new purchases may not get the 0% rate.</p>
             </section>
             {calculation.paidOff && calculation.data.length > 0 && (
                 <div className="glass-card p-6 h-[400px]">

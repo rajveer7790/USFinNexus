@@ -13,19 +13,19 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: 'Closing Costs Calculator: Estimate Cash to Close',
-    description: 'Estimate buyer and seller closing costs for a U.S. home purchase. See how the down payment, earnest money and credits change cash to close.',
+    title: 'Closing Costs Calculator 2027: Buyer Cash to Close by State',
+    description: 'Estimate buyer closing costs and cash to close by state and loan type, grouped like Loan Estimate sections, with down payment, credits and prepaids.',
     alternates: { canonical: '/calculators/closing-costs' },
     openGraph: {
         type: 'website',
-        title: 'Closing Costs Calculator: Estimate Cash to Close',
+        title: 'Closing Costs Calculator 2027: Buyer Cash to Close by State',
         description: 'Estimate buyer closing-cost categories for a U.S. home purchase using your own assumptions.',
         url: 'https://usfinnexus.com/calculators/closing-costs',
         images: [{ url: 'https://usfinnexus.com/icon-512.png', width: 512, height: 512, alt: 'Closing Cost Calculator' }],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Closing Costs Calculator: Estimate Cash to Close',
+        title: 'Closing Costs Calculator 2027: Buyer Cash to Close by State',
         description: 'Estimate common home-purchase closing-cost categories.',
         images: ['https://usfinnexus.com/icon-512.png'],
     },
@@ -61,7 +61,7 @@ export default function ClosingCostsPage() {
                 name="Closing Cost Calculator"
                 description="Estimate common home-purchase closing-cost categories using transaction and location assumptions."
                 url="https://usfinnexus.com/calculators/closing-costs"
-                dateModified="2026-12-06"
+                dateModified="2026-12-10"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/calculators' }, { name: 'Closing Cost Calculator', item: '/calculators/closing-costs' }]} />
             <ClosingCostsClient />
@@ -74,6 +74,19 @@ export default function ClosingCostsPage() {
             <section className="prose prose-slate mx-auto my-8 max-w-3xl">
                 <h2>Where the numbers appear on a Loan Estimate</h2>
                 <p>Compare lender origination charges in Section A, services you cannot shop for in B and services you can shop for in C. Taxes and government fees are in E, prepaids in F, initial escrow in G, and other costs in H. Section J combines loan and other costs after lender credits; use the separate cash-to-close calculation for down payment, deposits and other adjustments. See the <a href="https://www.consumerfinance.gov/owning-a-home/compare/compare-loan-estimates/">CFPB Loan Estimate comparison</a>.</p>
+                <div className="overflow-x-auto"><table>
+                    <caption>Loan Estimate sections: what you can shop or negotiate, and how much the figure can rise at closing (12 CFR 1026.19(e)(3))</caption>
+                    <thead><tr><th scope="col">Section</th><th scope="col">Typical items</th><th scope="col">Shop or negotiate?</th><th scope="col">Increase allowed at closing</th></tr></thead>
+                    <tbody>
+                        <tr><td>A. Origination charges</td><td>Application, underwriting, points</td><td>Negotiate with the lender</td><td>None (0% tolerance)</td></tr>
+                        <tr><td>B. Services you cannot shop for</td><td>Appraisal, credit report, flood certification</td><td>No</td><td>None, if the lender chose the provider</td></tr>
+                        <tr><td>C. Services you can shop for</td><td>Title insurance, settlement, survey</td><td>Yes, compare providers</td><td>10% in total if you use the lender&apos;s list; no limit if you choose your own</td></tr>
+                        <tr><td>E. Taxes and government fees</td><td>Recording fees, transfer taxes</td><td>No</td><td>Transfer taxes 0%; recording fees within the 10% group</td></tr>
+                        <tr><td>F–G. Prepaids and initial escrow</td><td>Prepaid interest, insurance premium, escrow deposit</td><td>Insurance shopping only</td><td>No limit (based on your actual dates and bills)</td></tr>
+                        <tr><td>H. Other</td><td>Owner&apos;s title policy, HOA transfer, inspection</td><td>Often</td><td>No limit</td></tr>
+                        <tr><td>J. Total closing costs</td><td>Sections D + I minus lender credits</td><td>Compare across lenders</td><td>Lender credits cannot drop without a valid change</td></tr>
+                    </tbody>
+                </table></div>
                 <p>A state transfer tax estimate is not a closing quote. California cities can impose local amounts; for example, <a href="https://www.sf.gov/information/transfer-tax">San Francisco has its own transfer tax schedule</a>. Use the property jurisdiction and the buyer portion from your written quote. Seller commissions shown here are illustrative assumptions, not fixed rates; compare them with your written compensation agreements.</p>
             </section>
             <SemrushIntentSection slug="closing-costs" />

@@ -15,19 +15,19 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: 'FIRE Number Calculator by Age: Retire Early Planner',
-    description: 'Calculate your FIRE number from annual spending and see how much you need invested by age. Includes 4% and 3.5% targets and a Coast FIRE table.',
+    title: 'FIRE Calculator by Age: Lean, Fat & Coast FIRE Numbers',
+    description: 'Calculate your FIRE number at 25x spending, plus Lean, Fat and Coast FIRE targets, years to financial independence and savings rate scenarios.',
     alternates: { canonical: 'https://usfinnexus.com/calculators/fire-planner' },
     openGraph: {
         type: 'website',
-        title: 'FIRE Number Calculator by Age: Retire Early Planner',
+        title: 'FIRE Calculator by Age: Lean, Fat & Coast FIRE Numbers',
         description: 'Calculate your FIRE number and how many years to early retirement. Free financial independence planner.',
         url: 'https://usfinnexus.com/calculators/fire-planner',
         images: [{ url: 'https://usfinnexus.com/images/og/fire-planner.webp', width: 1200, height: 630, alt: 'FIRE Number Calculator by Age' }],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'FIRE Number Calculator by Age: Retire Early Planner',
+        title: 'FIRE Calculator by Age: Lean, Fat & Coast FIRE Numbers',
         description: 'What is your FIRE number? Calculate how many years to financial independence and early retirement.',
         images: ['https://usfinnexus.com/images/og/fire-planner.webp'],
     },
@@ -59,11 +59,11 @@ export default function FirePlannerPage() {
                 name="FIRE Timeline Planner Calculator"
                 description="Calculate your FIRE number and early retirement timeline. Free advanced financial independence calculator."
                 url="https://usfinnexus.com/calculators/fire-planner"
-                dateModified="2026-12-05"
+                dateModified="2026-12-10"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/#calculators' }, { name: 'FIRE Planner', item: '/calculators/fire-planner' }]} />
-            <h1 className="sr-only">FIRE Retirement Planner</h1>
-            <p className="text-xs text-gray-500 mt-1 mb-4">Last updated: March 2026</p>
+            <h1 className="text-3xl sm:text-4xl font-black tracking-tight text-navy-900 mt-4">FIRE Calculator: Lean, Fat &amp; Coast FIRE Numbers by Age</h1>
+            <p className="text-xs text-gray-500 mt-1 mb-4">Last updated: December 10, 2026</p>
             <FirePlannerClient />
             <FirePlannerSeoContent />
             <CalculatorFAQ faqs={FIRE_FAQS} title="FIRE Movement — Frequently Asked Questions" />

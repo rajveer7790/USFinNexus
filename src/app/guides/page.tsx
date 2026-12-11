@@ -5,11 +5,11 @@ import { ALL_GUIDES } from '@/lib/guides';
 import Breadcrumbs from '@/components/Breadcrumbs';
 
 export const metadata: Metadata = {
-    title: 'U.S. Homebuying & Mortgage Guides',
-    description: 'U.S. homebuying, mortgage, credit and financial planning guides with source notes and calculator links.',
+    title: '2027 U.S. Mortgage, Homebuying & Personal Finance Guides',
+    description: 'Step-by-step U.S. guides to homebuying, mortgages, credit and money planning, with 2027 FHFA, HUD and IRS figures, source notes and calculator links.',
     alternates: { canonical: 'https://usfinnexus.com/guides' },
-    openGraph: {type:'website',title:'U.S. Homebuying & Mortgage Guides',description:'U.S. mortgage and homebuying guides with clear assumptions and source notes.',url:'https://usfinnexus.com/guides',images:['https://usfinnexus.com/icon-512.png']},
-    twitter:{card:'summary_large_image',title:'U.S. Homebuying & Mortgage Guides',description:'Source-based U.S. mortgage and homebuying guidance.',images:['https://usfinnexus.com/icon-512.png']},
+    openGraph: {type:'website',title:'2027 U.S. Mortgage, Homebuying & Personal Finance Guides',description:'U.S. mortgage and homebuying guides with clear assumptions and source notes.',url:'https://usfinnexus.com/guides',images:['https://usfinnexus.com/icon-512.png']},
+    twitter:{card:'summary_large_image',title:'2027 U.S. Mortgage, Homebuying & Personal Finance Guides',description:'Source-based U.S. mortgage and homebuying guidance.',images:['https://usfinnexus.com/icon-512.png']},
 };
 
 const CATEGORY_ICONS: Record<string, React.ReactNode> = {
@@ -28,7 +28,7 @@ export default function GuidesPage() {
                     U.S. Financial Handbook
                 </span>
                 <h1 className="text-4xl md:text-5xl font-black mb-4 tracking-tight" style={{ color: 'var(--color-text)' }}>
-                    Mortgage & Financing Guides
+                    Mortgage, Tax &amp; Retirement Guides for 2027
                 </h1>
                 <p className="text-lg max-w-2xl" style={{ color: 'var(--color-text-muted)' }}>
                     Deep dives into complex financial topics, designed to give you clear explanations of U.S. home buying and mortgage decisions.

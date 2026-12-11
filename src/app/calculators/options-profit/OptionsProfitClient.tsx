@@ -44,6 +44,11 @@ export default function OptionsProfitClient() {
                     <div className="space-y-4">
                         <h3 className="text-lg font-semibold text-gray-800 border-b pb-2">Strategy Setup</h3>
                         <div>
+                            <div className="mb-3 flex flex-wrap gap-2" role="group" aria-label="Strategy presets">
+                                {([['Long call', 'long_call', 150, 155, 3.5], ['Long put', 'long_put', 150, 145, 3], ['Covered call', 'covered_call', 150, 160, 2.5], ['Cash-secured put', 'short_put', 150, 140, 2.25]] as [string, string, number, number, number][]).map(([label, st, spot, k, prem]) => (
+                                    <button key={label} type="button" onClick={() => { setStrategy(st); setStockPrice(spot); setStrikePrice(k); setPremium(prem); }} className={`rounded-full border px-3 py-1 text-xs font-bold ${strategy === st ? 'border-blue-700 bg-blue-700 text-white' : 'border-gray-300 text-gray-700'}`}>{label}</button>
+                                ))}
+                            </div>
                             <label htmlFor="optionsprofit-strategy" className="block text-sm font-medium text-gray-700 mb-1">Strategy</label>
                             <select id="optionsprofit-strategy"
                                 value={strategy}
@@ -54,6 +59,7 @@ export default function OptionsProfitClient() {
                                 <option value="short_call">Short Call (Sell Call)</option>
                                 <option value="long_put">Long Put (Buy Put)</option>
                                 <option value="short_put">Short Put (Sell/Cash Secured Put)</option>
+                                <option value="covered_call">Covered Call (Own 100 Shares + Sell Call)</option>
                             </select>
                         </div>
                         <div className="grid grid-cols-2 gap-4">

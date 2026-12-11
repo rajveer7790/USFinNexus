@@ -21,19 +21,19 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: 'Auto Loan Calculator with Taxes and Trade-In',
-    description: 'Estimate your U.S. car payment with sales tax, trade-in value and any remaining payoff. Compare monthly payment, amount financed and total interest.',
+    title: 'Auto Loan Calculator 2027: Payment with Tax & Trade-In',
+    description: 'Estimate a car payment with sales tax, trade-in value and loan payoff (negative equity), then check the up-to-$10,000 car loan interest deduction rules.',
     alternates: { canonical: '/calculators/auto-loan' },
     openGraph: {
         type: 'website',
-        title: 'Auto Loan Calculator with Taxes and Trade-In',
+        title: 'Auto Loan Calculator 2027: Payment with Tax & Trade-In',
         description: 'Estimate monthly car payments, total interest and amortization from your own auto-loan assumptions.',
         url: 'https://usfinnexus.com/calculators/auto-loan',
         images: [{ url: 'https://usfinnexus.com/images/og/auto-loan.webp', width: 1200, height: 630, alt: 'Auto Loan Calculator' }],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Auto Loan Calculator with Taxes and Trade-In',
+        title: 'Auto Loan Calculator 2027: Payment with Tax & Trade-In',
         description: 'Estimate a monthly car payment and total interest.',
         images: ['https://usfinnexus.com/images/og/auto-loan.webp'],
     },
@@ -65,7 +65,7 @@ export default function AutoLoanPage() {
                 name="Auto Loan Calculator"
                 description="Estimate monthly car payments, total interest and amortization using vehicle and loan assumptions."
                 url="https://usfinnexus.com/calculators/auto-loan"
-                dateModified="2026-12-07"
+                dateModified="2026-12-10"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/calculators' }, { name: 'Auto Loan Calculator', item: '/calculators/auto-loan' }]} />
             <AutoLoanClient />

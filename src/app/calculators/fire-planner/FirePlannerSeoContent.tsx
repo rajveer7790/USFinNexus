@@ -28,7 +28,17 @@ export default function FirePlannerSeoContent() {
                 <li>Model a lower return and higher spending separately to see how the estimate changes.</li>
             </ul>
 
-            <h3 className="text-xl font-semibold text-gray-800 mt-8">Types of FIRE</h3>
+            <h3 className="text-xl font-semibold text-gray-800 mt-8">Savings rate vs. years to financial independence</h3>
+                <div className="overflow-x-auto"><table className="min-w-full text-sm"><caption className="text-left text-xs text-gray-500">Starting from $0, 5% real return, 4% withdrawal, spending equals take-home pay minus savings</caption><thead><tr><th className="text-left p-2">Savings rate</th><th className="text-left p-2">Years to FIRE</th></tr></thead><tbody>
+                <tr className="border-t"><td className="p-2">10%</td><td className="p-2">About 51</td></tr>
+                <tr className="border-t"><td className="p-2">25%</td><td className="p-2">About 32</td></tr>
+                <tr className="border-t"><td className="p-2">50%</td><td className="p-2">About 17</td></tr>
+                <tr className="border-t"><td className="p-2">65%</td><td className="p-2">About 10.5</td></tr>
+                <tr className="border-t"><td className="p-2">75%</td><td className="p-2">About 7</td></tr>
+                </tbody></table></div>
+                <h3 className="text-xl font-semibold text-gray-800 mt-8">Accessing money before 59½ and adding Social Security</h3>
+                <p>Early retirees usually bridge to age 59½ with taxable accounts, Roth IRA contributions, the IRS &quot;rule of 55&quot; for a 401(k) from the employer you leave in or after the year you turn 55, or substantially equal periodic payments under <a href="https://www.irs.gov/retirement-plans/substantially-equal-periodic-payments">section 72(t)</a>. Social Security can reduce the portfolio you need later: benefits rise 3.6% in January 2027, and the <a href="https://www.ssa.gov/cola/factsheets/2027.html">SSA 2027 fact sheet</a> puts the average retired-worker benefit at about $2,170 a month. Benefits are lower if claimed at 62, so model them separately.</p>
+                <h3 className="text-xl font-semibold text-gray-800 mt-8">Types of FIRE</h3>
             <div className="space-y-4 mt-4">
                 <div>
                     <h4 className="text-lg font-medium text-gray-900 inline">1. Lean FIRE: </h4>

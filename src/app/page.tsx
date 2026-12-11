@@ -10,21 +10,21 @@ import QuickMortgageEstimate from '@/components/QuickMortgageEstimate';
 import { getAllBlogPosts } from '@/lib/blogs';
 
 export const metadata: Metadata = {
-    title: 'USFinNexus: Free Mortgage & Finance Calculators',
-    description: 'Free U.S. financial calculators for mortgages, home affordability, refinancing, debt, loans, retirement and federal taxes. No account required.',
+    title: 'Free 2027 Mortgage, Tax & Finance Calculators | USFinNexus',
+    description: 'Free U.S. mortgage, FHA, 401(k), tax and debt calculators updated for 2027: $855,400 conforming limit, $556,010 FHA floor, $25,500 401(k). No login.',
     alternates: { canonical: '/' },
     openGraph: {
         type: 'website',
         locale: 'en_US',
         url: 'https://usfinnexus.com/',
         siteName: 'USFinNexus',
-        title: 'USFinNexus: Free Mortgage & Finance Calculators',
+        title: 'Free 2027 Mortgage, Tax & Finance Calculators | USFinNexus',
         description: 'Free U.S. mortgage and personal-finance calculators with clear assumptions and no account required.',
         images: [{ url: 'https://usfinnexus.com/icon-512.png', width: 512, height: 512, alt: 'USFinNexus financial calculators' }],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'USFinNexus: Free Mortgage & Finance Calculators',
+        title: 'Free 2027 Mortgage, Tax & Finance Calculators | USFinNexus',
         description: 'Free U.S. mortgage and personal-finance calculators with clear assumptions and no account required.',
         images: ['https://usfinnexus.com/icon-512.png'],
     },
@@ -151,7 +151,7 @@ export default function HomePage() {
     return <div className="fn-home fn-shell">
         <section className="fn-hero" aria-labelledby="home-heading">
             <div className="fn-hero-copy">
-                <h1 id="home-heading">Free U.S. financial calculators</h1>
+                <h1 id="home-heading">Free U.S. Financial Calculators Updated for 2027</h1>
                 <p>USFinNexus helps you estimate mortgage payments with taxes and insurance, compare refinancing, plan a home purchase and explore personal-finance scenarios. Free tools, clear assumptions and no account required.</p>
                 <div className="fn-hero-actions">
                     <Link href="/calculators" className="fn-button fn-button-primary">Browse calculators <ArrowRight size={19} aria-hidden="true" /></Link>

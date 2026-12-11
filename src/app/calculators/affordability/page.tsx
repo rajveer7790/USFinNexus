@@ -17,19 +17,19 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: 'Home Affordability Calculator: How Much House Can I Afford?',
-    description: 'Estimate how much house you can afford from income, debts, down payment, rate and taxes, with a monthly housing budget table and examples.',
+    title: 'How Much House Can I Afford? 2027 Calculator (28/36 Rule)',
+    description: 'Estimate how much house you can afford in 2027 with conventional 28/36, FHA 31/43 or VA 41% DTI guides, plus income, debts, down payment and taxes.',
     alternates: { canonical: '/calculators/affordability' },
     openGraph: {
         type: 'website',
-        title: 'Home Affordability Calculator: How Much House Can I Afford?',
+        title: 'How Much House Can I Afford? 2027 Calculator (28/36 Rule)',
         description: 'Estimate a home-price range from income, debt, down payment, mortgage rate and property-tax assumptions.',
         url: 'https://usfinnexus.com/calculators/affordability',
         images: [{ url: 'https://usfinnexus.com/images/og/affordability.webp', width: 1200, height: 630, alt: 'Home Affordability Calculator' }],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Home Affordability Calculator: How Much House Can I Afford?',
+        title: 'How Much House Can I Afford? 2027 Calculator (28/36 Rule)',
         description: 'Estimate how much house you can afford and compare planning scenarios.',
         images: ['https://usfinnexus.com/images/og/affordability.webp'],
     },
@@ -65,7 +65,7 @@ export default function AffordabilityPage() {
                 name="Home Affordability Calculator"
                 description="Estimate a home-price range using income, recurring debt, down payment, mortgage rate and housing-cost assumptions."
                 url="https://usfinnexus.com/calculators/affordability"
-                dateModified="2026-12-01"
+                dateModified="2026-12-10"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/calculators' }, { name: 'Home Affordability Calculator', item: '/calculators/affordability' }]} />
             <p className="text-xs text-gray-500 mt-1 mb-4">Reviewed August 9, 2026 &middot; 28% and 43% are planning scenarios, not universal approval limits</p>

@@ -16,20 +16,20 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: 'Rental Property Calculator: Cash Flow, Cap Rate & ROI',
-    description: 'Estimate rental property cash flow, cap rate, cash-on-cash return and NOI from price, rent, expenses and loan terms, with the formulas explained.',
+    title: 'Rental Property Calculator: Cash Flow, Cap Rate & DSCR',
+    description: 'Estimate rental cash flow, cap rate, cash-on-cash return, NOI and DSCR against a 1.25x lender guide, with editable vacancy, management and repairs.',
 
     alternates: { canonical: 'https://usfinnexus.com/calculators/rental-property' },
     openGraph: {
         type: 'website',
-        title: 'Rental Property Calculator: Cash Flow, Cap Rate & ROI',
+        title: 'Rental Property Calculator: Cash Flow, Cap Rate & DSCR',
         description: 'Calculate cash flow, cap rate, and cash-on-cash return for any rental property instantly. Free real estate investment analyzer.',
         url: 'https://usfinnexus.com/calculators/rental-property',
         images: [{ url: 'https://usfinnexus.com/images/og/rental-property.webp', width: 1200, height: 630, alt: 'Rental Property Calculator' }],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Rental Property Calculator: Cash Flow, Cap Rate & ROI',
+        title: 'Rental Property Calculator: Cash Flow, Cap Rate & DSCR',
         description: 'Cash flow, cap rate, and cash-on-cash return for any rental property. Free real estate investment calculator.',
         images: ['https://usfinnexus.com/images/og/rental-property.webp'],
     },
@@ -61,10 +61,10 @@ export default function RentalPropertyPage() {
                 name="Rental Property ROI & Cash Flow Calculator"
                 description="Analyze rental property investments instantly. Calculate Cash Flow, Cap Rate, Cash-on-Cash Return, and NOI."
                 url="https://usfinnexus.com/calculators/rental-property"
-                dateModified="2026-12-05"
+                dateModified="2026-12-10"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/#calculators' }, { name: 'Rental Property Calculator', item: '/calculators/rental-property' }]} />
-            <h1 className="sr-only">Rental Property Calculator</h1>
+            <h1 className="text-3xl sm:text-4xl font-black tracking-tight text-navy-900 mt-4">Rental Property Calculator: Cash Flow, Cap Rate &amp; DSCR</h1>
             <p className="text-xs text-gray-500 mt-1 mb-4">Last reviewed: December 7, 2026</p>
             <RentalPropertyClient />
 

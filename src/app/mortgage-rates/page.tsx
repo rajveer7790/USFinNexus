@@ -8,13 +8,13 @@ import { calcMonthlyPI } from '@/lib/formulas';
 const SOURCE_DATE = PMMS.label;
 
 export const metadata: Metadata = {
-    title: 'Current U.S. Mortgage Rates | Freddie Mac PMMS',
-    description: 'Freddie Mac weekly mortgage-rate averages for 30-year and 15-year fixed loans, with clear methodology, trend context and links to payment, affordability and refinance calculators.',
+    title: 'Current Mortgage Rates Today: Freddie Mac 30- & 15-Year',
+    description: 'Latest Freddie Mac weekly averages for 30-year and 15-year fixed mortgages, with monthly principal and interest by loan amount and the survey date shown.',
     alternates: { canonical: '/mortgage-rates' },
     openGraph: {
         type: 'article',
         url: 'https://usfinnexus.com/mortgage-rates',
-        title: 'Current U.S. Mortgage Rates',
+        title: 'Current Mortgage Rates Today: Freddie Mac 30- & 15-Year',
         description: 'Freddie Mac PMMS weekly averages, methodology and calculator links.',
     images: [DEFAULT_SOCIAL_IMAGE],},
 };

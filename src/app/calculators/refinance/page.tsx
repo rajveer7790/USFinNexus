@@ -15,19 +15,19 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: 'Mortgage Refinance Calculator 2026: Break-Even & Savings',
-    description: 'Use a mortgage refinance calculator to compare payment savings, refinance costs and break-even timing with your own rate, balance and fee assumptions.',
+    title: 'Mortgage Refinance Calculator 2027: Break-Even & Points',
+    description: 'Find your refinance break-even month, monthly savings and lifetime interest change, with discount points, rolled-in closing costs and term-reset checks.',
     alternates: { canonical: '/calculators/refinance' },
     openGraph: {
         type: 'website',
-        title: 'Mortgage Refinance Calculator 2026: Break-Even & Savings',
+        title: 'Mortgage Refinance Calculator 2027: Break-Even & Points',
         description: 'Compare refinance payment savings, costs and break-even timing using your own loan assumptions.',
         url: 'https://usfinnexus.com/calculators/refinance',
         images: [{ url: 'https://usfinnexus.com/icon-512.png', width: 512, height: 512, alt: 'Mortgage Refinance Calculator' }],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Mortgage Refinance Calculator 2026: Break-Even & Savings',
+        title: 'Mortgage Refinance Calculator 2027: Break-Even & Points',
         description: 'Compare current and proposed mortgage scenarios and estimate break-even timing.',
         images: ['https://usfinnexus.com/icon-512.png'],
     },
@@ -63,7 +63,7 @@ export default function RefinancePage() {
                 name="Mortgage Refinance Calculator"
                 description="Compare a current mortgage with a proposed refinance and estimate payment savings, costs and break-even timing."
                 url="https://usfinnexus.com/calculators/refinance"
-                dateModified="2026-12-06"
+                dateModified="2026-12-10"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/calculators' }, { name: 'Mortgage Refinance Calculator', item: '/calculators/refinance' }]} />
             <p className="text-xs text-gray-500 mt-1 mb-4" data-nosnippet="">Reviewed November 13, 2026 &middot; Use a current lender quote for rate and fee assumptions</p>

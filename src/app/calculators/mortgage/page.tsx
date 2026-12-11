@@ -15,19 +15,19 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: 'Mortgage Calculator with Taxes, Insurance and PMI',
-    description: 'Estimate your monthly mortgage payment with principal, interest, property taxes, homeowners insurance, PMI and HOA fees. View amortization and extra-payment scenarios.',
+    title: 'Mortgage Calculator 2027: PITI, PMI & $855,400 Loan Limit',
+    description: 'Estimate a 2027 monthly mortgage payment with principal, interest, taxes, insurance, PMI and HOA, then check the $855,400 conforming limit. No login.',
     alternates: { canonical: '/calculators/mortgage' },
     openGraph: {
         type: 'website',
-        title: 'Mortgage Calculator with Taxes, Insurance and PMI',
+        title: 'Mortgage Calculator 2027: PITI, PMI & $855,400 Loan Limit',
         description: 'Estimate monthly mortgage payments including principal, interest, taxes, insurance, PMI and HOA fees.',
         url: 'https://usfinnexus.com/calculators/mortgage',
         images: [{ url: 'https://usfinnexus.com/icon-512.png', width: 512, height: 512, alt: 'USFinNexus Mortgage Calculator' }],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Mortgage Calculator with Taxes, Insurance and PMI',
+        title: 'Mortgage Calculator 2027: PITI, PMI & $855,400 Loan Limit',
         description: 'Estimate monthly mortgage payments and view an amortization schedule.',
         images: ['https://usfinnexus.com/icon-512.png'],
     },
@@ -67,12 +67,25 @@ export default function MortgagePage() {
                 name="Mortgage Calculator"
                 description="Estimate your monthly mortgage payment with principal, interest, taxes, insurance, PMI and HOA fees."
                 url="https://usfinnexus.com/calculators/mortgage"
-                dateModified="2026-12-06"
+                dateModified="2026-12-10"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/calculators' }, { name: 'Mortgage Calculator', item: '/calculators/mortgage' }]} />
-            <p className="text-xs text-gray-500 mt-1 mb-4">Loan-limit guidance checked December 5, 2026</p>
+            <p className="text-xs text-gray-500 mt-1 mb-4">Loan-limit guidance checked December 10, 2026</p>
             <MortgageCalculatorClient heading="Mortgage Calculator with Taxes, Insurance and PMI" />
             <p className="mx-auto my-4 max-w-4xl text-sm">This calculator estimates payments. It does not determine loan eligibility. See the <Link className="underline" href="/blog/2027-conforming-loan-limits">2027 conforming loan limits</Link> and <Link className="underline" href="/blog/fha-loan-limits-2027">2027 FHA loan limits</Link>, then confirm the applicable limit with your lender.</p>
+            <section className="prose prose-slate mx-auto my-8 max-w-4xl" aria-labelledby="mortgage-formula">
+                <h2 id="mortgage-formula">Mortgage payment formula and 2027 loan limits</h2>
+                <p>The principal-and-interest payment is <strong>M = P × r(1 + r)<sup>n</sup> ÷ [(1 + r)<sup>n</sup> − 1]</strong>, where P is the loan amount, r the monthly rate (annual rate ÷ 12) and n the number of payments. A $400,000, 30-year loan at 7.21% (Freddie Mac&apos;s December 3, 2026 average) works out to about <strong>$2,718 a month</strong> before taxes, insurance, PMI and HOA dues.</p>
+                <div className="overflow-x-auto"><table><caption>One-unit loan limits; the 2027 figures apply to loans delivered or endorsed in 2027</caption><thead><tr><th scope="col">Limit</th><th scope="col">2026</th><th scope="col">2027</th></tr></thead><tbody>
+                    <tr><td>Conforming baseline (FHFA)</td><td>$832,750</td><td>$855,400</td></tr>
+                    <tr><td>Conforming high-cost ceiling</td><td>$1,249,125</td><td>$1,283,100</td></tr>
+                    <tr><td>FHA floor (HUD)</td><td>$541,287</td><td>$556,010</td></tr>
+                    <tr><td>FHA ceiling (HUD)</td><td>$1,249,125</td><td>$1,283,100</td></tr>
+                </tbody></table></div>
+                <p>Sources: <a href="https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027">FHFA 2027 conforming loan limits</a> and <a href="https://www.hud.gov/news/hud-no-26-103">HUD 2027 FHA limits</a>. Conventional PMI on a covered loan ends automatically when the balance is scheduled to reach 78% of the original value, if you are current (<a href="https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/">CFPB</a>).</p>
+                <h3>No lead form, no phone number</h3>
+                <p>The calculator runs in your browser. You do not enter a name, email or phone number, so using it does not send you to lenders. See <Link href="/privacy-focused-mortgage-calculator">how the no-spam calculator handles data</Link>.</p>
+            </section>
             <SemrushIntentSection slug="mortgage" />
             <LoanLimitCheck />
             <MortgageSeoContentV2 />

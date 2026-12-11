@@ -123,7 +123,7 @@ export default function AutoLoanClient() {
                                 <div className="flex justify-between gap-2"><dt>Estimated taxable price</dt><dd>{formatCurrency(breakdown.taxableAmount, 2)}</dd></div>
                                 <div className="flex justify-between gap-2"><dt>Estimated sales tax</dt><dd>{formatCurrency(breakdown.estimatedTax, 2)}</dd></div>
                                 <div className="flex justify-between gap-2"><dt>Cash down payment</dt><dd>{formatCurrency(downPayment, 2)}</dd></div>
-                                <div className="flex justify-between gap-2"><dt>Net trade-in equity (value minus payoff)</dt><dd>{formatCurrency(breakdown.netTradeEquity, 2)}</dd></div>
+                                <div className="flex justify-between gap-2"><dt>Net trade-in equity (value minus payoff)</dt><dd>{breakdown.netTradeEquity === 0 ? "No trade-in entered" : formatCurrency(breakdown.netTradeEquity, 2)}</dd></div>
                                 <div className="flex justify-between gap-2 border-t pt-2 font-bold"><dt>Amount financed</dt><dd>{formatCurrency(result.loanAmount, 2)}</dd></div>
                                 <div className="flex justify-between gap-2"><dt>Total cost including net trade-in equity</dt><dd>{formatCurrency(result.totalCost, 2)}</dd></div>
                             </dl>

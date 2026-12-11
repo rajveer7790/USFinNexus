@@ -5,18 +5,18 @@ import { Mail, MapPin } from 'lucide-react';
 import Breadcrumbs from '@/components/Breadcrumbs';
 
 export const metadata: Metadata = {
-    title: 'Contact USFinNexus | Feedback & Support',
-    description: 'Contact the USFinNexus team with questions, feedback, or support requests about our free mortgage and finance calculators.',
+    title: 'Contact USFinNexus: Corrections, Feedback & Support',
+    description: 'Contact USFinNexus to report a calculator error, request a correction or send feedback. See how we source IRS, FHFA, HUD and CFPB figures.',
     alternates: { canonical: 'https://usfinnexus.com/contact' },
     openGraph: {
         type: 'website',
         url: 'https://usfinnexus.com/contact',
-        title: 'Contact USFinNexus | Feedback & Support',
+        title: 'Contact USFinNexus: Corrections, Feedback & Support',
         description: 'Get in touch with the USFinNexus team for feedback or support on our free mortgage and finance calculators.',
     images: [DEFAULT_SOCIAL_IMAGE],},
     twitter: {
         card: 'summary',
-        title: 'Contact USFinNexus',
+        title: 'Contact USFinNexus: Corrections, Feedback & Support',
         description: 'Get in touch with the USFinNexus team.',
     },
 };

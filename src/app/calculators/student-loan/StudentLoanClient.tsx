@@ -6,11 +6,12 @@ import CalculatorLayout from '@/components/ui/CalculatorLayout';
 
 const StudentLoanChart = dynamic(() => import('./StudentLoanChart'), {
     ssr: false,
-    loading: () => <div className="flex items-center justify-center h-full text-gray-400 text-sm">Loading chart…</div>,
+    loading: () => <div className="flex items-center justify-center h-full text-gray-500 text-sm text-center px-4">Balance chart draws from the inputs above; the results summary shows the same figures.</div>,
 });
 import LabeledInput from '@/components/ui/LabeledInput';
 import CustomSlider from '@/components/ui/CustomSlider';
 import { estimateStudentLoan } from './studentLoanEstimate';
+import RepaymentPlanCompare from './RepaymentPlanCompare';
 
 export default function StudentLoanClient() {
     const [balance, setBalance] = useState(35000);
@@ -54,6 +55,12 @@ export default function StudentLoanClient() {
                 />
             </div>
 
+            <div role="group" aria-label="2026-27 federal Direct Loan rate presets" className="flex flex-wrap gap-2">
+                {[['Undergrad 6.52%', 6.52], ['Graduate 8.07%', 8.07], ['PLUS 9.07%', 9.07]].map(([label, v]) => (
+                    <button key={label} type="button" aria-pressed={interestRate === v} onClick={() => setInterestRate(v as number)} className={`rounded-full border px-3 py-1.5 text-xs font-bold ${interestRate === v ? 'border-sky-700 bg-sky-700 text-white' : 'border-slate-300 text-slate-700'}`}>{label}</button>
+                ))}
+            </div>
+            <p className="text-xs text-slate-500">2026-27 fixed rates for new federal Direct Loans first disbursed July 1, 2026 to June 30, 2027.</p>
             <div className="pt-6 border-t border-gray-200 space-y-4">
                 <div className="flex justify-between items-center mb-2">
                     <LabeledInput
@@ -101,12 +108,13 @@ export default function StudentLoanClient() {
         </div>
     );
 
-    return (
+    return (<>
         <CalculatorLayout
-            title="Student Loan Repayment Calculator"
+            title="Student Loan Calculator: 2026-27 Rates, RAP & IBR"
             description="Find out exactly how much time and money you can save by adding a little extra to your monthly student loan payments."
             inputs={InputSection}
             results={ResultsSection}
         />
-    );
+        <RepaymentPlanCompare balance={Math.max(0, balance)} rate={Math.max(0, interestRate)} />
+    </>);
 }

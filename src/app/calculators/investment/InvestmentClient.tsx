@@ -6,7 +6,7 @@ import CalculatorLayout from '@/components/ui/CalculatorLayout';
 
 const InvestmentChart = dynamic(() => import('./InvestmentChart'), {
     ssr: false,
-    loading: () => <div className="flex items-center justify-center h-full text-gray-400 text-sm">Loading chart…</div>,
+    loading: () => <div className="flex items-center justify-center h-full text-gray-500 text-sm text-center px-4">Balance chart draws from the inputs above; the results summary shows the same figures.</div>,
 });
 import LabeledInput from '@/components/ui/LabeledInput';
 import CustomSlider from '@/components/ui/CustomSlider';
@@ -18,6 +18,9 @@ export default function InvestmentClient() {
     const [years, setYears] = useState(20);
     const [frequency,setFrequency]=useState(12);
     const [expenseRatio,setExpenseRatio]=useState(0);
+    const [inflation, setInflation] = useState(2.5);
+    const [tbillYield, setTbillYield] = useState(4.0);
+    const [stateTax, setStateTax] = useState(5);
 
     // Calculate growth
     const chartData = useMemo(() => {
@@ -95,6 +98,7 @@ export default function InvestmentClient() {
                 </div>
                 <CustomSlider label="Years to grow slider" min={1} max={50} value={years} onChange={setYears} />
             </div>
+            <LabeledInput label="Inflation rate for today's-dollars value" suffix="%" type="number" step="0.1" value={inflation} onChange={(e) => setInflation(Math.max(0, Math.min(20, Number(e.target.value) || 0)))} />
         </div>
     );
 
@@ -119,6 +123,25 @@ export default function InvestmentClient() {
                 </div>
             </div>
 
+            {finalData && <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div className="glass-panel p-4 border-l-4 border-l-amber-500">
+                    <p className="text-xs font-bold uppercase tracking-wider text-gray-500 mb-1">In today&apos;s dollars ({inflation}% inflation)</p>
+                    <p className="text-lg sm:text-2xl font-black text-navy-900">${Math.round(finalData.balance / Math.pow(1 + inflation / 100, years)).toLocaleString('en-US')}</p>
+                </div>
+                <div className="glass-panel p-4 border-l-4 border-l-violet-500">
+                    <p className="text-xs font-bold uppercase tracking-wider text-gray-500 mb-1">Rule of 72</p>
+                    <p className="text-sm text-navy-900">{interestRate > 0 ? <>Money doubles in about <strong>{(72 / interestRate).toFixed(1)} years</strong> at {interestRate}%.</> : 'Enter a positive rate.'}</p>
+                </div>
+            </div>}
+            <section className="glass-card p-4 sm:p-5 space-y-3" aria-labelledby="tbill-hysa">
+                <h2 id="tbill-hysa" className="text-base font-bold">T-bill vs. high-yield savings: state tax-equivalent yield</h2>
+                <div className="grid grid-cols-2 gap-3">
+                    <LabeledInput label="T-bill yield" suffix="%" type="number" step="0.01" value={tbillYield} onChange={(e) => setTbillYield(Math.max(0, Number(e.target.value) || 0))} />
+                    <LabeledInput label="Your state income tax rate" suffix="%" type="number" step="0.1" value={stateTax} onChange={(e) => setStateTax(Math.max(0, Math.min(15, Number(e.target.value) || 0)))} />
+                </div>
+                <p className="text-sm">Treasury interest is exempt from state and local income tax; bank savings interest is not. A {tbillYield}% T-bill matches a savings account paying <strong>{stateTax < 100 ? (tbillYield / (1 - stateTax / 100)).toFixed(2) : '—'}%</strong> before federal tax.</p>
+                <p className="text-xs text-gray-500">Formula: equivalent savings yield = T-bill yield ÷ (1 − state tax rate). Both are taxed federally. Source: <a className="underline" href="https://www.treasurydirect.gov/marketable-securities/treasury-bills/">TreasuryDirect</a>.</p>
+            </section>
             <div className="glass-card p-4 sm:p-6 h-[260px] sm:h-[340px]">
                 <h3 className="text-xs font-bold uppercase tracking-widest mb-3 sm:mb-4 text-gray-500">Balance History</h3>
                 <InvestmentChart chartData={chartData} />
@@ -128,7 +151,7 @@ export default function InvestmentClient() {
 
     return (
         <CalculatorLayout
-            title="Investment Growth Calculator"
+            title="Investment & Compound Interest Calculator"
             description="See how the power of compound interest multiplies your money over time. Compare your total deposits against the total interest earned."
             inputs={InputSection}
             results={ResultsSection}

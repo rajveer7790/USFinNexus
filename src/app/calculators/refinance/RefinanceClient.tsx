@@ -14,16 +14,28 @@ export default function RefinanceClient() {
     const [newRate, setNewRate] = useState(6.25);
     const [newTerm, setNewTerm] = useState(30);
     const [closingCosts, setClosingCosts] = useState(4500);
+    const [pointsPct, setPointsPct] = useState(0);
+    const [rollIn, setRollIn] = useState(false);
+    const pointsCost = Math.max(0, currentBalance) * Math.max(0, pointsPct) / 100;
+    const upfrontCosts = Math.max(0, closingCosts) + pointsCost;
 
     const result = useMemo(() => {
         if (![currentBalance, currentRate, currentMonthlyPayment, monthsRemaining, newRate, newTerm, closingCosts].every(Number.isFinite) || currentBalance <= 0 || currentMonthlyPayment <= 0 || !Number.isInteger(monthsRemaining) || monthsRemaining <= 0 || Math.min(currentRate, newRate, closingCosts) < 0) return null;
+        if (!Number.isFinite(pointsPct) || pointsPct < 0) return null;
         try {
-            return calcRefinance({
-                currentBalance, currentRate, currentMonthlyPayment,
-                currentMonthsRemaining: monthsRemaining, newRate, newTermYears: newTerm, closingCosts,
+            const r = calcRefinance({
+                currentBalance: rollIn ? currentBalance + upfrontCosts : currentBalance, currentRate, currentMonthlyPayment,
+                currentMonthsRemaining: monthsRemaining, newRate, newTermYears: newTerm, closingCosts: rollIn ? 0 : upfrontCosts,
             });
+            if (!rollIn) return r;
+            // Financed costs are repaid through the payment; measure how long the savings take to equal them.
+            const payback = r.monthlySavings > 0 ? Math.ceil(upfrontCosts / r.monthlySavings) : Infinity;
+            const breakEvenMonths = payback <= Math.min(monthsRemaining, newTerm * 12) ? payback : Infinity;
+            const breakEvenDate = new Date(); if (breakEvenMonths !== Infinity) breakEvenDate.setMonth(breakEvenDate.getMonth() + breakEvenMonths);
+            return { ...r, breakEvenMonths, breakEvenDate };
         } catch { return null; }
-    }, [currentBalance, currentRate, currentMonthlyPayment, monthsRemaining, newRate, newTerm, closingCosts]);
+    }, [currentBalance, currentRate, currentMonthlyPayment, monthsRemaining, newRate, newTerm, closingCosts, pointsPct, rollIn, upfrontCosts]);
+    const termResetMonths = newTerm * 12 - monthsRemaining;
 
     // A modeled cost difference is not a personalized recommendation or holding-period test.
     const isWorthIt = result && result.netSavings > 0;
@@ -38,7 +50,7 @@ export default function RefinanceClient() {
                         <span className="text-xs font-black uppercase tracking-[0.2em] text-emerald-800">Savings Analysis</span>
                     </div>
                     <h1 className="text-2xl sm:text-4xl md:text-5xl font-black mb-4 tracking-tight leading-tight text-navy-900">
-                        Mortgage Refinance Calculator
+                        Mortgage Refinance Break-Even Calculator
                     </h1>
                     <p className="text-gray-500 max-w-2xl font-medium text-lg">
                         Compare your current mortgage with a new loan: estimate monthly payment changes, closing costs, simple break-even timing and projected interest. Inputs are examples, not current rate offers.
@@ -125,9 +137,21 @@ export default function RefinanceClient() {
                                         <input id={id + '-costs'} aria-describedby={id + '-costs-note'} type="number" inputMode="decimal" className="glass-input pl-8" value={closingCosts} onChange={e => setClosingCosts(+e.target.value)} step={500} min={0} />
                                     </div>
                                     <p id={id + '-costs-note'} className="text-xs mt-2 font-bold text-slate-600 uppercase tracking-tighter italic">
-                                        Enter costs paid upfront; this tool does not add them to the new loan balance.
+                                        Lender, title and government fees, excluding prepaid escrow.
                                     </p>
                                 </div>
+                                <div>
+                                    <label htmlFor={id + '-points'} className="input-label">Discount points (% of loan)</label>
+                                    <div className="relative group">
+                                        <input id={id + '-points'} type="number" inputMode="decimal" className="glass-input pr-8" value={pointsPct} onChange={e => setPointsPct(+e.target.value)} step={0.125} min={0} max={5} />
+                                        <span className="absolute right-4 top-1/2 -translate-y-1/2 z-10 text-base font-semibold text-gray-500">%</span>
+                                    </div>
+                                    <p className="text-xs mt-2 text-slate-600">One point is 1% of the loan amount: {formatCurrency(pointsCost)} here. Enter the rate the lender quotes with these points.</p>
+                                </div>
+                                <label className="flex items-start gap-3 text-sm text-slate-700">
+                                    <input type="checkbox" className="mt-1 h-4 w-4" checked={rollIn} onChange={e => setRollIn(e.target.checked)} />
+                                    <span>Roll {formatCurrency(upfrontCosts)} of costs and points into the new loan instead of paying cash</span>
+                                </label>
                             </div>
                         </div>
                     </div>
@@ -179,6 +203,12 @@ export default function RefinanceClient() {
                                     </div>
                                 </div>
 
+                                {termResetMonths > 0 && (
+                                    <div className="rounded-xl border border-amber-300 bg-amber-50 p-4 text-sm text-amber-950" role="note">
+                                        <strong>Term reset:</strong> you have {monthsRemaining} months left, and the new {newTerm}-year loan adds {termResetMonths} months of payments. Part of the lower payment comes from stretching the loan, so compare total cost below, or use “Match remaining term”.
+                                    </div>
+                                )}
+                                {rollIn && <p className="text-sm text-slate-700">New loan amount with financed costs: <strong>{formatCurrency(currentBalance + upfrontCosts)}</strong>. Break-even counts the months until payment savings equal the {formatCurrency(upfrontCosts)} financed.</p>}
                                 {/* Side-by-Side Comparison */}
                                 <div className="glass-card p-4 sm:p-6">
                                     <h3 className="text-xs font-black uppercase tracking-[0.2em] mb-4 sm:mb-5 text-gray-500">Old vs. New Comparison</h3>
@@ -208,7 +238,7 @@ export default function RefinanceClient() {
                                     <div className="flex gap-4">
                                         <Info className="flex-shrink-0 text-emerald-400" size={20} />
                                         <p className="text-sm font-medium leading-relaxed text-gray-600">
-                                            Simple payment payback is not a complete savings test. Compare remaining balances, total costs and the period you expect to keep the loan. A shorter payback alone does not establish that refinancing is worthwhile.
+                                            Break-even months = upfront costs (closing costs plus points) ÷ monthly payment savings. Simple payment payback is not a complete savings test. Compare remaining balances, total costs and the period you expect to keep the loan. A shorter payback alone does not establish that refinancing is worthwhile.
                                         </p>
                                     </div>
                                 </div>

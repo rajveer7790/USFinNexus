@@ -17,12 +17,11 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: 'HELOC & Home Equity Loan Payment Calculator',
-    description:
-        'Calculate HELOC and home equity loan payments, with a 5 to 20 year payment table and how much equity you may be able to borrow.',
+    title: 'HELOC Calculator: Draw vs Repayment Payment & Max Equity',
+    description: 'Calculate a HELOC credit line at 80% or 85% CLTV, the interest-only draw payment and the higher repayment payment, plus a home equity loan comparison.',
     openGraph: {
         type: 'website',
-        title: 'HELOC & Home Equity Loan Payment Calculator',
+        title: 'HELOC Calculator: Draw vs Repayment Payment & Max Equity',
         description: 'Calculate your HELOC payments, available equity, and total interest. Compare draw-period interest-only payments vs full repayment period costs. Free, no signup.',
         url: 'https://usfinnexus.com/calculators/heloc',
         images: [{ url: 'https://usfinnexus.com/images/og/heloc.webp', width: 1200, height: 630, alt: 'HELOC and Home Equity Loan Calculator' }],
@@ -30,7 +29,7 @@ export const metadata: Metadata = {
     alternates: { canonical: 'https://usfinnexus.com/calculators/heloc' },
     twitter: {
         card: 'summary_large_image',
-        title: 'HELOC & Home Equity Loan Payment Calculator',
+        title: 'HELOC Calculator: Draw vs Repayment Payment & Max Equity',
         description: 'Calculate your HELOC available equity, draw-period payments, and repayment-period costs. Free, no signup.',
         images: ['https://usfinnexus.com/images/og/heloc.webp'],
     },

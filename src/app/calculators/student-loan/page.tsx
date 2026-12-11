@@ -15,19 +15,19 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: 'Student Loan Calculator: Monthly Payment & Interest',
-    description: 'Student loan calculator for monthly payment, total interest and payoff date, with a 10-year payment table and daily interest examples.',
+    title: 'Student Loan Calculator 2026-27: Payment at 6.52%-9.07%',
+    description: 'Calculate federal student loan payments with 2026-27 rates (6.52% undergrad, 8.07% grad, 9.07% PLUS), total interest, extra payments and payoff date.',
     alternates: { canonical: 'https://usfinnexus.com/calculators/student-loan' },
     openGraph: {
         type: 'website',
-        title: 'Student Loan Calculator: Monthly Payment & Interest',
+        title: 'Student Loan Calculator 2026-27: Payment at 6.52%-9.07%',
         description: 'Estimate your payoff date and how extra payments can affect total interest.',
         url: 'https://usfinnexus.com/calculators/student-loan',
         images: [{ url: 'https://usfinnexus.com/images/og/student-loan.webp', width: 1200, height: 630, alt: 'Student Loan Calculator' }],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Student Loan Calculator: Monthly Payment & Interest',
+        title: 'Student Loan Calculator 2026-27: Payment at 6.52%-9.07%',
         description: 'When will your student loans be paid off? See how extra payments cut years off your debt.',
         images: ['https://usfinnexus.com/images/og/student-loan.webp'],
     },
@@ -55,7 +55,7 @@ export default function StudentLoanPage() {
                 name="Student Loan Payoff Calculator"
                 description="Calculate your student loan payoff schedule and see how much interest you save with extra payments."
                 url="https://usfinnexus.com/calculators/student-loan"
-                dateModified="2026-12-07"
+                dateModified="2026-12-10"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/#tools' }, { name: 'Student Loan', item: '/calculators/student-loan' }]} />
             <StudentLoanClient />

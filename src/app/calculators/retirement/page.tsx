@@ -14,19 +14,19 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: 'Free Retirement Calculator 2026 — Plan Your Nest Egg',
-    description: 'Calculate how much you need to retire comfortably and see if your savings are on track. Free retirement planner with compound growth projections and PDF export.',
+    title: 'Retirement Calculator 2027: $25,500 401(k) Limit & Catch-Up',
+    description: 'Project retirement savings with 2027 IRS limits: $25,500 401(k), $34,000 at age 50+, $37,250 at ages 60-63 and $7,500 IRA. Inflation-adjusted.',
     alternates: { canonical: 'https://usfinnexus.com/calculators/retirement' },
     openGraph: {
         type: 'website',
-        title: 'Retirement Calculator 2026 — Plan Your Nest Egg',
+        title: 'Retirement Calculator 2027: $25,500 401(k) Limit & Catch-Up',
         description: 'How much do you need to retire? See if your savings are on track with free compound growth projections.',
         url: 'https://usfinnexus.com/calculators/retirement',
         images: [{ url: 'https://usfinnexus.com/icon-512.png', width: 512, height: 512, alt: 'Retirement Calculator 2026 — USFinNexus' }],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Retirement Calculator 2026 | Plan Your Nest Egg',
+        title: 'Retirement Calculator 2027: $25,500 401(k) Limit & Catch-Up',
         description: 'Are your retirement savings on track? See how much you need and when you can retire.',
         images: ['https://usfinnexus.com/icon-512.png'],
     },

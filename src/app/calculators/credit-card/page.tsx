@@ -15,19 +15,19 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: 'Credit Card Payoff Calculator 2026: Date & Interest',
-    description: 'Use this credit card debt calculator to estimate payoff time, total interest and the effect of a larger fixed monthly payment or balance transfer.',
+    title: 'Credit Card Payoff Calculator: Payoff Date & 0% Transfer',
+    description: 'Find your credit card payoff date and total interest, compare minimum vs fixed payments, and test a 0% balance transfer with a 3% to 5% fee.',
     alternates: { canonical: 'https://usfinnexus.com/calculators/credit-card' },
     openGraph: {
         type: 'website',
-        title: 'Credit Card Payoff Calculator 2026: Date & Interest',
+        title: 'Credit Card Payoff Calculator: Payoff Date & 0% Transfer',
         description: 'Find your debt-free date and total interest cost. See how paying more each month saves you thousands.',
         url: 'https://usfinnexus.com/calculators/credit-card',
         images: [{ url: 'https://usfinnexus.com/icon-512.png', width: 512, height: 512, alt: 'Credit Card Payoff Calculator 2026 — USFinNexus' }],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Credit Card Payoff Calculator 2026: Date & Interest',
+        title: 'Credit Card Payoff Calculator: Payoff Date & 0% Transfer',
         description: 'When will your credit card be paid off? See your debt-free date and total interest cost.',
         images: ['https://usfinnexus.com/icon-512.png'],
     },
@@ -60,6 +60,8 @@ export default function CreditCardPage() {
             <CreditCardClient />
 
             <section className="prose prose-slate mx-auto my-8 max-w-3xl">
+                <h2>How much interest does a card charge per day?</h2>
+                <p>Most issuers use a daily periodic rate: APR ÷ 365. At 21.5% APR the daily rate is about 0.0589%, so a $5,000 balance builds roughly <strong>$2.95 of interest a day</strong>, or about $88 over a 30-day cycle. Paying $150 a month leaves only about $62 for principal at first, which is why the payoff stretches to more than four years. The Federal Reserve publishes average card rates in its <a href="https://www.federalreserve.gov/releases/g19/current/default.htm">G.19 consumer credit release</a>.</p>
                 <h2>Why can your statement interest differ from this estimate?</h2>
                 <p>The calculator uses a monthly estimate and does not model purchases or changing rates. Many card issuers use daily balances, and purchases, balance transfers and cash advances can have different APRs. Check your statement and card agreement for the APR on each balance, the minimum-payment formula and any promotional end date rather than forcing mixed balances into one payoff estimate.</p>
                 <p>If you are carrying a balance and have lost the purchase grace period, a new purchase may start accruing interest on the transaction date. Use the <a href="https://www.consumerfinance.gov/ask-cfpb/how-does-my-credit-card-company-calculate-the-amount-of-interest-i-owe-en-51/">CFPB explanation of card interest</a> and <a href="https://www.consumerfinance.gov/ask-cfpb/what-is-a-grace-period-for-a-credit-card-en-47/">grace-period rules</a> to check what applies before adding new charges.</p>

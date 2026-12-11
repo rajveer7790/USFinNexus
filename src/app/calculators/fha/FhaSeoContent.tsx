@@ -55,6 +55,14 @@ export default function FhaSeoContent() {
  <h2>Approval, county limits and what this tool cannot check</h2>
  <p>FHA permits 3.5% minimum down for borrowers meeting maximum-financing credit requirements; a 500–579 decision credit score generally requires at least 10% down. Lender overlays and underwriting still apply. The tool does not check a credit file, verify income, approve a loan or validate a county limit.</p>
  <p>For FHA case numbers assigned on or after January 1, 2027, <a href="https://www.hud.gov/news/hud-no-26-103">HUD’s 2027 one-unit forward mortgage limits</a> set a $556,010 national floor and a $1,283,100 ordinary high-cost ceiling; special exception areas can have higher limits. Use the case-assignment date, county and unit count, not just the closing date or the MIP pricing tier.</p>
+<h3>2026 vs. 2027 FHA forward mortgage limits</h3>
+<div className="overflow-x-auto"><table><caption>HUD national floor and ordinary high-cost ceiling; your county limit sits between them</caption><thead><tr><th scope="col">Property</th><th scope="col">2026 floor</th><th scope="col">2027 floor</th><th scope="col">2027 ceiling</th></tr></thead><tbody>
+<tr><td>One unit</td><td>$541,287</td><td>$556,010</td><td>$1,283,100</td></tr>
+<tr><td>Two units</td><td>—</td><td>$711,900</td><td>$1,642,875</td></tr>
+<tr><td>Three units</td><td>—</td><td>$860,525</td><td>$1,985,850</td></tr>
+<tr><td>Four units</td><td>—</td><td>$1,069,475</td><td>$2,468,025</td></tr>
+</tbody></table></div>
+<p>The one-unit floor rises $14,723 for 2027. A buyer in a floor county with a $576,000 price and 3.5% down ($20,160) has a $555,840 base loan, just under the $556,010 limit; the financed 1.75% upfront MIP is not counted against the limit. See the <Link href="/blog/fha-loan-limits-2027">2027 FHA loan limits guide</Link> for county lookups.</p>
  <p>Check county and unit count in the <a href="https://entp.hud.gov/idapp/html/hicostlook.cfm">official HUD loan-limit lookup</a>. A base loan can meet a MIP pricing band while exceeding the county limit. Use the <Link href="/calculators/dti">DTI calculator</Link> for a budget screen and <Link href="/calculators/closing-costs">closing-costs calculator</Link> for additional cash needs. Neither replaces underwriting.</p>
  <p><strong>Educational estimate:</strong> 2027 loan limits checked December 7, 2026; standard annual MIP uses the cited HUD schedule. Standard purchase assumptions exclude older-case rules, special refinances and program exceptions. Confirm final premiums with your lender. Not individualized financial, legal or lending advice.</p>
  </article><CalculatorFAQ faqs={faqs} title="FHA mortgage insurance FAQs" /></>;

@@ -181,6 +181,18 @@ export default function RentalPropertyClient() {
                             <p className="text-sm font-medium text-gray-600 mb-1">Monthly Operating Income After Reserve</p>
                             <p className="text-2xl font-bold text-gray-900">${netOperatingIncome.toFixed(2)}</p>
                         </div>
+                        {(() => { const pitia = mortgagePayment + annualTaxes / 12 + annualInsurance / 12 + monthlyHoa; const lender = pitia > 0 && mortgagePayment > 0 ? monthlyRent / pitia : null; return (
+                        <div className={`p-4 rounded-lg border shadow-sm ${lender === null ? 'bg-gray-50 border-gray-200' : lender >= 1.25 ? 'bg-green-50 border-green-200' : 'bg-amber-50 border-amber-200'}`}>
+                            <p className="text-sm font-medium text-gray-600 mb-1">DSCR loan ratio (rent ÷ PITIA)</p>
+                            <p className="text-2xl font-bold text-gray-900">{lender === null ? 'No debt' : `${lender.toFixed(2)}x`}</p>
+                            {lender !== null && <p className="text-xs mt-1">{lender >= 1.25 ? 'Meets a common 1.25x DSCR-lender minimum' : lender >= 1 ? 'Rent covers PITIA, but below a common 1.25x minimum' : 'Rent does not cover PITIA; many DSCR lenders decline or price higher'}</p>}
+                        </div>); })()}
+                        <div className="p-4 bg-gray-50 rounded-lg border border-gray-200 shadow-sm">
+                            <p className="text-sm font-medium text-gray-600 mb-1">Quick screens</p>
+                            <p className="text-sm"><strong>1% rule:</strong> rent is {purchasePrice > 0 ? (monthlyRent / purchasePrice * 100).toFixed(2) : '0'}% of price {purchasePrice > 0 && monthlyRent / purchasePrice >= 0.01 ? '(passes)' : '(below 1%)'}</p>
+                            <p className="text-sm"><strong>50% rule:</strong> cash flow if expenses take half the rent: {monthlyRent * 0.5 - mortgagePayment < 0 ? '−' : ''}${Math.abs(monthlyRent * 0.5 - mortgagePayment).toFixed(0)}/mo</p>
+                            <p className="text-xs text-gray-500 mt-1">Rough screens only; the detailed figures above use your actual expenses.</p>
+                        </div>
                     </div>
 
                     <div className="bg-gray-50 p-6 rounded-xl border border-gray-200">

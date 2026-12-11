@@ -199,7 +199,7 @@ export default function ContributionLimits2026Page() {
 
                     <h2>Official sources</h2>
                     <ul>
-                        <li><a href="https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500" target="_blank" rel="noopener noreferrer">IRS: 401(k) limit increases to $24,500 for 2026</a></li>
+                        <li><a href="https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-remains-7500" target="_blank" rel="noopener noreferrer">IRS: 401(k) limit increases to $24,500 for 2026</a></li>
                         <li><a href="https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits" target="_blank" rel="noopener noreferrer">IRS: 401(k) and profit-sharing contribution limits</a></li>
                         <li><a href="https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-catch-up-contributions" target="_blank" rel="noopener noreferrer">IRS: Catch-up contributions and 2026 Roth rule</a></li>
                         <li><a href="https://www.irs.gov/pub/irs-drop/n-25-67.pdf" target="_blank" rel="noopener noreferrer">IRS Notice 2025-67: 2026 retirement plan adjustments</a></li>

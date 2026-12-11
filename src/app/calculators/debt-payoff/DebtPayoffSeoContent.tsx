@@ -6,6 +6,17 @@ export default function DebtPayoffSeoContent() {
             <div className="prose prose-lg prose-blue mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
                 <h2>Compare debt snowball and debt avalanche on the same budget</h2>
                 <p>The snowball puts extra money toward the smallest balance. The avalanche targets the highest interest rate. Keep paying every required minimum in both cases. When rates and payment assumptions are fixed, avalanche generally costs less interest; snowball may give you an earlier paid-off account.</p>
+                <h3>Avalanche vs. snowball at a glance</h3>
+                <div className="overflow-x-auto"><table>
+                <thead><tr><th scope="col"></th><th scope="col">Debt avalanche</th><th scope="col">Debt snowball</th></tr></thead>
+                <tbody>
+                <tr><td>Extra money goes to</td><td>Highest interest rate first</td><td>Smallest balance first</td></tr>
+                <tr><td>Total interest</td><td>Lowest, or tied, in the math</td><td>Same or higher</td></tr>
+                <tr><td>First account paid off</td><td>Can take longer</td><td>Usually sooner</td></tr>
+                <tr><td>Best for</td><td>Large high-APR balances, such as credit cards</td><td>People who need quick wins to stay on plan</td></tr>
+                <tr><td>When the results match</td><td colSpan={2}>When the smallest balance also has the highest rate, both methods choose the same order</td></tr>
+                </tbody></table></div>
+                <p>With the default example above (an $8,000 card at 24.99%, a $12,000 car loan at 6.5% and a $2,500 student loan at 5%), snowball clears the student loan first while avalanche targets the card, so the avalanche total interest is lower. Research on household debt repayment has found that some people stick with a plan better when they close accounts early, so the plan you will follow can matter more than the gap in interest.</p>
                 <h3>Run both methods in three steps</h3>
                 <ol>
                 <li>Enter each current balance, interest rate and required minimum from the latest statement. Note any rate that will reset.</li>

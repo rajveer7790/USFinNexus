@@ -1,6 +1,6 @@
 'use client';
 
-import { cryptoTax2026, type CryptoStatus } from '@/lib/crypto-tax-2026';
+import { cryptoTaxForYear, type CryptoStatus, type CryptoTaxYear } from '@/lib/crypto-tax-2026';
 import React, { useState, useMemo } from 'react';
 import { PieChart, Pie, Cell, ResponsiveContainer, Tooltip as RechartsTooltip } from 'recharts';
 
@@ -15,7 +15,8 @@ export default function CryptoTaxClient() {
     const [longTermLosses, setLongTermLosses] = useState<number>(1000);
 
     const [magiBefore, setMagiBefore] = useState(101100);
-    const result = useMemo(() => cryptoTax2026(filingStatus, ordinaryIncome, magiBefore, shortTermGains, shortTermLosses, longTermGains, longTermLosses), [filingStatus, ordinaryIncome, magiBefore, shortTermGains, shortTermLosses, longTermGains, longTermLosses]);
+    const [taxYear, setTaxYear] = useState<CryptoTaxYear>(2026);
+    const result = useMemo(() => cryptoTaxForYear(taxYear, filingStatus, ordinaryIncome, magiBefore, shortTermGains, shortTermLosses, longTermGains, longTermLosses), [taxYear, filingStatus, ordinaryIncome, magiBefore, shortTermGains, shortTermLosses, longTermGains, longTermLosses]);
     const { st: netShortTerm, lt: netLongTerm, shortTax: shortTermTax, longTax: longTermTax, total: totalTaxLiability, effective: effectiveTaxRate } = result;
     const totalNetGains = Math.max(0, netShortTerm) + Math.max(0, netLongTerm);
     const chartData = [
@@ -35,6 +36,12 @@ export default function CryptoTaxClient() {
                 <div className="lg:col-span-1 space-y-6">
                     <div className="space-y-4">
                         <h3 className="text-lg font-semibold text-gray-800 border-b pb-2">Your Profile</h3><div><label htmlFor="crypto-magi" className="block text-sm font-medium">MAGI before these crypto gains ($)</label><input id="crypto-magi" type="number" min={0} value={magiBefore} onChange={e => setMagiBefore(Math.max(0,+e.target.value))} className="w-full border rounded-md p-2" /><p className="text-xs">Estimated NIIT: {result.niit.toFixed(2)} dollars. Other net investment income, carryovers, deductions, state tax and special assets are excluded. Net-loss tax benefits are not modeled.</p></div>
+                        <div>
+                            <span className="block text-sm font-medium text-gray-700 mb-1" id="crypto-year-label">Tax year of the sale</span>
+                            <div role="group" aria-labelledby="crypto-year-label" className="flex gap-2">
+                                {([2026, 2027] as CryptoTaxYear[]).map(y => <button key={y} type="button" aria-pressed={taxYear === y} onClick={() => setTaxYear(y)} className={`flex-1 rounded-md border px-3 py-2 text-sm font-bold ${taxYear === y ? 'border-orange-600 bg-orange-600 text-white' : 'border-gray-300 text-gray-700'}`}>{y}{y === 2027 ? ' (file in 2028)' : ' (file in 2027)'}</button>)}
+                            </div>
+                        </div>
                         <div>
                             <label htmlFor="cryptotax-filing-status" className="block text-sm font-medium text-gray-700 mb-1">Filing Status</label>
                             <select id="cryptotax-filing-status"
@@ -132,6 +139,10 @@ export default function CryptoTaxClient() {
                             <div className="flex justify-between text-sm">
                                 <span className="text-gray-600">Long-Term Capital Gains Tax:</span>
                                 <span className="font-semibold text-red-600">${longTermTax.toLocaleString('en-US', { maximumFractionDigits: 0 })}</span>
+                            </div>
+                            <div className="flex justify-between text-sm">
+                                <span className="text-gray-600">3.8% Net Investment Income Tax:</span>
+                                <span className="font-semibold text-red-600">${result.niit.toLocaleString('en-US', { maximumFractionDigits: 0 })}</span>
                             </div>
                             <div className="flex justify-between text-sm border-t pt-2 mt-2">
                                 <span className="text-gray-800 font-medium">Total Tax Owed:</span>

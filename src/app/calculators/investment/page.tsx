@@ -15,19 +15,19 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: 'Investment Calculator: Compound Growth & Portfolio Value',
-    description: 'Estimate how an investment portfolio grows with monthly deposits and compound returns. See $500 a month at 4%, 6% and 8% over 10 to 30 years.',
+    title: 'Investment Calculator: Compound Growth After Inflation',
+    description: 'Estimate compound growth with monthly deposits, compounding frequency, fees and inflation. See the real value of $500 a month at 4%, 6% and 8%.',
     alternates: { canonical: 'https://usfinnexus.com/calculators/investment' },
     openGraph: {
         type: 'website',
-        title: 'Investment Calculator: Compound Growth & Portfolio Value',
+        title: 'Investment Calculator: Compound Growth After Inflation',
         description: 'See how your investments compound over time. Interactive charts with monthly contributions. Free calculator.',
         url: 'https://usfinnexus.com/calculators/investment',
         images: [{ url: 'https://usfinnexus.com/images/og/investment.webp', width: 1200, height: 630, alt: 'Investment Growth Calculator' }],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Investment Calculator: Compound Growth & Portfolio Value',
+        title: 'Investment Calculator: Compound Growth After Inflation',
         description: 'Watch your investments grow with the power of compounding. Free investment growth calculator.',
         images: ['https://usfinnexus.com/images/og/investment.webp'],
     },
@@ -61,6 +61,13 @@ export default function InvestmentPage() {
             <section className="mx-auto my-5 max-w-4xl text-sm" aria-labelledby="compound-example">
                 <h2 id="compound-example" className="text-lg font-semibold">Worked example: compounding without new deposits</h2>
                 <p>At an assumed 6% nominal annual return compounded monthly, $10,000 grows to $18,193.97 in 10 years: $10,000 × (1 + 0.06 ÷ 12)<sup>120</sup>. This assumes no additional deposits, fees, taxes or withdrawals. The compounding frequency sets how the rate is applied; the deposit input is monthly regardless of that setting. The example is not a forecast.</p>
+                <p>The general formula is <strong>A = P(1 + r/n)<sup>nt</sup></strong>, where P is the starting amount, r the annual rate, n the compounding periods per year and t the years.</p>
+                <div className="overflow-x-auto"><table className="w-full text-sm"><caption className="text-left text-xs text-slate-500">$10,000 after 10 years, no new deposits</caption><thead><tr className="text-left"><th className="py-1 pr-3">Annual rate</th><th className="py-1 pr-3">Annual compounding</th><th className="py-1 pr-3">Monthly</th><th className="py-1">Daily</th></tr></thead><tbody>
+                    <tr className="border-t"><td className="py-1 pr-3">4%</td><td className="py-1 pr-3">$14,802</td><td className="py-1 pr-3">$14,908</td><td className="py-1">$14,918</td></tr>
+                    <tr className="border-t"><td className="py-1 pr-3">6%</td><td className="py-1 pr-3">$17,908</td><td className="py-1 pr-3">$18,194</td><td className="py-1">$18,220</td></tr>
+                    <tr className="border-t"><td className="py-1 pr-3">8%</td><td className="py-1 pr-3">$21,589</td><td className="py-1 pr-3">$22,196</td><td className="py-1">$22,253</td></tr>
+                </tbody></table></div>
+                <p>Compounding frequency matters far less than the rate and the time invested. Compare your result with the SEC&apos;s <a className="underline" href="https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator">Investor.gov compound interest calculator</a>.</p>
             </section>
 
             <CalculatorGuide slug="investment" />

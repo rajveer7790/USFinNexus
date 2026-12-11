@@ -6,10 +6,10 @@ import { getAllBlogPosts } from '@/lib/blogs';
 import BlogDirectory from '@/components/BlogDirectory';
 
 export const metadata: Metadata = {
-    title: 'Mortgage, Housing Market & Finance Blog',
-    description: 'U.S. guides on mortgages, housing, taxes and personal finance. Find 2027 loan limits, tax brackets and retirement contribution limits.',
+    title: '2027 U.S. Finance Blog: Mortgage, Tax & Retirement Guides',
+    description: 'U.S. guides on mortgages, taxes, retirement and debt: 2027 loan limits ($855,400), 401(k) limits ($25,500), tax brackets, escrow and student loans.',
     alternates: { canonical: 'https://usfinnexus.com/blog' },
-    openGraph: { title: 'Mortgage, Housing Market & Finance Blog', description: 'Free guides on mortgage rates, housing market trends, and personal finance for everyday Americans.', url: 'https://usfinnexus.com/blog', type: 'website', siteName: 'USFinNexus', images: [DEFAULT_SOCIAL_IMAGE],},
+    openGraph: { title: '2027 U.S. Finance Blog: Mortgage, Tax & Retirement Guides', description: 'Free guides on mortgage rates, housing market trends, and personal finance for everyday Americans.', url: 'https://usfinnexus.com/blog', type: 'website', siteName: 'USFinNexus', images: [DEFAULT_SOCIAL_IMAGE],},
 };
 
 export default function BlogPage() {
@@ -19,7 +19,7 @@ export default function BlogPage() {
             <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }]} />
             <div className="fn-inner-intro">
                 <span className="fn-card-topic">News &amp; guides</span>
-                <h1 className="text-3xl sm:text-5xl font-black mb-4" style={{ color: 'var(--color-text)' }}>Mortgage & Finance Resources</h1>
+                <h1 className="text-3xl sm:text-5xl font-black mb-4" style={{ color: 'var(--color-text)' }}>Personal Finance Blog: 2027 Rates, Limits &amp; Tax Changes</h1>
                 <p className="text-base sm:text-xl max-w-3xl" style={{ color: 'var(--color-text-muted)' }}>
                     Practical U.S. guides on home buying, refinancing, taxes, retirement, and everyday money decisions.
                 </p>

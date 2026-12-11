@@ -49,7 +49,7 @@ export default function DtiClient() {
                         <div className="p-2 rounded-xl bg-[#0da6f2]/10 border border-[#0da6f2]/20"><Percent className="text-[#0da6f2]" size={22} /></div>
                         <span className="text-xs font-black uppercase tracking-[0.3em] text-[#0da6f2]">Debt Analysis</span>
                     </div>
-                    <h1 className="text-2xl sm:text-4xl md:text-5xl font-black mb-4 tracking-tight bg-gradient-to-r from-navy-900 via-[#0da6f2] to-navy-900 bg-clip-text text-transparent">Debt-to-Income (DTI) Ratio Calculator</h1>
+                    <h1 className="text-2xl sm:text-4xl md:text-5xl font-black mb-4 tracking-tight bg-gradient-to-r from-navy-900 via-[#0da6f2] to-navy-900 bg-clip-text text-transparent">Debt-to-Income (DTI) Ratio Calculator: Front-End & Back-End</h1>
                     <p className="text-gray-500 font-medium text-lg">Calculate your DTI from recurring monthly debt and gross monthly income.</p>
                 </div>
 
@@ -88,6 +88,20 @@ export default function DtiClient() {
                         <p className={`text-sm font-semibold leading-relaxed ${status.color}`}>{status.advice}</p>
                     </div> : <p role="status" className="glass-card p-4">Enter positive gross monthly income to calculate DTI.</p>}
 
+                    {validIncome && frontEnd !== null && <div className="glass-card p-5 sm:p-6">
+                        <h2 className="text-lg font-black mb-1">Front-end vs. back-end DTI by loan program</h2>
+                        <p className="text-sm text-gray-500 mb-4">Front-end (housing only): <strong>{frontEnd.toFixed(1)}%</strong>. Back-end (housing plus all debts): <strong>{dti.toFixed(1)}%</strong>.</p>
+                        <div className="overflow-x-auto"><table className="w-full text-sm text-left">
+                            <thead><tr className="text-gray-500"><th className="py-2 pr-2">Program guide</th><th className="py-2 pr-2">Front-end</th><th className="py-2 pr-2">Back-end</th><th className="py-2">Your result</th></tr></thead>
+                            <tbody>{[
+                                { name: 'Conventional (classic 28/36)', fe: 28, be: 36 },
+                                { name: 'FHA manual underwriting (31/43)', fe: 31, be: 43 },
+                                { name: 'VA (41% total, plus residual income)', fe: null as number | null, be: 41 },
+                                { name: 'Fannie Mae automated (DU) maximum', fe: null as number | null, be: 50 },
+                            ].map(p => { const ok = (p.fe === null || frontEnd <= p.fe) && dti <= p.be; return <tr key={p.name} className="border-t border-gray-100"><td className="py-2 pr-2 font-semibold">{p.name}</td><td className="py-2 pr-2">{p.fe === null ? 'No cap' : `${p.fe}%`}</td><td className="py-2 pr-2">{p.be}%</td><td className={`py-2 font-bold ${ok ? 'text-emerald-700' : 'text-rose-700'}`}>{ok ? 'Within guide' : 'Above guide'}</td></tr>; })}</tbody>
+                        </table></div>
+                        <p className="text-xs text-gray-500 mt-3">Sources: <a className="underline" href="https://selling-guide.fanniemae.com/sel/b3-6-02/debt-income-ratios">Fannie Mae B3-6-02</a>, HUD Handbook 4000.1 and <a className="underline" href="https://www.ecfr.gov/current/title-38/section-36.4340">38 CFR 36.4340</a>. Lenders can exceed these guides with compensating factors such as reserves or strong credit.</p>
+                    </div>}
                     <div className="glass-card p-8">
                         <h3 className="text-xs font-black uppercase tracking-[0.3em] text-gray-400 mb-4">Planning Benchmarks — Not Approval Limits</h3>
                         <p className="text-sm text-gray-500 leading-relaxed mb-5">28%, 36% and 43% are commonly encountered planning reference points, but mortgage underwriting varies. The CFPB removed the former fixed 43% DTI cap from the General Qualified Mortgage definition and replaced it with price-based thresholds.</p>

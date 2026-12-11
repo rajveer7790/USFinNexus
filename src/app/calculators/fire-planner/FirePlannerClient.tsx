@@ -20,6 +20,19 @@ export default function FirePlannerClient() {
     const [fireAge, setFireAge] = useState<number | null>(null);
     
     const [chartData, setChartData] = useState<FireChartPoint[]>([]);
+    const [partTimeIncome, setPartTimeIncome] = useState<number>(20000);
+    const [coastAge, setCoastAge] = useState<number>(65);
+    const [copied, setCopied] = useState(false);
+    useEffect(() => {
+        const q = new URLSearchParams(window.location.search);
+        const num = (k: string, set: (n: number) => void) => { const v = Number(q.get(k)); if (q.has(k) && Number.isFinite(v)) set(v); };
+        num('age', setCurrentAge); num('saved', setCurrentSavings); num('income', setAnnualIncome); num('spend', setAnnualExpenses); num('ret', setExpectedReturn); num('swr', setSafeWithdrawalRate);
+    }, []);
+    const copyScenario = async () => {
+        const q = new URLSearchParams({ age: String(currentAge), saved: String(currentSavings), income: String(annualIncome), spend: String(annualExpenses), ret: String(expectedReturn), swr: String(safeWithdrawalRate) });
+        const link = `${window.location.origin}${window.location.pathname}?${q}`;
+        try { await navigator.clipboard.writeText(link); setCopied(true); setTimeout(() => setCopied(false), 2500); } catch { window.history.replaceState(null, '', `?${q}`); }
+    };
 
     useEffect(() => {
         // Calculate Savings based on rate or expenses
@@ -173,6 +186,43 @@ export default function FirePlannerClient() {
                     </div>
                 </div>
             </div>
+            <section className="border-t border-gray-200 p-6" aria-labelledby="fire-variants">
+                <div className="flex flex-wrap items-center justify-between gap-3">
+                    <h3 id="fire-variants" className="text-xl font-bold text-gray-900">Lean, regular, fat, Coast and Barista FIRE targets</h3>
+                    <button type="button" onClick={copyScenario} className="rounded-md border border-gray-300 px-3 py-2 text-sm font-semibold text-gray-700 hover:bg-gray-50">{copied ? 'Link copied' : 'Copy scenario link'}</button>
+                </div>
+                {(() => {
+                    const fmt = (n: number) => `$${Math.round(n).toLocaleString('en-US')}`;
+                    const valid = annualExpenses > 0 && safeWithdrawalRate > 0;
+                    const multiple = valid ? 100 / safeWithdrawalRate : 0;
+                    const r = expectedReturn / 100;
+                    const yearsToCoast = Math.max(0, coastAge - currentAge);
+                    const target = annualExpenses * multiple;
+                    const coast = target / Math.pow(1 + r, yearsToCoast);
+                    const barista = Math.max(0, annualExpenses - partTimeIncome) * multiple;
+                    const rows: [string, string, number][] = [
+                        ['Lean FIRE', `75% of your spending (${fmt(annualExpenses * 0.75)}/yr)`, annualExpenses * 0.75 * multiple],
+                        ['Regular FIRE', `Your spending (${fmt(annualExpenses)}/yr)`, target],
+                        ['Fat FIRE', `150% of your spending (${fmt(annualExpenses * 1.5)}/yr)`, annualExpenses * 1.5 * multiple],
+                        ['Barista FIRE', `Spending minus ${fmt(partTimeIncome)} part-time income`, barista],
+                        ['Coast FIRE (invested today)', `Grows to ${fmt(target)} by age ${coastAge} with no new savings`, coast],
+                    ];
+                    if (!valid) return <p className="text-sm">Enter positive spending and a withdrawal rate.</p>;
+                    return <>
+                        <div className="mt-3 grid gap-3 sm:grid-cols-2">
+                            <label className="text-sm font-medium text-gray-700" htmlFor="fire-parttime">Part-time income for Barista FIRE ($/yr)
+                                <input id="fire-parttime" type="number" min={0} value={partTimeIncome} onChange={e => setPartTimeIncome(Math.max(0, +e.target.value))} className="mt-1 w-full px-3 py-2 border border-gray-300 rounded-md" /></label>
+                            <label className="text-sm font-medium text-gray-700" htmlFor="fire-coast-age">Coast FIRE: age to stop relying on new savings
+                                <input id="fire-coast-age" type="number" min={currentAge + 1} max={80} value={coastAge} onChange={e => setCoastAge(Math.max(currentAge + 1, Math.min(80, Math.round(+e.target.value))))} className="mt-1 w-full px-3 py-2 border border-gray-300 rounded-md" /></label>
+                        </div>
+                        <div className="mt-4 overflow-x-auto"><table className="w-full text-sm">
+                            <thead><tr className="text-left text-gray-500"><th className="py-2 pr-3">Target</th><th className="py-2 pr-3">Needed</th><th className="py-2">Status</th></tr></thead>
+                            <tbody>{rows.map(([name, basis, need]) => <tr key={name} className="border-t border-gray-100 align-top"><td className="py-2 pr-3"><span className="font-semibold">{name}</span><span className="block text-xs text-gray-600">{basis}</span></td><td className="py-2 pr-3 font-bold tabular-nums whitespace-nowrap">{fmt(need)}</td><td className={`py-2 font-semibold ${currentSavings >= need ? 'text-emerald-700' : 'text-gray-600'}`}>{currentSavings >= need ? 'Reached' : <><span className="whitespace-nowrap">{fmt(need - currentSavings)}</span> to go</>}</td></tr>)}</tbody>
+                        </table></div>
+                        <p className="mt-3 text-xs text-gray-500">Targets use your {safeWithdrawalRate}% withdrawal assumption ({multiple.toFixed(1)}× spending) and {expectedReturn}% real return. Lean and Fat FIRE have no official definition; the 75% and 150% spending levels are planning examples you can mirror by changing spending above.</p>
+                    </>;
+                })()}
+            </section>
         </div>
     );
 }

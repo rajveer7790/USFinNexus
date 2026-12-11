@@ -57,7 +57,7 @@ export default function DebtPayoffClient() {
                     <span className="text-xs font-black uppercase tracking-[0.3em] text-rose-500">Debt Strategy</span>
                 </div>
                 <h1 className="text-2xl sm:text-4xl md:text-5xl font-black mb-4 tracking-tight bg-gradient-to-r from-navy-900 via-rose-500 to-navy-900 bg-clip-text text-transparent">
-                    Debt Payoff Calculator
+                    Debt Payoff Calculator: Avalanche vs. Snowball
                 </h1>
                 <p className="text-gray-500 max-w-2xl font-medium text-lg">
                     Add your debts and compare payoff strategies. Snowball vs Avalanche - see which method saves you the most.

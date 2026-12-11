@@ -4,6 +4,8 @@ import { useMemo, useState } from 'react';
 import { calcAffordability, formatCurrency, formatPercent, US_MORTGAGE_CONSTANTS } from '@/lib/formulas';
 import DisclaimerBanner from '@/components/DisclaimerBanner';
 import { Home, Info, Scale, TrendingUp } from 'lucide-react';
+import { FEDERAL_2027 } from '@/lib/market-data';
+import ProgramAffordability from './ProgramAffordability';
 
 export default function AffordabilityClient({ initialMonthlyIncome = 7500, showHeading = true }: { initialMonthlyIncome?: number; showHeading?: boolean }) {
     const [income, setIncome] = useState(initialMonthlyIncome);
@@ -43,7 +45,7 @@ export default function AffordabilityClient({ initialMonthlyIncome = 7500, showH
                         <div className="p-2 rounded-xl bg-indigo-500/10 border border-indigo-500/20"><Home className="text-indigo-500" size={22} /></div>
                         <span className="text-xs font-black uppercase tracking-[0.25em] text-indigo-500">Home-buying planning</span>
                     </div>
-                    {showHeading && <h1 className="text-3xl sm:text-4xl md:text-5xl font-black mb-3 tracking-tight">How Much House Can I Afford? Calculator</h1>}
+                    {showHeading && <h1 className="text-3xl sm:text-4xl md:text-5xl font-black mb-3 tracking-tight">How Much House Can I Afford in 2027? Calculator</h1>}
                     <p className="text-gray-500 max-w-3xl font-medium text-sm sm:text-lg">
                         Estimate a home-price range from your income, recurring debt, down payment, rate and property-tax assumptions. The 28% and 43% outputs are planning scenarios — not universal mortgage approval limits.
                     </p>
@@ -145,8 +147,11 @@ export default function AffordabilityClient({ initialMonthlyIncome = 7500, showH
                                         <div className="flex justify-between border-b border-gray-100 py-3"><span>Conservative monthly payment</span><strong>{formatCurrency(result.monthlyPaymentAtMax)}</strong></div>
                                         <div className="flex justify-between border-b border-gray-100 py-3"><span>2026 conforming baseline</span><strong>{formatCurrency(US_MORTGAGE_CONSTANTS.CONFORMING_LOAN_LIMIT)}</strong></div>
                                         <div className="flex justify-between border-b border-gray-100 py-3"><span>2026 FHA one-unit floor</span><strong>{formatCurrency(US_MORTGAGE_CONSTANTS.FHA_FLOOR)}</strong></div>
+                                        <div className="flex justify-between border-b border-gray-100 py-3"><span>2027 conforming baseline</span><strong>{formatCurrency(FEDERAL_2027.conformingBaseline)}</strong></div>
+                                        <div className="flex justify-between border-b border-gray-100 py-3"><span>2027 FHA one-unit floor</span><strong>{formatCurrency(FEDERAL_2027.fhaFloor)}</strong></div>
                                     </div>
                                 </div>
+                                <ProgramAffordability income={income} debts={debts} downPayment={downPayment} rate={rate} term={term} taxRate={propTaxRate} insurance={annualInsurance} hoa={monthlyHOA} />
                             </>
                         ) : (
                             <div className="glass-card p-8 text-center"><p className="font-bold">Enter a positive income and term with nonnegative cost inputs to calculate a planning range.</p></div>

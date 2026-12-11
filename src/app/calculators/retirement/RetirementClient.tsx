@@ -7,7 +7,7 @@ import { formatCurrency } from '@/lib/formulas';
 
 const RetirementChart = dynamic(() => import('./RetirementChart'), {
     ssr: false,
-    loading: () => <div className="flex items-center justify-center h-full text-gray-400 text-sm">Loading chart…</div>,
+    loading: () => <div className="flex items-center justify-center h-full text-gray-500 text-sm text-center px-4">Balance chart draws from the inputs above; the results summary shows the same figures.</div>,
 });
 import LabeledInput from '@/components/ui/LabeledInput';
 import CustomSlider from '@/components/ui/CustomSlider';
@@ -102,6 +102,15 @@ export default function RetirementClient() {
                     onChange={(e) => setMonthlyContribution(Number(e.target.value))}
                 />
             </div>
+            <div>
+                <p className="text-xs font-bold uppercase tracking-wider text-gray-500 mb-2">2027 401(k) limit presets (monthly)</p>
+                <div role="group" aria-label="2027 401(k) contribution presets" className="flex flex-wrap gap-2">
+                    {[['Under 50: $25,500/yr', 2125], ['Age 50+: $34,000/yr', 2833], ['Age 60-63: $37,250/yr', 3104]].map(([label, v]) => (
+                        <button key={label as string} type="button" aria-pressed={monthlyContribution === v} onClick={() => setMonthlyContribution(v as number)} className={`rounded-full border px-3 py-1.5 text-xs font-bold ${monthlyContribution === v ? 'border-sky-700 bg-sky-700 text-white' : 'border-slate-300 text-slate-700'}`}>{label}</button>
+                    ))}
+                </div>
+                <p className="mt-1 text-xs text-gray-500">Employee deferrals only; employer match is extra and counts toward a separate limit.</p>
+            </div>
 
             <div className="pt-4 border-t border-gray-200 grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <LabeledInput
@@ -152,7 +161,7 @@ export default function RetirementClient() {
 
     return (
         <CalculatorLayout
-            title="Retirement Calculator"
+            title="Retirement & 401(k) Calculator with 2027 IRS Limits"
             description="Visualize your path to financial freedom. Adjust your contributions, expected returns, and inflation to compare projected retirement balances under different assumptions."
             inputs={InputSection}
             results={ResultsSection}

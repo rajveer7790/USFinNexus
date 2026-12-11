@@ -16,19 +16,19 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: 'Debt-to-Income Ratio Calculator (DTI) for Mortgages',
-    description: 'Calculate your debt-to-income ratio for a mortgage. See the DTI formula, front-end vs back-end ratios and monthly debt at 28%, 36% and 43%.',
+    title: 'DTI Calculator 2027: Debt-to-Income Ratio for Mortgages',
+    description: 'Calculate front-end and back-end debt-to-income ratios and see how they compare with conventional 28/36, FHA 31/43 and VA 41% guides. Free, no login.',
     alternates: { canonical: '/calculators/dti' },
     openGraph: {
         type: 'website',
-        title: 'Debt-to-Income Ratio Calculator (DTI) for Mortgages',
+        title: 'DTI Calculator 2027: Debt-to-Income Ratio for Mortgages',
         description: 'Calculate DTI and understand how lenders may use debt-to-income ratios in mortgage underwriting.',
         url: 'https://usfinnexus.com/calculators/dti',
         images: [{ url: 'https://usfinnexus.com/images/og/dti.webp', width: 1200, height: 630, alt: 'Debt-to-Income Ratio Calculator' }],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Debt-to-Income Ratio Calculator (DTI) for Mortgages',
+        title: 'DTI Calculator 2027: Debt-to-Income Ratio for Mortgages',
         description: 'Calculate your debt-to-income ratio and compare planning benchmarks.',
         images: ['https://usfinnexus.com/images/og/dti.webp'],
     },
@@ -64,7 +64,7 @@ export default function DtiPage() {
                 name="Debt-to-Income Ratio Calculator"
                 description="Calculate recurring monthly debt as a percentage of gross monthly income."
                 url="https://usfinnexus.com/calculators/dti"
-                dateModified="2026-12-06"
+                dateModified="2026-12-10"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/calculators' }, { name: 'Debt-to-Income Ratio Calculator', item: '/calculators/dti' }]} />
             <p className="text-xs text-gray-500 mt-1 mb-4">Reviewed August 9, 2026 &middot; Current CFPB General Qualified Mortgage rule reflected</p>

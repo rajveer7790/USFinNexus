@@ -15,19 +15,19 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: 'FHA vs VA vs USDA Loan Calculator 2026 — Compare Government',
-    description: 'Side-by-side comparison of FHA, VA, and USDA loan programs. See which government mortgage fits your budget with the lowest down payment and total cost.',
+    title: 'FHA vs VA vs USDA Loan Calculator 2027: Side-by-Side',
+    description: 'Compare FHA, VA, USDA and conventional loans from one set of inputs: down payment, upfront fee, monthly mortgage insurance and total monthly payment.',
     alternates: { canonical: 'https://usfinnexus.com/calculators/fha-va-usda' },
     openGraph: {
         type: 'website',
-        title: 'FHA vs VA vs USDA Loan Calculator 2026',
+        title: 'FHA vs VA vs USDA Loan Calculator 2027: Side-by-Side',
         description: 'Compare FHA, VA, and USDA government loans side by side. Find which program gives you the lowest payment.',
         url: 'https://usfinnexus.com/calculators/fha-va-usda',
         images: [{ url: 'https://usfinnexus.com/icon-512.png', width: 512, height: 512, alt: 'FHA VA USDA Loan Comparison Calculator — USFinNexus' }],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'FHA vs VA vs USDA Loan Calculator 2026',
+        title: 'FHA vs VA vs USDA Loan Calculator 2027: Side-by-Side',
         description: 'Which government loan saves you more? Compare FHA, VA, and USDA side by side.',
         images: ['https://usfinnexus.com/icon-512.png'],
     },

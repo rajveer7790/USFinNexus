@@ -14,19 +14,19 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: 'Options Profit & Loss Calculator — Call & Put Payoff',
-    description: 'Visualize your options trade before placing it. Calculate max profit, max loss, and break-even prices for calls, puts, and spreads. Free options profit calculator.',
+    title: 'Options Profit Calculator: Call, Put & Breakeven Payoff',
+    description: 'Calculate option profit and loss at expiration for long and short calls and puts: breakeven price, max profit, max loss and a payoff chart. Free, no login.',
     alternates: { canonical: 'https://usfinnexus.com/calculators/options-profit' },
     openGraph: {
         type: 'website',
-        title: 'Options Profit & Loss Calculator — Payoff Visualizer',
+        title: 'Options Profit Calculator: Call, Put & Breakeven Payoff',
         description: 'Visualize max profit, max loss, and break-even for calls and puts before you trade. Free options calculator.',
         url: 'https://usfinnexus.com/calculators/options-profit',
         images: [{ url: 'https://usfinnexus.com/icon-512.png', width: 512, height: 512, alt: 'Options Profit Calculator — USFinNexus' }],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Options Profit & Loss Calculator | Payoff Visualizer',
+        title: 'Options Profit Calculator: Call, Put & Breakeven Payoff',
         description: 'Know your max profit, max loss, and break-even before you trade. Free options P&L visualizer.',
         images: ['https://usfinnexus.com/icon-512.png'],
     },
@@ -54,11 +54,11 @@ export default function OptionsProfitPage() {
                 name="Options Profit/Loss Visualizer"
                 description="Visualize your options trades. Calculate max profit, max loss, and break-even points."
                 url="https://usfinnexus.com/calculators/options-profit"
-                dateModified="2026-03-01"
+                dateModified="2026-12-10"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/#calculators' }, { name: 'Options Profit Calculator', item: '/calculators/options-profit' }]} />
-            <h1 className="sr-only">Options Profit Calculator</h1>
-            <p className="text-xs text-gray-500 mt-1 mb-4">Last updated: March 2026</p>
+            <h1 className="text-3xl sm:text-4xl font-black tracking-tight text-navy-900 mt-4">Options Profit Calculator: Call, Put &amp; Breakeven Payoff</h1>
+            <p className="text-xs text-gray-500 mt-1 mb-4">Last updated: December 10, 2026</p>
             <OptionsProfitClient />
             <OptionsProfitSeoContent />
             <CalculatorFAQ faqs={OPTIONS_FAQS} title="Options Trading — Frequently Asked Questions" />
