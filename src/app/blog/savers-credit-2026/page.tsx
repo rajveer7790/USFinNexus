@@ -124,7 +124,7 @@ export default function SaversCredit2026Page() {
 
                     <h2>Official sources</h2>
                     <ul>
-                        <li><a href="https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-remains-7500" target="_blank" rel="noopener noreferrer">IRS: 2026 retirement limits and Saver&apos;s Credit ceilings</a></li>
+                        <li><a href="https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500" target="_blank" rel="noopener noreferrer">IRS: 2026 retirement limits and Saver&apos;s Credit ceilings</a></li>
                         <li><a href="https://www.irs.gov/pub/irs-dft/f8880--dft.pdf" target="_blank" rel="noopener noreferrer">IRS draft Form 8880 (2026): current rate table and contribution calculation</a></li>
                         <li><a href="https://www.irs.gov/forms-pubs/about-form-8880" target="_blank" rel="noopener noreferrer">IRS: About Form 8880 and final-form updates</a></li>
                         <li><a href="https://www.irs.gov/publications/p571" target="_blank" rel="noopener noreferrer">IRS Publication 571: 2026 credit limits and eligibility overview</a></li>

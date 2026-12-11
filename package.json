@@ -10,7 +10,7 @@
     "preview": "npm run build && npx wrangler pages dev out",
     "seo:audit": "node scripts/seo-audit.mjs",
     "verify": "npm run seo:test && npm run build && npm run seo:audit",
-    "seo:test": "node --test scripts/discovery-audit.test.mjs scripts/auto-loan-tax-regression.test.mjs scripts/mortgage-regression.test.mjs scripts/closing-debt-regression.test.mjs scripts/drip-regression.test.mjs scripts/paycheck-wave.test.mjs scripts/pmi-removal-wave.test.mjs"
+    "seo:test": "node --test scripts/discovery-audit.test.mjs scripts/auto-loan-tax-regression.test.mjs scripts/mortgage-regression.test.mjs scripts/closing-debt-regression.test.mjs scripts/drip-regression.test.mjs scripts/paycheck-wave.test.mjs scripts/pmi-removal-wave.test.mjs scripts/mortgage-disclosure-checks.test.mjs"
   },
   "dependencies": {
     "class-variance-authority": "^0.7.1",

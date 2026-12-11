@@ -31,7 +31,7 @@ export default function Page() {
  <tr><td>Higher 401(k) catch-up, ages 60–63</td><td>$11,250</td><td>This replaces the general catch-up for eligible participants.</td></tr>
  <tr><td>IRA catch-up, age 50+</td><td>$1,100</td><td>Added to the IRA limit if otherwise eligible.</td></tr>
  </tbody></table></div>
- <p>These figures come from the <a href="https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-remains-7500">IRS 2026 retirement-limit announcement</a>. Rollovers and conversions are different transactions from annual contributions; do not use the contribution table to determine their tax treatment.</p>
+ <p>These figures come from the <a href="https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500">IRS 2026 retirement-limit announcement</a>. Rollovers and conversions are different transactions from annual contributions; do not use the contribution table to determine their tax treatment.</p>
  <h2>Traditional 401(k), Roth 401(k) and Roth IRA: compare taxes fairly</h2>
  <p>A traditional employee 401(k) contribution generally reduces current federal taxable income. Withdrawals are generally taxable later. Roth employee contributions do not provide that current income-tax deduction, while qualified distributions can be tax-free. A Roth IRA likewise uses nondeductible contributions, but its eligibility and distribution rules belong to the IRA system.</p>
  <p>For a fair comparison, hold the effect on your paycheck constant. Saving $500 pre-tax and $500 after tax usually does not require the same reduction in take-home pay. Also decide what you would do with any current tax savings. Spending it creates a different outcome from investing it alongside the retirement contribution.</p>

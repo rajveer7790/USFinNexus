@@ -207,7 +207,7 @@ export default function RothIraIncomeLimits2026Page() {
 
                     <h2>Official sources</h2>
                     <ul>
-                        <li><a href="https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-remains-7500" target="_blank" rel="noopener noreferrer">IRS: 2026 IRA limit and Roth income phase-outs</a></li>
+                        <li><a href="https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500" target="_blank" rel="noopener noreferrer">IRS: 2026 IRA limit and Roth income phase-outs</a></li>
                         <li><a href="https://www.irs.gov/publications/p590a" target="_blank" rel="noopener noreferrer">IRS Publication 590-A: contributions, MAGI worksheet and excess rules</a></li>
                         <li><a href="https://www.irs.gov/retirement-plans/roth-iras" target="_blank" rel="noopener noreferrer">IRS: Roth IRA overview</a></li>
                         <li><a href="https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-catch-up-contributions" target="_blank" rel="noopener noreferrer">IRS: 2026 IRA catch-up contribution</a></li>
