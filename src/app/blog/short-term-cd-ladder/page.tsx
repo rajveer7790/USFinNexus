@@ -51,6 +51,7 @@ export default function Page() {
 
       <h2>Calculate what each CD adds in dollars</h2>
       <p>For a planning estimate, multiply the deposit by one plus the APY, raised to months divided by 12. Subtract the deposit to find estimated interest. For example, $4,000 × (1.038)<sup>6/12</sup> gives about $4,075.29. We retained interest in the account, used fractional years for each term, and rounded the outputs. The <a href="https://www.consumerfinance.gov/rules-policy/regulations/1030/a/">CFPB’s APY calculation rules</a> explain annualization and the use of days in the term. For a funding decision, compare the bank’s dollar quote for the specific maturity date.</p>
+      <p>To compare three CDs side by side, try the <Link href="/calculators/cd-ladder">CD ladder calculator</Link>.</p>
       <p>Use the <Link href="/calculators/investment">investment growth calculator</Link> to see how the deposit size changes the interest. Set contributions to zero and select annual compounding so a one-year comparison uses the entered annual rate once. For shorter terms, apply the fractional-year formula above to the bank’s APY. Avoid entering the APY as a nominal rate compounded monthly because the APY already incorporates compounding.</p>
 
       <h2>Check what happens if the expense comes early</h2>
