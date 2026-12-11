@@ -1,3 +1,4 @@
+import CalculatorFAQ from '@/components/CalculatorFAQ';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Target, PieChart, AlertTriangle, Home, DollarSign, Calculator, Activity } from 'lucide-react';
@@ -25,11 +26,7 @@ export const metadata: Metadata = {
 export default function BlogPost() {
     return (
         <>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [
-    { '@type': 'Question', name: 'What is a Debt-to-Income (DTI) ratio?', acceptedAnswer: { '@type': 'Answer', text: 'Your DTI ratio is a simple mathematical percentage that compares how much money you earn every month against how much money you owe in minimum debt payments. It is the primary metric banks use to decide if you can afford to take on a massive mortgage payment.' } },
-    { '@type': 'Question', name: 'What is a good DTI ratio to buy a house?', acceptedAnswer: { '@type': 'Answer', text: 'To ensure a smooth, stress-free mortgage approval, you want a DTI of 36% or lower. However, most Conventional mortgage lenders will officially allow you to push your DTI up to a maximum limit of 43%. If your DTI crosses 44%, the automated software will instantly deny your loan.' } },
-    { '@type': 'Question', name: 'How can I lower my DTI quickly?', acceptedAnswer: { '@type': 'Answer', text: 'You cannot instantly double your salary, but you can instantly eliminate a debt payment. If your DTI is too high to buy a house, take your savings and completely pay off a car loan or a credit card. Erasing a $500 monthly car payment instantly lowers your DTI and allows you to afford roughly $70,000 more in mortgage principal.' } },
-] }) }} />
+        
         <ArticleSchema
             title="What is a Good Debt-to-Income (DTI) Ratio in 2026?"
             description="A 800 credit score cannot save you if your DTI is too high. Learn exactly how mortgage underwriters calculate your Debt-to-Income ratio and the strict 43% rule."
@@ -166,6 +163,20 @@ export default function BlogPost() {
                 <AuthorBio author={USFinNexusEditorialTeam} updatedDate="May 26, 2026" />
             </div>
             </article>
+                <CalculatorFAQ title="Frequently asked questions" faqs={[
+                    {
+                        "question": "What is a Debt-to-Income (DTI) ratio?",
+                        "answer": "Your DTI ratio is a simple mathematical percentage that compares how much money you earn every month against how much money you owe in minimum debt payments. It is the primary metric banks use to decide if you can afford to take on a massive mortgage payment."
+                    },
+                    {
+                        "question": "What is a good DTI ratio to buy a house?",
+                        "answer": "To ensure a smooth, stress-free mortgage approval, you want a DTI of 36% or lower. However, most Conventional mortgage lenders will officially allow you to push your DTI up to a maximum limit of 43%. If your DTI crosses 44%, the automated software will instantly deny your loan."
+                    },
+                    {
+                        "question": "How can I lower my DTI quickly?",
+                        "answer": "You cannot instantly double your salary, but you can instantly eliminate a debt payment. If your DTI is too high to buy a house, take your savings and completely pay off a car loan or a credit card. Erasing a $500 monthly car payment instantly lowers your DTI and allows you to afford roughly $70,000 more in mortgage principal."
+                    }
+                ]} />
         </div>
         <RelatedCalculators exclude={['/calculators/dti']} limit={4} title="Related Calculators" />
         <RelatedArticles currentSlug="what-is-a-good-debt-to-income-ratio" category="Mortgage Planning" />

@@ -41,6 +41,14 @@ const AFFORDABILITY_FAQS = [
         answer: 'It combines gross income, recurring debt, a proposed housing-payment share, down payment, mortgage rate, loan term, property taxes and other assumptions to estimate a home-price range. It is a planning estimate, not a lender preapproval.',
     },
     {
+        question: 'How much house can I afford on a $100,000 salary?',
+        answer: 'Using the 28% rule, $100,000 a year allows about $2,333 a month for housing. If taxes and insurance take about $500 of that, the remaining $1,833 supports a loan of about $269,000 at 7.23%, Freddie Mac\'s December 10, 2026 average. With 10% down, that is a home price near $299,000. Lower debts or a larger down payment raise the range.',
+    },
+    {
+        question: 'What does the typical home cost now?',
+        answer: 'The National Association of Realtors reported a median existing-home price of $409,400 for November 2026. With the 9% median down payment that first-time buyers put down in NAR\'s 2026 buyer profile, principal and interest at 7.23% would be about $2,536 a month before taxes and insurance.',
+    },
+    {
         question: 'Is 43% DTI the current CFPB Qualified Mortgage maximum?',
         answer: 'No. The CFPB removed the former fixed 43% DTI limit from the General Qualified Mortgage definition and replaced it with price-based thresholds. Specific loan programs, automated underwriting systems and lenders can use different DTI requirements.',
     },
@@ -65,10 +73,10 @@ export default function AffordabilityPage() {
                 name="Home Affordability Calculator"
                 description="Estimate a home-price range using income, recurring debt, down payment, mortgage rate and housing-cost assumptions."
                 url="https://usfinnexus.com/calculators/affordability"
-                dateModified="2026-12-10"
+                dateModified="2026-12-11"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/calculators' }, { name: 'Home Affordability Calculator', item: '/calculators/affordability' }]} />
-            <p className="text-xs text-gray-500 mt-1 mb-4">Reviewed August 9, 2026 &middot; 28% and 43% are planning scenarios, not universal approval limits</p>
+            <p className="text-xs text-gray-500 mt-1 mb-4">Reviewed December 11, 2026 &middot; 28% and 43% are planning scenarios, not universal approval limits</p>
             <AffordabilityClient />
             <section className="mx-auto my-6 max-w-3xl rounded-xl border border-slate-200 p-5" aria-labelledby="salary-examples-heading">
                 <h2 id="salary-examples-heading" className="text-lg font-semibold">Explore affordability by salary</h2>

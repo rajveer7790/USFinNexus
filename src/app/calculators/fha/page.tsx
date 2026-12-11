@@ -35,13 +35,13 @@ export default function FhaLoanPage() {
     return (
         <div className="max-w-7xl mx-auto px-4 py-8">
             <WebApplicationSchema
-                name="FHA Loan Calculator with Mortgage Insurance"
+                name="FHA Mortgage Calculator"
                 description="Calculate your estimated FHA loan monthly payment including upfront and annual MIP fees."
                 url="https://usfinnexus.com/calculators/fha"
-                dateModified="2026-12-10"
+                dateModified="2026-12-11"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/#calculators' }, { name: 'FHA Loan Calculator', item: '/calculators/fha' }]} />
-                            <GovLoanClient initialTab="fha" heading="FHA Loan Calculator with Mortgage Insurance" />
+                            <GovLoanClient initialTab="fha" heading="FHA Mortgage Calculator with MIP" />
             <LoanLimitCheck fha />
             <FhaSeoContent />
         <ContextualInternalLinks currentSlug="fha" showBlogs showCalculators />

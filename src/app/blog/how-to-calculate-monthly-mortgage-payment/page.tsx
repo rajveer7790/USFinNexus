@@ -1,3 +1,4 @@
+import CalculatorFAQ from '@/components/CalculatorFAQ';
 import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 import { completeEditorialMetadata } from '@/lib/editorial-metadata';
 import type { Metadata } from 'next';
@@ -34,42 +35,7 @@ export default function PostComponent() {
                 keywords={['mortgage formula', 'PITI', 'calculate mortgage by hand']}
             />
 
-            <script type="application/ld+json" dangerouslySetInnerHTML={{
-                __html: JSON.stringify({
-                    "@context": "https://schema.org",
-                    "@graph": [
-                        {
-                            "@type": "FAQPage",
-                            "mainEntity": [
-                                {
-                                    "@type": "Question",
-                                    "name": "What is the formula to calculate a mortgage payment?",
-                                    "acceptedAnswer": {
-                                        "@type": "Answer",
-                                        "text": "The formula for Principal and Interest is: M = P [ i(1 + i)^n ] / [ (1 + i)^n – 1]. M is the monthly payment, P is the principal loan amount, i is your monthly interest rate, and n is the number of months."
-                                    }
-                                },
-                                {
-                                    "@type": "Question",
-                                    "name": "What is included in a full mortgage payment?",
-                                    "acceptedAnswer": {
-                                        "@type": "Answer",
-                                        "text": "A full mortgage payment is known as PITI: Principal, Interest, Taxes, and Insurance. While the mathematical formula only calculates Principal and Interest, your lender will also add Property Taxes, Homeowners Insurance, and potentially PMI and HOA dues."
-                                    }
-                                },
-                                {
-                                    "@type": "Question",
-                                    "name": "Why is my mortgage payment so high at the beginning?",
-                                    "acceptedAnswer": {
-                                        "@type": "Answer",
-                                        "text": "Because mortgages are amortized. Your interest charge is calculated based on your remaining loan balance. In month 1, your balance is at its highest, meaning almost all of your monthly payment goes toward paying interest to the bank, not building your equity."
-                                    }
-                                }
-                            ]
-                        }
-                    ]
-                })
-            }} />
+            
 
             <div className="max-w-4xl mx-auto px-4 py-7 sm:py-9">
                 <Breadcrumbs items={[
@@ -256,6 +222,20 @@ export default function PostComponent() {
                     </ul>
                 </section>
 </article>
+                <CalculatorFAQ title="Frequently asked questions" faqs={[
+                    {
+                        "question": "What is the formula to calculate a mortgage payment?",
+                        "answer": "The formula for Principal and Interest is: M = P [ i(1 + i)^n ] / [ (1 + i)^n – 1]. M is the monthly payment, P is the principal loan amount, i is your monthly interest rate, and n is the number of months."
+                    },
+                    {
+                        "question": "What is included in a full mortgage payment?",
+                        "answer": "A full mortgage payment is known as PITI: Principal, Interest, Taxes, and Insurance. While the mathematical formula only calculates Principal and Interest, your lender will also add Property Taxes, Homeowners Insurance, and potentially PMI and HOA dues."
+                    },
+                    {
+                        "question": "Why is my mortgage payment so high at the beginning?",
+                        "answer": "Because mortgages are amortized. Your interest charge is calculated based on your remaining loan balance. In month 1, your balance is at its highest, meaning almost all of your monthly payment goes toward paying interest to the bank, not building your equity."
+                    }
+                ]} />
 
                 <div className="mt-16">
 

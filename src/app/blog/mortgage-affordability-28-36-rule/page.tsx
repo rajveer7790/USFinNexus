@@ -1,3 +1,4 @@
+import CalculatorFAQ from '@/components/CalculatorFAQ';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Calculator, Scale, Target, Percent, TrendingDown, AlertTriangle } from 'lucide-react';
@@ -35,38 +36,7 @@ export default function PostComponent() {
                 keywords={['mortgage affordability', '28/36 rule', 'debt to income ratio']}
             />
 
-            <script type="application/ld+json" dangerouslySetInnerHTML={{
-                __html: JSON.stringify({
-                    "@context": "https://schema.org",
-                    "@type": "FAQPage",
-                    "mainEntity": [
-                        {
-                            "@type": "Question",
-                            "name": "What is the 28/36 rule for a mortgage?",
-                            "acceptedAnswer": {
-                                "@type": "Answer",
-                                "text": "The 28/36 rule is a financial guideline used by mortgage lenders. It states that your maximum household expenses (mortgage, taxes, insurance) should not exceed 28% of your gross monthly income, and your total debt payments (mortgage plus credit cards, student loans, car loans) should not exceed 36% of your gross monthly income."
-                            }
-                        },
-                        {
-                            "@type": "Question",
-                            "name": "Do lenders still use the 28/36 rule in 2026?",
-                            "acceptedAnswer": {
-                                "@type": "Answer",
-                                "text": "Yes, it is still the gold standard for financial safety. However, because housing prices are so high, many lenders will now allow borrowers to stretch to a 43% or even 50% total debt-to-income ratio for certain loans like FHA. Stretching this far, however, can make you 'house poor.'"
-                            }
-                        },
-                        {
-                            "@type": "Question",
-                            "name": "Is the 28/36 rule based on gross or net income?",
-                            "acceptedAnswer": {
-                                "@type": "Answer",
-                                "text": "The rule is always calculated using your Gross Income (your income before taxes, 401k contributions, and health insurance are deducted). This is why the rule can sometimes overestimate what you can comfortably afford in real life."
-                            }
-                        }
-                    ]
-                })
-            }} />
+            
 
             <div className="max-w-4xl mx-auto px-4 py-7 sm:py-9">
                 <Breadcrumbs items={[
@@ -211,6 +181,20 @@ export default function PostComponent() {
                     </p>
 
                 </article>
+                <CalculatorFAQ title="Frequently asked questions" faqs={[
+                    {
+                        "question": "What is the 28/36 rule for a mortgage?",
+                        "answer": "The 28/36 rule is a financial guideline used by mortgage lenders. It states that your maximum household expenses (mortgage, taxes, insurance) should not exceed 28% of your gross monthly income, and your total debt payments (mortgage plus credit cards, student loans, car loans) should not exceed 36% of your gross monthly income."
+                    },
+                    {
+                        "question": "Do lenders still use the 28/36 rule in 2026?",
+                        "answer": "Yes, it is still the gold standard for financial safety. However, because housing prices are so high, many lenders will now allow borrowers to stretch to a 43% or even 50% total debt-to-income ratio for certain loans like FHA. Stretching this far, however, can make you 'house poor.'"
+                    },
+                    {
+                        "question": "Is the 28/36 rule based on gross or net income?",
+                        "answer": "The rule is always calculated using your Gross Income (your income before taxes, 401k contributions, and health insurance are deducted). This is why the rule can sometimes overestimate what you can comfortably afford in real life."
+                    }
+                ]} />
 
                 <div className="mt-16">
 

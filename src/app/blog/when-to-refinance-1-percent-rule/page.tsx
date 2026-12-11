@@ -1,3 +1,4 @@
+import CalculatorFAQ from '@/components/CalculatorFAQ';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import ContextualInternalLinks from '@/components/ContextualInternalLinks';
@@ -35,38 +36,7 @@ export default function PostComponent() {
                 keywords={['when to refinance', '1 percent rule refinance', 'break even point']}
             />
 
-            <script type="application/ld+json" dangerouslySetInnerHTML={{
-                __html: JSON.stringify({
-                    "@context": "https://schema.org",
-                    "@type": "FAQPage",
-                    "mainEntity": [
-                        {
-                            "@type": "Question",
-                            "name": "What is the 1% Rule for refinancing?",
-                            "acceptedAnswer": {
-                                "@type": "Answer",
-                                "text": "The traditional 1% Rule states that you should not refinance unless you can lower your current interest rate by at least 1 full percentage point (e.g., dropping from 7% to 6%). However, this rule is outdated. If you have a massive loan balance, even a 0.5% drop can save you tens of thousands of dollars."
-                            }
-                        },
-                        {
-                            "@type": "Question",
-                            "name": "How much does it cost to refinance a mortgage?",
-                            "acceptedAnswer": {
-                                "@type": "Answer",
-                                "text": "Refinancing costs exactly the same as getting a new mortgage. You must pay origination fees, appraisal fees, title searches, and recording fees. This typically totals between 2% and 5% of the total loan amount."
-                            }
-                        },
-                        {
-                            "@type": "Question",
-                            "name": "How do I calculate my Break-Even Point?",
-                            "acceptedAnswer": {
-                                "@type": "Answer",
-                                "text": "Take the total cost of the refinance (e.g., $6,000) and divide it by your monthly savings (e.g., $200). $6,000 / $200 = 30. Your break-even point is 30 months. If you plan to sell the house before month 31, refinancing is a financial mistake."
-                            }
-                        }
-                    ]
-                })
-            }} />
+            
 
             <div className="max-w-4xl mx-auto px-4 py-7 sm:py-9">
                 <Breadcrumbs items={[
@@ -219,6 +189,20 @@ export default function PostComponent() {
 
                 <ContextualInternalLinks currentSlug="when-to-refinance-1-percent-rule" showBlogs showCalculators />
                 </article>
+                <CalculatorFAQ title="Frequently asked questions" faqs={[
+                    {
+                        "question": "What is the 1% Rule for refinancing?",
+                        "answer": "The traditional 1% Rule states that you should not refinance unless you can lower your current interest rate by at least 1 full percentage point (e.g., dropping from 7% to 6%). However, this rule is outdated. If you have a massive loan balance, even a 0.5% drop can save you tens of thousands of dollars."
+                    },
+                    {
+                        "question": "How much does it cost to refinance a mortgage?",
+                        "answer": "Refinancing costs exactly the same as getting a new mortgage. You must pay origination fees, appraisal fees, title searches, and recording fees. This typically totals between 2% and 5% of the total loan amount."
+                    },
+                    {
+                        "question": "How do I calculate my Break-Even Point?",
+                        "answer": "Take the total cost of the refinance (e.g., $6,000) and divide it by your monthly savings (e.g., $200). $6,000 / $200 = 30. Your break-even point is 30 months. If you plan to sell the house before month 31, refinancing is a financial mistake."
+                    }
+                ]} />
 
                 <div className="mt-16">
 

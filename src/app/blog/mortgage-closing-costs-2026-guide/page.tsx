@@ -1,3 +1,4 @@
+import CalculatorFAQ from '@/components/CalculatorFAQ';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import ContextualInternalLinks from '@/components/ContextualInternalLinks';
@@ -35,38 +36,7 @@ export default function PostComponent() {
                 keywords={['mortgage closing costs 2026', 'negotiate mortgage fees', 'loan estimate', 'title insurance']}
             />
 
-            <script type="application/ld+json" dangerouslySetInnerHTML={{
-                __html: JSON.stringify({
-                    "@context": "https://schema.org",
-                    "@type": "FAQPage",
-                    "mainEntity": [
-                        {
-                            "@type": "Question",
-                            "name": "How much are closing costs in 2026?",
-                            "acceptedAnswer": {
-                                "@type": "Answer",
-                                "text": "In 2026, homebuyers should expect to pay between 2% and 5% of the total loan amount in closing costs. For a $400,000 mortgage, this translates to $8,000 to $20,000 in upfront fees."
-                            }
-                        },
-                        {
-                            "@type": "Question",
-                            "name": "Can closing costs be rolled into the mortgage?",
-                            "acceptedAnswer": {
-                                "@type": "Answer",
-                                "text": "Yes, but usually only on specific loan types. FHA, VA, and USDA loans often allow closing costs to be rolled into the loan balance. Conventional loans generally require closing costs to be paid out of pocket, unless you negotiate a 'No Closing Cost' mortgage (which simply charges a higher interest rate)."
-                            }
-                        },
-                        {
-                            "@type": "Question",
-                            "name": "What are junk fees on a mortgage?",
-                            "acceptedAnswer": {
-                                "@type": "Answer",
-                                "text": "Junk fees are arbitrary charges created by the lender to boost their profit margin. These include Application Fees, Processing Fees, Underwriting Fees, and Document Preparation Fees. These are almost always negotiable."
-                            }
-                        }
-                    ]
-                })
-            }} />
+            
 
             <div className="max-w-4xl mx-auto px-4 py-7 sm:py-9">
                 <Breadcrumbs items={[
@@ -282,6 +252,20 @@ export default function PostComponent() {
                     </div>
                 <ContextualInternalLinks currentSlug="mortgage-closing-costs-2026-guide" showBlogs showCalculators />
                 </article>
+                <CalculatorFAQ title="Frequently asked questions" faqs={[
+                    {
+                        "question": "How much are closing costs in 2026?",
+                        "answer": "In 2026, homebuyers should expect to pay between 2% and 5% of the total loan amount in closing costs. For a $400,000 mortgage, this translates to $8,000 to $20,000 in upfront fees."
+                    },
+                    {
+                        "question": "Can closing costs be rolled into the mortgage?",
+                        "answer": "Yes, but usually only on specific loan types. FHA, VA, and USDA loans often allow closing costs to be rolled into the loan balance. Conventional loans generally require closing costs to be paid out of pocket, unless you negotiate a 'No Closing Cost' mortgage (which simply charges a higher interest rate)."
+                    },
+                    {
+                        "question": "What are junk fees on a mortgage?",
+                        "answer": "Junk fees are arbitrary charges created by the lender to boost their profit margin. These include Application Fees, Processing Fees, Underwriting Fees, and Document Preparation Fees. These are almost always negotiable."
+                    }
+                ]} />
 
                 <div className="mt-16">
 

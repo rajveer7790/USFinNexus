@@ -17,11 +17,11 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: 'HELOC Calculator: Draw vs Repayment Payment & Max Equity',
-    description: 'Calculate a HELOC credit line at 80% or 85% CLTV, the interest-only draw payment and the higher repayment payment, plus a home equity loan comparison.',
+    title: 'HELOC & Home Equity Loan Calculator: Payment & Max Equity',
+    description: 'Home equity loan and HELOC calculator: see how much you can borrow at 80% or 85% CLTV, the interest-only draw payment and the repayment payment. Free.',
     openGraph: {
         type: 'website',
-        title: 'HELOC Calculator: Draw vs Repayment Payment & Max Equity',
+        title: 'HELOC & Home Equity Loan Calculator: Payment & Max Equity',
         description: 'Calculate your HELOC payments, available equity, and total interest. Compare draw-period interest-only payments vs full repayment period costs. Free, no signup.',
         url: 'https://usfinnexus.com/calculators/heloc',
         images: [{ url: 'https://usfinnexus.com/images/og/heloc.webp', width: 1200, height: 630, alt: 'HELOC and Home Equity Loan Calculator' }],
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     alternates: { canonical: 'https://usfinnexus.com/calculators/heloc' },
     twitter: {
         card: 'summary_large_image',
-        title: 'HELOC Calculator: Draw vs Repayment Payment & Max Equity',
+        title: 'HELOC & Home Equity Loan Calculator: Payment & Max Equity',
         description: 'Calculate your HELOC available equity, draw-period payments, and repayment-period costs. Free, no signup.',
         images: ['https://usfinnexus.com/images/og/heloc.webp'],
     },
@@ -45,6 +45,18 @@ const HELOC_FAQS = [
         answer: 'Many HELOCs have variable rates that track a published index plus a lender margin. The contract controls the index, reset frequency, caps and any fixed-rate options.',
     },
     {
+        question: 'What is the prime rate for HELOCs now?',
+        answer: 'Most variable HELOCs are priced at the prime rate plus or minus a lender margin. The prime rate rose to 7.25% effective December 9, 2026, after the Federal Reserve raised its target range to 4.00%–4.25%. A HELOC priced at prime plus 1 would then carry about 8.25% until the next change.',
+    },
+    {
+        question: 'What is the payment on a $100,000 home equity loan?',
+        answer: 'A home equity loan usually has a fixed rate and a set term. At an illustrative 8.5% fixed rate over 15 years, $100,000 costs about $985 a month and about $77,250 in interest over the life of the loan. A HELOC at a similar rate would cost about $708 a month interest-only during the draw period.',
+    },
+    {
+        question: 'Is a HELOC or a home equity loan better?',
+        answer: 'A home equity loan suits a one-time cost you want to repay on a fixed schedule. A HELOC suits costs that come in stages, like a renovation, because you pay interest only on what you draw. The HELOC payment can rise when rates go up or when the draw period ends.',
+    },
+    {
         question: 'How much of my home equity can I borrow?',
         answer: 'Multiply the home value by the lender’s CLTV cap and subtract all existing liens. At an illustrative 80% cap on a $500,000 home with $300,000 of existing debt, the modeled capacity is $100,000. This is not an approval.',
     },
@@ -54,9 +66,10 @@ export default function HELOCPage() {
     return (
         <div className="max-w-7xl mx-auto px-4 py-8">
             <WebApplicationSchema
-                name="HELOC Calculator 2026"
-                description="Calculate your HELOC payments, available equity, and total interest across draw and repayment periods."
+                name="HELOC & Home Equity Loan Calculator"
+                description="Calculate HELOC and home equity loan payments, available equity, and total interest across draw and repayment periods."
                 url="https://usfinnexus.com/calculators/heloc"
+                dateModified="2026-12-11"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/#calculators' }, { name: 'HELOC Calculator', item: '/calculators/heloc' }]} />
             <HELOCClient />

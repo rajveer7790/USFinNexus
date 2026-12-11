@@ -1,3 +1,4 @@
+import CalculatorFAQ from '@/components/CalculatorFAQ';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Target, MapPin, Building, HeartHandshake, ShieldCheck, Landmark, Calculator } from 'lucide-react';
@@ -8,8 +9,8 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = {
-    title: "First-Time Homebuyer Programs 2026",
-    description: 'Stop letting high interest rates lock you out of the housing market. Discover the top 2026 first-time home buyer programs, including USDA zero-down loans and the Good Neighbor Next Door grant.',
+    title: "First-Time Home Buyer Guide 2026: Loans, Grants & Steps",
+    description: 'A step-by-step 2026 guide for first-time home buyers: FHA, VA and USDA zero-down loans, Good Neighbor Next Door and how to qualify for each.',
 
     alternates: { canonical: 'https://usfinnexus.com/blog/first-time-homebuyer-programs-grants-2026' },
     openGraph: {
@@ -25,11 +26,7 @@ export const metadata: Metadata = {
 export default function BlogPost() {
     return (
         <>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [
-    { '@type': 'Question', name: 'What is the Fannie Mae HomeReady program?', acceptedAnswer: { '@type': 'Answer', text: 'HomeReady is a specialized conventional mortgage program designed for low-to-moderate-income buyers. It allows you to buy a house with just a 3% down payment, offers reduced Private Mortgage Insurance (PMI) costs, and even lets you use rental income from a basement apartment to help you qualify for the loan.' } },
-    { '@type': 'Question', name: 'Can I really buy a house with 0% down?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. If you buy a house in an eligible rural or suburban area, the USDA (US Department of Agriculture) offers a 100% financing loan. You do not have to put a single dollar down. Additionally, VA loans offer 0% down mortgages to active military and veterans in any location.' } },
-    { '@type': 'Question', name: 'What is the Good Neighbor Next Door program?', acceptedAnswer: { '@type': 'Answer', text: 'It is a massive federal grant program for teachers, law enforcement, firefighters, and EMTs. If you purchase a government-owned revitalization home in a specific designated area, HUD will instantly give you a 50% discount on the purchase price. If the house is listed at $200,000, you only pay $100,000.' } },
-] }) }} />
+        
         <ArticleSchema
             title="First-Time Home Buyer Programs 2026: Grants, Loans, & Loopholes"
             description="Stop letting high interest rates lock you out of the housing market. Discover the top 2026 first-time home buyer programs, including USDA zero-down loans."
@@ -168,6 +165,20 @@ export default function BlogPost() {
                 <AuthorBio author={USFinNexusEditorialTeam} updatedDate="May 26, 2026" />
             </div>
             </article>
+                <CalculatorFAQ title="Frequently asked questions" faqs={[
+                    {
+                        "question": "What is the Fannie Mae HomeReady program?",
+                        "answer": "HomeReady is a specialized conventional mortgage program designed for low-to-moderate-income buyers. It allows you to buy a house with just a 3% down payment, offers reduced Private Mortgage Insurance (PMI) costs, and even lets you use rental income from a basement apartment to help you qualify for the loan."
+                    },
+                    {
+                        "question": "Can I really buy a house with 0% down?",
+                        "answer": "Yes. If you buy a house in an eligible rural or suburban area, the USDA (US Department of Agriculture) offers a 100% financing loan. You do not have to put a single dollar down. Additionally, VA loans offer 0% down mortgages to active military and veterans in any location."
+                    },
+                    {
+                        "question": "What is the Good Neighbor Next Door program?",
+                        "answer": "It is a massive federal grant program for teachers, law enforcement, firefighters, and EMTs. If you purchase a government-owned revitalization home in a specific designated area, HUD will instantly give you a 50% discount on the purchase price. If the house is listed at $200,000, you only pay $100,000."
+                    }
+                ]} />
         </div>
         <RelatedCalculators exclude={['/calculators/mortgage']} limit={4} title="Related Calculators" />
         <RelatedArticles currentSlug="first-time-home-buyer-programs-2026" category="Home Buying" />

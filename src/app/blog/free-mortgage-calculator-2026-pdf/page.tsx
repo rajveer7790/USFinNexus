@@ -1,3 +1,4 @@
+import CalculatorFAQ from '@/components/CalculatorFAQ';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Target, Calculator, FileText, Download, ShieldCheck, Landmark, Printer } from 'lucide-react';
@@ -25,11 +26,7 @@ export const metadata: Metadata = {
 export default function BlogPost() {
     return (
         <>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [
-    { '@type': 'Question', name: 'Why should I print an amortization schedule?', acceptedAnswer: { '@type': 'Answer', text: 'An amortization schedule provides a transparent, month-by-month breakdown of exactly how much of your mortgage payment is going toward the principal balance versus how much is instantly evaporating into interest. Printing the PDF allows you to physically audit your lender\'s math and track your equity growth over 30 years.' } },
-    { '@type': 'Question', name: 'What is PITI in a mortgage calculator?', acceptedAnswer: { '@type': 'Answer', text: 'PITI stands for Principal, Interest, Taxes, and Insurance. A low-quality mortgage calculator only calculates Principal and Interest. A high-quality tool requires you to input local property taxes and homeowners insurance to give you the true, accurate monthly payment you will actually owe the bank.' } },
-    { '@type': 'Question', name: 'Can a mortgage calculator show me how to pay off my loan early?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. By using the "Extra Payments" feature on our mortgage calculator, you can instantly see how adding an extra $100 to your monthly payment mathematically shaves years off your loan term and saves you tens of thousands of dollars in total interest.' } },
-] }) }} />
+        
         <ArticleSchema
             title="Free Mortgage Calculator 2026: Print Your Amortization PDF"
             description="Do not trust the bank's math. Use our free mortgage calculator to generate a printable PDF amortization schedule and see exactly where your money goes."
@@ -176,6 +173,20 @@ export default function BlogPost() {
                 <AuthorBio author={USFinNexusEditorialTeam} updatedDate="May 26, 2026" />
             </div>
             </article>
+                <CalculatorFAQ title="Frequently asked questions" faqs={[
+                    {
+                        "question": "Why should I print an amortization schedule?",
+                        "answer": "An amortization schedule provides a transparent, month-by-month breakdown of exactly how much of your mortgage payment is going toward the principal balance versus how much is instantly evaporating into interest. Printing the PDF allows you to physically audit your lender's math and track your equity growth over 30 years."
+                    },
+                    {
+                        "question": "What is PITI in a mortgage calculator?",
+                        "answer": "PITI stands for Principal, Interest, Taxes, and Insurance. A low-quality mortgage calculator only calculates Principal and Interest. A high-quality tool requires you to input local property taxes and homeowners insurance to give you the true, accurate monthly payment you will actually owe the bank."
+                    },
+                    {
+                        "question": "Can a mortgage calculator show me how to pay off my loan early?",
+                        "answer": "Yes. By using the \"Extra Payments\" feature on our mortgage calculator, you can instantly see how adding an extra $100 to your monthly payment mathematically shaves years off your loan term and saves you tens of thousands of dollars in total interest."
+                    }
+                ]} />
         </div>
         <RelatedCalculators exclude={['/calculators/mortgage']} limit={4} title="Related Calculators" />
         <RelatedArticles currentSlug="free-mortgage-calculator-2026-pdf" category="Tools" />
