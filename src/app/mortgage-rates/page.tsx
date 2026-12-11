@@ -8,13 +8,13 @@ import { calcMonthlyPI } from '@/lib/formulas';
 const SOURCE_DATE = PMMS.label;
 
 export const metadata: Metadata = {
-    title: 'Current Mortgage Rates Today: Freddie Mac 30- & 15-Year',
-    description: 'Latest Freddie Mac weekly averages for 30-year and 15-year fixed mortgages, with monthly principal and interest by loan amount and the survey date shown.',
+    title: 'Current U.S. Mortgage Rates | Freddie Mac Weekly Averages',
+    description: 'See Freddie Mac’s weekly 30- and 15-year U.S. mortgage averages, the survey date and sample payments by loan amount. Compare the figures with your own quote.',
     alternates: { canonical: '/mortgage-rates' },
     openGraph: {
         type: 'article',
         url: 'https://usfinnexus.com/mortgage-rates',
-        title: 'Current Mortgage Rates Today: Freddie Mac 30- & 15-Year',
+        title: 'Current U.S. Mortgage Rates | Freddie Mac Weekly Averages',
         description: 'Freddie Mac PMMS weekly averages, methodology and calculator links.',
     images: [DEFAULT_SOCIAL_IMAGE],},
 };
@@ -54,6 +54,8 @@ export default function MortgageRatesPage() {
                     See the <a href="https://www.freddiemac.com/pmms" target="_blank" rel="noopener noreferrer">Freddie Mac Primary Mortgage Market Survey</a> for the latest weekly release; this page reflects the source-dated weekly data available when reviewed.
                 </p>
 
+                <h2>What the December 10 change means for a $400,000 loan</h2>
+                <p>The <a href="https://www.freddiemac.com/pmms/pmms_archives">Freddie Mac archive</a> shows that the 30-year average rose from 7.21% on December 3 to 7.23% on December 10. On the same $400,000 30-year loan, that changes monthly principal and interest from ${Math.round(calcMonthlyPI(400000, 7.21, 30)).toLocaleString('en-US')} to ${Math.round(calcMonthlyPI(400000, 7.23, 30)).toLocaleString('en-US')}, rounded. This is a comparison of two survey rates, not a change to an existing fixed-rate loan.</p>
                 <h2>How a rate change affects a payment</h2>
                 <p>
                     A higher rate increases principal-and-interest expense for the same balance and term. Taxes, homeowners insurance, mortgage insurance and HOA fees must be added separately. Use the <Link href="/calculators/mortgage">mortgage calculator</Link> to test a quoted rate and the <Link href="/calculators/affordability">affordability calculator</Link> to keep debt and cash assumptions visible.

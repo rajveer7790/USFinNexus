@@ -12,12 +12,12 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: 'FHA Loan Calculator 2027: MIP, Payment & $556,010 Limit',
-    description: 'Estimate an FHA payment with 1.75% upfront MIP and annual MIP. Check 2027 HUD limits ($556,010 floor, $1,283,100 ceiling) and 3.5% vs 10% down.',
+    title: 'FHA Loan Calculator with Taxes, Insurance & MIP',
+    description: 'Estimate your FHA monthly payment with taxes, homeowners insurance and FHA mortgage insurance. Compare down payments and check your 2027 county loan limit.',
 
     openGraph: {
         type: 'website',
-        title: 'FHA Loan Calculator 2027: MIP, Payment & $556,010 Limit',
+        title: 'FHA Loan Calculator with Taxes, Insurance & MIP',
         description: 'Estimate upfront and annual FHA mortgage insurance with payment, tax and insurance breakdowns.',
         url: 'https://usfinnexus.com/calculators/fha',
         images: [{ url: 'https://usfinnexus.com/images/home-hero-v2.png', width: 1200, height: 630, alt: 'FHA Loan Calculator with Mortgage Insurance - USFinNexus' }],
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     alternates: { canonical: 'https://usfinnexus.com/calculators/fha' },
     twitter: {
         card: 'summary_large_image',
-        title: 'FHA Loan Calculator 2027: MIP, Payment & $556,010 Limit',
+        title: 'FHA Loan Calculator with Taxes, Insurance & MIP',
         description: 'Estimated FHA payment with upfront and annual MIP. 3.5% down options. Free FHA mortgage calculator.',
         images: ['https://usfinnexus.com/icon-512.png'],
     },

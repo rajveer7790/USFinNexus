@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { auditDiscovery } from './discovery-audit.mjs';
+import { auditSitemapFiles } from './sitemap-audit.mjs';
 
 const outDir = path.resolve('out');
 if (!fs.existsSync(outDir)) {
@@ -73,6 +74,7 @@ const findings = {
   invalidApplicationSchema: [],
   duplicateFaqSchema: [],
   sitemapBadUrls: [],
+  sitemapFileIssues: [],
   sitemapCanonicalMismatches: [],
   sitemapNoindex: [],
   discoveryIssues: [],
@@ -217,6 +219,11 @@ if (fs.existsSync(sitemapPath)) {
   }
 }
 
+findings.sitemapFileIssues = auditSitemapFiles(file => {
+  const full = path.join(outDir, file);
+  return fs.existsSync(full) ? fs.readFileSync(full, 'utf8') : undefined;
+});
+
 findings.discoveryIssues = auditDiscovery(file => {
   const full = path.join(outDir, file);
   return fs.existsSync(full) ? fs.readFileSync(full, 'utf8') : undefined;
@@ -294,7 +301,7 @@ if (baselineArg) {
 fs.mkdirSync('reports', { recursive: true });
 fs.writeFileSync('reports/seo-audit.json', `${JSON.stringify({ counts, findings, ...(baseline ? { baseline } : {}) }, null, 2)}\n`);
 console.log(JSON.stringify(counts, null, 2));
-const blocking = ['emptyHtml', 'missingTitle', 'missingDescription', 'h1NotOne', 'missingCanonical', 'canonicalMismatch', 'duplicateH1Title', 'brokenInternalLinks', 'brokenInternalImages', 'invalidApplicationSchema', 'duplicateFaqSchema', 'sitemapBadUrls', 'sitemapCanonicalMismatches', 'sitemapNoindex', 'discoveryIssues', 'notFoundRobotsIssues', 'redirectedInternalLinks', 'missingPriorityLinks', 'depthOver3', 'missingHstsRule'];
+const blocking = ['emptyHtml', 'missingTitle', 'missingDescription', 'h1NotOne', 'missingCanonical', 'canonicalMismatch', 'duplicateH1Title', 'brokenInternalLinks', 'brokenInternalImages', 'invalidApplicationSchema', 'duplicateFaqSchema', 'sitemapBadUrls', 'sitemapFileIssues', 'sitemapCanonicalMismatches', 'sitemapNoindex', 'discoveryIssues', 'notFoundRobotsIssues', 'redirectedInternalLinks', 'missingPriorityLinks', 'depthOver3', 'missingHstsRule'];
 if (baseline) blocking.push('titleLikelyClipped', 'missingOpenGraphImage', 'brokenOpenGraphImages', 'thinBody', 'missingSourceLink');
 const blockingFindings = baseline ? baseline.newFindings : findings;
 if (blocking.some((key) => blockingFindings[key]?.length)) process.exitCode = 1;

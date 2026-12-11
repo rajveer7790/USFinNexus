@@ -15,19 +15,19 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: 'Mortgage Calculator 2027: PITI, PMI & $855,400 Loan Limit',
-    description: 'Estimate a 2027 monthly mortgage payment with principal, interest, taxes, insurance, PMI and HOA, then check the $855,400 conforming limit. No login.',
+    title: 'Mortgage Calculator with Taxes, Insurance & PMI',
+    description: 'Estimate your monthly mortgage payment with taxes, insurance, PMI and HOA fees. Adjust your down payment, compare loan terms and see your payoff schedule.',
     alternates: { canonical: '/calculators/mortgage' },
     openGraph: {
         type: 'website',
-        title: 'Mortgage Calculator 2027: PITI, PMI & $855,400 Loan Limit',
+        title: 'Mortgage Calculator with Taxes, Insurance & PMI',
         description: 'Estimate monthly mortgage payments including principal, interest, taxes, insurance, PMI and HOA fees.',
         url: 'https://usfinnexus.com/calculators/mortgage',
         images: [{ url: 'https://usfinnexus.com/icon-512.png', width: 512, height: 512, alt: 'USFinNexus Mortgage Calculator' }],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Mortgage Calculator 2027: PITI, PMI & $855,400 Loan Limit',
+        title: 'Mortgage Calculator with Taxes, Insurance & PMI',
         description: 'Estimate monthly mortgage payments and view an amortization schedule.',
         images: ['https://usfinnexus.com/icon-512.png'],
     },
