@@ -84,8 +84,22 @@ const guides = {
 
 export type MortgageSupportGuideSlug = keyof typeof guides;
 
+// Keep meta descriptions within ~160 characters by cutting the intro at a sentence or word boundary.
+function metaDescription(intro: string, max = 160) {
+  if (intro.length <= max) return intro;
+  const sentences = intro.match(/[^.!?]+[.!?]+/g) ?? [];
+  let out = '';
+  for (const sentence of sentences) {
+    if ((out + sentence).trim().length > max) break;
+    out += sentence;
+  }
+  if (out.trim().length >= 70) return out.trim();
+  const cut = intro.slice(0, max - 1);
+  return cut.slice(0, cut.lastIndexOf(' ')).replace(/[,;:]$/, '') + '…';
+}
+
 export function supportGuideMetadata(slug: MortgageSupportGuideSlug) {
-  const guide = guides[slug];
+  const guide = { ...guides[slug], intro: metaDescription(guides[slug].intro) };
   const url = `https://usfinnexus.com/blog/${slug}`;
   return { title: guide.title, description: guide.intro, alternates: { canonical: url }, openGraph: { type: 'article' as const, title: guide.title, description: guide.intro, url, siteName: 'USFinNexus', publishedTime: '2026-08-09', modifiedTime: '2026-08-09', images: [{ url: 'https://usfinnexus.com/images/home-hero-v2.png', width: 1200, height: 630, alt: `${guide.title} — USFinNexus` }] }, twitter: { card: 'summary_large_image' as const, title: guide.title, description: guide.intro, images: ['https://usfinnexus.com/images/home-hero-v2.png'] } };
 }

@@ -18,7 +18,7 @@ const faqs = [
 
 export const metadata: Metadata = {
     title: 'California Closing Cost Calculator 2026: Buyer & Seller Fees',
-    description: 'Estimate California closing costs by separating lender, title, escrow, recording, prepaid and credit items. Compare your calculator estimate with the official Loan Estimate and Closing Disclosure.',
+    description: 'Estimate California closing costs by lender, title, escrow, recording and prepaid items, then check them against your Loan Estimate and Closing Disclosure.',
     alternates: { canonical: URL },
     openGraph: { type: 'article', title: 'California Closing Cost Calculator 2026: Buyer & Seller Fees', description: 'A practical California closing-cost checklist linked to official CFPB disclosure forms and calculators.', url: URL, publishedTime: '2026-09-09', modifiedTime: '2026-12-06', images: [DEFAULT_SOCIAL_IMAGE],},
     twitter: { card: 'summary_large_image', title: 'California Closing Cost Calculator 2026', description: 'Break down buyer, seller and refinance closing costs before signing.' },

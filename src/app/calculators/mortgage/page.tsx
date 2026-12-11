@@ -15,19 +15,19 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: 'Mortgage Calculator 2027: PITI, PMI & $855,400 Loan Limit',
-    description: 'Estimate a 2027 monthly mortgage payment with principal, interest, taxes, insurance, PMI and HOA, then check the $855,400 conforming limit. No login.',
+    title: 'Mortgage Calculator: Monthly Payment with Taxes, PMI & HOA',
+    description: 'Free mortgage calculator: see your monthly payment with property tax, insurance, PMI and HOA, plus a full amortization schedule. No sign-up, nothing stored.',
     alternates: { canonical: '/calculators/mortgage' },
     openGraph: {
         type: 'website',
-        title: 'Mortgage Calculator 2027: PITI, PMI & $855,400 Loan Limit',
+        title: 'Mortgage Calculator: Monthly Payment with Taxes, PMI & HOA',
         description: 'Estimate monthly mortgage payments including principal, interest, taxes, insurance, PMI and HOA fees.',
         url: 'https://usfinnexus.com/calculators/mortgage',
         images: [{ url: 'https://usfinnexus.com/icon-512.png', width: 512, height: 512, alt: 'USFinNexus Mortgage Calculator' }],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Mortgage Calculator 2027: PITI, PMI & $855,400 Loan Limit',
+        title: 'Mortgage Calculator: Monthly Payment with Taxes, PMI & HOA',
         description: 'Estimate monthly mortgage payments and view an amortization schedule.',
         images: ['https://usfinnexus.com/icon-512.png'],
     },
@@ -55,8 +55,8 @@ const MORTGAGE_FAQS = [
         answer: 'For one-unit properties, the FHFA baseline is $832,750 in 2026 and $855,400 in 2027. The standard high-cost ceilings are $1,249,125 and $1,283,100, respectively. Check the applicable county limit and any special-area rules.',
     },
     {
-        question: 'What are the 2026 and 2027 FHA one-unit loan limits?',
-        answer: 'The one-unit floor and standard high-cost ceiling are $541,287 and $1,249,125 in 2026, and $556,010 and $1,283,100 for FHA case numbers assigned on or after January 1, 2027. Check the county and unit count, including any special-area rules.',
+        question: 'What is the monthly payment on a $400,000 mortgage?',
+        answer: 'At 7.23%, Freddie Mac\'s 30-year average for December 10, 2026, principal and interest on a $400,000, 30-year fixed loan is about $2,723 a month. On a 15-year loan at the 6.51% average it is about $3,487. Property tax, homeowners insurance, PMI and HOA dues come on top.',
     },
 ];
 
@@ -67,15 +67,15 @@ export default function MortgagePage() {
                 name="Mortgage Calculator"
                 description="Estimate your monthly mortgage payment with principal, interest, taxes, insurance, PMI and HOA fees."
                 url="https://usfinnexus.com/calculators/mortgage"
-                dateModified="2026-12-10"
+                dateModified="2026-12-11"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/calculators' }, { name: 'Mortgage Calculator', item: '/calculators/mortgage' }]} />
-            <p className="text-xs text-gray-500 mt-1 mb-4">Loan-limit guidance checked December 10, 2026</p>
+            <p className="text-xs text-gray-500 mt-1 mb-4">Rates and loan limits checked December 11, 2026</p>
             <MortgageCalculatorClient heading="Mortgage Calculator with Taxes, Insurance and PMI" />
-            <p className="mx-auto my-4 max-w-4xl text-sm">This calculator estimates payments. It does not determine loan eligibility. See the <Link className="underline" href="/blog/2027-conforming-loan-limits">2027 conforming loan limits</Link> and <Link className="underline" href="/blog/fha-loan-limits-2027">2027 FHA loan limits</Link>, then confirm the applicable limit with your lender.</p>
+            <p className="mx-auto my-4 max-w-4xl text-sm">This calculator estimates payments. It does not determine loan eligibility. See the <Link className="underline" href="/blog/2027-conforming-loan-limits">2027 conforming loan limits</Link> and <Link className="underline" href="/blog/fha-loan-limits-2027">2027 FHA loan limits</Link>, then confirm the applicable limit with your lender. For a loan with 3.5% down and FHA mortgage insurance, use the <Link className="underline" href="/calculators/fha">FHA mortgage calculator</Link>.</p>
             <section className="prose prose-slate mx-auto my-8 max-w-4xl" aria-labelledby="mortgage-formula">
                 <h2 id="mortgage-formula">Mortgage payment formula and 2027 loan limits</h2>
-                <p>The principal-and-interest payment is <strong>M = P × r(1 + r)<sup>n</sup> ÷ [(1 + r)<sup>n</sup> − 1]</strong>, where P is the loan amount, r the monthly rate (annual rate ÷ 12) and n the number of payments. A $400,000, 30-year loan at 7.21% (Freddie Mac&apos;s December 3, 2026 average) works out to about <strong>$2,718 a month</strong> before taxes, insurance, PMI and HOA dues.</p>
+                <p>The principal-and-interest payment is <strong>M = P × r(1 + r)<sup>n</sup> ÷ [(1 + r)<sup>n</sup> − 1]</strong>, where P is the loan amount, r the monthly rate (annual rate ÷ 12) and n the number of payments. A $400,000, 30-year loan at 7.23% (Freddie Mac&apos;s December 10, 2026 average) works out to about <strong>$2,723 a month</strong> before taxes, insurance, PMI and HOA dues.</p>
                 <div className="overflow-x-auto"><table><caption>One-unit loan limits; the 2027 figures apply to loans delivered or endorsed in 2027</caption><thead><tr><th scope="col">Limit</th><th scope="col">2026</th><th scope="col">2027</th></tr></thead><tbody>
                     <tr><td>Conforming baseline (FHFA)</td><td>$832,750</td><td>$855,400</td></tr>
                     <tr><td>Conforming high-cost ceiling</td><td>$1,249,125</td><td>$1,283,100</td></tr>

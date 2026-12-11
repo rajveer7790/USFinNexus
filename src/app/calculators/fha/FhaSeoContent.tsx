@@ -7,11 +7,13 @@ const faqs = [
  { question: 'Does FHA MIP stop at 20% equity?', answer: 'For standard case numbers assigned on or after June 3, 2013, annual MIP generally lasts 11 years at original LTV of 90% or less, or the mortgage term above 90%. Later appreciation does not create conventional PMI cancellation rights. Older loans can differ.' },
  { question: 'Can I finance FHA upfront MIP?', answer: 'Yes. The calculator initially finances the 1.75% upfront premium. Switch off financing to compare paying it at closing with the lower financed balance.' },
  { question: 'Does a 580 credit score guarantee FHA approval?', answer: 'No. FHA permits maximum financing at a decision credit score of 580 or higher, but lenders may apply stricter requirements. Income, debts, appraisal and property eligibility also affect approval.' },
+ { question: 'What are the FHA loan limits for 2027?', answer: 'For FHA case numbers assigned on or after January 1, 2027, HUD sets the one-unit limit at $556,010 in lower-cost counties and $1,283,100 in high-cost counties. Your county limit applies, so check it before you shop.' },
+ { question: 'What debt-to-income ratio does FHA allow?', answer: 'HUD\'s manual-underwriting benchmarks are 31% for housing costs and 43% for total debts. With documented compensating factors such as cash reserves or minimal payment shock, HUD allows higher ratios, up to 40% and 50%. Automated approvals can differ.' },
  { question: 'Is MIP the same as homeowners insurance?', answer: 'No. MIP protects the lender against default. Homeowners insurance protects the property against covered losses. Both can appear in the monthly payment alongside property taxes.' },
 ];
 export default function FhaSeoContent() {
  return <><article className="prose prose-slate mx-auto max-w-3xl py-8">
- <p className="text-sm">Reviewed <time dateTime="2026-11-17">November 17, 2026</time> · USFinNexus Editorial Team · <Link href="/methodology">Methodology</Link></p>
+ <p className="text-sm">Reviewed <time dateTime="2026-12-11">December 11, 2026</time> · USFinNexus Editorial Team · <Link href="/methodology">Methodology</Link></p>
  <h2 id="fha-mortgage-insurance">FHA mortgage insurance calculator: upfront and monthly MIP</h2>
  <p><strong>Quick answer:</strong> Standard FHA purchase financing includes a 1.75% upfront mortgage insurance premium plus annual MIP collected monthly. A base loan of $726,200 or less, a term over 15 years and original LTV above 95% generally uses a 0.55% annual rate. Loan size, original LTV and term change that rate; 0.55% is not universal.</p>
  <p>Use the FHA loan calculator above to estimate principal and interest, mortgage insurance, property taxes and homeowners insurance together. Enter a lender quote rather than treating the illustrative interest-rate default as today's average. This is a purchase-loan planning tool, not a credit approval or official FHA premium invoice.</p>

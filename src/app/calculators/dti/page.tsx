@@ -45,7 +45,11 @@ const DTI_FAQS = [
     },
     {
         question: 'What is a good DTI ratio?',
-        answer: 'There is no single ratio that guarantees approval or financial health. Lower DTI generally provides more room in a budget, while mortgage qualification depends on the loan program, housing payment, credit, assets, income documentation and lender underwriting.',
+        answer: 'For a mortgage, 36% or less of gross income going to all debts is a comfortable target, and many lenders approve up to 43% to 50%. A St. Louis Fed analysis published in June 2026 found mortgage denial rates stayed around 8% to 10% for DTIs between 20% and 50%, then jumped above 50%. No single ratio guarantees approval.',
+    },
+    {
+        question: 'What is the maximum DTI for a mortgage?',
+        answer: 'It depends on the loan. Fannie Mae allows up to 50% through its Desktop Underwriter system, and 36% (45% with strong credit and reserves) for manually underwritten loans. FHA uses 31% housing and 43% total as manual benchmarks, and allows higher ratios with compensating factors. VA uses 41% as a guide alongside residual income.',
     },
     {
         question: 'What debt should I include in this calculator?',
@@ -64,10 +68,10 @@ export default function DtiPage() {
                 name="Debt-to-Income Ratio Calculator"
                 description="Calculate recurring monthly debt as a percentage of gross monthly income."
                 url="https://usfinnexus.com/calculators/dti"
-                dateModified="2026-12-10"
+                dateModified="2026-12-11"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/calculators' }, { name: 'Debt-to-Income Ratio Calculator', item: '/calculators/dti' }]} />
-            <p className="text-xs text-gray-500 mt-1 mb-4">Reviewed August 9, 2026 &middot; Current CFPB General Qualified Mortgage rule reflected</p>
+            <p className="text-xs text-gray-500 mt-1 mb-4">Reviewed December 11, 2026 &middot; Fannie Mae, FHA and CFPB rules checked</p>
             <div className="pt-8"><DtiClient /></div>
             <CalculatorGuide slug="dti" />
             <SemrushIntentSection slug="dti" />

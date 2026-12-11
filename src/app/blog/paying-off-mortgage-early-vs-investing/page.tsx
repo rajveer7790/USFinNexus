@@ -1,3 +1,4 @@
+import CalculatorFAQ from '@/components/CalculatorFAQ';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Target, TrendingUp, Calculator, AlertTriangle, Home, DollarSign, Activity } from 'lucide-react';
@@ -25,11 +26,7 @@ export const metadata: Metadata = {
 export default function BlogPost() {
     return (
         <>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [
-    { '@type': 'Question', name: 'Should I pay off my 3% mortgage early?', acceptedAnswer: { '@type': 'Answer', text: 'Mathematically, absolutely not. If you have a 3% mortgage from 2021, that debt is incredibly cheap. If you take $50,000 and pay down the mortgage, you are locking in a 3% return. If you put that same $50,000 into a basic High-Yield Savings Account, you can earn 5% completely risk-free, netting a 2% profit just by holding the cash.' } },
-    { '@type': 'Question', name: 'Should I pay off a 7.5% mortgage early?', acceptedAnswer: { '@type': 'Answer', text: 'Yes, this changes the math entirely. A guaranteed 7.5% return (by paying off the debt) is incredibly powerful. While the stock market might average 10% over decades, it is volatile in the short term. Paying down 7.5% debt is one of the best risk-free financial returns available in 2026.' } },
-    { '@type': 'Question', name: 'How does inflation affect my mortgage?', acceptedAnswer: { '@type': 'Answer', text: 'Inflation is actually a massive benefit to homeowners with fixed-rate mortgages. While the cost of groceries and cars goes up, your mortgage payment stays exactly the same for 30 years. You are paying off a 2026 debt using 2046 dollars, which will be worth significantly less, essentially allowing inflation to eat your debt for you.' } },
-] }) }} />
+        
         <ArticleSchema
             title="Paying Off Your Mortgage Early vs. Investing: The 2026 Math"
             description="Should you send an extra $500 a month to the bank to pay off your house early? Learn the exact mathematical formula to decide between debt payoff and investing."
@@ -147,6 +144,20 @@ export default function BlogPost() {
                 <AuthorBio author={USFinNexusEditorialTeam} updatedDate="May 26, 2026" />
             </div>
             </article>
+                <CalculatorFAQ title="Frequently asked questions" faqs={[
+                    {
+                        "question": "Should I pay off my 3% mortgage early?",
+                        "answer": "Mathematically, absolutely not. If you have a 3% mortgage from 2021, that debt is incredibly cheap. If you take $50,000 and pay down the mortgage, you are locking in a 3% return. If you put that same $50,000 into a basic High-Yield Savings Account, you can earn 5% completely risk-free, netting a 2% profit just by holding the cash."
+                    },
+                    {
+                        "question": "Should I pay off a 7.5% mortgage early?",
+                        "answer": "Yes, this changes the math entirely. A guaranteed 7.5% return (by paying off the debt) is incredibly powerful. While the stock market might average 10% over decades, it is volatile in the short term. Paying down 7.5% debt is one of the best risk-free financial returns available in 2026."
+                    },
+                    {
+                        "question": "How does inflation affect my mortgage?",
+                        "answer": "Inflation is actually a massive benefit to homeowners with fixed-rate mortgages. While the cost of groceries and cars goes up, your mortgage payment stays exactly the same for 30 years. You are paying off a 2026 debt using 2046 dollars, which will be worth significantly less, essentially allowing inflation to eat your debt for you."
+                    }
+                ]} />
         </div>
         <RelatedCalculators exclude={['/calculators/mortgage']} limit={4} title="Related Calculators" />
         <RelatedArticles currentSlug="paying-off-mortgage-early-vs-investing" category="Financial Strategy" />

@@ -1,3 +1,4 @@
+import CalculatorFAQ from '@/components/CalculatorFAQ';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Calculator, Home, PiggyBank, AlertTriangle, CheckCircle, TrendingUp } from 'lucide-react';
@@ -31,16 +32,7 @@ export const metadata: Metadata = {
 export default function HowMuchHouseBlog() {
     return (
         <>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
-            '@context': 'https://schema.org',
-            '@type': 'FAQPage',
-            mainEntity: [
-                { '@type': 'Question', name: 'What is the 28/36 rule for housing affordability?', acceptedAnswer: { '@type': 'Answer', text: 'The 28/36 rule is a financial guideline stating that a household should spend a maximum of 28% of its gross monthly income on total housing expenses, and no more than 36% on total debt service, including housing and other debt like car loans and credit cards.' } },
-                { '@type': 'Question', name: 'How do 2026 mortgage rates affect how much house I can afford?', acceptedAnswer: { '@type': 'Answer', text: 'Interest rates directly impact your monthly payment. For example, a 1% increase in mortgage rates can decrease your purchasing power by roughly 10%. In the volatile 2026 market, securing a good rate is just as important as the purchase price of the home.' } },
-                { '@type': 'Question', name: 'What are the hidden costs of homeownership?', acceptedAnswer: { '@type': 'Answer', text: 'Hidden costs include property taxes, homeowners insurance, HOA fees, maintenance (budget 1-2% of home value annually), and potential PMI if your down payment is less than 20%.' } },
-                { '@type': 'Question', name: 'What is Debt-to-Income (DTI) ratio?', acceptedAnswer: { '@type': 'Answer', text: 'DTI compares your total monthly debt payments to your gross monthly income. Most lenders prefer a DTI below 36%, though some programs like FHA loans may allow DTIs up to 43% or even 50% with compensating factors.' } }
-            ]
-        }) }} />
+        
 
         <ArticleSchema
             title="How Much House Can You Afford in 2026? The Real-World Guide"
@@ -328,6 +320,24 @@ export default function HowMuchHouseBlog() {
                 </div>     </div>
                 <AuthorBio author={USFinNexusEditorialTeam} updatedDate="May 16, 2026" />
             </article>
+                <CalculatorFAQ title="Frequently asked questions" faqs={[
+                    {
+                        "question": "What is the 28/36 rule for housing affordability?",
+                        "answer": "The 28/36 rule is a financial guideline stating that a household should spend a maximum of 28% of its gross monthly income on total housing expenses, and no more than 36% on total debt service, including housing and other debt like car loans and credit cards."
+                    },
+                    {
+                        "question": "How do 2026 mortgage rates affect how much house I can afford?",
+                        "answer": "Interest rates directly impact your monthly payment. For example, a 1% increase in mortgage rates can decrease your purchasing power by roughly 10%. In the volatile 2026 market, securing a good rate is just as important as the purchase price of the home."
+                    },
+                    {
+                        "question": "What are the hidden costs of homeownership?",
+                        "answer": "Hidden costs include property taxes, homeowners insurance, HOA fees, maintenance (budget 1-2% of home value annually), and potential PMI if your down payment is less than 20%."
+                    },
+                    {
+                        "question": "What is Debt-to-Income (DTI) ratio?",
+                        "answer": "DTI compares your total monthly debt payments to your gross monthly income. Most lenders prefer a DTI below 36%, though some programs like FHA loans may allow DTIs up to 43% or even 50% with compensating factors."
+                    }
+                ]} />
 
             <div className="mt-16">
                 <RelatedCalculators exclude={[]} limit={4} title="Affordability Tools" />

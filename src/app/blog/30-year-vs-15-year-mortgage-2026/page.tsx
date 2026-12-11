@@ -9,7 +9,7 @@ import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = completeEditorialMetadata({
     title: "30-Year vs 15-Year Mortgage in 2026: Which Saves You More?",
-    description: 'A 15-year mortgage saves you massive amounts of interest, but is it the smartest financial move? Compare the exact math, monthly payments, and the "invest the difference" strategy for 2026.',
+    description: '15-year vs 30-year mortgage: compare monthly payments, total interest and the invest-the-difference strategy with the exact math for 2026 rates.',
     alternates: { canonical: 'https://usfinnexus.com/blog/30-year-vs-15-year-mortgage-2026' },
     openGraph: {
         type: 'article',

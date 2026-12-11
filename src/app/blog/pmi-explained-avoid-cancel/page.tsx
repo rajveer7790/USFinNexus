@@ -1,3 +1,4 @@
+import CalculatorFAQ from '@/components/CalculatorFAQ';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { CheckCircle2, AlertTriangle, DollarSign, Info, ShieldAlert, LineChart, FileText, Landmark } from 'lucide-react';
@@ -19,12 +20,7 @@ export const metadata: Metadata = {
 export default function BlogPost() {
     return (
         <>
-            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [
-                { '@type': 'Question', name: 'How much does PMI cost per month?', acceptedAnswer: { '@type': 'Answer', text: 'PMI typically costs 0.5%–1.5% of the loan amount per year, divided into monthly payments. On a $350,000 loan, that is $145–$437/month. The exact rate depends on your credit score, LTV ratio, and loan type. Higher credit scores and lower LTVs get lower PMI rates. On average, buyers pay approximately $100–$200/month in PMI.' } },
-                { '@type': 'Question', name: 'When can I cancel PMI?', acceptedAnswer: { '@type': 'Answer', text: 'Under the Homeowners Protection Act (HPA), you can REQUEST cancellation when your loan balance reaches 80% of the original home value (based on appraised value at time of purchase). Your lender must AUTOMATICALLY cancel PMI when your balance reaches 78% of original value based on your amortization schedule. You can also request cancellation early based on an appraisal showing improved home value.' } },
-                { '@type': 'Question', name: 'What is the best way to avoid paying PMI?', acceptedAnswer: { '@type': 'Answer', text: 'The five main ways to avoid PMI: (1) Make a 20% down payment — the definitive solution; (2) Piggyback loan structure (80/10/10) — 10% down, 10% second mortgage, no PMI; (3) Lender-paid PMI — higher interest rate in exchange for no monthly PMI payment; (4) VA loan — zero PMI ever for eligible veterans; (5) Physician loans and other special programs — 0%–10% down without PMI for specific professions.' } },
-                { '@type': 'Question', name: 'Is FHA mortgage insurance the same as PMI?', acceptedAnswer: { '@type': 'Answer', text: 'No. FHA loans use a Mortgage Insurance Premium (MIP) which includes an upfront fee (1.75%) and an annual fee (typically 0.55%). Unlike conventional PMI which drops off at 80% LTV, FHA MIP lasts for the entire life of the loan if you put down less than 10%. The only way to remove it is to refinance into a conventional loan.' } }
-            ] }) }} />
+            
 
             <ArticleSchema
                 title="PMI Explained: How to Avoid, Calculate, and Cancel It | USFinNexus"
@@ -258,6 +254,24 @@ export default function BlogPost() {
                     </div>
 
                 </article>
+                <CalculatorFAQ title="Frequently asked questions" faqs={[
+                    {
+                        "question": "How much does PMI cost per month?",
+                        "answer": "PMI typically costs 0.5%–1.5% of the loan amount per year, divided into monthly payments. On a $350,000 loan, that is $145–$437/month. The exact rate depends on your credit score, LTV ratio, and loan type. Higher credit scores and lower LTVs get lower PMI rates. On average, buyers pay approximately $100–$200/month in PMI."
+                    },
+                    {
+                        "question": "When can I cancel PMI?",
+                        "answer": "Under the Homeowners Protection Act (HPA), you can REQUEST cancellation when your loan balance reaches 80% of the original home value (based on appraised value at time of purchase). Your lender must AUTOMATICALLY cancel PMI when your balance reaches 78% of original value based on your amortization schedule. You can also request cancellation early based on an appraisal showing improved home value."
+                    },
+                    {
+                        "question": "What is the best way to avoid paying PMI?",
+                        "answer": "The five main ways to avoid PMI: (1) Make a 20% down payment — the definitive solution; (2) Piggyback loan structure (80/10/10) — 10% down, 10% second mortgage, no PMI; (3) Lender-paid PMI — higher interest rate in exchange for no monthly PMI payment; (4) VA loan — zero PMI ever for eligible veterans; (5) Physician loans and other special programs — 0%–10% down without PMI for specific professions."
+                    },
+                    {
+                        "question": "Is FHA mortgage insurance the same as PMI?",
+                        "answer": "No. FHA loans use a Mortgage Insurance Premium (MIP) which includes an upfront fee (1.75%) and an annual fee (typically 0.55%). Unlike conventional PMI which drops off at 80% LTV, FHA MIP lasts for the entire life of the loan if you put down less than 10%. The only way to remove it is to refinance into a conventional loan."
+                    }
+                ]} />
 
                 <div className="mt-16">
 

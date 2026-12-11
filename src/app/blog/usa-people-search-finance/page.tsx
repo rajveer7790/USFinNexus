@@ -9,7 +9,7 @@ import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = completeEditorialMetadata({
     title: 'How to Find Unclaimed Money in the USA 2026 — Free',
-    description: 'Step-by-step guide to finding unclaimed money using free government databases. Includes forgotten 401(k) accounts, FHA mortgage refunds, uncashed tax refunds, and state unclaimed property.',
+    description: 'Find unclaimed money with free government databases: state unclaimed property, forgotten 401(k)s, FHA mortgage refunds and uncashed tax refunds.',
     alternates: { canonical: 'https://usfinnexus.com/blog/usa-people-search-finance' },
     openGraph: { type: 'article', title: 'How to Find Unclaimed Money in the USA 2026 | Free Guide', description: 'Free government databases for finding unclaimed money, forgotten 401(k)s, FHA refunds, and uncashed tax refunds.', url: 'https://usfinnexus.com/blog/usa-people-search-finance', siteName: 'USFinNexus', images: [{ url: 'https://usfinnexus.com/icon-512.png', width: 512, height: 512, alt: 'Find Unclaimed Money USA 2026' }] },
     twitter: { card: 'summary_large_image', title: 'Find Unclaimed Money in the USA 2026 | Free Guide', description: 'Check official state and federal listings for unclaimed property and retirement or refund records.', images: ['https://usfinnexus.com/icon-512.png'] },

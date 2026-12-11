@@ -1,3 +1,4 @@
+import CalculatorFAQ from '@/components/CalculatorFAQ';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import ContextualInternalLinks from '@/components/ContextualInternalLinks';
@@ -35,38 +36,7 @@ export default function PostComponent() {
                 keywords={['reverse mortgage', 'hecm', 'senior finance', 'home equity']}
             />
 
-            <script type="application/ld+json" dangerouslySetInnerHTML={{
-                __html: JSON.stringify({
-                    "@context": "https://schema.org",
-                    "@type": "FAQPage",
-                    "mainEntity": [
-                        {
-                            "@type": "Question",
-                            "name": "What happens when you die with a reverse mortgage?",
-                            "acceptedAnswer": {
-                                "@type": "Answer",
-                                "text": "When the last surviving borrower dies, the loan becomes due. Heirs typically have 6 months to either sell the home to pay off the reverse mortgage balance, or refinance the home into their own names to keep it. If the home is sold and there is leftover equity, the heirs keep it."
-                            }
-                        },
-                        {
-                            "@type": "Question",
-                            "name": "Can I owe more than the house is worth with a reverse mortgage?",
-                            "acceptedAnswer": {
-                                "@type": "Answer",
-                                "text": "No. Government-backed HECM reverse mortgages are 'non-recourse' loans. This means that even if the housing market crashes and your loan balance grows larger than the home's value, neither you nor your heirs are personally liable for the difference. The lender absorbs the loss via FHA insurance."
-                            }
-                        },
-                        {
-                            "@type": "Question",
-                            "name": "At what age can you get a reverse mortgage?",
-                            "acceptedAnswer": {
-                                "@type": "Answer",
-                                "text": "To qualify for a standard FHA HECM reverse mortgage, you must be at least 62 years old."
-                            }
-                        }
-                    ]
-                })
-            }} />
+            
 
             <div className="max-w-4xl mx-auto px-4 py-7 sm:py-9">
                 <Breadcrumbs items={[
@@ -217,6 +187,20 @@ export default function PostComponent() {
 
                 <ContextualInternalLinks currentSlug="reverse-mortgage-hecm-explained" showBlogs showCalculators />
                 </article>
+                <CalculatorFAQ title="Frequently asked questions" faqs={[
+                    {
+                        "question": "What happens when you die with a reverse mortgage?",
+                        "answer": "When the last surviving borrower dies, the loan becomes due. Heirs typically have 6 months to either sell the home to pay off the reverse mortgage balance, or refinance the home into their own names to keep it. If the home is sold and there is leftover equity, the heirs keep it."
+                    },
+                    {
+                        "question": "Can I owe more than the house is worth with a reverse mortgage?",
+                        "answer": "No. Government-backed HECM reverse mortgages are 'non-recourse' loans. This means that even if the housing market crashes and your loan balance grows larger than the home's value, neither you nor your heirs are personally liable for the difference. The lender absorbs the loss via FHA insurance."
+                    },
+                    {
+                        "question": "At what age can you get a reverse mortgage?",
+                        "answer": "To qualify for a standard FHA HECM reverse mortgage, you must be at least 62 years old."
+                    }
+                ]} />
 
                 <div className="mt-16">
 

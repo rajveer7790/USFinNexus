@@ -41,7 +41,8 @@ const DEFAULT = {
     homePrice: 400000,
     downPaymentDollar: 80000,
     downPaymentPct: 20,
-    interestRate: 6.75,
+    // Start from the latest dated Freddie Mac average so the first result reflects the market.
+    interestRate: PMMS.thirtyYear as number,
     loanTerm: 30,
     zip: '',
     propertyTax: 5000,

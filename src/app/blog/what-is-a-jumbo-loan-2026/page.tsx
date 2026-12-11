@@ -1,3 +1,4 @@
+import CalculatorFAQ from '@/components/CalculatorFAQ';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Target, Landmark, ShieldCheck, DollarSign, Home, AlertCircle, Calculator } from 'lucide-react';
@@ -25,11 +26,7 @@ export const metadata: Metadata = {
 export default function BlogPost() {
     return (
         <>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [
-    { '@type': 'Question', name: 'What is a Jumbo Loan?', acceptedAnswer: { '@type': 'Answer', text: 'A Jumbo Loan (or non-conforming loan) is a massive mortgage that exceeds the legal dollar limits set by the Federal Housing Finance Agency (FHFA). Because these loans are too large for the government to insure, private banks must take on all the risk, meaning they demand massive down payments and pristine credit scores to approve you.' } },
-    { '@type': 'Question', name: 'What is the conforming loan limit in 2026?', acceptedAnswer: { '@type': 'Answer', text: 'In most parts of the United States, the 2026 baseline conforming loan limit is roughly $800,000. If you try to borrow $800,001, you cross the threshold into Jumbo territory. In extremely expensive markets (like San Francisco or New York City), the government raises the limit to roughly $1.2 million before a loan is considered Jumbo.' } },
-    { '@type': 'Question', name: 'What are the down payment requirements for a Jumbo Loan?', acceptedAnswer: { '@type': 'Answer', text: 'You cannot buy a $2 million house with 3% down. Because the bank is risking massive amounts of their own capital, Jumbo lenders typically demand a strict minimum 10% to 20% cash down payment. They will also demand to see "cash reserves," proving you have 6 to 12 months of mortgage payments sitting untouched in a savings account.' } },
-] }) }} />
+        
         <ArticleSchema
             title="What is a Jumbo Loan in 2026? Rules, Limits, and Requirements"
             description="If you want to buy a $1.5 million luxury home, standard government mortgages will not help you. Learn the strict 2026 rules for securing a Jumbo Loan."
@@ -141,6 +138,20 @@ export default function BlogPost() {
                 <AuthorBio author={USFinNexusEditorialTeam} updatedDate="May 26, 2026" />
             </div>
             </article>
+                <CalculatorFAQ title="Frequently asked questions" faqs={[
+                    {
+                        "question": "What is a Jumbo Loan?",
+                        "answer": "A Jumbo Loan (or non-conforming loan) is a massive mortgage that exceeds the legal dollar limits set by the Federal Housing Finance Agency (FHFA). Because these loans are too large for the government to insure, private banks must take on all the risk, meaning they demand massive down payments and pristine credit scores to approve you."
+                    },
+                    {
+                        "question": "What is the conforming loan limit in 2026?",
+                        "answer": "In most parts of the United States, the 2026 baseline conforming loan limit is roughly $800,000. If you try to borrow $800,001, you cross the threshold into Jumbo territory. In extremely expensive markets (like San Francisco or New York City), the government raises the limit to roughly $1.2 million before a loan is considered Jumbo."
+                    },
+                    {
+                        "question": "What are the down payment requirements for a Jumbo Loan?",
+                        "answer": "You cannot buy a $2 million house with 3% down. Because the bank is risking massive amounts of their own capital, Jumbo lenders typically demand a strict minimum 10% to 20% cash down payment. They will also demand to see \"cash reserves,\" proving you have 6 to 12 months of mortgage payments sitting untouched in a savings account."
+                    }
+                ]} />
         </div>
         <RelatedCalculators exclude={['/calculators/mortgage']} limit={4} title="Related Calculators" />
         <RelatedArticles currentSlug="what-is-a-jumbo-loan-2026" category="Luxury Real Estate" />

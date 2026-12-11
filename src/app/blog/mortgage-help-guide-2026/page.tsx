@@ -1,3 +1,4 @@
+import CalculatorFAQ from '@/components/CalculatorFAQ';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import AuthorBio, { USFinNexusEditorialTeam } from '@/components/AuthorBio';
@@ -8,7 +9,7 @@ import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = {
     title: "Mortgage Help Guide 2026: What To Do If You Can\'t Pay",
-    description: 'A comprehensive, factual guide on what to do if you are struggling to make your mortgage payments in 2026. Covers forbearance, loan modifications, hardship letters, and free HUD counseling.',
+    description: 'Struggling with mortgage payments in 2026? Learn how forbearance, loan modifications, hardship letters and free HUD-approved counseling work.',
     openGraph: {
         title: "Mortgage Help Guide 2026: What To Do If You Can\'t Pay",
         description: 'Actionable steps if you are struggling to make your mortgage payments in 2026. Forbearance, loan modification, HUD counselors, and foreclosure prevention.',
@@ -29,44 +30,7 @@ export const metadata: Metadata = {
 export default function MortgageHelpBlog() {
     return (
         <>
-            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
-                '@context': 'https://schema.org',
-                '@type': 'FAQPage',
-                mainEntity: [
-                    {
-                        '@type': 'Question',
-                        name: "What should I do if I can\'t afford my mortgage payment?",
-                        acceptedAnswer: {
-                            '@type': 'Answer',
-                            text: 'Contact your mortgage servicer immediately — before you miss a payment. Ask about "loss mitigation options." Then call a free HUD-approved housing counselor at 1-800-569-4287. Do not ignore the problem. Options include forbearance (temporary payment pause), loan modification (permanent term change), and repayment plans. The earlier you act, the more options you have.',
-                        },
-                    },
-                    {
-                        '@type': 'Question',
-                        name: 'What is mortgage forbearance and how do I request it?',
-                        acceptedAnswer: {
-                            '@type': 'Answer',
-                            text: 'Mortgage forbearance is a temporary agreement with your servicer to pause or reduce your payments during a financial hardship. It is not forgiveness — you will owe the paused amounts later. To request it, call your servicer, explain your hardship (job loss, medical emergency, natural disaster), and ask specifically for "forbearance." They may offer 3–12 months of relief. At the end, repayment options include a lump sum, repayment plan, or loan modification.',
-                        },
-                    },
-                    {
-                        '@type': 'Question',
-                        name: 'How does a loan modification affect my credit score?',
-                        acceptedAnswer: {
-                            '@type': 'Answer',
-                            text: 'A loan modification itself does not cause a credit score drop, but the missed payments that precede it will. Each missed payment typically drops your score 60–110 points depending on your starting credit profile. Once you are in a modification and making on-time payments, your score can begin recovering. A modification is far less damaging than foreclosure, which can drop your score 100–160 points and stays on your credit report for 7 years.',
-                        },
-                    },
-                    {
-                        '@type': 'Question',
-                        name: 'What is the foreclosure timeline after missing mortgage payments?',
-                        acceptedAnswer: {
-                            '@type': 'Answer',
-                            text: 'After 1 missed payment: late fee assessed (typically 3–5% of the payment), servicer begins outreach. After 2 missed payments: servicer escalates contact, credit damage begins. After 3 missed payments (90 days delinquent): servicer refers to loss mitigation department, formal default/notice of default may be filed. After 120 days delinquent: servicer may initiate foreclosure proceedings. Foreclosure timelines vary by state — judicial states like New York can take 2+ years; non-judicial states like Texas can take 4–6 months. Acting early is critical.',
-                        },
-                    },
-                ],
-            }) }} />
+            
             <ArticleSchema
                 title="Mortgage Help Guide 2026: What To Do If You Can't Pay"
                 description="Actionable steps if you are struggling to make your mortgage payments."
@@ -268,6 +232,24 @@ export default function MortgageHelpBlog() {
 
                 <AuthorBio author={USFinNexusEditorialTeam} updatedDate="May 10, 2026" />
                 </article>
+                <CalculatorFAQ title="Frequently asked questions" faqs={[
+                    {
+                        "question": "What should I do if I can't afford my mortgage payment?",
+                        "answer": "Contact your mortgage servicer immediately — before you miss a payment. Ask about \"loss mitigation options.\" Then call a free HUD-approved housing counselor at 1-800-569-4287. Do not ignore the problem. Options include forbearance (temporary payment pause), loan modification (permanent term change), and repayment plans. The earlier you act, the more options you have."
+                    },
+                    {
+                        "question": "What is mortgage forbearance and how do I request it?",
+                        "answer": "Mortgage forbearance is a temporary agreement with your servicer to pause or reduce your payments during a financial hardship. It is not forgiveness — you will owe the paused amounts later. To request it, call your servicer, explain your hardship (job loss, medical emergency, natural disaster), and ask specifically for \"forbearance.\" They may offer 3–12 months of relief. At the end, repayment options include a lump sum, repayment plan, or loan modification."
+                    },
+                    {
+                        "question": "How does a loan modification affect my credit score?",
+                        "answer": "A loan modification itself does not cause a credit score drop, but the missed payments that precede it will. Each missed payment typically drops your score 60–110 points depending on your starting credit profile. Once you are in a modification and making on-time payments, your score can begin recovering. A modification is far less damaging than foreclosure, which can drop your score 100–160 points and stays on your credit report for 7 years."
+                    },
+                    {
+                        "question": "What is the foreclosure timeline after missing mortgage payments?",
+                        "answer": "After 1 missed payment: late fee assessed (typically 3–5% of the payment), servicer begins outreach. After 2 missed payments: servicer escalates contact, credit damage begins. After 3 missed payments (90 days delinquent): servicer refers to loss mitigation department, formal default/notice of default may be filed. After 120 days delinquent: servicer may initiate foreclosure proceedings. Foreclosure timelines vary by state — judicial states like New York can take 2+ years; non-judicial states like Texas can take 4–6 months. Acting early is critical."
+                    }
+                ]} />
             </div>
             <RelatedCalculators exclude={[]} limit={4} title="Financial Planning Tools" />
             <RelatedArticles currentSlug="mortgage-help-guide-2026" category="Guides" />

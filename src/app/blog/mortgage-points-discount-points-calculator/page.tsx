@@ -1,3 +1,4 @@
+import CalculatorFAQ from '@/components/CalculatorFAQ';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Target, DollarSign, Calculator, AlertTriangle, TrendingDown, Percent, Landmark } from 'lucide-react';
@@ -25,11 +26,7 @@ export const metadata: Metadata = {
 export default function BlogPost() {
     return (
         <>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [
-    { '@type': 'Question', name: 'What are mortgage discount points?', acceptedAnswer: { '@type': 'Answer', text: 'Discount points are an upfront fee you pay directly to the lender at closing in exchange for a permanently lower interest rate. You are essentially pre-paying some of the interest in a massive lump sum to force your monthly mortgage bill down.' } },
-    { '@type': 'Question', name: 'How much does one mortgage point cost?', acceptedAnswer: { '@type': 'Answer', text: 'One mortgage point mathematically equals exactly 1.0% of your total loan amount. If you are borrowing $400,000, one point will cost you exactly $4,000 in upfront cash. Purchasing one point typically drops your interest rate by roughly 0.25%.' } },
-    { '@type': 'Question', name: 'Should I buy discount points?', acceptedAnswer: { '@type': 'Answer', text: 'It depends entirely on the "Break-Even Math." If paying $4,000 upfront saves you $50 a month on your mortgage bill, it will take you 80 months (nearly 7 years) just to break even. If you plan to sell the house or refinance before 7 years, buying the points was a terrible mathematical mistake and you lost money.' } },
-] }) }} />
+        
         <ArticleSchema
             title="Mortgage Points Explained: Should You Buy Down Your Rate in 2026?"
             description="Do not pay your lender $5,000 upfront without doing the math. Learn how to calculate the break-even point on discount points."
@@ -157,6 +154,20 @@ export default function BlogPost() {
                 <AuthorBio author={USFinNexusEditorialTeam} updatedDate="May 26, 2026" />
             </div>
             </article>
+                <CalculatorFAQ title="Frequently asked questions" faqs={[
+                    {
+                        "question": "What are mortgage discount points?",
+                        "answer": "Discount points are an upfront fee you pay directly to the lender at closing in exchange for a permanently lower interest rate. You are essentially pre-paying some of the interest in a massive lump sum to force your monthly mortgage bill down."
+                    },
+                    {
+                        "question": "How much does one mortgage point cost?",
+                        "answer": "One mortgage point mathematically equals exactly 1.0% of your total loan amount. If you are borrowing $400,000, one point will cost you exactly $4,000 in upfront cash. Purchasing one point typically drops your interest rate by roughly 0.25%."
+                    },
+                    {
+                        "question": "Should I buy discount points?",
+                        "answer": "It depends entirely on the \"Break-Even Math.\" If paying $4,000 upfront saves you $50 a month on your mortgage bill, it will take you 80 months (nearly 7 years) just to break even. If you plan to sell the house or refinance before 7 years, buying the points was a terrible mathematical mistake and you lost money."
+                    }
+                ]} />
         </div>
         <RelatedCalculators exclude={['/calculators/mortgage']} limit={4} title="Related Calculators" />
         <RelatedArticles currentSlug="mortgage-points-discount-points-calculator" category="Financing" />

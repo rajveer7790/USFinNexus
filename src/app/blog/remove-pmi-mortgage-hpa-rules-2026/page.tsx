@@ -1,3 +1,4 @@
+import CalculatorFAQ from '@/components/CalculatorFAQ';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Target, AlertTriangle, PenTool, Home, FileCheck, Scale, Calculator, DollarSign, Clock, ShieldCheck, FileText, FileSignature } from 'lucide-react';
@@ -31,12 +32,7 @@ export const metadata: Metadata = {
 export default function BlogPost() {
     return (
         <>
-            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [
-                { '@type': 'Question', name: 'What is the Homeowners Protection Act (HPA)?', acceptedAnswer: { '@type': 'Answer', text: 'The HPA is a federal law that gives homeowners the right to cancel Private Mortgage Insurance (PMI) on conventional loans once they have built sufficient equity in their property, usually 20%.' } },
-                { '@type': 'Question', name: 'When can I request PMI cancellation?', acceptedAnswer: { '@type': 'Answer', text: 'Under the HPA, you can formally request PMI cancellation when your loan balance reaches 80% of the original value of the home, provided you have a good payment history and no second mortgages.' } },
-                { '@type': 'Question', name: 'When must a lender automatically terminate PMI?', acceptedAnswer: { '@type': 'Answer', text: 'The lender is legally required to automatically terminate your PMI on the date when your principal balance is scheduled to reach 78% of the original value of the home, assuming your payments are current.' } },
-                { '@type': 'Question', name: 'Can I use a new appraisal to remove PMI?', acceptedAnswer: { '@type': 'Answer', text: 'Yes, if your home has significantly increased in value, you can usually pay for a new appraisal to prove you now have 20% equity. However, most lenders require you to have held the loan for at least two years before they will accept a new appraisal.' } }
-            ] }) }} />
+            
 
             <ArticleSchema
                 title="How to Remove PMI in 2026: The HPA Rules You Need to Know"
@@ -232,6 +228,24 @@ export default function BlogPost() {
                     </div>
 
                 </article>
+                <CalculatorFAQ title="Frequently asked questions" faqs={[
+                    {
+                        "question": "What is the Homeowners Protection Act (HPA)?",
+                        "answer": "The HPA is a federal law that gives homeowners the right to cancel Private Mortgage Insurance (PMI) on conventional loans once they have built sufficient equity in their property, usually 20%."
+                    },
+                    {
+                        "question": "When can I request PMI cancellation?",
+                        "answer": "Under the HPA, you can formally request PMI cancellation when your loan balance reaches 80% of the original value of the home, provided you have a good payment history and no second mortgages."
+                    },
+                    {
+                        "question": "When must a lender automatically terminate PMI?",
+                        "answer": "The lender is legally required to automatically terminate your PMI on the date when your principal balance is scheduled to reach 78% of the original value of the home, assuming your payments are current."
+                    },
+                    {
+                        "question": "Can I use a new appraisal to remove PMI?",
+                        "answer": "Yes, if your home has significantly increased in value, you can usually pay for a new appraisal to prove you now have 20% equity. However, most lenders require you to have held the loan for at least two years before they will accept a new appraisal."
+                    }
+                ]} />
 
                 <div className="mt-16">
 

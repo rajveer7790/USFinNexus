@@ -1,3 +1,4 @@
+import CalculatorFAQ from '@/components/CalculatorFAQ';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Target, AlertTriangle, PenTool, HandCoins, ShieldCheck, Landmark, Calculator, AlertCircle, FileText, CheckCircle, Scale, Clock, MessageSquare, ArrowRight, Percent, DollarSign } from 'lucide-react';
@@ -31,12 +32,7 @@ export const metadata: Metadata = {
 export default function BlogPost() {
     return (
         <>
-            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [
-                { '@type': 'Question', name: 'Can you actually negotiate mortgage closing costs?', acceptedAnswer: { '@type': 'Answer', text: 'Yes, absolutely. While you cannot negotiate government taxes or third-party appraisal fees, you can aggressively negotiate the "Lender Fees" (like the Origination Fee) and you can shop around for your own Title Insurance to save hundreds of dollars.' } },
-                { '@type': 'Question', name: 'What are mortgage junk fees?', acceptedAnswer: { '@type': 'Answer', text: 'Junk fees are arbitrary charges the lender adds to pad their profit margin. Look for line items on your Loan Estimate named "Application Fee," "Processing Fee," "Underwriting Fee," or "Document Preparation Fee." You can often ask the lender to waive these entirely.' } },
-                { '@type': 'Question', name: 'How do I ask a lender to waive the origination fee?', acceptedAnswer: { '@type': 'Answer', text: 'The most effective strategy is to get a Loan Estimate from a competing lender that does not charge an origination fee. Show it to your primary lender and say: "I prefer to work with you, but Lender B is waiving the $3,000 origination fee. If you can match their closing costs, I will lock my rate with you today."' } },
-                { '@type': 'Question', name: 'What are seller concessions?', acceptedAnswer: { '@type': 'Answer', text: 'Seller concessions are a negotiation tactic where you ask the person selling the house to pay a portion of your closing costs. For example, instead of offering $400,000 for a house, you might offer $410,000 but ask the seller to pay $10,000 of your closing costs.' } }
-            ] }) }} />
+            
 
             <ArticleSchema
                 title="How to Negotiate Closing Costs in 2026: Scripts & Strategies"
@@ -271,6 +267,24 @@ export default function BlogPost() {
                     </div>
 
                 </article>
+                <CalculatorFAQ title="Frequently asked questions" faqs={[
+                    {
+                        "question": "Can you actually negotiate mortgage closing costs?",
+                        "answer": "Yes, absolutely. While you cannot negotiate government taxes or third-party appraisal fees, you can aggressively negotiate the \"Lender Fees\" (like the Origination Fee) and you can shop around for your own Title Insurance to save hundreds of dollars."
+                    },
+                    {
+                        "question": "What are mortgage junk fees?",
+                        "answer": "Junk fees are arbitrary charges the lender adds to pad their profit margin. Look for line items on your Loan Estimate named \"Application Fee,\" \"Processing Fee,\" \"Underwriting Fee,\" or \"Document Preparation Fee.\" You can often ask the lender to waive these entirely."
+                    },
+                    {
+                        "question": "How do I ask a lender to waive the origination fee?",
+                        "answer": "The most effective strategy is to get a Loan Estimate from a competing lender that does not charge an origination fee. Show it to your primary lender and say: \"I prefer to work with you, but Lender B is waiving the $3,000 origination fee. If you can match their closing costs, I will lock my rate with you today.\""
+                    },
+                    {
+                        "question": "What are seller concessions?",
+                        "answer": "Seller concessions are a negotiation tactic where you ask the person selling the house to pay a portion of your closing costs. For example, instead of offering $400,000 for a house, you might offer $410,000 but ask the seller to pay $10,000 of your closing costs."
+                    }
+                ]} />
 
                 <div className="mt-16">
 

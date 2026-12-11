@@ -9,7 +9,7 @@ import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = completeEditorialMetadata({
     title: "Is 20% Down Still the Golden Standard in 2026? The PMI Myth",
-    description: 'The 20% down payment rule is outdated. Discover why the average first-time buyer in 2026 puts down just 6%, the real cost of PMI, and how waiting to save 20% can cost you thousands in lost equity.',
+    description: 'You don\'t need 20% down. First-time buyers put down a median 9% in NAR\'s 2026 buyer profile. Compare PMI costs and 3%, 3.5% and 0% down loan options.',
     alternates: { canonical: 'https://usfinnexus.com/blog/20-percent-down-payment-standard-2026' },
     openGraph: {
         type: 'article',
@@ -83,7 +83,7 @@ export default function BlogPost() {
                     </h2>
 
                     <p>
-                        According to recent data from the National Association of Realtors (NAR), the average first-time homebuyer in the United States currently puts down just <strong>6% to 8%</strong>. Even repeat buyers, who have the distinct advantage of rolling over hundreds of thousands of dollars in equity from a previous home sale, only average a 15% to 17% down payment.
+                        The National Association of Realtors&apos; 2026 Profile of Home Buyers and Sellers puts the median first-time buyer&apos;s down payment at <strong>9%</strong>. Repeat buyers, who often roll over equity from a home they sold, put down a median 19%.
                     </p>
                     <p>
                         The modern mortgage landscape is built around low-down-payment options, backed heavily by federal programs and government-sponsored enterprises (Fannie Mae and Freddie Mac) designed to stimulate homeownership. Here are the actual minimums you need to buy a house today:

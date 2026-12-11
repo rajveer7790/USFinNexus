@@ -21,19 +21,19 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: 'Auto Loan Calculator 2027: Payment with Tax & Trade-In',
-    description: 'Estimate a car payment with sales tax, trade-in value and loan payoff (negative equity), then check the up-to-$10,000 car loan interest deduction rules.',
+    title: 'Auto Loan Calculator: Monthly Car Payment with Tax & Trade-In',
+    description: 'Calculate a monthly car payment with sales tax, trade-in and negative equity. Average rates were 6.36% new and 11.16% used in Q3 2026 (Experian). No sign-up.',
     alternates: { canonical: '/calculators/auto-loan' },
     openGraph: {
         type: 'website',
-        title: 'Auto Loan Calculator 2027: Payment with Tax & Trade-In',
+        title: 'Auto Loan Calculator: Monthly Car Payment with Tax & Trade-In',
         description: 'Estimate monthly car payments, total interest and amortization from your own auto-loan assumptions.',
         url: 'https://usfinnexus.com/calculators/auto-loan',
         images: [{ url: 'https://usfinnexus.com/images/og/auto-loan.webp', width: 1200, height: 630, alt: 'Auto Loan Calculator' }],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Auto Loan Calculator 2027: Payment with Tax & Trade-In',
+        title: 'Auto Loan Calculator: Monthly Car Payment with Tax & Trade-In',
         description: 'Estimate a monthly car payment and total interest.',
         images: ['https://usfinnexus.com/images/og/auto-loan.webp'],
     },
@@ -43,6 +43,14 @@ const AUTO_LOAN_FAQS = [
     {
         question: 'How is a monthly car payment calculated?',
         answer: 'For a standard amortizing auto loan, the payment depends on the amount financed, interest rate and number of monthly payments. Taxes, registration, dealer charges, trade-in treatment and rebates can change the amount financed and vary by state and transaction.',
+    },
+    {
+        question: 'What is the average auto loan interest rate right now?',
+        answer: 'Experian\'s State of the Automotive Finance Market report for the third quarter of 2026 put the average rate at 6.36% for new-vehicle loans and 11.16% for used-vehicle loans. Your rate depends mainly on credit score, term, and whether the car is new or used, so enter the rate from your own quote.',
+    },
+    {
+        question: 'What is the payment on a $30,000 car loan?',
+        answer: 'At 6.36% for 60 months, $30,000 financed costs about $585 a month and about $5,100 in total interest. At 11.16%, the used-car average, the same loan costs about $655 a month. Sales tax, fees and add-ons that you finance raise the amount.',
     },
     {
         question: 'Should I enter the interest rate or APR?',
@@ -65,7 +73,7 @@ export default function AutoLoanPage() {
                 name="Auto Loan Calculator"
                 description="Estimate monthly car payments, total interest and amortization using vehicle and loan assumptions."
                 url="https://usfinnexus.com/calculators/auto-loan"
-                dateModified="2026-12-10"
+                dateModified="2026-12-11"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/calculators' }, { name: 'Auto Loan Calculator', item: '/calculators/auto-loan' }]} />
             <AutoLoanClient />

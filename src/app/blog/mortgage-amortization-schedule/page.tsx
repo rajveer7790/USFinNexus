@@ -1,3 +1,4 @@
+import CalculatorFAQ from '@/components/CalculatorFAQ';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Calculator, CalendarDays, TrendingDown, DollarSign, ArrowDownToLine, Clock } from 'lucide-react';
@@ -35,38 +36,7 @@ export default function PostComponent() {
                 keywords={['mortgage amortization', 'principal', 'interest', 'loan schedule']}
             />
 
-            <script type="application/ld+json" dangerouslySetInnerHTML={{
-                __html: JSON.stringify({
-                    "@context": "https://schema.org",
-                    "@type": "FAQPage",
-                    "mainEntity": [
-                        {
-                            "@type": "Question",
-                            "name": "What is a mortgage amortization schedule?",
-                            "acceptedAnswer": {
-                                "@type": "Answer",
-                                "text": "An amortization schedule is a complete table of periodic loan payments, showing the amount of principal and the amount of interest that comprise each payment until the loan is paid off at the end of its term."
-                            }
-                        },
-                        {
-                            "@type": "Question",
-                            "name": "Why is so much of my early mortgage payment going to interest?",
-                            "acceptedAnswer": {
-                                "@type": "Answer",
-                                "text": "Because interest is calculated based on your remaining loan balance. In the first few years, your loan balance is at its highest, meaning the interest generated that month is also at its highest. As you slowly chip away at the principal, the monthly interest charge decreases."
-                            }
-                        },
-                        {
-                            "@type": "Question",
-                            "name": "How does making an extra payment affect amortization?",
-                            "acceptedAnswer": {
-                                "@type": "Answer",
-                                "text": "Any extra payment you make goes 100% toward the principal balance. This instantly lowers your total loan amount, which reduces the amount of interest you will be charged next month, effectively shortening your loan term and saving you thousands of dollars."
-                            }
-                        }
-                    ]
-                })
-            }} />
+            
 
             <div className="max-w-4xl mx-auto px-4 py-7 sm:py-9">
                 <Breadcrumbs items={[
@@ -209,6 +179,20 @@ export default function PostComponent() {
                     </p>
 
                 </article>
+                <CalculatorFAQ title="Frequently asked questions" faqs={[
+                    {
+                        "question": "What is a mortgage amortization schedule?",
+                        "answer": "An amortization schedule is a complete table of periodic loan payments, showing the amount of principal and the amount of interest that comprise each payment until the loan is paid off at the end of its term."
+                    },
+                    {
+                        "question": "Why is so much of my early mortgage payment going to interest?",
+                        "answer": "Because interest is calculated based on your remaining loan balance. In the first few years, your loan balance is at its highest, meaning the interest generated that month is also at its highest. As you slowly chip away at the principal, the monthly interest charge decreases."
+                    },
+                    {
+                        "question": "How does making an extra payment affect amortization?",
+                        "answer": "Any extra payment you make goes 100% toward the principal balance. This instantly lowers your total loan amount, which reduces the amount of interest you will be charged next month, effectively shortening your loan term and saving you thousands of dollars."
+                    }
+                ]} />
 
                 <div className="mt-16">
 

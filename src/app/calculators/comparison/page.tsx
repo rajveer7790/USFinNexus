@@ -15,7 +15,7 @@ export const revalidate = 86400;
 
 export const metadata: Metadata = {
     title: 'Mortgage Loan Comparison Calculator: Side-by-Side Estimates',
-    description: 'Compare up to 3 mortgage loan scenarios side by side. Instantly see total interest, monthly payments, and lifetime costs across different rates, terms, and down payments.',
+    description: 'Compare up to 3 mortgage scenarios side by side: monthly payment, total interest and lifetime cost across different rates, terms and down payments.',
     alternates: { canonical: 'https://usfinnexus.com/calculators/comparison' },
     openGraph: {
         type: 'website',

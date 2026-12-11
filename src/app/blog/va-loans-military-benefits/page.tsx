@@ -1,3 +1,4 @@
+import CalculatorFAQ from '@/components/CalculatorFAQ';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import ContextualInternalLinks from '@/components/ContextualInternalLinks';
@@ -35,38 +36,7 @@ export default function PostComponent() {
                 keywords={['va loan', 'military benefits', 'zero down payment']}
             />
 
-            <script type="application/ld+json" dangerouslySetInnerHTML={{
-                __html: JSON.stringify({
-                    "@context": "https://schema.org",
-                    "@type": "FAQPage",
-                    "mainEntity": [
-                        {
-                            "@type": "Question",
-                            "name": "Do VA loans require a down payment?",
-                            "acceptedAnswer": {
-                                "@type": "Answer",
-                                "text": "No. The primary benefit of a VA loan is that it allows eligible military borrowers to finance 100% of the home's purchase price, requiring absolutely $0 down."
-                            }
-                        },
-                        {
-                            "@type": "Question",
-                            "name": "Do VA loans have PMI (Private Mortgage Insurance)?",
-                            "acceptedAnswer": {
-                                "@type": "Answer",
-                                "text": "No. Unlike conventional loans (which require 20% down to avoid PMI) or FHA loans (which charge PMI for the life of the loan), VA loans NEVER charge Private Mortgage Insurance, saving borrowers hundreds of dollars a month."
-                            }
-                        },
-                        {
-                            "@type": "Question",
-                            "name": "What is the VA Funding Fee in 2026?",
-                            "acceptedAnswer": {
-                                "@type": "Answer",
-                                "text": "The VA Funding Fee is a one-time government fee ranging from 1.25% to 3.3% of the loan amount. However, veterans receiving VA disability compensation are completely exempt from paying this fee."
-                            }
-                        }
-                    ]
-                })
-            }} />
+            
 
             <div className="max-w-4xl mx-auto px-4 py-7 sm:py-9">
                 <Breadcrumbs items={[
@@ -214,6 +184,20 @@ export default function PostComponent() {
 
                 <ContextualInternalLinks currentSlug="va-loans-military-benefits" showBlogs showCalculators />
                 </article>
+                <CalculatorFAQ title="Frequently asked questions" faqs={[
+                    {
+                        "question": "Do VA loans require a down payment?",
+                        "answer": "No. The primary benefit of a VA loan is that it allows eligible military borrowers to finance 100% of the home's purchase price, requiring absolutely $0 down."
+                    },
+                    {
+                        "question": "Do VA loans have PMI (Private Mortgage Insurance)?",
+                        "answer": "No. Unlike conventional loans (which require 20% down to avoid PMI) or FHA loans (which charge PMI for the life of the loan), VA loans NEVER charge Private Mortgage Insurance, saving borrowers hundreds of dollars a month."
+                    },
+                    {
+                        "question": "What is the VA Funding Fee in 2026?",
+                        "answer": "The VA Funding Fee is a one-time government fee ranging from 1.25% to 3.3% of the loan amount. However, veterans receiving VA disability compensation are completely exempt from paying this fee."
+                    }
+                ]} />
 
                 <div className="mt-16">
 
