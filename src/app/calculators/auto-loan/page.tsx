@@ -21,19 +21,19 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: 'Auto Loan Calculator: Monthly Car Payment with Tax & Trade-In',
+    title: 'Auto Loan Calculator with Tax and Trade-In',
     description: 'Calculate a monthly car payment with sales tax, trade-in and negative equity. Average rates were 6.36% new and 11.16% used in Q3 2026 (Experian). No sign-up.',
     alternates: { canonical: '/calculators/auto-loan' },
     openGraph: {
         type: 'website',
-        title: 'Auto Loan Calculator: Monthly Car Payment with Tax & Trade-In',
+        title: 'Auto Loan Calculator with Tax and Trade-In',
         description: 'Estimate monthly car payments, total interest and amortization from your own auto-loan assumptions.',
         url: 'https://usfinnexus.com/calculators/auto-loan',
         images: [{ url: 'https://usfinnexus.com/images/og/auto-loan.webp', width: 1200, height: 630, alt: 'Auto Loan Calculator' }],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Auto Loan Calculator: Monthly Car Payment with Tax & Trade-In',
+        title: 'Auto Loan Calculator with Tax and Trade-In',
         description: 'Estimate a monthly car payment and total interest.',
         images: ['https://usfinnexus.com/images/og/auto-loan.webp'],
     },
