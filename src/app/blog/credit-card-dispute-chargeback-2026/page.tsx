@@ -96,8 +96,7 @@ export default function Page() {
         <h2>Official sources</h2>
         <p>Review the <a href="https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-a-charge-on-my-credit-card-bill-en-61/" target="_blank" rel="noopener noreferrer">CFPB credit-card billing dispute guidance</a> and the <a href="https://consumer.ftc.gov/articles/using-credit-cards-and-disputing-charges" target="_blank" rel="noopener noreferrer">FTC guide to disputing credit-card charges</a>. Your statement and cardholder agreement identify the correct dispute address and issuer-specific process.</p>
 
-        <h2>Frequently asked questions</h2>
-        <CalculatorFAQ faqs={faqs} title="Credit Card Dispute FAQs" />
+<CalculatorFAQ faqs={faqs} title="Credit Card Dispute FAQs" />
         <h2>Disclaimer</h2>
         <p>This article provides general education. It does not create an attorney-client relationship or guarantee a refund or chargeback. Your facts, deadlines, card agreement and applicable law control.</p>
       </article>

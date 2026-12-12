@@ -111,7 +111,7 @@ export default function Page() { return <>
       <h2>Official sources</h2>
       <ul><li><a href="https://www.irs.gov/faqs/itemized-deductions-standard-deduction/real-estate-taxes-mortgage-interest-points-other-property-expenses/real-estate-taxes-mortgage-interest-points-other-property-expenses-2" target="_blank" rel="noopener noreferrer">IRS: Is HELOC Interest Deductible?</a></li><li><a href="https://www.irs.gov/faqs/itemized-deductions-standard-deduction/real-estate-taxes-mortgage-interest-points-other-property-expenses/real-estate-taxes-mortgage-interest-points-other-property-expenses-3" target="_blank" rel="noopener noreferrer">IRS: HELOC Used for Personal Debt</a></li><li><a href="https://www.irs.gov/publications/p936" target="_blank" rel="noopener noreferrer">IRS Publication 936: Home Mortgage Interest Deduction</a></li></ul>
 
-      <h2>Frequently asked questions</h2><CalculatorFAQ faqs={faqs} title="HELOC Interest Deduction FAQs" />
+<CalculatorFAQ faqs={faqs} title="HELOC Interest Deduction FAQs" />
       <h2>Disclaimer</h2><p>This article is general federal tax education, not tax, legal or borrowing advice. Tax treatment depends on the use of proceeds, secured property, debt dates, balances, filing status and records. Consult a qualified tax professional for the 2026 return.</p>
     </article>
   </main>

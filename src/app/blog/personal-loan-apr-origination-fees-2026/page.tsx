@@ -92,7 +92,7 @@ export default function Page() { return <>
       <h2>Official sources</h2>
       <ul><li><a href="https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-a-loan-interest-rate-and-the-apr-en-733/" target="_blank" rel="noopener noreferrer">CFPB: Interest Rate vs. APR</a></li><li><a href="https://www.consumerfinance.gov/ask-cfpb/do-personal-installment-loans-have-fees-en-2120/" target="_blank" rel="noopener noreferrer">CFPB: Personal Installment Loan Fees</a></li><li><a href="https://www.consumerfinance.gov/ask-cfpb/what-is-a-personal-installment-loan-en-2114/" target="_blank" rel="noopener noreferrer">CFPB: Personal Installment Loan Basics</a></li></ul>
 
-      <h2>Frequently asked questions</h2><CalculatorFAQ faqs={faqs} title="Personal Loan APR and Fee FAQs" />
+<CalculatorFAQ faqs={faqs} title="Personal Loan APR and Fee FAQs" />
       <h2>Disclaimer</h2><p>This article provides general educational information, not individualized financial or legal advice. Loan availability, fees and consumer rights vary by lender and state. Review the actual disclosures before borrowing.</p>
     </article>
   </main>

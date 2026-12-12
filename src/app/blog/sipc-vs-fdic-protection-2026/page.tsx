@@ -93,7 +93,7 @@ export default function Page() { return <>
         <li><a href="https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance" target="_blank" rel="noopener noreferrer">FDIC: Understanding Deposit Insurance</a></li>
       </ul>
 
-      <h2>Frequently asked questions</h2><CalculatorFAQ faqs={faqs} title="SIPC and FDIC Protection FAQs" />
+<CalculatorFAQ faqs={faqs} title="SIPC and FDIC Protection FAQs" />
       <h2>Disclaimer</h2><p>This article is general educational information, not legal, investment or insurance advice. Coverage depends on current law, account records, ownership, institution membership and product terms. Confirm your situation directly with the FDIC, SIPC and the regulated institution.</p>
     </article>
   </main>

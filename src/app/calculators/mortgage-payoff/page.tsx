@@ -35,7 +35,7 @@ export default function MortgagePayoffPage() {
     return (
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
             <WebApplicationSchema
-                name="Mortgage Payoff Calculator"
+                name="Extra Mortgage Payment Calculator"
                 description="Model extra mortgage principal payments, payoff timing and estimated interest savings."
                 url="https://usfinnexus.com/calculators/mortgage-payoff"
                 dateModified="2026-12-10"

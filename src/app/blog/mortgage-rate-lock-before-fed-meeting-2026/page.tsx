@@ -29,7 +29,7 @@ export default function Page(){
 <h2 className="text-2xl font-bold mt-12 mb-4">Get three lock terms in writing</h2><p>Ask for the precise expiration date and time, the per-day or flat extension fee and who pays if closing slips. A <a href="https://www.consumerfinance.gov/ask-cfpb/whats-a-lock-in-or-a-rate-lock-en-143/">Loan Estimate shows whether the rate is locked</a>, but not the extension cost. Ask whether a lower-rate float-down is offered, and which application changes could reprice the loan.</p>
                 <h2>Useful USFinNexus tools</h2><p><Link href="/calculators/mortgage">mortgage calculator</Link> · <Link href="/calculators/refinance">refinance calculator</Link> · <Link href="/blog/fed-vs-mortgage-rates-10-year-treasury-2026">Fed versus mortgage rates guide</Link>.</p>
  <h2>Official source</h2><p><a href="https://www.freddiemac.com/pmms" target="_blank" rel="noopener noreferrer">Freddie Mac Primary Mortgage Market Survey</a>. Always check the latest publication, plan document or notice because rules and costs can change.</p>
- <h2>Frequently asked questions</h2><CalculatorFAQ faqs={faqs} title="Should You Lock Your Mortgage Rate Before a Fed Meeting? FAQs"/>
+<CalculatorFAQ faqs={faqs} title="Should You Lock Your Mortgage Rate Before a Fed Meeting? FAQs"/>
  <h2>Disclaimer</h2><p>Figures and rules are presented for general education and were checked on October 6, 2026. Your eligibility, filing status, plan, lender, state and account documents control. Do not make a financial decision solely from this article.</p>
  </article></main></>;
 }

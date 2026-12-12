@@ -51,9 +51,10 @@ export default function PersonalLoanPage() {
     return (
         <div className="max-w-7xl mx-auto px-4 py-8">
             <WebApplicationSchema
-                name="Personal Loan Calculator 2026"
-                description="Calculate your monthly personal loan payment, total interest, and full payoff schedule."
+                name="Personal Loan Calculator"
+                description="Calculate your monthly personal loan payment, total interest, origination fee and true APR."
                 url="https://usfinnexus.com/calculators/personal-loan"
+                dateModified="2026-12-12"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/#calculators' }, { name: 'Personal Loan Calculator', item: '/calculators/personal-loan' }]} />
             <PersonalLoanClient />
@@ -61,6 +62,8 @@ export default function PersonalLoanPage() {
             <section className="prose prose-slate mx-auto my-8 max-w-3xl">
                 <h2>What if the origination fee comes out of the loan?</h2>
                 <p>For a $15,000 loan at a 10.5% fixed note rate over 36 months, a 3% fee withheld upfront reduces the cash you receive to $14,550. It does not change the $15,000 used to calculate the scheduled payment. Under these assumptions, the monthly payment is about $487.54 and the actuarial APR estimate is about 12.61%. Compare the amount you receive with the total scheduled repayments before accepting an offer.</p>
+                <h2>What is the average personal loan rate right now?</h2>
+                <p>Commercial banks charged an average of 11.90% on 24-month personal loans in the third quarter of 2026, up from 11.86% in the second quarter, according to the <a href="https://www.federalreserve.gov/releases/g19/20261207/">Federal Reserve G.19 consumer credit release of December 7, 2026</a>. Online lenders and credit unions price by credit score, income and debt, so your quote can be well above or below that average. Enter your own offer above, including any origination fee, to see its true APR.</p>
                 <p>This tool models a fee withheld at disbursement, not one added to the loan or paid separately. Ask which method your lender uses and compare written disclosures. See the <a href="https://www.consumerfinance.gov/ask-cfpb/do-personal-installment-loans-have-fees-en-2120/">CFPB overview of installment-loan fees</a>.</p>
             </section>
             <PersonalLoanSeoContent />

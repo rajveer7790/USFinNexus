@@ -111,7 +111,7 @@ export default function Page() { return <>
         <li><a href="https://www.ftc.gov/news-events/news/press-releases/2026/09/ftc-seeks-public-comment-whether-update-rule-impersonation-government-businesses-address-platforms" target="_blank" rel="noopener noreferrer">FTC: September 2026 Impersonation Rule Review</a></li>
       </ul>
 
-      <h2>Frequently asked questions</h2><CalculatorFAQ faqs={faqs} title="Bank Impersonation Scam FAQs" />
+<CalculatorFAQ faqs={faqs} title="Bank Impersonation Scam FAQs" />
       <h2>Disclaimer</h2><p>This article is general fraud-prevention education, not legal advice or a guarantee of recovery. Policies and legal rights depend on the transaction and institution. Contact the involved financial institution and appropriate authorities promptly.</p>
     </article>
   </main>

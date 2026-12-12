@@ -47,8 +47,7 @@ export default function Page() {
         <p>Use our <Link href="/calculators/investment">compound interest calculator</Link> to explore hypothetical contribution and return scenarios. It is a math illustration, not a prediction. For a broader savings goal, the <Link href="/calculators/retirement">retirement calculator</Link> can help organize assumptions.</p>
         <h2>Review these items every year</h2>
         <ul><li>Goals, time horizons and expected withdrawals</li><li>Beneficiaries, account access and trusted contacts</li><li>Asset allocation, concentration and cash needs</li><li>Fees, tax location and any changes in your life</li><li>Whether your portfolio still fits your written risk plan</li></ul>
-        <h2>Frequently asked questions</h2>
-        <CalculatorFAQ faqs={faqs} title="Investor Checklist FAQs" />
+<CalculatorFAQ faqs={faqs} title="Investor Checklist FAQs" />
         <h2>Disclaimer</h2>
         <p>This checklist is general financial education, not individualized investment, legal or tax advice. Investing involves risk, including loss of principal. Review your circumstances with a qualified professional before making decisions that could materially affect your financial security.</p>
 

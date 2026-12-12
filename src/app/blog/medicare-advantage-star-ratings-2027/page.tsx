@@ -47,8 +47,7 @@ export default function Page() {
           <li>Save the plan documents and verify important details with the plan before enrolling.</li>
         </ol>
         <p>Medicare Open Enrollment for 2027 coverage runs from October 15 through December 7, 2026. A plan’s county availability and benefits can differ even when the insurer’s name is familiar. If you need help, contact Medicare, your State Health Insurance Assistance Program (SHIP), or a licensed counselor who can explain plan documents without pressuring you to enroll.</p>
-        <h2>Frequently asked questions</h2>
-        <CalculatorFAQ faqs={faqs} title="2027 Medicare Star Rating FAQs" />
+<CalculatorFAQ faqs={faqs} title="2027 Medicare Star Rating FAQs" />
         <h2>Sources and disclaimer</h2>
         <p>Reviewed against the <a href="https://www.cms.gov/newsroom/fact-sheets/2027-medicare-advantage-part-d-star-ratings">CMS 2027 Star Ratings fact sheet</a> and <a href="https://www.medicare.gov/plan-compare/">Medicare Plan Finder</a> on December 7, 2026. Plan ratings, benefits and availability can change. This article is educational and is not Medicare, insurance, medical, tax or financial advice.</p>
         <p>For broader retirement budgeting, see our <Link href="/calculators/retirement">retirement calculator</Link>.</p>

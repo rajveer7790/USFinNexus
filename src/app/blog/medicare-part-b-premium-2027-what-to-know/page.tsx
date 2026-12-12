@@ -36,7 +36,7 @@ export default function Page(){
  <p>Compare these figures with the <Link href="/blog/social-security-cola-2027">2027 Social Security COLA guide</Link>. Enter your actual expected deposit and separate health costs in the <Link href="/calculators/budget">monthly budget calculator</Link>. Your SSA notice or Medicare bill is the best starting point for your actual premium and withholding.</p>
  <h2>Useful USFinNexus tools</h2><p><Link href="/calculators/budget">budget calculator</Link> · <Link href="/calculators/retirement">retirement calculator</Link> · <Link href="/blog/medicare-irmaa-brackets-2026">2026 IRMAA guide</Link>.</p>
  <h2>Official source</h2><p><a href="https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/what-does-medicare-cost" target="_blank" rel="noopener noreferrer">Medicare.gov Medicare costs guidance</a>. Always check the latest publication, plan document or notice because rules and costs can change.</p>
- <h2>Frequently asked questions</h2><CalculatorFAQ faqs={faqs} title="2027 Medicare Part B Premium and Deductible FAQs"/>
+<CalculatorFAQ faqs={faqs} title="2027 Medicare Part B Premium and Deductible FAQs"/>
  <h2>Disclaimer</h2><p>Figures and rules are presented for general education and were checked on December 6, 2026. Your eligibility, filing status, plan, lender, state and account documents control. Do not make a financial decision solely from this article.</p>
  </article></main></>;
 }

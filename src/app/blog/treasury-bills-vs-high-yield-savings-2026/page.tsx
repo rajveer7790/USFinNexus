@@ -106,8 +106,7 @@ export default function Page() {
         <h2>Official sources</h2>
         <p>Use <a href="https://www.treasurydirect.gov/marketable-securities/treasury-bills/" target="_blank" rel="noopener noreferrer">TreasuryDirect's Treasury bill guide</a>, current auction results and the <a href="https://www.fdic.gov/resources/deposit-insurance/" target="_blank" rel="noopener noreferrer">FDIC deposit-insurance resources</a>. Rates and account terms should be checked on the day you act.</p>
 
-        <h2>Frequently asked questions</h2>
-        <CalculatorFAQ faqs={faqs} title="Treasury Bills vs High-Yield Savings 2026 FAQs" />
+<CalculatorFAQ faqs={faqs} title="Treasury Bills vs High-Yield Savings 2026 FAQs" />
         <h2>Disclaimer</h2>
         <p>This article was reviewed December 6, 2026 for general education. It does not recommend a security, bank or account. Market yields, APYs, taxes, insurance eligibility and liquidity can change.</p>
             </article>

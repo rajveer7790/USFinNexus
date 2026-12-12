@@ -34,7 +34,7 @@ export default function Page(){
  <h3>What to verify while a charitable transfer is pending</h3>
  <p>Ask the custodian what it needs to send the payment directly to the charity and what date it will record for the distribution. Save the request, the distribution confirmation and the charity acknowledgment together. If the amount is still pending, contact the custodian before its processing cutoff and ask which alternatives remain if the transfer will miss the applicable deadline. The <a href="https://www.irs.gov/publications/p590b">IRS distribution guidance</a> explains QCD eligibility and reporting. Reconcile the year-end records when the custodian issues your tax form.</p>
  <h2>Official source</h2><p><a href="https://www.irs.gov/publications/p590b" target="_blank" rel="noopener noreferrer">IRS Publication 590-B, Distributions from Individual Retirement Arrangements</a>. Always check the latest publication, plan document or notice because rules and costs can change.</p>
- <h2>Frequently asked questions</h2><CalculatorFAQ faqs={faqs} title="RMD and QCD Deadline 2026: Year-End IRA Checklist FAQs"/>
+<CalculatorFAQ faqs={faqs} title="RMD and QCD Deadline 2026: Year-End IRA Checklist FAQs"/>
  <h2>Disclaimer</h2><p>Figures and rules are presented for general education and were checked on November 29, 2026. Your eligibility, filing status, plan, lender, state and account documents control. Do not make a financial decision solely from this article.</p>
  </article></main></>;
 }

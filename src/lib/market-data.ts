@@ -2,6 +2,9 @@
 export const PMMS = {
     date: '2026-12-10', label: 'December 10, 2026',
     thirtyYear: 7.23, fifteenYear: 6.51,
+    /** Same survey, prior week (Dec 3, 2026) and one year earlier, from the PMMS release. */
+    priorWeek: { thirtyYear: 7.21, fifteenYear: 6.50 },
+    yearAgo: { thirtyYear: 6.22, fifteenYear: 5.54 },
     source: 'https://www.freddiemac.com/pmms',
 } as const;
 

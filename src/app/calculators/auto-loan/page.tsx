@@ -21,19 +21,19 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: 'Auto Loan Calculator with Tax and Trade-In',
+    title: 'Auto Loan Calculator: Car Payment with Tax & Trade-In',
     description: 'Calculate a monthly car payment with sales tax, trade-in and negative equity. Average rates were 6.36% new and 11.16% used in Q3 2026 (Experian). No sign-up.',
     alternates: { canonical: '/calculators/auto-loan' },
     openGraph: {
         type: 'website',
-        title: 'Auto Loan Calculator with Tax and Trade-In',
+        title: 'Auto Loan Calculator: Car Payment with Tax & Trade-In',
         description: 'Estimate monthly car payments, total interest and amortization from your own auto-loan assumptions.',
         url: 'https://usfinnexus.com/calculators/auto-loan',
         images: [{ url: 'https://usfinnexus.com/images/og/auto-loan.webp', width: 1200, height: 630, alt: 'Auto Loan Calculator' }],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Auto Loan Calculator with Tax and Trade-In',
+        title: 'Auto Loan Calculator: Car Payment with Tax & Trade-In',
         description: 'Estimate a monthly car payment and total interest.',
         images: ['https://usfinnexus.com/images/og/auto-loan.webp'],
     },
@@ -73,7 +73,7 @@ export default function AutoLoanPage() {
                 name="Auto Loan Calculator"
                 description="Estimate monthly car payments, total interest and amortization using vehicle and loan assumptions."
                 url="https://usfinnexus.com/calculators/auto-loan"
-                dateModified="2026-12-11"
+                dateModified="2026-12-12"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/calculators' }, { name: 'Auto Loan Calculator', item: '/calculators/auto-loan' }]} />
             <AutoLoanClient />
@@ -90,6 +90,17 @@ export default function AutoLoanPage() {
                 <h3 className="text-xl font-bold">What a $1,500 add-on costs when financed</h3>
                 <p>Suppose the vehicle deal already requires a $30,000 loan, and the dealer offers an optional $1,500 service contract. If you roll exactly $1,500 into the loan at the same 8% rate for 60 months, the payment rises from <strong>{usdCents(calcMonthlyPI(30000, 8, 5))}</strong> to <strong>{usdCents(calcMonthlyPI(31500, 8, 5))}</strong>. The add-on costs <strong>{usdCents(addOnMonthlyCost * 60)}</strong> over the scheduled term, including <strong>{usdCents(addOnMonthlyCost * 60 - 1500)}</strong> in interest. This illustration excludes any separate tax or fee on the add-on.</p>
                 <p>Get written versions of the same offer with and without optional products. Compare the out-the-door price, trade-in payoff, cash due at signing, amount financed, APR and total of payments before signing. The <a className="underline" href="https://www.consumerfinance.gov/ask-cfpb/what-is-a-truth-in-lending-disclosure-for-an-auto-loan-en-787/">CFPB’s Truth-in-Lending guide</a> explains how to read the financing disclosures. This calculator does not add dealer fees or optional products automatically, so use the written amount financed to reconcile a quote.</p>
+                <h3 className="text-xl font-bold">Average auto loan rates right now</h3>
+                <div className="overflow-x-auto rounded-xl border border-slate-200 bg-white">
+                    <table className="w-full text-sm [&_th]:p-2 [&_td]:p-2 [&_th]:text-left [&_tr]:border-b [&_td]:whitespace-nowrap">
+                        <thead><tr><th scope="col">Loan type (Q3 2026)</th><th scope="col">Average rate</th><th scope="col">Average payment</th><th scope="col">Average amount financed</th></tr></thead>
+                        <tbody>
+                            <tr><th scope="row">New vehicle</th><td>6.36%</td><td>$773</td><td>$43,898</td></tr>
+                            <tr><th scope="row">Used vehicle</th><td>11.16%</td><td>$551</td><td>$28,358</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p className="text-sm text-slate-600">Source: <a className="underline" href="https://www.experianplc.com/newsroom/press-releases/2026/car-segment-gains-ground-in-new-vehicle-financing-in-q3-2026--ac">Experian State of the Automotive Finance Market, Q3 2026</a>. Banks alone charged an average of 7.54% on 60-month new-car loans in Q3 2026, according to the <a className="underline" href="https://www.federalreserve.gov/releases/g19/20261207/">Federal Reserve G.19 release of December 7, 2026</a>. Averages hide a wide range by credit score, so plug the rate from your own preapproval into the calculator above.</p>
                 <h3 className="text-xl font-bold">Car payment table: 60-month loan</h3>
                 <div className="overflow-x-auto rounded-xl border border-slate-200 bg-white">
                     <table className="w-full text-sm [&_th]:p-2 [&_td]:p-2 [&_th]:text-left [&_tr]:border-b [&_td]:whitespace-nowrap">

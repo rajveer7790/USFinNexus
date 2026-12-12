@@ -12,7 +12,7 @@ export default function PayoffClient(){
         while(remaining>.005&&n<months){const charge=remaining*rate/1200;n++;remaining=Math.max(0,remaining+charge-payment-extra-(n%12===0?annual:0));interest+=charge;}
         return {payment,months:n,interest,interestSaved:Math.max(0,base.reduce((s,r)=>s+r.interest,0)-interest),monthsSaved:Math.max(0,base.length-n)};
     },[balance,rate,months,extra,annual,lump]);
-    return <section className="mb-8"><h1 className="text-3xl font-bold mb-4">Mortgage Payoff Calculator</h1><p className="mb-5"><strong>Quick answer:</strong> Enter your current principal balance and remaining months. Extra monthly, annual and immediate one-time principal reduce interest while the original required P&amp;I payment stays unchanged.</p><div className="grid md:grid-cols-2 gap-6"><div className="rounded-xl border p-5 space-y-4">{[
+    return <section className="mb-8"><h1 className="text-3xl font-bold mb-4">Extra Mortgage Payment Calculator: Payoff Date &amp; Interest Saved</h1><p className="mb-5"><strong>Quick answer:</strong> Enter your current principal balance and remaining months. Extra monthly, annual and immediate one-time principal reduce interest while the original required P&amp;I payment stays unchanged.</p><div className="grid md:grid-cols-2 gap-6"><div className="rounded-xl border p-5 space-y-4">{[
         {id:'payoff-balance',label:'Current principal balance ($)',v:balance,set:setBalance,max:10000000,min:1},
         {id:'payoff-rate',label:'Note rate (%)',v:rate,set:setRate,max:30,min:0},
         {id:'payoff-months',label:'Remaining term (months)',v:months,set:setMonths,max:600,min:1},

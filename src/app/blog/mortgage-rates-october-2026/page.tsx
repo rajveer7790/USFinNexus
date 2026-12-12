@@ -39,8 +39,7 @@ export default function Page() {
         <h2>Compare a payment using your own assumptions</h2>
         <p>Keep the loan amount and term the same when testing different rates. The <Link href="/calculators/mortgage">mortgage calculator</Link> estimates principal and interest; property taxes, homeowners insurance, mortgage insurance and HOA dues should be added separately. Compare the full estimated payment with your monthly budget and emergency savings.</p>
         <ol><li>Request Loan Estimates from multiple lenders close together in time.</li><li>Compare the same loan type, term, points and lock period.</li><li>Review origination fees, third-party charges, cash to close and APR.</li><li>Ask how long the quote is valid and what can change before closing.</li></ol>
-        <h2>Frequently asked questions</h2>
-        <CalculatorFAQ faqs={faqs} title="October 2026 Mortgage Rate FAQs" />
+<CalculatorFAQ faqs={faqs} title="October 2026 Mortgage Rate FAQs" />
         <h2>Source and disclaimer</h2>
         <p>Rate figures are from Freddie Mac’s <a href="https://www.freddiemac.com/pmms">Primary Mortgage Market Survey</a>, published October 8, 2026. This is general education, not a lender offer or financial advice. Mortgage rates and fees change; verify the latest data and your personalized Loan Estimate.</p>
       </article>
