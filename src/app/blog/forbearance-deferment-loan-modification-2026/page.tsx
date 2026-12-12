@@ -13,6 +13,8 @@ export const metadata: Metadata = {
     alternates: { canonical: 'https://usfinnexus.com/blog/forbearance-deferment-loan-modification-2026' },
     openGraph: {
         type: 'article',
+        publishedTime: '2026-05-26',
+        modifiedTime: '2026-12-13',
         title: 'How to Save Your Home from Foreclosure in 2026',
         description: 'Compare mortgage hardship options and find out what to confirm with your servicer before changing your payments.',
         url: 'https://usfinnexus.com/blog/forbearance-deferment-loan-modification-2026',
@@ -29,7 +31,7 @@ export default function BlogPost() {
             description="If you lose your job and cannot pay your mortgage, learn the exact difference between Forbearance, Deferment, and Loan Modification to save your home."
             url="https://usfinnexus.com/blog/forbearance-deferment-loan-modification-2026"
             datePublished="2026-05-26"
-            dateModified="2026-12-06"
+            dateModified="2026-12-13"
             authorName="USFinNexus Editorial Team"
             keywords={['Mortgage', 'Foreclosure', 'Forbearance', '2026']}
         />
@@ -47,7 +49,7 @@ export default function BlogPost() {
                 <div className="flex flex-wrap items-center gap-3 text-sm font-medium" style={{ color: 'var(--color-text-muted)' }}>
                     <span>By {USFinNexusEditorialTeam.name}</span>
                     <span>·</span>
-                    <span>May 26, 2026</span>
+                    <span>Updated December 13, 2026</span>
                     <span>·</span>
                     <span>9 min read</span>
                 </div>
@@ -64,6 +66,11 @@ export default function BlogPost() {
                 <p>
                     <strong>Do not panic.</strong> Banks do not want to foreclose on your house. Foreclosures are incredibly expensive and legally exhausting for lenders. To avoid this, banks offer a suite of "Loss Mitigation" programs designed specifically to keep you in your home. You simply have to know which one to ask for: Forbearance, Deferment, or Modification.
                 </p>
+
+                <h2>What the December 2026 CFPB servicing rule changes</h2>
+                <p>The <a href="https://www.consumerfinance.gov/about-us/newsroom/cfpb-announces-finalization-of-rule-to-streamline-mortgage-servicing-for-borrowers-experiencing-payment-difficulties/">CFPB announced a final Regulation X rule on December 10, 2026</a>. It expands the circumstances in which servicers may evaluate incomplete mortgage relief applications, building on existing exceptions, and extends procedural safeguards to certain offers based on those applications. The rule also changes some early intervention notices for borrowers in forbearance.</p>
+                <p>The <a href="https://public-inspection.federalregister.gov/2026-25387.pdf">Federal Register public-inspection text</a> specifies an effective date 75 days after publication and a mandatory compliance date of December 13, 2027. Publication is scheduled for December 14, 2026. Borrowers who need help now should contact their servicer now and follow the instructions and deadlines for their account.</p>
+                <p>Ask which documents are outstanding, when they are due, and what payment is currently expected while the servicer reviews your request. Request any offer in writing and check how it handles overdue amounts and escrow. If your loan recently moved to a new company, use our <Link href="/blog/mortgage-servicing-transfer-checklist-2026">mortgage servicing transfer checklist</Link> to confirm where payments and documents should go. Use the <Link href="/calculators/mortgage">mortgage payment calculator</Link> to estimate how a proposed rate or term might affect payments, then compare the estimate with the servicer’s written terms.</p>
 
                 <p><strong>What to ask first:</strong> If your $1,800 payment is reduced to $800 for three months, the $3,000 difference is not forgiven. Ask the servicer in writing when it is due, how escrow and interest are handled, which exit options apply and how the account will be reported. The <a href="https://www.consumerfinance.gov/ask-cfpb/what-is-mortgage-forbearance-en-289/">CFPB forbearance guide</a> describes different repayment arrangements.</p>
                 <h2 className="text-2xl font-bold mt-12 mb-4">What Is Forbearance (The Pause Button)?</h2>
@@ -170,7 +177,7 @@ export default function BlogPost() {
 
                     <h3 className="text-2xl font-bold mt-8 mb-4 text-slate-800">How Do You Escalate Servicer Errors?</h3>
                     <p className="text-slate-700 mb-4">
-                        Mortgage servicers are notorious for losing paperwork or inappropriately denying valid modification requests. If you believe your servicer is acting in bad faith or violating CFPB guidelines (such as "dual tracking"—moving forward with foreclosure while reviewing your modification), you must escalate. Filing a formal complaint directly with the Consumer Financial Protection Bureau (CFPB) instantly forces a high-level review of your file by the servicer's compliance department.
+                        Mortgage servicers are notorious for losing paperwork or inappropriately denying valid modification requests. If you believe your servicer is acting in bad faith or violating CFPB guidelines (such as "dual tracking"—moving forward with foreclosure while reviewing your modification), you must escalate. You can submit a complaint to the CFPB. Keep following deadlines from your servicer or court and seek timely help from a housing counselor or attorney if a foreclosure notice has arrived.
                     </p>
 
                     <h3 className="text-2xl font-bold mt-8 mb-4 text-slate-800">What Are the Frequently Asked Questions About Loss Mitigation?</h3>
@@ -197,8 +204,8 @@ export default function BlogPost() {
                 <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
                     <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
                     <ul className="list-disc pl-6 space-y-2 text-sm">
-                    <li><a href="https://studentaid.gov/manage-loans" target="_blank" rel="noopener noreferrer">Federal Student Aid, manage loans</a></li>
-                    <li><a href="https://www.consumerfinance.gov/consumer-tools/student-loans/" target="_blank" rel="noopener noreferrer">Consumer Financial Protection Bureau, student loans</a></li>
+                    <li><a href="https://www.consumerfinance.gov/rules-policy/regulations/1024/41/">CFPB, Regulation X loss mitigation procedures</a></li>
+                    <li><a href="https://www.consumerfinance.gov/ask-cfpb/what-is-mortgage-forbearance-en-289/">CFPB, mortgage forbearance</a></li>
                     </ul>
                 </section>
 </article>
