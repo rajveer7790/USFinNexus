@@ -10,13 +10,14 @@ const description = 'Buying or refinancing a home? Learn when the 30-day NFIP wa
 const image = '/images/flood-insurance-waiting-period-mortgage-closing.webp';
 const alt = 'House beside a shallow drainage swale and damp sidewalk after rainfall';
 const date = '2026-12-11';
+const modified = '2026-12-13';
 const guidance = 'https://agents.floodsmart.gov/sites/default/files/bulletins/W-26001/w-26001.pdf';
 const statute = 'https://uscode.house.gov/us/usc/119-118/t42/s4013/';
 const estimate = 'https://www.consumerfinance.gov/owning-a-home/loan-estimate/';
 
 export const metadata: Metadata = completeEditorialMetadata({
   title, description, alternates: { canonical: url },
-  openGraph: { type: 'article', url, title, description, publishedTime: date, modifiedTime: date, images: [{ url: 'https://usfinnexus.com' + image, width: 1200, height: 630, alt }] },
+  openGraph: { type: 'article', url, title, description, publishedTime: date, modifiedTime: modified, images: [{ url: 'https://usfinnexus.com' + image, width: 1200, height: 630, alt }] },
   twitter: { card: 'summary_large_image', title, description, images: [{ url: 'https://usfinnexus.com' + image, alt }] },
 });
 
@@ -29,8 +30,11 @@ const faqs: [string, string][] = [
 
 export default function Page() {
   return (
-    <ReviewedGuide title={title} description={description} path={path} published="2026-12-11" modified="2026-12-11" image={image} alt={alt} faqs={faqs}
+    <ReviewedGuide title={title} description={description} path={path} published={date} modified="2026-12-13" image={image} alt={alt} faqs={faqs}
       answer={<>A new National Flood Insurance Program policy generally has a 30-day waiting period. For eligible coverage purchased in connection with a mortgage closing, it can instead begin at closing if the application and payment requirements are met. Ask the lender and insurer to confirm proof of coverage, the effective date and how the premium will be paid.</>}>
+      <h2>NFIP reauthorization through March 19, 2027</h2>
+      <p>The National Flood Insurance Program’s authorization was extended through March 19, 2027. The <a href="https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/">White House confirmed that H.R. 1520 was signed on December 12, 2026</a>. Section 101 of the <a href="https://www.govinfo.gov/content/pkg/BILLS-119hr1520eah/html/BILLS-119hr1520eah.htm">bill text</a> moves the deadline referenced by the NFIP extension in section 139 of <a href="https://www.govinfo.gov/content/pkg/PLAW-119publ103/html/PLAW-119publ103.htm">Public Law 119-103</a> from December 11 to March 19.</p>
+      <p>If you are buying or refinancing, ask your insurer whether your specific application was processed and request written proof of the policy’s effective date. Send that document to the lender and confirm it meets the lender’s closing requirements. The federal authorization date and your policy start date are separate. The waiting period and its mortgage-closing exception still matter.</p>
       <h2>When the 30-day waiting period applies</h2>
       <p>The <a href={statute}>federal waiting-period statute</a> sets a general rule for new federal flood insurance contracts and certain changes to existing coverage. The ordinary 30-day clock starts when the required obligations, including the application and initial premium payment, are satisfied. A quote is useful for budgeting, but its date tells you little about when coverage will become active. Ask the insurer for the policy’s written effective date.</p>
       <p>The rule matters when you decide to buy protection independently of a loan transaction. For instance, a cash buyer choosing a new NFIP policy should verify the applicable waiting period with the agent early in the purchase. A homeowner who seeks added protection after closing should ask whether the request qualifies for any exception. The fact that a home has a mortgage does not by itself show that a later insurance purchase was made in connection with closing.</p>
