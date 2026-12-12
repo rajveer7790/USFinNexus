@@ -16,17 +16,23 @@ export default function RefinanceClient() {
     const [closingCosts, setClosingCosts] = useState(4500);
     const [pointsPct, setPointsPct] = useState(0);
     const [rollIn, setRollIn] = useState(false);
+    const [cashOut, setCashOut] = useState(0);
     const pointsCost = Math.max(0, currentBalance) * Math.max(0, pointsPct) / 100;
     const upfrontCosts = Math.max(0, closingCosts) + pointsCost;
 
     const result = useMemo(() => {
         if (![currentBalance, currentRate, currentMonthlyPayment, monthsRemaining, newRate, newTerm, closingCosts].every(Number.isFinite) || currentBalance <= 0 || currentMonthlyPayment <= 0 || !Number.isInteger(monthsRemaining) || monthsRemaining <= 0 || Math.min(currentRate, newRate, closingCosts) < 0) return null;
-        if (!Number.isFinite(pointsPct) || pointsPct < 0) return null;
+        if (!Number.isFinite(pointsPct) || pointsPct < 0 || !Number.isFinite(cashOut) || cashOut < 0) return null;
+        const borrowed = currentBalance + cashOut + (rollIn ? upfrontCosts : 0);
         try {
             const r = calcRefinance({
-                currentBalance: rollIn ? currentBalance + upfrontCosts : currentBalance, currentRate, currentMonthlyPayment,
+                currentBalance: borrowed, currentRate, currentMonthlyPayment,
                 currentMonthsRemaining: monthsRemaining, newRate, newTermYears: newTerm, closingCosts: rollIn ? 0 : upfrontCosts,
             });
+            if (cashOut > 0) {
+                // Extra cash borrowed is not a payment saving, so a payment payback would mislead. Count the cash received in net savings.
+                return { ...r, breakEvenMonths: Infinity, netSavings: r.netSavings + cashOut };
+            }
             if (!rollIn) return r;
             // Financed costs are repaid through the payment; measure how long the savings take to equal them.
             const payback = r.monthlySavings > 0 ? Math.ceil(upfrontCosts / r.monthlySavings) : Infinity;
@@ -34,7 +40,7 @@ export default function RefinanceClient() {
             const breakEvenDate = new Date(); if (breakEvenMonths !== Infinity) breakEvenDate.setMonth(breakEvenDate.getMonth() + breakEvenMonths);
             return { ...r, breakEvenMonths, breakEvenDate };
         } catch { return null; }
-    }, [currentBalance, currentRate, currentMonthlyPayment, monthsRemaining, newRate, newTerm, closingCosts, pointsPct, rollIn, upfrontCosts]);
+    }, [currentBalance, currentRate, currentMonthlyPayment, monthsRemaining, newRate, newTerm, closingCosts, pointsPct, rollIn, upfrontCosts, cashOut]);
     const termResetMonths = newTerm * 12 - monthsRemaining;
 
     // A modeled cost difference is not a personalized recommendation or holding-period test.
@@ -148,6 +154,14 @@ export default function RefinanceClient() {
                                     </div>
                                     <p className="text-xs mt-2 text-slate-600">One point is 1% of the loan amount: {formatCurrency(pointsCost)} here. Enter the rate the lender quotes with these points.</p>
                                 </div>
+                                <div>
+                                    <label htmlFor={id + '-cashout'} className="input-label">Cash out at closing</label>
+                                    <div className="relative group">
+                                        <span className="absolute left-4 top-1/2 -translate-y-1/2 z-10 text-base font-semibold text-gray-500 group-focus-within:text-emerald-500 transition-colors">$</span>
+                                        <input id={id + '-cashout'} aria-describedby={id + '-cashout-note'} type="number" inputMode="decimal" className="glass-input pl-8" value={cashOut} onChange={e => setCashOut(+e.target.value)} step={1000} min={0} />
+                                    </div>
+                                    <p id={id + '-cashout-note'} className="text-xs mt-2 text-slate-600">Extra cash you borrow above your current balance. Leave at 0 for a rate-and-term refinance.</p>
+                                </div>
                                 <label className="flex items-start gap-3 text-sm text-slate-700">
                                     <input type="checkbox" className="mt-1 h-4 w-4" checked={rollIn} onChange={e => setRollIn(e.target.checked)} />
                                     <span>Roll {formatCurrency(upfrontCosts)} of costs and points into the new loan instead of paying cash</span>
@@ -171,7 +185,9 @@ export default function RefinanceClient() {
                                                 {isWorthIt ? 'Lower Modeled Lifetime Cost' : 'Compare Payment Savings With Total Cost'}
                                             </p>
                                             <p className="text-sm font-medium text-gray-500">
-                                                {result.monthlySavings > 0
+                                                {cashOut > 0
+                                                    ? 'Simple payment break-even is unavailable when you borrow extra cash. Net savings below add the cash you receive to the modeled cost difference.'
+                                                    : result.monthlySavings > 0
                                                     ? Number.isFinite(result.breakEvenMonths)
                                                         ? `Simple payment payback is ${result.breakEvenMonths} months. A longer term or different remaining balance can still make refinancing cost more overall.`
                                                         : 'The lower payment does not recover upfront costs before the shorter remaining loan term ends.'
@@ -198,7 +214,7 @@ export default function RefinanceClient() {
                                             {result.breakEvenMonths === Infinity ? '—' : result.breakEvenMonths}
                                         </div>
                                         <p className="text-xs mt-3 font-bold uppercase tracking-widest text-gray-500 border-t border-white/5 pt-3">
-                                            {result.breakEvenMonths === Infinity ? 'Not recovered in both terms' : `Months to recover closing costs`}
+                                            {result.breakEvenMonths === Infinity ? (cashOut > 0 ? 'Not shown with cash out' : 'Not recovered in both terms') : `Months to recover closing costs`}
                                         </p>
                                     </div>
                                 </div>
@@ -208,7 +224,7 @@ export default function RefinanceClient() {
                                         <strong>Term reset:</strong> you have {monthsRemaining} months left, and the new {newTerm}-year loan adds {termResetMonths} months of payments. Part of the lower payment comes from stretching the loan, so compare total cost below, or use “Match remaining term”.
                                     </div>
                                 )}
-                                {rollIn && <p className="text-sm text-slate-700">New loan amount with financed costs: <strong>{formatCurrency(currentBalance + upfrontCosts)}</strong>. Break-even counts the months until payment savings equal the {formatCurrency(upfrontCosts)} financed.</p>}
+                                {(rollIn || cashOut > 0) && <p className="text-sm text-slate-700">New loan amount: <strong>{formatCurrency(currentBalance + cashOut + (rollIn ? upfrontCosts : 0))}</strong>{cashOut > 0 && <>, including {formatCurrency(cashOut)} cash out</>}{rollIn && <>, with {formatCurrency(upfrontCosts)} of costs financed</>}.{rollIn && cashOut <= 0 && <> Break-even counts the months until payment savings equal the costs financed.</>}</p>}
                                 {/* Side-by-Side Comparison */}
                                 <div className="glass-card p-4 sm:p-6">
                                     <h3 className="text-xs font-black uppercase tracking-[0.2em] mb-4 sm:mb-5 text-gray-500">Old vs. New Comparison</h3>
@@ -222,7 +238,7 @@ export default function RefinanceClient() {
                                         {[
                                             { label: 'Monthly Payment', current: formatCurrency(currentMonthlyPayment), newVal: formatCurrency(result.newMonthlyPayment) },
                                             { label: 'Total Cost', current: formatCurrency(result.totalCurrentCost), newVal: formatCurrency(result.totalNewCost) },
-                                            { label: 'Break-Even Date', current: '-', newVal: result.breakEvenMonths !== Infinity ? formatMonthYear(result.breakEvenDate) : 'Not recovered' },
+                                            { label: 'Break-Even Date', current: '-', newVal: result.breakEvenMonths !== Infinity ? formatMonthYear(result.breakEvenDate) : cashOut > 0 ? 'N/A (cash out)' : 'Not recovered' },
                                             { label: 'Net Savings (lifetime)', current: '-', newVal: formatCurrency(result.netSavings) },
                                         ].map(row => (
                                             <div key={row.label} className="grid grid-cols-3 gap-2 sm:gap-4 py-2 sm:py-3 border-b border-white/5 last:border-0 hover:bg-white/5 px-2 rounded-lg transition-colors group">

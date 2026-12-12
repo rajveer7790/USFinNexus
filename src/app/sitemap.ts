@@ -38,6 +38,7 @@ const CALC_PRIORITY: Record<string, number> = {
     '/calculators/student-loan': 0.78,
     '/calculators/credit-card': 0.78,
     '/calculators/drip': 0.78,
+    '/calculators/cd-ladder': 0.75,
     '/calculators/crypto-tax': 0.78,
     '/calculators/california': 0.75,
     '/calculators/texas': 0.75,

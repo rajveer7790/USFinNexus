@@ -65,6 +65,8 @@ export default function IncomeTaxClient() {
     const [status, setStatus] = useState<FilingStatus>('single');
     const [useItemized, setUseItemized] = useState('standard');
     const [itemizedAmount, setItemizedAmount] = useState(15000);
+    const [traditional401k, setTraditional401k] = useState(0);
+    const [payrollHsa, setPayrollHsa] = useState(0);
 
     const standardDeduction = (year === 2027 ? DEDUCTIONS_2027 : DEDUCTIONS_2026)[status];
     const taxCalculation = useMemo(() => {
@@ -72,7 +74,11 @@ export default function IncomeTaxClient() {
         const deduction = useItemized === 'itemized'
             ? Math.max(0, itemizedAmount)
             : standardDeduction;
-        const taxableIncome = Math.max(0, grossIncome - deduction);
+        // Payroll HSA contributions (cafeteria plan) skip income tax and FICA; traditional 401(k) deferrals skip income tax only.
+        const hsa = Math.min(grossIncome, Math.max(0, payrollHsa || 0));
+        const deferred = Math.min(grossIncome - hsa, Math.max(0, traditional401k || 0));
+        const ficaWages = grossIncome - hsa;
+        const taxableIncome = Math.max(0, grossIncome - hsa - deferred - deduction);
 
         let totalTax = 0;
         let prevLimit = 0;
@@ -92,16 +98,16 @@ export default function IncomeTaxClient() {
         const effectiveRate = grossIncome > 0 ? (totalTax / grossIncome) * 100 : 0;
 
         // Employee-side FICA estimate. This calculator does not model self-employment tax,
-        // credits, AMT, NIIT, pre-tax payroll deductions, or state/local taxes.
-        const ssTax = Math.min(grossIncome, year === 2027 ? SOCIAL_SECURITY_WAGE_BASE_2027 : SOCIAL_SECURITY_WAGE_BASE_2026) * 0.062;
-        const medicareTax = grossIncome * 0.0145;
+        // credits, AMT, NIIT, other pre-tax payroll deductions, or state/local taxes.
+        const ssTax = Math.min(ficaWages, year === 2027 ? SOCIAL_SECURITY_WAGE_BASE_2027 : SOCIAL_SECURITY_WAGE_BASE_2026) * 0.062;
+        const medicareTax = ficaWages * 0.0145;
         const additionalMedicareThreshold = status === 'married' ? 250_000 : 200_000;
-        const additionalMedicare = Math.max(0, grossIncome - additionalMedicareThreshold) * 0.009;
+        const additionalMedicare = Math.max(0, ficaWages - additionalMedicareThreshold) * 0.009;
         const totalFica = ssTax + medicareTax + additionalMedicare;
-        const takeHomePay = Math.max(0, grossIncome - totalTax - totalFica);
+        const takeHomePay = Math.max(0, grossIncome - hsa - deferred - totalTax - totalFica);
 
-        return { taxableIncome, totalTax, marginalRate: marginalRate * 100, effectiveRate, totalFica, takeHomePay };
-    }, [income, status, useItemized, itemizedAmount, standardDeduction, year]);
+        return { taxableIncome, preTax: hsa + deferred, totalTax, marginalRate: marginalRate * 100, effectiveRate, totalFica, takeHomePay };
+    }, [income, status, useItemized, itemizedAmount, standardDeduction, year, traditional401k, payrollHsa]);
 
     const InputSection = (
         <div className="glass-card p-4 sm:p-6 space-y-5">
@@ -144,16 +150,26 @@ export default function IncomeTaxClient() {
                     </div>
                 )}
             </div>
+
+            <details className="pt-6 border-t border-gray-200">
+                <summary className="cursor-pointer text-sm font-semibold">Pre-tax contributions (401(k), HSA)</summary>
+                <div className="mt-4 space-y-4">
+                    <LabeledInput label="Traditional 401(k) / 403(b) for the year" prefix="$" type="number" min={0} value={traditional401k} onChange={(e) => setTraditional401k(Number(e.target.value))} />
+                    <LabeledInput label="HSA through payroll for the year" prefix="$" type="number" min={0} value={payrollHsa} onChange={(e) => setPayrollHsa(Number(e.target.value))} />
+                    <p className="text-xs text-gray-500">Traditional 401(k) deferrals lower income tax but not FICA. HSA contributions made through payroll lower both. Roth contributions do not lower either, so leave them out. Check the year&apos;s IRS contribution limits.</p>
+                </div>
+            </details>
         </div>
     );
 
     const ResultsSection = (
         <div className="space-y-6">
             <div className="glass-panel p-4 sm:p-6 border-l-4 border-l-[#00C853] relative overflow-hidden">
-                <p className="text-sm font-bold uppercase tracking-wider text-gray-500 mb-2">Estimated after federal income tax & employee FICA</p>
+                <p className="text-sm font-bold uppercase tracking-wider text-gray-500 mb-2">Estimated after federal income tax & employee FICA{taxCalculation.preTax > 0 ? ' and pre-tax savings' : ''}</p>
                 <p className="text-3xl sm:text-4xl md:text-5xl font-black text-navy-900 tabular-nums tracking-tighter">
                     ${taxCalculation.takeHomePay.toLocaleString('en-US', { maximumFractionDigits: 0 })}
                 </p>
+                {taxCalculation.preTax > 0 && <p className="mt-2 text-sm text-gray-600">Taxable income ${taxCalculation.taxableIncome.toLocaleString('en-US', { maximumFractionDigits: 0 })} after ${taxCalculation.preTax.toLocaleString('en-US', { maximumFractionDigits: 0 })} of pre-tax contributions and the deduction.</p>}
             </div>
 
             <div className="grid grid-cols-2 gap-4">
@@ -180,7 +196,7 @@ export default function IncomeTaxClient() {
 
             <div className="p-4 rounded-xl border border-blue-200 bg-blue-50 text-blue-900 text-xs font-medium space-y-1">
                 <p><strong>Tax year {year}:</strong> Standard deduction for the selected filing status is ${standardDeduction.toLocaleString('en-US')}. Employee Social Security uses a {year} wage base of ${(year === 2027 ? SOCIAL_SECURITY_WAGE_BASE_2027 : SOCIAL_SECURITY_WAGE_BASE_2026).toLocaleString('en-US')}.</p>
-                <p>This is an educational estimate, not a tax return. It excludes credits, AMT, investment taxes, most payroll adjustments, state/local tax and self-employment tax.</p>
+                <p>This is an educational estimate, not a tax return. It excludes credits, AMT, investment taxes, payroll adjustments other than 401(k) and HSA, state/local tax and self-employment tax.</p>
             </div>
         </div>
     );
