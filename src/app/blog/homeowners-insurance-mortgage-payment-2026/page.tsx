@@ -36,7 +36,7 @@ export default function Page(){
 
 <h2>Useful USFinNexus tools</h2><p><Link href="/calculators/mortgage">mortgage calculator</Link> · <Link href="/calculators/escrow-shortage">escrow shortage calculator</Link> · <Link href="/blog/escrow-shortage-mortgage-payment-jump-2026">escrow shortage guide</Link>.</p>
  <h2>Official source</h2><p><a href="https://www.consumerfinance.gov/ask-cfpb/what-is-an-escrow-account-en-208/" target="_blank" rel="noopener noreferrer">CFPB escrow-account guidance</a>. Always check the latest publication, plan document or notice because rules and costs can change.</p>
- <h2>Frequently asked questions</h2><CalculatorFAQ faqs={faqs} title="Home Insurance Increase and Your Mortgage Payment FAQs"/>
+<CalculatorFAQ faqs={faqs} title="Home Insurance Increase and Your Mortgage Payment FAQs"/>
  <h2>Disclaimer</h2><p>Figures and rules are presented for general education and were checked on October 6, 2026. Your eligibility, filing status, plan, lender, state and account documents control. Do not make a financial decision solely from this article.</p>
  </article></main></>;
 }

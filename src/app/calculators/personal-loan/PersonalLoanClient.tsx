@@ -46,7 +46,7 @@ export default function PersonalLoanClient() {
     return (
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 animate-fade-in">
             <div className="mb-8">
-                <h1 className="text-2xl sm:text-3xl md:text-5xl font-black text-navy-900 mb-4">Personal Loan Calculator 2026</h1>
+                <h1 className="text-2xl sm:text-3xl md:text-5xl font-black text-navy-900 mb-4">Personal Loan Calculator with Origination Fee &amp; True APR</h1>
                 <p className="text-gray-600 max-w-2xl font-medium text-lg">
                     Calculate monthly payments, total interest costs, and view your 2026 debt payoff schedule for personal loans, credit cards, or consolidation.
                 </p>

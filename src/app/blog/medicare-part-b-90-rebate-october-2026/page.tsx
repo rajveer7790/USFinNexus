@@ -84,8 +84,7 @@ export default function Page() {
         <h2>Official sources and update policy</h2>
         <p>Read the <a href="https://www.medicare.gov/basics/costs/medicare-costs" target="_blank" rel="noopener noreferrer">current Medicare costs and rebate notice</a> and use <a href="https://www.medicare.gov/talk-to-someone" target="_blank" rel="noopener noreferrer">Medicare's official contact page</a> for personal questions. We will revise this guide if CMS publishes additional eligibility, timing or payment details.</p>
 
-        <h2>Frequently asked questions</h2>
-        <CalculatorFAQ faqs={faqs} title="Medicare $90 Part B Rebate FAQs" />
+<CalculatorFAQ faqs={faqs} title="Medicare $90 Part B Rebate FAQs" />
         <h2>Disclaimer</h2>
         <p>This article is general educational information, not legal, tax, medical or benefits advice. Medicare rules and individual records control eligibility. Verify all personal decisions with Medicare or a qualified counselor.</p>
       </article>

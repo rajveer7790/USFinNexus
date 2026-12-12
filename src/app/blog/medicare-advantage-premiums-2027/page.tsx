@@ -31,7 +31,7 @@ export default function Page(){
 
 <h2>Useful USFinNexus tools</h2><p><Link href="/calculators/budget">budget calculator</Link> · <Link href="/calculators/retirement">retirement calculator</Link> · <Link href="/blog/medicare-part-d-costs-2027">2027 Part D cost guide</Link>.</p>
  <h2>Official source</h2><p><a href="https://www.cms.gov/newsroom/press-releases/medicare-advantage-medicare-prescription-drug-programs-expected-remain-stable-2027" target="_blank" rel="noopener noreferrer">CMS 2027 Medicare Advantage and Part D announcement</a>. Always check the latest publication, plan document or notice because rules and costs can change.</p>
- <h2>Frequently asked questions</h2><CalculatorFAQ faqs={faqs} title="Medicare Advantage Premiums 2027: CMS Projects a 16.5% Drop FAQs"/>
+<CalculatorFAQ faqs={faqs} title="Medicare Advantage Premiums 2027: CMS Projects a 16.5% Drop FAQs"/>
  <h2>Disclaimer</h2><p>Figures and rules are presented for general education and were checked on October 6, 2026. Your eligibility, filing status, plan, lender, state and account documents control. Do not make a financial decision solely from this article.</p>
  </article></main></>;
 }

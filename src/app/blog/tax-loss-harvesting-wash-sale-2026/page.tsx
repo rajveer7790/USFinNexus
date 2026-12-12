@@ -29,7 +29,7 @@ export default function Page(){
 
 <h2>Useful USFinNexus tools</h2><p><Link href="/calculators/investment">investment calculator</Link> · <Link href="/calculators/income-tax">income-tax calculator</Link> · <Link href="/blog/capital-gains-tax-rates-2026">2026 capital-gains guide</Link>.</p>
  <h2>Official source</h2><p><a href="https://www.irs.gov/publications/p550" target="_blank" rel="noopener noreferrer">IRS Publication 550, Investment Income and Expenses</a>. Always check the latest publication, plan document or notice because rules and costs can change.</p>
- <h2>Frequently asked questions</h2><CalculatorFAQ faqs={faqs} title="Tax-Loss Harvesting 2026: Dec. 31 Deadline and Wash Sales FAQs"/>
+<CalculatorFAQ faqs={faqs} title="Tax-Loss Harvesting 2026: Dec. 31 Deadline and Wash Sales FAQs"/>
  <h2>Disclaimer</h2><p>Figures and rules are presented for general education and were checked on October 6, 2026. Your eligibility, filing status, plan, lender, state and account documents control. Do not make a financial decision solely from this article.</p>
  </article></main></>;
 }

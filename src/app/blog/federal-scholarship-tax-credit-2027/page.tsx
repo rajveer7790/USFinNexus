@@ -97,8 +97,7 @@ export default function Page() {
         <h2>Official sources</h2>
         <p>Read the <a href="https://www.irs.gov/newsroom/the-trump-administration-advances-the-establishment-of-americas-first-nationwide-school-choice-program" target="_blank" rel="noopener noreferrer">IRS announcement of the proposed regulations</a> and the <a href="https://www.irs.gov/charities-non-profits/federal-scholarship-tax-credit-fstc-scholarship-granting-organizations" target="_blank" rel="noopener noreferrer">IRS scholarship tax credit resource page</a>. Final regulations and official forms control over this summary.</p>
 
-        <h2>Frequently asked questions</h2>
-        <CalculatorFAQ faqs={faqs} title="Federal Scholarship Tax Credit 2027 FAQs" />
+<CalculatorFAQ faqs={faqs} title="Federal Scholarship Tax Credit 2027 FAQs" />
         <h2>Disclaimer</h2>
         <p>This article is for general education and is not individualized tax, legal or education advice. The December 1 temporary regulations cover certain state and organization procedures. Check current guidance for donor filing and documentation requirements. Consult current IRS guidance and a qualified professional before claiming a credit.</p>
       </article>

@@ -28,7 +28,7 @@ export default function Page(){
 
 <h2>Useful USFinNexus tools</h2><p><Link href="/calculators/retirement">retirement calculator</Link> · <Link href="/calculators/income-tax">income-tax calculator</Link> · <Link href="/blog/roth-ira-vs-401k-comparison-2026">Roth versus 401(k) comparison</Link>.</p>
  <h2>Official source</h2><p><a href="https://www.irs.gov/publications/p590a" target="_blank" rel="noopener noreferrer">IRS Publication 590-A and 590-B</a>. Always check the latest publication, plan document or notice because rules and costs can change.</p>
- <h2>Frequently asked questions</h2><CalculatorFAQ faqs={faqs} title="Roth Conversion Tax Planning 2026: Brackets, RMDs and Traps FAQs"/>
+<CalculatorFAQ faqs={faqs} title="Roth Conversion Tax Planning 2026: Brackets, RMDs and Traps FAQs"/>
  <h2>Disclaimer</h2><p>Figures and rules are presented for general education and were checked on October 6, 2026. Your eligibility, filing status, plan, lender, state and account documents control. Do not make a financial decision solely from this article.</p>
  </article></main></>;
 }

@@ -68,6 +68,6 @@ export default function Page(){
  <p>Use the <Link href="/calculators/income-tax">income-tax calculator</Link> for a planning estimate, then verify the result against Form 1040-ES. If you are building a household cash plan, the <Link href="/calculators/budget">budget calculator</Link> can reserve money for the January payment.</p>
  <h2>Official sources</h2>
  <ul><li><a href="https://www.irs.gov/publications/p505" target="_blank" rel="noopener noreferrer">IRS Publication 505 (2026), Tax Withholding and Estimated Tax</a></li><li><a href="https://www.irs.gov/faqs/estimated-tax" target="_blank" rel="noopener noreferrer">IRS estimated-tax FAQs</a></li><li><a href="https://www.irs.gov/publications/p509" target="_blank" rel="noopener noreferrer">IRS Publication 509, Tax Calendars</a></li><li><a href="https://www.irs.gov/payments" target="_blank" rel="noopener noreferrer">IRS payment options</a></li></ul>
- <h2>Frequently asked questions</h2><CalculatorFAQ faqs={faqs} title="January 15, 2027 estimated-tax FAQs"/>
+<CalculatorFAQ faqs={faqs} title="January 15, 2027 estimated-tax FAQs"/>
  </article></main></>;
 }

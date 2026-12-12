@@ -54,8 +54,7 @@ export default function Page() {
         <h2>Protect yourself from missed payments and scams</h2>
         <p>Update your email, mailing address and phone number with both StudentAid.gov and your servicer. Watch for notices in the account rather than relying only on text messages or calls. Federal Student Aid does not require borrowers to pay a private company to access federal repayment options. Never share your FSA ID password or one-time codes with someone who contacts you unexpectedly.</p>
         <p>For a simple household cash-flow view, our <Link href="/calculators/budget">budget calculator</Link> can help you test a possible payment alongside other expenses. It does not determine eligibility or replace official loan estimates.</p>
-        <h2>Frequently asked questions</h2>
-        <CalculatorFAQ faqs={faqs} title="SAVE Plan Repayment FAQs" />
+<CalculatorFAQ faqs={faqs} title="SAVE Plan Repayment FAQs" />
         <h2>Official sources and disclaimer</h2>
         <p>Reviewed against <a href="https://studentaid.gov/articles/save/">Federal Student Aid’s SAVE Plan borrower guidance</a>, the <a href="https://studentaid.gov/announcements-events/idr-court-actions">IDR court-actions update</a>, and the Department of Education’s 2026 repayment-plan information on October 15, 2026. Federal rules and individual loan records control. This article is educational, not legal, tax or individualized student-loan advice.</p>
       </article>

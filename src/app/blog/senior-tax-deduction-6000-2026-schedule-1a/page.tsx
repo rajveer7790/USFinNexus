@@ -55,6 +55,6 @@ export default function Page(){
  <ul><li>Calling the deduction a tax credit or a guaranteed refund.</li><li>Assuming every taxpayer over 65 receives the full $6,000.</li><li>Ignoring modified AGI and the phaseout thresholds.</li><li>Confusing the new deduction with the existing age-based standard-deduction add-on.</li><li>Assuming Social Security becomes tax-free.</li><li>Forgetting that state rules may not conform.</li><li>Entering a manual amount without completing Schedule 1-A.</li></ul>
  <h2>Official IRS sources</h2>
  <ul><li><a href="https://www.irs.gov/newsroom/schedule-1-a-additional-deductions-what-to-know-about-the-new-form" target="_blank" rel="noopener noreferrer">IRS: Schedule 1-A, Additional Deductions</a></li><li><a href="https://www.irs.gov/newsroom/check-your-eligibility-for-the-new-enhanced-deduction-for-seniors" target="_blank" rel="noopener noreferrer">IRS: enhanced deduction for seniors</a></li><li><a href="https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill" target="_blank" rel="noopener noreferrer">IRS: 2026 tax inflation adjustments</a></li><li><a href="https://www.irs.gov/pub/irs-pdf/p6142.pdf" target="_blank" rel="noopener noreferrer">IRS Publication 6142</a></li></ul>
- <h2>Frequently asked questions</h2><CalculatorFAQ faqs={faqs} title="2026 senior deduction FAQs"/>
+<CalculatorFAQ faqs={faqs} title="2026 senior deduction FAQs"/>
  </article></main></>;
 }
