@@ -9,8 +9,8 @@ import ArticleSchema from '@/components/ArticleSchema';
 const url = 'https://usfinnexus.com/blog/aca-open-enrollment-2027';
 
 export const metadata: Metadata = {
-    title: 'ACA Open Enrollment 2027: December 15 Deadline',
-    description: 'Enroll by December 15 for January 1 coverage through HealthCare.gov. Compare Marketplace plans by annual premium, prescriptions and out-of-pocket costs.',
+    title: 'ACA Open Enrollment 2027: Deadlines and Checklist',
+    description: 'For January 1 coverage, enroll by December 15 on HealthCare.gov or December 31 in California. Compare 2027 plans by total cost, doctors and prescriptions.',
     alternates: { canonical: url },
     openGraph: {
         type: 'article',
@@ -45,7 +45,7 @@ export default function AcaOpenEnrollment2027Page() {
             description="A practical guide to federal Marketplace enrollment dates, household updates, premium tax credits and plan comparison for 2027 coverage."
             url={url}
             datePublished="2026-09-12"
-            dateModified="2026-11-29"
+            dateModified="2026-12-12"
             authorName="USFinNexus Editorial Team"
             image="https://usfinnexus.com/images/aca-open-enrollment-2027.webp"
             keywords={['ACA Open Enrollment 2027', 'HealthCare.gov 2027 deadline', 'Marketplace insurance 2027', '2027 health insurance enrollment']}
@@ -56,7 +56,7 @@ export default function AcaOpenEnrollment2027Page() {
                 <header className="mb-10">
                     <span className="inline-block px-3 py-1 rounded-full text-xs font-bold mb-4 bg-teal-100 text-teal-800">Health Insurance</span>
                     <h1 className="text-3xl md:text-5xl font-black mb-6 leading-tight">ACA Open Enrollment 2027: Dates, Deadlines and Checklist</h1>
-                    <div className="flex flex-wrap items-center gap-3 text-sm font-medium text-slate-500"><span>By {USFinNexusEditorialTeam.name}</span><span>·</span><span>Updated November 29, 2026</span><span>·</span><span>12 min read</span></div>
+                    <div className="flex flex-wrap items-center gap-3 text-sm font-medium text-slate-500"><span>By {USFinNexusEditorialTeam.name}</span><span>·</span><span>Updated December 12, 2026</span><span>·</span><span>12 min read</span></div>
                 </header>
                 <img src="/images/aca-open-enrollment-2027.webp" width="1200" height="630" alt="Family comparing 2027 health insurance Marketplace plans and household costs" className="w-full rounded-2xl mb-10" />
                 <div className="prose prose-lg max-w-none text-slate-800">
@@ -67,7 +67,7 @@ export default function AcaOpenEnrollment2027Page() {
                     <h2>Official 2027 HealthCare.gov Enrollment Dates</h2>
                     <p>The <a href="https://www.healthcare.gov/quick-guide/dates-and-deadlines/" className="text-blue-700 underline">HealthCare.gov dates and deadlines page</a> lists the following federal Marketplace timeline:</p>
                     <div className="not-prose overflow-x-auto my-8"><table className="w-full border-collapse text-sm"><thead><tr className="bg-slate-900 text-white"><th className="text-left p-3">Date</th><th className="text-left p-3">What it means</th></tr></thead><tbody><tr className="border-b"><td className="p-3 font-semibold">November 1, 2026</td><td className="p-3">First day to enroll, renew or change a Marketplace plan for 2027.</td></tr><tr className="border-b bg-slate-50"><td className="p-3 font-semibold">December 15, 2026</td><td className="p-3">Federal deadline for coverage beginning January 1, 2027.</td></tr><tr className="border-b"><td className="p-3 font-semibold">January 1, 2027</td><td className="p-3">Coverage can start for applicants who completed the December deadline and paid the first premium.</td></tr><tr className="border-b bg-slate-50"><td className="p-3 font-semibold">January 15, 2027</td><td className="p-3">Federal Open Enrollment ends.</td></tr><tr><td className="p-3 font-semibold">February 1, 2027</td><td className="p-3">Coverage generally starts for federal Marketplace enrollments completed December 16 through January 15, after payment.</td></tr></tbody></table></div>
-                    <p>These are HealthCare.gov dates. Several states and the District of Columbia run their own Marketplaces and may extend or modify deadlines. Start from <a href="https://www.healthcare.gov/" className="text-blue-700 underline">HealthCare.gov</a>; it will direct you to the correct state Marketplace when necessary.</p>
+                    <p>These are HealthCare.gov dates, not a nationwide schedule. For example, <a href="https://www.coveredca.com/enrollment/open-enrollment" className="text-blue-700 underline">Covered California</a> lists December 31, 2026 for January 1 coverage and January 31, 2027 as its open enrollment end date. If you live elsewhere, <a href="https://www.healthcare.gov/" className="text-blue-700 underline">HealthCare.gov</a> can direct you to your state Marketplace.</p>
 
                     <h2>Who Should Review or Apply During Open Enrollment?</h2>
                     <p>Use Open Enrollment if you need individual or family coverage and do not have an affordable option through an employer, Medicare or another program. Existing Marketplace members should actively review their information and plan choices. New applicants can compare available plans after creating or updating an application.</p>
@@ -76,7 +76,7 @@ export default function AcaOpenEnrollment2027Page() {
                     <h2>Update Income and Household Information Before Comparing Prices</h2>
                     <p>The premium tax credit shown by the Marketplace depends on application information. Review expected 2027 household income, the people included in the tax household, address, access to employer coverage and expected tax-filing status. Use a good-faith annual estimate based on known wages, self-employment income, unemployment compensation, retirement income and other amounts the application requests.</p>
                     <p>Do not simply copy one month of income when earnings are seasonal or irregular. Build a full-year estimate and keep supporting records. If circumstances change during 2027, update the Marketplace promptly. This can reduce the risk of receiving too much or too little advance premium tax credit.</p>
-                    <p>Advance premium tax credits are reconciled on the federal return using Form 8962 and information from Form 1095-A. The <a href="https://www.irs.gov/affordable-care-act/individuals-and-families/the-premium-tax-credit-the-basics" className="text-blue-700 underline">IRS premium tax credit guidance</a> explains the tax process. Our <Link href="/calculators/income-tax" className="text-blue-700 underline">income tax calculator</Link> can help with general tax planning, but it does not replace the Marketplace’s eligibility calculation or Form 8962.</p>
+                    <p>Advance premium tax credits are reconciled on the federal return using Form 8962 and information from Form 1095-A. The <a href="https://www.irs.gov/credits-deductions/individuals/premium-tax-credit-ptc-overview" className="text-blue-700 underline">IRS premium tax credit guidance</a> explains the tax process. Our <Link href="/calculators/income-tax" className="text-blue-700 underline">income tax calculator</Link> can help with general tax planning, but it does not replace the Marketplace’s eligibility calculation or Form 8962.</p>
 
                     <h2>How to Compare 2027 Plans Beyond the Premium</h2>
                     <p>The displayed monthly premium is only one part of health-care cost. Compare these items for every realistic plan:</p>
@@ -109,10 +109,10 @@ export default function AcaOpenEnrollment2027Page() {
                     <p>Before comparing totals, confirm that both plans cover the doctors, facilities and prescriptions you expect to use. Check how much you could pay early in the year if you need care before you have built up savings. The out-of-pocket limit excludes premiums, noncovered services and out-of-network care. See <a href="https://www.healthcare.gov/choose-a-plan/your-total-costs/" className="text-blue-700 underline">HealthCare.gov’s guide to total yearly costs</a> and its <a href="https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/" className="text-blue-700 underline">definition of the out-of-pocket limit</a>.</p>
 
                     <h2>Check Whether the Plan Is HSA-Eligible</h2>
-                    <p>Not every high-deductible plan is eligible for Health Savings Account contributions. The plan should explicitly identify its HSA eligibility. If you want to contribute in 2027, verify the plan status and then check the IRS contribution rules for that tax year.</p>
-                    <p>HSA eligibility can be affected by other coverage, including certain health flexible spending arrangements. Read our <Link href="/blog/health-savings-account-hsa-investment-guide" className="text-blue-700 underline">HSA account and investing guide</Link> for the mechanics, but use current IRS limits before making a contribution.</p>
+                    <p>Bronze and Catastrophic individual plans sold through the Marketplace work with a health savings account (HSA), even if the plan falls outside the standard HSA deductible rules. Other plans may qualify too. Use the <a href="https://www.healthcare.gov/hsa-options/" className="text-blue-700 underline">Marketplace HSA filter</a> to check the exact plan.</p>
+                    <p>A compatible plan does not automatically let you contribute. Medicare, a general-purpose health FSA or other disqualifying coverage can change your eligibility. Check the <Link href="/blog/hsa-contribution-limits-2027" className="text-blue-700 underline">2027 HSA limits and eligibility rules</Link> before setting a contribution.</p>
 
-                    <h2>Documents to Gather Before November 1</h2>
+                    <h2>What to Gather Before You Enroll</h2>
                     <ul>
                         <li>Names, dates of birth and Social Security numbers or document information requested for applicants.</li>
                         <li>Recent pay records and a full-year 2027 income estimate for the tax household.</li>
@@ -138,8 +138,8 @@ export default function AcaOpenEnrollment2027Page() {
 
                     <h2>Frequently Asked Questions</h2>
                     {faqs.map(([q, a]) => <div key={q} className="not-prose bg-slate-50 border border-slate-200 rounded-xl p-5 mb-4"><h3 className="text-lg font-bold text-slate-900 mt-0">{q}</h3><p className="text-slate-700 mb-0">{a}</p></div>)}
-                    <div className="border-t mt-10 pt-6 text-sm text-slate-600"><p><strong>Sources and disclaimer:</strong> Federal dates were checked against <a href="https://www.healthcare.gov/quick-guide/dates-and-deadlines/" className="text-blue-700 underline">HealthCare.gov</a> on November 29, 2026. Tax-credit information should be verified with the <a href="https://www.irs.gov/affordable-care-act/individuals-and-families/the-premium-tax-credit-the-basics" className="text-blue-700 underline">IRS</a>. State deadlines and plan details can differ. This article is educational and is not insurance, legal, tax or financial advice.</p></div>
-                    <AuthorBio author={USFinNexusEditorialTeam} updatedDate="November 29, 2026" />
+                    <div className="border-t mt-10 pt-6 text-sm text-slate-600"><p><strong>Sources and disclaimer:</strong> Federal dates were checked against <a href="https://www.healthcare.gov/quick-guide/dates-and-deadlines/" className="text-blue-700 underline">HealthCare.gov</a> on December 12, 2026. Tax-credit information should be verified with the <a href="https://www.irs.gov/credits-deductions/individuals/premium-tax-credit-ptc-overview" className="text-blue-700 underline">IRS</a>. State deadlines and plan details can differ. This article is educational and is not insurance, legal, tax or financial advice.</p></div>
+                    <AuthorBio author={USFinNexusEditorialTeam} updatedDate="December 12, 2026" />
                 </div>
             </article>
             <div className="mt-16"><RelatedCalculators limit={4} title="Related Budget and Tax Calculators" /><RelatedArticles currentSlug="aca-open-enrollment-2027" /></div>

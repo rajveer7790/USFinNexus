@@ -14,7 +14,7 @@ const faqs = [
   { question: 'Will everyone on HealthCare.gov find a plan for $50 or less?', answer: 'No. CMS says more than 75% of HealthCare.gov consumers will have access to premiums at or below $50 in 2027. That is an access statistic, not a guarantee for every household, and it reflects applicable savings for eligible consumers.' },
   { question: 'When is 2027 Marketplace Open Enrollment?', answer: 'For HealthCare.gov, Open Enrollment begins November 1, 2026 and runs through January 15, 2027. Enroll or renew by December 15 for coverage intended to start January 1. State-based Marketplace dates can differ.' },
   { question: 'Should I automatically choose the plan with the lowest premium?', answer: 'No. Compare the net premium, deductible, copays, coinsurance, out-of-pocket maximum, provider network and prescription formulary. A higher-premium plan can cost less overall when regular treatment or expensive prescriptions are expected.' },
-  { question: 'Are all 2027 Marketplace plans HSA eligible?', answer: 'No. CMS says every HealthCare.gov consumer has access to HSA-eligible choices, but only specifically designated plans qualify and individual contribution eligibility has separate IRS rules. Confirm the exact plan and your other coverage before contributing.' },
+  { question: 'Are all 2027 Marketplace plans HSA eligible?', answer: 'No. CMS says every HealthCare.gov consumer has access to HSA-eligible choices, including Bronze and Catastrophic Marketplace plans. Individual contribution eligibility has separate IRS rules. Confirm the exact plan and your other coverage before contributing.' },
   { question: 'Can my final premium differ from the preview price?', answer: 'Yes. The preview uses limited information and estimated savings. The application asks for more details about household, income and coverage offers. The official eligibility determination and selected plan produce the price you should use.' },
 ];
 
@@ -22,18 +22,18 @@ export const metadata: Metadata = completeEditorialMetadata({
   title,
   description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-11-01', modifiedTime: '2026-11-01', siteName: 'USFinNexus', images: [{ url: image, width: 1200, height: 630, alt: 'Couple comparing 2027 Marketplace health plan premiums and household costs' }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-11-01', modifiedTime: '2026-12-12', siteName: 'USFinNexus', images: [{ url: image, width: 1200, height: 630, alt: 'Couple comparing 2027 Marketplace health plan premiums and household costs' }] },
   twitter: { card: 'summary_large_image', title, description, images: [image] },
 });
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-11-01" dateModified="2026-11-01" authorName="USFinNexus Editorial Team" keywords={['2027 ACA Marketplace plan prices', 'HealthCare.gov premiums 2027', '2027 health insurance cost', 'Marketplace subsidy 2027', 'ACA plans 2027']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-11-01" dateModified="2026-12-12" authorName="USFinNexus Editorial Team" keywords={['2027 ACA Marketplace plan prices', 'HealthCare.gov premiums 2027', '2027 health insurance cost', 'Marketplace subsidy 2027', 'ACA plans 2027']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <main className="mx-auto max-w-4xl px-4 py-8">
       <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/aca-marketplace-plan-prices-2027' }]} />
       <article className="prose prose-slate max-w-none">
-        <p className="text-sm font-semibold text-blue-700">Health insurance · Published and reviewed November 1, 2026 · USFinNexus Editorial Team</p>
+        <p className="text-sm font-semibold text-blue-700">Health insurance · Updated December 12, 2026 · USFinNexus Editorial Team</p>
         <h1>{title}</h1>
         <p className="lead"><strong>Answer first:</strong> HealthCare.gov consumers can now compare 2027 plans, but there is no universal “ACA price.” CMS says more than 75% of HealthCare.gov shoppers will have access to a premium at or below $50 after applicable savings, while the average consumer will see about 100 plans from five to six insurers. Your real cost still depends on ZIP code, age, household, income, tax-credit eligibility, deductible, network and prescriptions.</p>
         <figure><img src="/images/aca-marketplace-plan-prices-2027.webp" width="1200" height="630" alt="Couple comparing 2027 Marketplace health plan premiums and household costs" className="h-auto w-full rounded-2xl" /><figcaption>Original editorial image. Plan summaries are unbranded and contain no personal information.</figcaption></figure>
@@ -74,11 +74,11 @@ export default function Page() {
 
         <h2>How to evaluate the expanded HSA options</h2>
         <p>CMS says every HealthCare.gov consumer has access to HSA-eligible choices in 2027, with an average of 35 such plans for eligible enrollees. That does not mean every Marketplace plan is HSA eligible, and it does not guarantee that every person may contribute to an HSA.</p>
-        <p>The exact plan should be identified as HSA eligible. Contribution eligibility can also be affected by Medicare, another health plan or a general-purpose health FSA. An HSA-friendly plan may help someone who can fund the account and tolerate the deductible, while a person with predictable intensive care may value different cost sharing. Review the <Link href="/blog/health-savings-account-hsa-investment-guide">HSA planning guide</Link> and current IRS limits before contributing.</p>
+        <p>Bronze and Catastrophic plans available as individual coverage through the Marketplace work with HSAs. Other tiers can qualify too; use the <a href="https://www.healthcare.gov/hsa-options/">HealthCare.gov HSA filter</a> before comparing specific plans. Contribution eligibility can also be affected by Medicare, another health plan or a general-purpose health FSA. An HSA-friendly plan may help someone who can fund the account and tolerate the deductible, while a person with predictable intensive care may value different cost sharing. See the <Link href="/blog/hsa-contribution-limits-2027">2027 HSA limits and eligibility rules</Link> before contributing.</p>
 
         <h2>Catastrophic plans require a closer look</h2>
         <p>CMS reports that the average lowest-cost catastrophic option is nearly 10% cheaper than the next-lowest plan at other coverage levels. Catastrophic plans cover preventive services under plan rules and protect against very high covered costs, but they can leave substantial routine expenses before the deductible.</p>
-        <p>Eligibility rules apply, and premium tax credits generally cannot be used with a catastrophic plan in the same way as Marketplace metal plans. A low list premium can lose its advantage after comparing subsidies and expected care. Verify eligibility and final price in the Marketplace rather than choosing from the word “catastrophic.”</p>
+        <p>Eligibility rules apply, and premium tax credits cannot be applied to Catastrophic plans. A low list premium can lose its advantage after comparing subsidies and expected care. Verify eligibility and final price in the Marketplace rather than choosing from the word “catastrophic.”</p>
 
         <h2>Check doctors and prescriptions independently</h2>
         <p>Search the plan directory for the exact clinician and location, then call the office with the full plan name and network. A doctor may accept one network from an insurer but not another. Repeat the process for hospitals, laboratories, behavioral-health clinicians and pharmacies.</p>
