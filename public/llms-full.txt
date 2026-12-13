@@ -218,6 +218,7 @@ M = P*r/(1-(1+r)^(-n)); at zero interest M=P/n. DTI=monthly debt/gross monthly i
 - https://usfinnexus.com/blog/high-yield-savings-vs-cd-2026
 - https://usfinnexus.com/blog/high-yield-savings-vs-index-funds-2026
 - https://usfinnexus.com/blog/higher-homeowners-insurance-deductible
+- https://usfinnexus.com/blog/hoepa-high-cost-mortgage-thresholds-2027
 - https://usfinnexus.com/blog/home-equity-investment-agreements-heai
 - https://usfinnexus.com/blog/home-equity-line-vs-loan-2026
 - https://usfinnexus.com/blog/home-sale-tax-exclusion-2026
