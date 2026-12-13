@@ -13,6 +13,8 @@ export const metadata: Metadata = completeEditorialMetadata({
     alternates: { canonical: 'https://usfinnexus.com/blog/crypto-tax-guide-2026' },
     openGraph: {
         type: 'article',
+        publishedTime: '2026-05-26',
+        modifiedTime: '2026-12-13',
         title: 'The 2026 Crypto Tax Guide: IRS Rules Explained',
         description: 'Distinguish covered basis, gross proceeds and taxpayer records for 2026 digital-asset transactions.',
         url: 'https://usfinnexus.com/blog/crypto-tax-guide-2026',
@@ -29,7 +31,7 @@ export default function BlogPost() {
             description="Understand 2026 digital asset proceeds and covered-basis reporting, Form 1099-DA, transaction records and taxable dispositions."
             url="https://usfinnexus.com/blog/crypto-tax-guide-2026"
             datePublished="2026-05-26"
-            dateModified="2026-12-06"
+            dateModified="2026-12-13"
             authorName="USFinNexus Editorial Team"
             keywords={['Crypto', 'Taxes', 'Investing', '2026']}
         />
@@ -47,7 +49,7 @@ export default function BlogPost() {
                 <div className="flex flex-wrap items-center gap-3 text-sm font-medium" style={{ color: 'var(--color-text-muted)' }}>
                     <span>By {USFinNexusEditorialTeam.name}</span>
                     <span>·</span>
-                    <span>May 26, 2026</span>
+                    <span>Updated December 13, 2026</span>
                     <span>·</span>
                     <span>10 min read</span>
                 </div>
@@ -72,6 +74,12 @@ export default function BlogPost() {
                 <p>
                     A reporting form is not a complete gain calculation. Match sales to your acquisition and transfer records, confirm whether basis was reported, and follow the Form 8949 and Schedule D instructions where applicable. Satisfy the federal return's digital asset question and report taxable transactions even if a broker did not issue a form. If a form looks wrong, ask the broker for a correction rather than forcing your records to match it.
                 </p>
+
+                <h2 className="text-2xl font-bold mt-12 mb-4">What if you already filed and left out crypto income?</h2>
+                <p>Start by comparing your filed return with the corrected transaction records for that tax year. The <a href="https://www.irs.gov/newsroom/irs-reminder-taxpayers-can-correct-digital-asset-reporting-errors">IRS’s December 11, 2026 reminder</a> says taxpayers who discover digital asset reporting errors can correct a prior return and pay any additional tax owed. Taxable transactions still belong on the return when a broker did not send a Form 1099-DA.</p>
+                <p><strong>Identify what changed.</strong> Match each affected transaction to its date, proceeds, acquisition records, and any amount already reported. For a missed sale, the <Link href="/calculators/crypto-tax">crypto tax calculator</Link> can help estimate the effect of corrected inputs. The <Link href="/blog/capital-gains-tax-rates-2026">capital gains tax rates guide</Link> explains how holding period can affect an estimate. Use the rules for the year being amended, even if you discovered the error in a different year.</p>
+                <p><strong>Use the amended return process.</strong> Review the <a href="https://www.irs.gov/filing/file-an-amended-return">IRS instructions for filing an amended return</a> and determine whether you need Form 1040-X. Keep the original return and a copy of your revised schedules. If the broker statement is wrong, ask the broker for a correction and retain a record of what you requested. If you received an IRS notice, follow the response instructions and deadline on that notice.</p>
+                <p>The IRS says a qualified amended return filed before certain IRS contacts may help avoid some accuracy-related penalties if it meets the applicable requirements. Filing an amendment alone does not guarantee relief. Interest on additional tax generally still applies. If multiple years are affected, an examination has begun, or you have concerns about a willful omission, seek help from a qualified tax professional.</p>
 
                 <h2 className="text-2xl font-bold mt-12 mb-4">What Is the Core IRS Rule That Crypto Is Treated as "Property"?</h2>
                 <p>
