@@ -8,7 +8,7 @@ const url = 'https://usfinnexus.com/blog/bank-impersonation-scam-2026';
 const image = 'https://usfinnexus.com/images/bank-impersonation-scam-2026.webp';
 const title = 'Bank Impersonation Scams in 2026: What to Do When a “Fraud Department” Calls';
 const metaTitle = 'Bank Impersonation Scam 2026: Stop, Verify and Recover';
-const description = 'A fake bank fraud-department call can empty an account. Learn the warning signs, safe verification steps and what to do immediately after a transfer.';
+const description = 'Got a fake bank call or fraud alert? Verify it through your real bank and learn what to report if a scammer moved money or tricked you into paying.';
 const faqs = [
   { question: 'Will a real bank tell me to move money to protect it?', answer: 'No legitimate bank, the FTC or another government agency will require you to move money to a “safe” account, buy cryptocurrency, use a payment app or share a verification code to protect your funds.' },
   { question: 'Can a scammer make the bank phone number appear on caller ID?', answer: 'Yes. Caller ID can be spoofed, so a familiar bank name or phone number is not proof that the caller is genuine. Hang up and call the number printed on your card or statement.' },
@@ -27,10 +27,10 @@ export const metadata: Metadata = {
 };
 
 export default function Page() { return <>
-  <ArticleSchema title={title} description={description} url={url} datePublished="2026-10-12" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" image={image} keywords={['bank impersonation scam 2026', 'fake bank fraud department call', 'move money to protect it scam', 'bank fraud alert text', 'recover scam bank transfer']} />
+  <ArticleSchema title={title} description={description} url={url} datePublished="2026-10-12" dateModified="2026-12-13" authorName="USFinNexus Editorial Team" image={image} keywords={['bank impersonation scam 2026', 'fake bank fraud department call', 'move money to protect it scam', 'bank fraud alert text', 'recover scam bank transfer']} />
   <main className="max-w-4xl mx-auto px-4 py-8"><Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/bank-impersonation-scam-2026' }]} />
     <article className="prose prose-slate max-w-none">
-      <p className="text-sm font-bold uppercase tracking-wider text-red-700">Fraud Prevention · Reviewed October 12, 2026</p>
+      <p className="text-sm font-bold uppercase tracking-wider text-red-700">Fraud Prevention · Updated December 13, 2026</p>
       <h1>{title}</h1>
       <p className="lead"><strong>Answer first:</strong> If someone claiming to be your bank says you must move money to “protect it,” stop. Do not transfer funds, share a one-time code or install remote-access software. Hang up, wait a moment, and call the number printed on your bank card or statement. Caller ID, account details and an urgent fraud story can all be faked.</p>
       <div className="not-prose my-8 overflow-hidden rounded-2xl border border-slate-200 bg-slate-100"><img src="/images/bank-impersonation-scam-2026.webp" alt="Consumer stopping a suspicious bank impersonation call before sending money" width="1200" height="630" className="h-auto w-full" /></div>
@@ -77,6 +77,7 @@ export default function Page() { return <>
       <h2>If you already transferred money: act in this order</h2>
       <h3>1. Contact the payment provider immediately</h3>
       <p>Tell the bank, wire service, payment app or crypto platform that the payment was induced by fraud. Ask for the fraud department and request a recall, reversal, recipient freeze or beneficiary-bank notification. Use accurate language: explain that an impersonator deceived you. Do not wait for a police report before making the first call.</p>
+      <p><strong>Tell the bank who initiated the transfer.</strong> If someone used login details they stole or obtained by deception to move money without your permission, say that plainly and ask to open an unauthorized-transfer dispute. If you personally pressed Send after being deceived, explain that instead and ask what recall or dispute options are available. Those cases can have different protections. Save your case number and report promptly. See the <a href="https://www.consumerfinance.gov/compliance/compliance-resources/deposit-accounts-resources/electronic-fund-transfers/electronic-fund-transfers-faqs/">CFPB’s electronic transfer guidance</a> and the <a href="https://consumer.ftc.gov/articles/what-do-if-you-were-scammed">FTC recovery checklist</a>.</p>
       <h3>2. Secure the accounts the scammer touched</h3>
       <p>From a clean device, change the bank and primary email passwords. Sign out other sessions, remove unknown devices, reset security questions and enable multifactor authentication. If remote-access software was installed, disconnect the device from the internet and obtain reputable technical help before using it for financial logins.</p>
       <h3>3. Preserve evidence</h3>

@@ -148,7 +148,7 @@ export default function RetirementClient() {
                     <p className="text-2xl sm:text-3xl font-black text-navy-900 tabular-nums">
                         {formatCurrency(finalBalance)}
                     </p>
-                    <p className="text-xs text-gray-400 mt-1">4% Safe Withdrawal Rate</p>
+                    <p className="text-xs text-gray-400 mt-1">Illustrative 4% starting withdrawal</p>
                 </div>
             </div>
 
@@ -161,8 +161,8 @@ export default function RetirementClient() {
 
     return (
         <CalculatorLayout
-            title="Retirement & 401(k) Calculator with 2027 IRS Limits"
-            description="Visualize your path to financial freedom. Adjust your contributions, expected returns, and inflation to compare projected retirement balances under different assumptions."
+            title="Retirement Savings Calculator"
+            description="Estimate your savings at retirement in today’s dollars. The model keeps contributions steady in purchasing power and does not include taxes, fees, Social Security or pensions."
             inputs={InputSection}
             results={ResultsSection}
         />

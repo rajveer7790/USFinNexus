@@ -67,7 +67,7 @@ export default function MortgagePage() {
                 name="Mortgage Calculator"
                 description="Estimate your monthly mortgage payment with principal, interest, taxes, insurance, PMI and HOA fees."
                 url="https://usfinnexus.com/calculators/mortgage"
-                dateModified="2026-12-11"
+                dateModified="2026-12-13"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/calculators' }, { name: 'Mortgage Calculator', item: '/calculators/mortgage' }]} />
             <p className="text-xs text-gray-500 mt-1 mb-4">Rates and loan limits checked December 11, 2026</p>
@@ -86,13 +86,18 @@ export default function MortgagePage() {
                 <h3>No lead form, no phone number</h3>
                 <p>The calculator runs in your browser. You do not enter a name, email or phone number, so using it does not send you to lenders. See <Link href="/privacy-focused-mortgage-calculator">how the no-spam calculator handles data</Link>.</p>
             </section>
+            <section className="prose prose-slate mx-auto my-8 max-w-4xl" aria-labelledby="mortgage-loan-estimate">
+                <h2 id="mortgage-loan-estimate">Which numbers from your Loan Estimate go into the calculator?</h2>
+                <p>Enter the <strong>interest rate on page 1</strong>, not the APR on page 3. Use your own estimated property tax, insurance and HOA dues rather than treating a ZIP-based estimate as a quote. See the <a href="https://www.consumerfinance.gov/owning-a-home/loan-estimate/">CFPB Loan Estimate guide</a>.</p>
+                <p>For example, a $400,000 home with $80,000 down leaves a $320,000 loan. At 7.23% for 30 years, principal and interest are about $2,179 per month. Adding $5,000 in annual property tax, $1,400 in annual insurance and $100 in monthly HOA dues brings the budget to about <strong>$2,812 a month</strong>, assuming no mortgage insurance. This is not the same as borrowing $400,000.</p>
+            </section>
             <SemrushIntentSection slug="mortgage" />
             <LoanLimitCheck />
             <MortgageSeoContentV2 />
             <section className="mx-auto my-10 max-w-4xl rounded-2xl border border-blue-100 bg-blue-50 p-6">
                 <h2 className="text-xl font-bold text-slate-950">Plan beyond the first payment</h2>
                 <p className="mt-2 text-slate-700">The starting payment estimate includes PMI when applicable. The loan amortization schedule tracks principal, interest and balance, not future PMI, property taxes or insurance. For a covered conventional loan, check your PMI disclosure and ask your servicer about the 80% request threshold and scheduled 78% automatic termination. Eligibility and current payments matter; the <a className="underline" href="https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/">CFPB guide to PMI removal</a> explains the conditions.</p>
-                <p className="mt-2 text-slate-700">If taxes or insurance changed after an escrow analysis, use the <Link className="font-semibold text-blue-700 underline" href="/calculators/escrow-shortage">escrow shortage calculator</Link>. Comparing a current market-rate example? Read the <Link className="font-semibold text-blue-700 underline" href="/blog/mortgage-payment-at-676-september-2026">6.76% mortgage payment guide</Link>.</p>
+                <p className="mt-2 text-slate-700">If taxes or insurance changed after an escrow analysis, use the <Link className="font-semibold text-blue-700 underline" href="/calculators/escrow-shortage">escrow shortage calculator</Link>. Need a starting rate? Check the <Link className="font-semibold text-blue-700 underline" href="/mortgage-rates">latest Freddie Mac weekly mortgage rates</Link>.</p>
             </section>
             <CalculatorFAQ faqs={MORTGAGE_FAQS} title="Mortgage Calculator FAQs" />
         <ContextualInternalLinks currentSlug="mortgage" showBlogs showCalculators />

@@ -17,11 +17,11 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: 'HELOC & Home Equity Loan Calculator: Payment & Max Equity',
-    description: 'Home equity loan and HELOC calculator: see how much you can borrow at 80% or 85% CLTV, the interest-only draw payment and the repayment payment. Free.',
+    title: 'HELOC Calculator: Draw and Repayment Payments',
+    description: 'Estimate your HELOC limit, compare draw and repayment payments, and test a fixed home equity loan for the same balance.',
     openGraph: {
         type: 'website',
-        title: 'HELOC & Home Equity Loan Calculator: Payment & Max Equity',
+        title: 'HELOC Calculator: Draw and Repayment Payments',
         description: 'Calculate your HELOC payments, available equity, and total interest. Compare draw-period interest-only payments vs full repayment period costs. Free, no signup.',
         url: 'https://usfinnexus.com/calculators/heloc',
         images: [{ url: 'https://usfinnexus.com/images/og/heloc.webp', width: 1200, height: 630, alt: 'HELOC and Home Equity Loan Calculator' }],
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     alternates: { canonical: 'https://usfinnexus.com/calculators/heloc' },
     twitter: {
         card: 'summary_large_image',
-        title: 'HELOC & Home Equity Loan Calculator: Payment & Max Equity',
+        title: 'HELOC Calculator: Draw and Repayment Payments',
         description: 'Calculate your HELOC available equity, draw-period payments, and repayment-period costs. Free, no signup.',
         images: ['https://usfinnexus.com/images/og/heloc.webp'],
     },
@@ -69,7 +69,7 @@ export default function HELOCPage() {
                 name="HELOC & Home Equity Loan Calculator"
                 description="Calculate HELOC and home equity loan payments, available equity, and total interest across draw and repayment periods."
                 url="https://usfinnexus.com/calculators/heloc"
-                dateModified="2026-12-11"
+                dateModified="2026-12-13"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/#calculators' }, { name: 'HELOC Calculator', item: '/calculators/heloc' }]} />
             <HELOCClient />
@@ -77,6 +77,10 @@ export default function HELOCPage() {
                 <h2 className="text-2xl font-bold">How much can the payment rise after the draw period?</h2>
                 <p>For a $75,000 outstanding balance repaid over 20 years, the estimated monthly principal and interest is $674.79 at 9% or $774.14 at 11%, about $99 more per month. The two rates are illustrations, not offers. Actual payments depend on your rate and contract.</p>
                 <p>This tool models an interest-only draw followed by scheduled principal and interest. Some plans require principal during the draw or a balloon repayment when it ends. If the contract says the entire $75,000 comes due at the end of draw, the amortizing monthly estimate does not apply. Review the <a className="underline" href="https://files.consumerfinance.gov/f/documents/cfpb_heloc-booklet-web.pdf_202610.pdf">CFPB HELOC booklet</a> and confirm the end-of-draw terms with the lender.</p>
+            </section>
+            <section className="mx-auto my-8 max-w-4xl space-y-3">
+                <h2 className="text-2xl font-bold">How to test a variable HELOC rate before you borrow</h2>
+                <p>Ask the lender for the index, margin, rate caps and the date any introductory rate ends. Use the balance you expect to owe at the end of the draw period, not the full credit line unless you expect to borrow it all. Run the quoted rate and a higher repayment rate on the same balance to see how much budget room you would need. A variable-rate payment can rise even if you never borrow another dollar. See the <a className="underline" href="https://www.consumerfinance.gov/ask-cfpb/what-is-a-home-equity-line-of-credit-heloc-en-107/">CFPB guide to HELOC repayment</a>.</p>
             </section>
             <CalculatorGuide slug="heloc" />
             <SemrushIntentSection slug="heloc" />

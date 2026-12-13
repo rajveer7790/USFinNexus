@@ -33,13 +33,13 @@ const RATE_FAQS = [
 ];
 
 export const metadata: Metadata = {
-    title: 'Current Mortgage Rates Today: 30- and 15-Year Fixed Averages',
-    description: 'Today’s 30-year and 15-year fixed mortgage rate averages from Freddie Mac, compared with last week and a year ago, plus payments by loan amount and how to beat the average.',
+    title: 'Current Mortgage Rates: 30-Year & 15-Year Fixed',
+    description: 'See Freddie Mac’s latest weekly 30- and 15-year mortgage rates, how they changed, and what each term means for a $400,000 loan.',
     alternates: { canonical: '/mortgage-rates' },
     openGraph: {
         type: 'article',
         url: 'https://usfinnexus.com/mortgage-rates',
-        title: 'Current Mortgage Rates Today: 30- and 15-Year Fixed Averages',
+        title: 'Current Mortgage Rates: 30-Year & 15-Year Fixed',
         description: 'Freddie Mac PMMS weekly averages, methodology and calculator links.',
     images: [DEFAULT_SOCIAL_IMAGE],},
 };
@@ -47,12 +47,12 @@ export const metadata: Metadata = {
 export default function MortgageRatesPage() {
     return (
         <div className="fn-report-page max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-7">
-            <ArticleSchema title="Current Mortgage Rates Today: 30- and 15-Year Fixed Averages" description="Freddie Mac weekly 30-year and 15-year fixed mortgage rate averages with prior-week and year-ago comparisons." url="https://usfinnexus.com/mortgage-rates" datePublished="2026-08-09" dateModified={PMMS.date} authorName="USFinNexus Editorial Team" />
+            <ArticleSchema title="Current Mortgage Rates: 30-Year & 15-Year Fixed" description="Freddie Mac weekly 30-year and 15-year fixed mortgage rate averages with prior-week and year-ago comparisons." url="https://usfinnexus.com/mortgage-rates" datePublished="2026-08-09" dateModified={PMMS.date > "2026-12-13" ? PMMS.date : "2026-12-13"} authorName="USFinNexus Editorial Team" />
             <Breadcrumbs items={[{ name: 'Mortgage Rates', item: '/mortgage-rates' }]} />
             <article className="prose prose-slate max-w-none">
                 <header className="fn-inner-intro not-prose mt-5">
                     <span className="fn-card-topic">Freddie Mac snapshot · {SOURCE_DATE}</span>
-                    <h1 className="text-4xl font-black text-navy-900 mt-2">Current Mortgage Rates Today</h1>
+                    <h1 className="text-4xl font-black text-navy-900 mt-2">Current U.S. Mortgage Rates</h1>
                     <p className="text-lg text-gray-600 mt-3">National weekly averages are context, not a personalized lender quote.</p>
                 </header>
 
@@ -79,7 +79,7 @@ export default function MortgageRatesPage() {
                 <h2>15-year vs. 30-year payment on a $400,000 loan</h2>
                 <p>At this week&apos;s averages, a $400,000 30-year loan at {PMMS.thirtyYear.toFixed(2)}% costs about ${Math.round(calcMonthlyPI(400000, PMMS.thirtyYear, 30)).toLocaleString('en-US')} a month in principal and interest, with about ${Math.round(calcMonthlyPI(400000, PMMS.thirtyYear, 30) * 360 - 400000).toLocaleString('en-US')} of interest over the full term. The same loan over 15 years at {PMMS.fifteenYear.toFixed(2)}% costs about ${Math.round(calcMonthlyPI(400000, PMMS.fifteenYear, 15)).toLocaleString('en-US')} a month, with about ${Math.round(calcMonthlyPI(400000, PMMS.fifteenYear, 15) * 180 - 400000).toLocaleString('en-US')} of interest. Taxes, insurance and mortgage insurance are extra. Try your own numbers in the <Link href="/calculators/mortgage">mortgage calculator</Link> or see the full schedule in the <Link href="/calculators/amortization">amortization calculator</Link>.</p>
 
-                <h2>How to get a rate below the average</h2>
+                <h2>How to compare mortgage offers</h2>
                 <ul>
                     <li>Raise your credit score before you apply; pricing usually improves at higher score bands.</li>
                     <li>Put more down. A lower loan-to-value ratio can lower the rate and remove mortgage insurance.</li>
@@ -99,8 +99,8 @@ export default function MortgageRatesPage() {
                     See the <a href="https://www.freddiemac.com/pmms" target="_blank" rel="noopener noreferrer">Freddie Mac Primary Mortgage Market Survey</a> for the latest weekly release; this page reflects the source-dated weekly data available when reviewed.
                 </p>
 
-                <h2>What the December 10 change means for a $400,000 loan</h2>
-                <p>The <a href="https://www.freddiemac.com/pmms/pmms_archives">Freddie Mac archive</a> shows that the 30-year average rose from 7.21% on December 3 to 7.23% on December 10. On the same $400,000 30-year loan, that changes monthly principal and interest from ${Math.round(calcMonthlyPI(400000, 7.21, 30)).toLocaleString('en-US')} to ${Math.round(calcMonthlyPI(400000, 7.23, 30)).toLocaleString('en-US')}, rounded. This is a comparison of two survey rates, not a change to an existing fixed-rate loan.</p>
+                <h2>Why is a lender’s APR different from this rate?</h2>
+                <p>Freddie Mac reports a weekly national interest-rate benchmark. A lender&apos;s annual percentage rate (APR) is a different measure that includes the interest rate and certain borrowing charges. Use the note rate to calculate principal and interest. For competing offers, compare the interest rate on page 1, points and fees on page 2, and APR on page 3 of each Loan Estimate. Check that the loan type, term and lock status match. See the <a href="https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-a-mortgage-interest-rate-and-an-apr-en-135/">CFPB explanation of interest rate versus APR</a>.</p>
                 <h2>How a rate change affects a payment</h2>
                 <p>
                     A higher rate increases principal-and-interest expense for the same balance and term. Taxes, homeowners insurance, mortgage insurance and HOA fees must be added separately. Use the <Link href="/calculators/mortgage">mortgage calculator</Link> to test a quoted rate and the <Link href="/calculators/affordability">affordability calculator</Link> to keep debt and cash assumptions visible.

@@ -14,19 +14,19 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: 'Retirement Calculator 2027: $25,500 401(k) Limit & Catch-Up',
-    description: 'Project retirement savings with 2027 IRS limits: $25,500 401(k), $34,000 at age 50+, $37,250 at ages 60-63 and $7,500 IRA. Inflation-adjusted.',
+    title: 'Retirement Calculator: Savings, Growth & Inflation',
+    description: 'Project your retirement savings in today’s dollars. Adjust your age, monthly contributions, returns and inflation. Includes 2027 401(k) presets.',
     alternates: { canonical: 'https://usfinnexus.com/calculators/retirement' },
     openGraph: {
         type: 'website',
-        title: 'Retirement Calculator 2027: $25,500 401(k) Limit & Catch-Up',
+        title: 'Retirement Calculator: Savings, Growth & Inflation',
         description: 'How much do you need to retire? See if your savings are on track with free compound growth projections.',
         url: 'https://usfinnexus.com/calculators/retirement',
-        images: [{ url: 'https://usfinnexus.com/icon-512.png', width: 512, height: 512, alt: 'Retirement Calculator 2026 — USFinNexus' }],
+        images: [{ url: 'https://usfinnexus.com/icon-512.png', width: 512, height: 512, alt: 'Retirement Calculator — USFinNexus' }],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Retirement Calculator 2027: $25,500 401(k) Limit & Catch-Up',
+        title: 'Retirement Calculator: Savings, Growth & Inflation',
         description: 'Are your retirement savings on track? See how much you need and when you can retire.',
         images: ['https://usfinnexus.com/icon-512.png'],
     },
@@ -39,7 +39,7 @@ const RETIREMENT_FAQS = [
     },
     {
         question: 'How do I calculate my FIRE number?',
-        answer: 'To find your FIRE (Financial Independence, Retire Early) number, simply take your desired annual retirement income and multiply it by 25. For example, if you need $80,000 a year to live comfortably, your target nest egg is $2,000,000.',
+        answer: 'As a rough 4% starting-withdrawal illustration, multiply the annual amount you expect to draw from savings by 25. For example, $60,000 of spending minus $24,000 of other income leaves $36,000 to draw, or $900,000 before tax and other adjustments. This is not a guarantee.',
     },
     {
         question: 'Why should I use an inflation-adjusted return rate?',
@@ -51,12 +51,17 @@ export default function RetirementPage() {
     return (
         <div className="max-w-7xl mx-auto px-4 py-8">
             <WebApplicationSchema
-                name="Free Retirement Calculator 2026"
+                name="Free Retirement Calculator"
                 description="Calculate how much you need to retire and see if your savings are on track with projected nest egg growth."
                 url="https://usfinnexus.com/calculators/retirement"
+                dateModified="2026-12-13"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/#tools' }, { name: 'Retirement Planner', item: '/calculators/retirement' }]} />
             <RetirementClient />
+            <section className="prose prose-slate mx-auto my-8 max-w-4xl px-4">
+                <h2>Compare projected savings with the income you need</h2>
+                <p>Start with your expected retirement spending, then subtract income you expect from Social Security or a pension using the same dollar basis. On a $60,000 annual budget with $24,000 of other income, the portfolio needs to supply roughly $36,000 a year before individual tax adjustments. Compare that figure with your results, and rerun the projection with lower returns. See the <a href="https://www.investor.gov/financial-tools-calculators/financial-tools/ballpark-etimate">Investor.gov retirement savings worksheet</a>.</p>
+            </section>
             <RetirementSeoContent />
             <CalculatorFAQ faqs={RETIREMENT_FAQS} title="Retirement Planning — Frequently Asked Questions" />
         <ContextualInternalLinks currentSlug="retirement" showBlogs showCalculators />
