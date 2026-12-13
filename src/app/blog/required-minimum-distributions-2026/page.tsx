@@ -11,21 +11,21 @@ const IMAGE = 'https://usfinnexus.com/images/required-minimum-distributions-2026
 
 export const metadata: Metadata = {
     title: 'Required Minimum Distributions 2026: RMD Rules | USFinNexus',
-    description: 'Learn 2026 RMD ages, deadlines, calculation tables, IRA and 401(k) aggregation rules, Roth exemptions, taxes and missed-withdrawal penalties.',
+    description: 'Check the 2026 RMD deadlines for IRAs and workplace plans, calculate the withdrawal, and learn what to do if you took less than required.',
     alternates: { canonical: URL },
     openGraph: {
         type: 'article',
         title: 'Required Minimum Distributions 2026: Ages, Deadlines and Rules',
-        description: 'An official IRS-source guide to calculating and taking 2026 RMDs from IRAs and workplace retirement plans.',
+        description: 'Check the 2026 RMD deadlines for IRAs and workplace plans, calculate the withdrawal, and learn what to do if you took less than required.',
         url: URL,
         publishedTime: '2026-08-10',
-        modifiedTime: "2026-12-06",
+        modifiedTime: "2026-12-13",
         images: [{ url: IMAGE, width: 1200, height: 630, alt: 'Retired American couple reviewing their 2026 required minimum distribution calculation' }],
     },
     twitter: {
         card: 'summary_large_image',
         title: '2026 Required Minimum Distribution Rules',
-        description: 'RMD age 73, first-year deadlines, calculation tables, Roth rules and penalties explained.',
+        description: 'Check the 2026 RMD deadlines for IRAs and workplace plans, calculate the withdrawal, and learn what to do if you took less than required.',
         images: [IMAGE],
     },
 };
@@ -35,20 +35,20 @@ const faqs = [
     { question: 'How do I calculate a 2026 RMD?', answer: 'For an owner’s traditional IRA, divide the adjusted December 31, 2025 account balance by the applicable life-expectancy denominator for the owner’s age in 2026. Most owners use the Uniform Lifetime Table; a different table applies when the sole beneficiary spouse is more than 10 years younger.' },
     { question: 'Do Roth IRAs have RMDs in 2026?', answer: 'No RMD is required from an owner’s Roth IRA while the owner is alive. Designated Roth accounts in a 401(k) or 403(b) also have no lifetime RMD for the owner. Beneficiaries remain subject to inherited-account rules.' },
     { question: 'Can I take all IRA RMDs from one IRA?', answer: 'An owner generally calculates the RMD for each traditional, SEP and SIMPLE IRA separately, then may take the combined IRA amount from one or more of those IRAs. Workplace-plan RMDs generally cannot be combined with IRA RMDs and often must be taken separately by plan.' },
-    { question: 'What happens if I miss a 2026 RMD?', answer: 'The federal excise tax is generally 25% of the shortfall. It may be reduced to 10% when the shortfall is corrected within the statutory correction window and the applicable requirements are met. The IRS may waive the tax for reasonable cause when Form 5329 procedures are followed.' },
+    { question: 'What happens if I miss a 2026 RMD?', answer: 'The federal excise tax is generally 25% of the shortfall. It may be reduced to 10% when the shortfall is corrected within the statutory correction window and the applicable requirements are met. The IRS may waive the tax when the shortfall resulted from reasonable error and you take reasonable steps to fix it. See Form 5329 for how to request a waiver.' },
     { question: 'Can a qualified charitable distribution satisfy an RMD?', answer: 'Yes. A qualifying direct IRA distribution to an eligible charity can count toward an IRA RMD. The IRA owner must be at least age 70½ on the distribution date, and QCD eligibility and reporting rules must be satisfied.' },
 ];
 
 export default function RequiredMinimumDistributions2026Page() {
     return (
         <main id="main-content" className="mx-auto max-w-5xl px-4 py-8 sm:px-6">
-            <ArticleSchema title="Required Minimum Distributions 2026: Ages, Deadlines and Rules" description="An official IRS-source guide to 2026 required minimum distributions from traditional IRAs, 401(k)s and other retirement accounts." url={URL} datePublished="2026-08-10" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['required minimum distributions 2026', 'RMD rules 2026', '2026 RMD calculation', 'RMD age 73', 'IRA RMD deadline 2026', 'RMD penalty']} />
+            <ArticleSchema title="Required Minimum Distributions 2026: Ages, Deadlines and Rules" description="Check the 2026 RMD deadlines for IRAs and workplace plans, calculate the withdrawal, and learn what to do if you took less than required." url={URL} datePublished="2026-08-10" dateModified="2026-12-13" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['required minimum distributions 2026', 'RMD rules 2026', '2026 RMD calculation', 'RMD age 73', 'IRA RMD deadline 2026', 'RMD penalty']} />
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((faq) => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) }) }} />
 
             <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: 'Required Minimum Distributions 2026', item: '/blog/required-minimum-distributions-2026' }]} />
             <article>
                 <header className="mx-auto mb-8 max-w-4xl">
-                    <p className="text-sm font-black uppercase tracking-[0.2em] text-blue-700">Retirement • Updated August 10, 2026</p>
+                    <p className="text-sm font-black uppercase tracking-[0.2em] text-blue-700">Retirement • Updated December 13, 2026</p>
                     <h1 className="mt-3 text-4xl font-black tracking-tight text-slate-950 sm:text-5xl">Required Minimum Distributions 2026: Ages, Deadlines and Rules</h1>
                     <p className="mt-5 text-xl leading-relaxed text-slate-600">Know which accounts require a withdrawal, how to calculate it and why delaying a first RMD can create a two-distribution tax year.</p>
                 </header>
@@ -65,7 +65,7 @@ export default function RequiredMinimumDistributions2026Page() {
                     <h2>Who must take a 2026 RMD?</h2>
                     <p>Traditional IRA owners generally begin RMDs for the year they reach age 73. That includes traditional SEP and SIMPLE IRAs. RMD rules also cover many employer-sponsored retirement plans, including 401(k), 403(b), profit-sharing and governmental 457(b) plans.</p>
                     <p>People who turned 73 before 2026 generally continue their annual schedule. A person born in 1953 turns 73 during 2026 and generally has a first RMD for 2026. People born in 1960 or later generally have an age-75 starting rule under current law, but changes in law or individual circumstances should be checked before relying on a birth-year shortcut.</p>
-                    <p>An inherited account follows beneficiary rules rather than simply the beneficiary&apos;s own age-73 schedule. Spouses, eligible designated beneficiaries, other individual beneficiaries and estates or trusts can have different options. The ten-year rule may coexist with annual distributions when the original owner died after the required beginning date, so inherited-account owners should not assume “empty by year ten” is the only requirement.</p>
+                    <p>An inherited account follows beneficiary rules rather than simply the beneficiary&apos;s own age-73 schedule. Spouses, eligible designated beneficiaries, other individual beneficiaries and estates or trusts can have different options. The ten-year rule may coexist with annual distributions when the original owner died after the required beginning date, so inherited-account owners should not assume “empty by year ten” is the only requirement. See the <Link href="/blog/inherited-ira-10-year-rule-rmd-2026">inherited IRA rules and deadlines</Link>.</p>
 
                     <h2>2026 RMD deadlines</h2>
                     <div className="not-prose my-6 overflow-x-auto rounded-2xl border border-slate-200">
@@ -82,7 +82,7 @@ export default function RequiredMinimumDistributions2026Page() {
         <h2>How to calculate a 2026 traditional IRA RMD</h2>
                     <p>For most owners, divide the account&apos;s adjusted balance at the close of December 31, 2025 by the denominator in the IRS Uniform Lifetime Table for the owner&apos;s age on their birthday in 2026. A separate Joint and Last Survivor Table applies when the spouse is the sole beneficiary and is more than ten years younger.</p>
                     <p><strong>IRS example:</strong> An IRA owner turns 75 in 2026, has a $100,000 December 31, 2025 balance and has a spouse six years younger. The Uniform Lifetime factor at age 75 is 24.6. The 2026 RMD is $100,000 divided by 24.6, rounded to $4,065.</p>
-                    <p>The year-end balance may require adjustments for outstanding rollovers or transfers not reflected in the receiving account on December 31. An annuity held inside an IRA can also trigger special calculation rules. Do not use the current market value in August 2026 as a substitute for the prior December 31 balance.</p>
+                    <p>The year-end balance may require adjustments for outstanding rollovers or transfers not reflected in the receiving account on December 31. An annuity held inside an IRA can also trigger special calculation rules. Do not use the current market value as a substitute for the prior December 31 balance.</p>
 
                     <h2>Which IRS life-expectancy table applies?</h2>
                     <ul>
@@ -117,9 +117,15 @@ export default function RequiredMinimumDistributions2026Page() {
 
                     <div className="not-prose my-10 rounded-3xl bg-slate-950 p-7 text-white"><p className="text-sm font-black uppercase tracking-widest text-blue-300">Withdrawal planning</p><h2 className="mt-2 text-2xl font-black">Model retirement income before choosing timing</h2><p className="mt-2 text-slate-300">Test savings, return and withdrawal assumptions privately. The calculator does not compute an IRS RMD.</p><Link href="/calculators/retirement" className="mt-5 inline-flex rounded-xl bg-blue-500 px-5 py-3 font-bold text-white hover:bg-blue-400">Open the Retirement Calculator →</Link></div>
 
-                    <h2>Missed RMD penalty and correction</h2>
-                    <p>If a distribution is below the required amount, the federal excise tax is generally 25% of the shortfall. The rate may fall to 10% when the missed amount is distributed and the return is corrected within the statutory correction window. The window&apos;s end depends on facts including an IRS notice or assessment, so prompt action matters.</p>
+                    <h2>What to do if your 2026 RMD is short</h2>
+                    <p><strong>Before your deadline:</strong> Ask the custodian or plan administrator which withdrawals have actually completed and count toward the required amount. Confirm the processing cutoff and ask how to complete any remaining withdrawal on time. If you are waiting on a charitable transfer, use the <Link href="/blog/rmd-qcd-deadline-2026">year-end IRA and QCD checklist</Link> to avoid counting it before it is completed.</p>
+                    <p><strong>After your deadline:</strong> Contact the custodian or plan administrator promptly to correct the shortfall. Keep the transaction dates, amounts, and any correspondence. Follow the <a href="https://www.irs.gov/instructions/i5329">IRS Form 5329 instructions</a> for the tax year that included the missed deadline.</p>
+                    <h3>Shortfall tax and possible waiver</h3>
+                    <p>If a distribution is below the required amount, the federal excise tax is generally 25% of the shortfall. The rate may fall to 10% when you take the missed amount from the applicable account or plan and submit a return reflecting the tax within the statutory correction window, if the requirements are met. The window&apos;s end depends on facts including an IRS notice or assessment, so prompt action matters.</p>
                     <p>The IRS can waive the excise tax when the shortfall was due to reasonable error and reasonable steps are being taken to remedy it. A taxpayer generally files Form 5329 and attaches an explanation following current instructions. Do not wait for the custodian to discover a miss; account owners are responsible for compliance.</p>
+
+                    <h3>If the IRA service provider made the mistake</h3>
+                    <p>A separate IRS program, the IRA Compliance Resolution System, takes effect on May 1, 2027. <a href="https://www.irs.gov/pub/irs-drop/rp-26-33.pdf">Revenue Procedure 2026-33</a> covers certain inadvertent failures caused by an IRA service provider. It does not automatically waive a penalty or extend your RMD deadline. If you believe a provider error caused the shortfall, document it and speak to the provider now rather than waiting until May.</p>
 
                     <h2>2026 RMD checklist</h2>
                     <ol>
@@ -136,7 +142,7 @@ export default function RequiredMinimumDistributions2026Page() {
                     <h2>Official sources</h2>
                     <ul>
                         <li><a href="https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-required-minimum-distributions-rmds" target="_blank" rel="noopener noreferrer">IRS: Required minimum distribution overview and deadlines</a></li>
-                        <li><a href="https://www.irs.gov/publications/p590b" target="_blank" rel="noopener noreferrer">IRS Publication 590-B: 2026 RMD calculations and life-expectancy tables</a></li>
+                        <li><a href="https://www.irs.gov/publications/p590b" target="_blank" rel="noopener noreferrer">IRS Publication 590-B: IRA distributions and life-expectancy tables</a></li>
                         <li><a href="https://www.irs.gov/retirement-plans/rmd-comparison-chart-iras-vs-defined-contribution-plans" target="_blank" rel="noopener noreferrer">IRS: IRA versus defined-contribution-plan RMD chart</a></li>
                         <li><a href="https://www.irs.gov/instructions/i5329" target="_blank" rel="noopener noreferrer">IRS Instructions for Form 5329: shortfall tax and correction</a></li>
                         <li><a href="https://www.irs.gov/retirement-plans/retirement-plans-faqs-regarding-iras" target="_blank" rel="noopener noreferrer">IRS IRA FAQs: qualified charitable distributions and RMDs</a></li>
@@ -145,7 +151,7 @@ export default function RequiredMinimumDistributions2026Page() {
                     <h2>Frequently asked questions</h2>
                     {faqs.map((faq) => <section key={faq.question}><h3>{faq.question}</h3><p>{faq.answer}</p></section>)}
                 </div>
-                <div className="mx-auto mt-12 max-w-3xl"><AuthorBio updatedDate="August 10, 2026" /></div>
+                <div className="mx-auto mt-12 max-w-3xl"><AuthorBio updatedDate="December 13, 2026" /></div>
             <ContextualInternalLinks currentSlug="required-minimum-distributions-2026" showBlogs showCalculators />
             </article>
         </main>
