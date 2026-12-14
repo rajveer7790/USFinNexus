@@ -4,6 +4,11 @@ import { useState } from 'react';
 import { Percent, TrendingUp, AlertCircle, CheckCircle } from 'lucide-react';
 
 const benchmarkRatios = [28, 31, 36, 41, 43, 50];
+function calculateRatio(payment: number, income: number) {
+    const ratio = payment * 100 / income;
+    // Clear floating-point noise at a benchmark without rounding real differences.
+    return benchmarkRatios.find(limit => Math.abs(ratio - limit) <= limit * Number.EPSILON * 4) ?? ratio;
+}
 function formatDti(value: number) {
     const rounded = Number(value.toFixed(1));
     if (value !== rounded && benchmarkRatios.includes(rounded)) {
@@ -22,9 +27,9 @@ export default function DtiClient() {
     const [cards,setCards]=useState(100);
     const [monthlyDebt, setMonthlyDebt] = useState(500);
     const totalDebt = housing + auto + student + cards + monthlyDebt;
-    const rawDti = totalDebt / grossIncome * 100;
+    const rawDti = calculateRatio(totalDebt, grossIncome);
     const validIncome = Number.isFinite(grossIncome) && grossIncome > 0 && Number.isFinite(rawDti);
-    const frontEnd = validIncome ? housing / grossIncome * 100 : null;
+    const frontEnd = validIncome ? calculateRatio(housing, grossIncome) : null;
     const dti = validIncome ? rawDti : 0;
     const roomAt36 = grossIncome * 0.36 - totalDebt;
     const dollars = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 2, minimumFractionDigits: 2 });
