@@ -3,6 +3,17 @@
 import { useState } from 'react';
 import { Percent, TrendingUp, AlertCircle, CheckCircle } from 'lucide-react';
 
+const benchmarkRatios = [28, 31, 36, 41, 43, 50];
+function formatDti(value: number) {
+    const rounded = Number(value.toFixed(1));
+    if (value !== rounded && benchmarkRatios.includes(rounded)) {
+        const precise = Number(value.toFixed(4));
+        if (precise === rounded) return value < rounded ? `Just below ${rounded}%` : `Just above ${rounded}%`;
+        return `${value.toFixed(4)}%`;
+    }
+    return `${value.toFixed(1)}%`;
+}
+
 export default function DtiClient() {
     const [grossIncome, setGrossIncome] = useState(8000);
     const [housing,setHousing]=useState(2000);
@@ -55,7 +66,7 @@ export default function DtiClient() {
 
                 <div className="space-y-6">
                     <div className="glass-card p-10">
-                        <div className="space-y-6">{[{id:"dti-housing",label:"Proposed housing PITI + HOA",v:housing,set:setHousing},{id:"dti-auto",label:"Auto loan payments",v:auto,set:setAuto},{id:"dti-student",label:"Student loan payments",v:student,set:setStudent},{id:"dti-cards",label:"Credit card minimums",v:cards,set:setCards}].map(f=><label key={f.id} htmlFor={f.id} className="block"><span className="input-label">{f.label}</span><input id={f.id} type="number" min={0} value={f.v} onChange={e=>f.set(Math.max(0,+e.target.value))} className="glass-input" /></label>)}<p className="text-sm">Front-end housing DTI: {frontEnd === null ? 'Not calculated' : frontEnd.toFixed(1) + '%'}. The total DTI below includes housing, auto, student loans, cards and other debt. If you are modeling a move that replaces your current housing payment, enter the proposed amount and do not also include the payment it replaces.</p>
+                        <div className="space-y-6">{[{id:"dti-housing",label:"Proposed housing PITI + HOA",v:housing,set:setHousing},{id:"dti-auto",label:"Auto loan payments",v:auto,set:setAuto},{id:"dti-student",label:"Student loan payments",v:student,set:setStudent},{id:"dti-cards",label:"Credit card minimums",v:cards,set:setCards}].map(f=><label key={f.id} htmlFor={f.id} className="block"><span className="input-label">{f.label}</span><input id={f.id} type="number" min={0} value={f.v} onChange={e=>f.set(Math.max(0,+e.target.value))} className="glass-input" /></label>)}<p className="text-sm">Front-end housing DTI: {frontEnd === null ? 'Not calculated' : formatDti(frontEnd)}. The total DTI below includes housing, auto, student loans, cards and other debt. If you are modeling a move that replaces your current housing payment, enter the proposed amount and do not also include the payment it replaces.</p>
                             <div>
                                 <label htmlFor="dti-gross-monthly-income-before-taxes" className="input-label">Gross Monthly Income (Before Taxes)</label>
                                 <div className="relative group">
@@ -77,7 +88,7 @@ export default function DtiClient() {
                     {validIncome ? <div aria-live="polite" className={`glass-card p-4 sm:p-6 text-center border-2 ${status.border}`}>
                         <div className={`inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-black uppercase tracking-widest mb-8 ${status.bg} ${status.color}`}><StatusIcon size={12} />{status.label}</div>
                         <p className="mb-4 text-sm text-slate-700">Your entered monthly housing and debt payments total <strong>{dollars.format(totalDebt)}</strong>. That is <strong>{dollars.format(Math.abs(roomAt36))} {roomAt36 < 0 ? "above" : "below"}</strong> the illustrative 36% total-debt budget. This is a planning comparison, not a lender limit.</p>
-                        <div className={`text-4xl sm:text-5xl font-black tracking-tighter mb-2 tabular-nums ${status.color}`}>{dti.toFixed(1)}%</div>
+                        <div className={`text-4xl sm:text-5xl font-black tracking-tighter mb-2 tabular-nums ${status.color}`}>{formatDti(dti)}</div>
                         <p className="text-xs font-black uppercase tracking-[0.3em] text-gray-400 mb-10">Your DTI Ratio</p>
                         <div className="mb-8">
                             <div className="h-3 rounded-full bg-white/5 relative overflow-hidden">
@@ -90,17 +101,23 @@ export default function DtiClient() {
 
                     {validIncome && frontEnd !== null && <div className="glass-card p-5 sm:p-6">
                         <h2 className="text-lg font-black mb-1">Front-end vs. back-end DTI by loan program</h2>
-                        <p className="text-sm text-gray-500 mb-4">Front-end (housing only): <strong>{frontEnd.toFixed(1)}%</strong>. Back-end (housing plus all debts): <strong>{dti.toFixed(1)}%</strong>.</p>
+                        <p className="text-sm text-gray-500 mb-4">Front-end (housing only): <strong>{formatDti(frontEnd)}</strong>. Back-end (housing plus all debts): <strong>{formatDti(dti)}</strong>.</p>
                         <div className="overflow-x-auto"><table className="w-full text-sm text-left">
                             <thead><tr className="text-gray-500"><th className="py-2 pr-2">Program guide</th><th className="py-2 pr-2">Front-end</th><th className="py-2 pr-2">Back-end</th><th className="py-2">Your result</th></tr></thead>
                             <tbody>{[
-                                { name: 'Conventional (classic 28/36)', fe: 28, be: 36 },
-                                { name: 'FHA manual underwriting (31/43)', fe: 31, be: 43 },
+                                { name: '28/36 budget benchmark', fe: 28, be: 36 },
+                                { name: 'FHA manual underwriting benchmark', fe: 31, be: 43 },
                                 { name: 'VA (41% total, plus residual income)', fe: null as number | null, be: 41 },
-                                { name: 'Fannie Mae automated (DU) maximum', fe: null as number | null, be: 50 },
-                            ].map(p => { const ok = (p.fe === null || frontEnd <= p.fe) && dti <= p.be; return <tr key={p.name} className="border-t border-gray-100"><td className="py-2 pr-2 font-semibold">{p.name}</td><td className="py-2 pr-2">{p.fe === null ? 'No cap' : `${p.fe}%`}</td><td className="py-2 pr-2">{p.be}%</td><td className={`py-2 font-bold ${ok ? 'text-emerald-700' : 'text-rose-700'}`}>{ok ? 'Within guide' : 'Above guide'}</td></tr>; })}</tbody>
+                                { name: 'Fannie Mae DU standard maximum', fe: null as number | null, be: 50 },
+                            ].map(p => { const ok = (p.fe === null || frontEnd <= p.fe) && dti <= p.be; return <tr key={p.name} className="border-t border-gray-100"><td className="py-2 pr-2 font-semibold">{p.name}</td><td className="py-2 pr-2">{p.fe === null ? 'Not shown' : `${p.fe}%`}</td><td className="py-2 pr-2">{p.be}%</td><td className={`py-2 font-bold ${ok ? 'text-emerald-700' : 'text-rose-700'}`}>{ok ? 'Within guide' : 'Above guide'}</td></tr>; })}</tbody>
                         </table></div>
-                        <p className="text-xs text-gray-500 mt-3">Sources: <a className="underline" href="https://selling-guide.fanniemae.com/sel/b3-6-02/debt-income-ratios">Fannie Mae B3-6-02</a>, HUD Handbook 4000.1 and <a className="underline" href="https://www.ecfr.gov/current/title-38/section-36.4340">38 CFR 36.4340</a>. Lenders can exceed these guides with compensating factors such as reserves or strong credit.</p>
+                        <p className="mt-3 text-xs text-gray-600">Results use the unrounded ratios. The calculator shows extra precision near a threshold so you can see which side you are on. A result within a guide does not mean you qualify.</p>
+                        <ul className="mt-3 list-disc space-y-2 pl-4 text-sm text-gray-600">
+                            <li>The 28/36 row is a budgeting reference, not a conventional loan approval rule.</li>
+                            <li><a className="underline" href="https://answers.hud.gov/FHA/s/article/What-are-the-maximum-qualifying-ratio-requirements-for-manually-underwritten-loans">FHA manual underwriting</a> uses different permitted ratios depending on credit and documented compensating factors.</li>
+                            <li><a className="underline" href="https://www.ecfr.gov/current/title-38/chapter-I/part-36/subpart-B/section-36.4340">VA underwriting</a> considers the 41% benchmark alongside residual income, which this tool does not calculate.</li>
+                            <li><a className="underline" href="https://selling-guide.fanniemae.com/sel/b3-6-02/debt-income-ratios">Fannie Mae Desktop Underwriter (DU)</a> has a standard 50% total DTI maximum. Reserves or strong credit do not by themselves override it. Check the Selling Guide for transaction-specific exceptions.</li>
+                        </ul>
                     </div>}
                     <div className="glass-card p-8">
                         <h3 className="text-xs font-black uppercase tracking-[0.3em] text-gray-400 mb-4">Planning Benchmarks — Not Approval Limits</h3>
