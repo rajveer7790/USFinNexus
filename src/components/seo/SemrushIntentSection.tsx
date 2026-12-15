@@ -221,7 +221,7 @@ const intentPages = {
   },
   'auto-loan': {
     title: 'Auto financing estimator and total car-loan cost',
-    answer: 'An auto financing estimator should use purchase price, down payment, trade-in, taxes, fees, APR and term to calculate the amount financed, estimated monthly payment and total interest. Compare the complete transaction, not only the payment.',
+    answer: 'Use the vehicle price, down payment, trade-in equity, estimated sales tax, contract interest rate and term to estimate your car payment and total interest. Title, registration, dealer fees and optional add-ons are not modeled. Compare written offers using their disclosed APR, amount financed and total payments.',
     points: [
       { title: 'Longer terms cost more', detail: 'Longer terms can reduce the required payment but normally increase interest paid and the time the outstanding balance may exceed the vehicle value.' },
       { title: 'Use a current quote', detail: 'Rates depend on credit, vehicle, term and lender. Enter an actual preapproval or dealer quote rather than a generic advertised rate.' },
