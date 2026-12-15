@@ -29,7 +29,7 @@ export default function RateImpactExplorer({ benchmarkRate, benchmarkDate, bench
         <section aria-labelledby="rate-impact-title" className="overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm">
             <div className="bg-slate-950 px-5 py-6 text-white sm:px-8">
                 <p className="text-xs font-semibold uppercase tracking-widest text-teal-300">Payment comparison</p>
-                <h2 id="rate-impact-title" className="mt-2 text-2xl font-bold">What would your quoted rate cost?</h2>
+                <h2 id="rate-impact-title" className="mt-2 text-2xl font-bold" style={{ color: "#f8fbff" }}>What would your quoted rate cost?</h2>
                 <p className="mt-2 text-sm leading-relaxed text-slate-300">Compare monthly principal and interest with the Freddie Mac weekly average for the same term.</p>
             </div>
             <div className="space-y-5 p-5 sm:p-8">
