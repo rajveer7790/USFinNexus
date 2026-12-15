@@ -34,15 +34,15 @@ export default function RateImpactExplorer({ benchmarkRate, benchmarkDate, bench
             </div>
             <div className="space-y-5 p-5 sm:p-8">
                 <div className="grid gap-4 sm:grid-cols-3">
-                    <label className="grid gap-1.5 text-sm font-semibold text-slate-900">Loan amount ($)
+                    <label className="flex min-w-0 flex-col justify-between gap-1.5 text-sm font-semibold text-slate-900">Loan amount ($)
                         <input type="number" inputMode="decimal" step="any" min="1" max="100000000" value={amount} onChange={e => setAmount(e.target.value)} aria-invalid={!amountValid} aria-describedby="rate-impact-help" className="min-h-11 min-w-0 text-base rounded-xl border border-slate-400 bg-white px-3 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-700" />
                     </label>
-                    <label className="grid gap-1.5 text-sm font-semibold text-slate-900">Fixed term
+                    <label className="flex min-w-0 flex-col justify-between gap-1.5 text-sm font-semibold text-slate-900">Fixed term
                         <select value={term} onChange={e => setTerm(e.target.value === '15' ? 15 : 30)} className="min-h-11 min-w-0 text-base rounded-xl border border-slate-400 bg-white px-3 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-700">
                             <option value="30">30 years</option><option value="15">15 years</option>
                         </select>
                     </label>
-                    <label className="grid gap-1.5 text-sm font-semibold text-slate-900">Quoted interest rate (%)
+                    <label className="flex min-w-0 flex-col justify-between gap-1.5 text-sm font-semibold text-slate-900">Quoted interest rate (%)
                         <input type="number" inputMode="decimal" step="any" min="0" max="100" value={quote} onChange={e => setQuote(e.target.value)} aria-invalid={!quoteValid} aria-describedby="rate-impact-help" className="min-h-11 min-w-0 text-base rounded-xl border border-slate-400 bg-white px-3 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-700" />
                     </label>
                 </div>

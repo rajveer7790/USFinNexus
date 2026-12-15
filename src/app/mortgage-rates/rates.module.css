@@ -44,3 +44,6 @@
 .hero a:focus-visible{outline-color:#b8fff0}
 @media(max-width:800px){.hero,.overview{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:420px){.dash th,.dash td{padding:7px 4px;font-size:.8rem}.jump{gap:0 13px}}
+
+/* Override the global heading color on the dark calculator header. */
+.payment h2{color:#f8fbff}
