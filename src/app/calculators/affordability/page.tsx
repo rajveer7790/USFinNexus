@@ -88,10 +88,10 @@ export default function AffordabilityPage() {
                     return { income, piti, loan, price: loan / 0.9 };
                 });
                 return (
-                    <section className="mx-auto my-6 max-w-3xl rounded-xl border border-slate-200 p-5" aria-labelledby="max-mortgage-income">
+                    <section className="mx-auto my-6 max-w-3xl rounded-xl border border-slate-200 p-3 sm:p-5" aria-labelledby="max-mortgage-income">
                         <h2 id="max-mortgage-income" className="text-lg font-semibold">How much house can I afford based on income? Maximum mortgage by salary</h2>
                         <p className="mt-1 text-sm text-slate-600">Using the 28% front-end guide, a {PMMS.thirtyYear}% 30-year fixed rate (Freddie Mac average, {PMMS.label}), $500 a month for property tax and insurance, 10% down and no other debts. Car, student or card payments lower these figures through the 36% back-end limit; use the calculator above for your own numbers.</p>
-                        <div className="mt-3 overflow-x-auto"><table className="w-full text-sm tabular-nums whitespace-nowrap"><thead><tr className="text-left"><th className="py-1 pr-2">Salary</th><th className="py-1 pr-2">28% of income</th><th className="py-1 pr-2">Max loan</th><th className="py-1">Home price</th></tr></thead>
+                        <div className="mt-3 overflow-x-auto"><table className="w-full text-xs sm:text-sm tabular-nums whitespace-nowrap"><thead><tr className="text-left"><th className="py-1 pr-2">Salary</th><th className="py-1 pr-2">28% of income</th><th className="py-1 pr-2">Max loan</th><th className="py-1">Home price</th></tr></thead>
                             <tbody>{rows.map(x => <tr key={x.income} className="border-t"><td className="py-1 pr-2">${x.income.toLocaleString('en-US')}</td><td className="py-1 pr-2">${Math.round(x.piti).toLocaleString('en-US')}</td><td className="py-1 pr-2">{fmt(x.loan)}</td><td className="py-1">{fmt(x.price)}</td></tr>)}</tbody></table></div>
                         <p className="mt-2 text-xs text-slate-500">Lenders decide how much home you can qualify for using your full debt-to-income ratio, credit and reserves; FHA and VA programs allow higher ratios than 28/36.</p>
                     </section>
