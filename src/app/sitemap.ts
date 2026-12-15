@@ -151,9 +151,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
         url: `${baseUrl}${route}`,
         ...(['/calculators/mortgage', '/calculators/fha', '/calculators/new-york'].includes(route)
             ? { lastModified: new Date('2026-12-11') }
+            : route === '/calculators/auto-loan'
+            ? { lastModified: new Date('2026-12-15') }
             : route === '/calculators/dti'
             ? { lastModified: new Date('2026-12-14') }
-            : ['/calculators/debt-payoff', '/calculators/student-loan', '/calculators/personal-loan', '/calculators/auto-loan', '/calculators/points-buydown', '/calculators/affordability/by-salary', '/calculators/refinance', '/calculators/budget', '/calculators/pmi-removal'].includes(route) || /^\/calculators\/affordability\/salary-/.test(route)
+            : ['/calculators/debt-payoff', '/calculators/student-loan', '/calculators/personal-loan', '/calculators/points-buydown', '/calculators/affordability/by-salary', '/calculators/refinance', '/calculators/budget', '/calculators/pmi-removal'].includes(route) || /^\/calculators\/affordability\/salary-/.test(route)
             ? { lastModified: new Date('2026-12-06') }
             : route === '/calculators/va'
             ? { lastModified: new Date('2026-11-17') }
