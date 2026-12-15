@@ -57,6 +57,13 @@ export default function MortgagePayoffPage() {
                     <li><strong>Five-year target:</strong> increase extra principal until the modeled payoff date is about five years earlier.</li>
                     <li><strong>Payoff versus investing:</strong> compare the guaranteed interest avoided with the uncertain, taxable return of an alternative investment.</li>
                 </ul>
+                <h2>Mortgage prepayment and early repayment calculator</h2>
+                <p>
+                    Prepayment, early repayment, additional payment and extra principal all describe the same thing: money paid above the scheduled payment that goes straight to principal. Enter a monthly amount, a once-a-year extra payment or a one-time lump sum above, and the calculator shows your new payoff date and the interest you avoid. To repay the whole loan early, ask your servicer for a payoff statement, which adds interest through the payoff date to the remaining balance.
+                </p>
+                <p>
+                    Before you prepay, look at the &quot;Prepayment Penalty&quot; row on page 1 of your Loan Estimate or Closing Disclosure. It says whether the loan has one and, if it does, the maximum amount.
+                </p>
                 <h2>Before sending extra principal</h2>
                 <p>
                     Confirm that your loan has no prepayment penalty, maintain an emergency reserve, and tell the servicer to apply the additional amount to principal. Paying a mortgage by credit card usually adds fees or cash-advance risk and is not the same as making an extra principal payment.
