@@ -28,7 +28,7 @@ export const metadata: Metadata = completeEditorialMetadata({
 
 export default function MortgagePayment718Page() {
   return <main id="main-content" className="mx-auto max-w-5xl px-4 py-8 sm:px-6">
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-11-07" dateModified="2026-11-07" authorName="USFinNexus Editorial Team" keywords={['mortgage payment at 7.18%', 'mortgage rates November 2026', '$400,000 mortgage payment', '30 year mortgage calculator', 'current mortgage payment']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-11-07" dateModified="2026-12-15" authorName="USFinNexus Editorial Team" keywords={['mortgage payment at 7.18%', 'mortgage rates November 2026', '$400,000 mortgage payment', '30 year mortgage calculator', 'current mortgage payment']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/mortgage-payment-at-718-november-2026' }]} />
     <article>
@@ -79,6 +79,7 @@ export default function MortgagePayment718Page() {
         <p>Primary sources reviewed November 7, 2026: <a href="https://www.freddiemac.com/pmms">Freddie Mac’s Primary Mortgage Market Survey</a>, its <a href="https://www.freddiemac.com/pmms/pmms_archives">weekly PMMS archive</a>, and the CFPB’s <a href="https://www.consumerfinance.gov/owning-a-home/loan-estimate/">Loan Estimate guide</a>. This article provides educational estimates, not a lending offer, approval, tax advice or personalized financial recommendation. Rates and calculations are rounded. Confirm current pricing, APR, taxes, insurance, program eligibility and closing costs with licensed professionals.</p>
       </div>
       <AuthorBio /><ContextualInternalLinks currentSlug="mortgage-payment-at-718-november-2026" showBlogs showCalculators />
-    </article>
+    <p>This article uses a historical rate to illustrate payments. For a newer benchmark, see the <Link href="/mortgage-rates">latest U.S. weekly mortgage rates</Link>.</p>
+      </article>
   </main>;
 }

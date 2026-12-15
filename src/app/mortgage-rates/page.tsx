@@ -34,7 +34,7 @@ const RATE_FAQS = [
 
 export const metadata: Metadata = {
     title: 'Current Mortgage Rates: 30-Year & 15-Year Fixed',
-    description: 'See Freddie Mac’s latest weekly 30- and 15-year mortgage rates, how they changed, and what each term means for a $400,000 loan.',
+    description: 'Compare current U.S. 30- and 15-year mortgage rates, a dated Freddie Mac benchmark, example payments, lender quotes and the 2027 forecast.',
     alternates: { canonical: '/mortgage-rates' },
     openGraph: {
         type: 'article',
@@ -47,13 +47,13 @@ export const metadata: Metadata = {
 export default function MortgageRatesPage() {
     return (
         <div className="fn-report-page max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-7">
-            <ArticleSchema title="Current Mortgage Rates: 30-Year & 15-Year Fixed" description="Freddie Mac weekly 30-year and 15-year fixed mortgage rate averages with prior-week and year-ago comparisons." url="https://usfinnexus.com/mortgage-rates" datePublished="2026-08-09" dateModified={PMMS.date > "2026-12-13" ? PMMS.date : "2026-12-13"} authorName="USFinNexus Editorial Team" />
+            <ArticleSchema title="Current Mortgage Rates: 30-Year & 15-Year Fixed" description="Freddie Mac weekly 30-year and 15-year fixed mortgage rate averages with prior-week and year-ago comparisons." url="https://usfinnexus.com/mortgage-rates" datePublished="2026-08-09" dateModified={PMMS.date > "2026-12-15" ? PMMS.date : "2026-12-15"} authorName="USFinNexus Editorial Team" />
             <Breadcrumbs items={[{ name: 'Mortgage Rates', item: '/mortgage-rates' }]} />
             <article className="prose prose-slate max-w-none">
                 <header className="fn-inner-intro not-prose mt-5">
                     <span className="fn-card-topic">Freddie Mac snapshot · {SOURCE_DATE}</span>
                     <h1 className="text-4xl font-black text-navy-900 mt-2">Current U.S. Mortgage Rates</h1>
-                    <p className="text-lg text-gray-600 mt-3">National weekly averages are context, not a personalized lender quote.</p>
+                    <p className="text-lg text-gray-600 mt-3">As of <time dateTime={PMMS.date}>{SOURCE_DATE}</time>, Freddie Mac’s U.S. weekly average is <strong>{PMMS.thirtyYear.toFixed(2)}% for a 30-year fixed mortgage</strong> and <strong>{PMMS.fifteenYear.toFixed(2)}% for a 15-year fixed mortgage</strong>. These are national purchase benchmarks, not daily rates or personal quotes.</p>
                 </header>
 
                 <div className="not-prose grid sm:grid-cols-2 gap-4 my-8">
@@ -76,17 +76,29 @@ export default function MortgageRatesPage() {
                 </tbody></table></div>
                 <p>Source: <a href="https://www.freddiemac.com/pmms">Freddie Mac Primary Mortgage Market Survey</a>, weekly averages for conventional, conforming purchase loans.</p>
 
+                <h2>Why another site can show a different mortgage rate today</h2>
+                <div className="overflow-x-auto"><table><thead><tr><th scope="col">Number you see</th><th scope="col">What it means</th><th scope="col">How to use it</th></tr></thead><tbody>
+                    <tr><th scope="row">Freddie Mac PMMS</th><td>Weekly national interest-rate average from conventional, conforming purchase applications.</td><td>Track the market over time.</td></tr>
+                    <tr><th scope="row">Daily rate survey</th><td>A separate source can track a different set of loans, borrowers or lenders and report rate, APR or both.</td><td>Check the date and the column label before comparing it with a weekly benchmark.</td></tr>
+                    <tr><th scope="row">Lender quote or advertised sample</th><td>Pricing tied to a scenario: credit, down payment, ZIP code, property, points and lock period.</td><td>Get written Loan Estimates for the same scenario. FHA, VA, jumbo and refinance quotes are separate markets.</td></tr>
+                </tbody></table></div>
+                <p>Browse the historical <a href="https://fred.stlouisfed.org/series/MORTGAGE30US">30-year chart</a> and <a href="https://fred.stlouisfed.org/series/MORTGAGE15US">15-year chart</a> at FRED. Both series use Freddie Mac data; they are not independent quotes.</p>
+
                 <h2>15-year vs. 30-year payment on a $400,000 loan</h2>
                 <p>At this week&apos;s averages, a $400,000 30-year loan at {PMMS.thirtyYear.toFixed(2)}% costs about ${Math.round(calcMonthlyPI(400000, PMMS.thirtyYear, 30)).toLocaleString('en-US')} a month in principal and interest, with about ${Math.round(calcMonthlyPI(400000, PMMS.thirtyYear, 30) * 360 - 400000).toLocaleString('en-US')} of interest over the full term. The same loan over 15 years at {PMMS.fifteenYear.toFixed(2)}% costs about ${Math.round(calcMonthlyPI(400000, PMMS.fifteenYear, 15)).toLocaleString('en-US')} a month, with about ${Math.round(calcMonthlyPI(400000, PMMS.fifteenYear, 15) * 180 - 400000).toLocaleString('en-US')} of interest. Taxes, insurance and mortgage insurance are extra. Try your own numbers in the <Link href="/calculators/mortgage">mortgage calculator</Link> or see the full schedule in the <Link href="/calculators/amortization">amortization calculator</Link>.</p>
 
                 <h2>How to compare mortgage offers</h2>
                 <ul>
                     <li>Raise your credit score before you apply; pricing usually improves at higher score bands.</li>
-                    <li>Put more down. A lower loan-to-value ratio can lower the rate and remove mortgage insurance.</li>
+                    <li>Put more down. A lower loan-to-value ratio can change pricing; mortgage insurance rules depend on the loan program.</li>
                     <li>Get Loan Estimates from at least three lenders on the same day, for the same loan amount and lock period. Our <Link href="/blog/loan-estimate-comparison-checklist-2026">Loan Estimate comparison worksheet</Link> helps line them up.</li>
                     <li>Compare the cost of points with the payment savings before you buy the rate down.</li>
                     <li>Check your debt-to-income ratio with the <Link href="/calculators/dti">DTI calculator</Link> and your price range with the <Link href="/calculators/affordability">affordability calculator</Link>.</li>
                 </ul>
+
+                <h3>Worked example: Is a lower rate worth one point?</h3>
+                <p>On a $400,000 fixed 30-year loan, 7.25% with no points costs about $2,729 a month in principal and interest. A hypothetical 7.00% quote with one point costs about $2,661 a month and $4,000 upfront. Assuming other fees are equal, the roughly $68 monthly savings recover the point after about 59 payments on a cash-flow basis. This is not a guarantee that one point buys a 0.25-point rate reduction. If you may sell or refinance earlier, compare the remaining balance and full cost over your own time horizon.</p>
+                <p>Try the <Link href="/calculators/points-buydown">discount-points calculator</Link>, compare <Link href="/blog/30-year-vs-15-year-mortgage-2026">15- and 30-year loan trade-offs</Link>, or check <Link href="/blog/mortgage-rate-lock-expires-before-closing">what to do if your rate lock expires</Link>.</p>
 
                 <h2>What these mortgage-rate averages mean</h2>
                 <p>
@@ -111,9 +123,13 @@ export default function MortgageRatesPage() {
                     A lower proposed rate is only one input. Compare closing costs, points, payment savings, remaining loan term and how long you expect to keep the loan. The <Link href="/calculators/refinance">refinance calculator</Link> estimates a simple break-even month from your own quote and cost assumptions.
                 </p>
 
+                <h2>What is the mortgage rate outlook for 2027?</h2>
+                <p>In its <a href="https://www.fanniemae.com/media/58686/display">December 9, 2026 forecast</a>, Fannie Mae projected the U.S. 30-year fixed mortgage rate to average <strong>7.2% in 2027</strong>, with 7.2% in the first and second quarters and 7.1% in the third and fourth quarters (rounded). This is one forecast, not a live quote or a promise. The <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm">Fed’s December 9 decision</a> raised its own policy range by 0.25 percentage points; it did not set mortgage rates.</p>
+                <p>If you’re planning a 2027 purchase, compare payments at your current quote and again at a rate 0.5 percentage points higher. Use a budget you could afford without depending on a future refinance. For an existing loan, use the <Link href="/blog/should-i-refinance-2026">refinance decision guide</Link> to compare costs against how long you expect to keep it.</p>
+
                 <h2>Source and update policy</h2>
                 <p>
-                    Source: <a href="https://www.freddiemac.com/pmms" rel="nofollow external">Freddie Mac Primary Mortgage Market Survey</a>. PMMS is generally published weekly. This page shows the source date prominently and should be refreshed after each new release; it does not predict future rates or represent an offer to lend.
+                    Source: <a href="https://www.freddiemac.com/pmms" >Freddie Mac Primary Mortgage Market Survey</a>. PMMS is generally published weekly. This page shows the source date prominently and should be refreshed after each new release; it does not predict future rates or represent an offer to lend.
                 </p>
                 <CalculatorFAQ faqs={RATE_FAQS} title="Mortgage rate FAQs" />
             </article>

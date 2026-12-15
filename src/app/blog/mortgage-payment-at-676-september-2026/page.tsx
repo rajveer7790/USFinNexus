@@ -29,7 +29,7 @@ export const metadata: Metadata = {
 
 export default function MortgagePayment676Page() {
   return <main id="main-content" className="mx-auto max-w-5xl px-4 py-8 sm:px-6">
-    <ArticleSchema title={title} description={description} url={URL} datePublished="2026-09-15" dateModified="2026-09-15" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['mortgage payment at 6.76%', 'current mortgage rates September 2026', 'mortgage payment calculator', '30 year mortgage payment']} />
+    <ArticleSchema title={title} description={description} url={URL} datePublished="2026-09-15" dateModified="2026-12-15" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['mortgage payment at 6.76%', 'current mortgage rates September 2026', 'mortgage payment calculator', '30 year mortgage payment']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(faq => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) }) }} />
     <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/mortgage-payment-at-676-september-2026' }]} />
     <article>
@@ -70,6 +70,7 @@ export default function MortgagePayment676Page() {
         <h2>Frequently asked questions</h2>{faqs.map(faq => <section key={faq.question}><h3>{faq.question}</h3><p>{faq.answer}</p></section>)}
         <p className="text-sm"><strong>Financial disclaimer:</strong> This article provides educational estimates, not a lending offer, rate quote, approval or personalized financial advice. Calculations are rounded. Confirm terms, taxes, insurance and program requirements with licensed professionals.</p>
       </div><AuthorBio /><ContextualInternalLinks currentSlug="mortgage-payment-at-676-september-2026" showBlogs showCalculators />
-    </article>
+    <p>This article uses a historical rate to illustrate payments. For a newer benchmark, see the <Link href="/mortgage-rates">latest U.S. weekly mortgage rates</Link>.</p>
+      </article>
   </main>;
 }

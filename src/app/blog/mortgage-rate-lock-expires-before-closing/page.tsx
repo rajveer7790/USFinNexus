@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 };
 export default function Page() {
   return <main className="mx-auto max-w-4xl px-4 py-8">
-    <ArticleSchema title={title} description={description} url={url} image={`https://usfinnexus.com${image}`} datePublished="2026-12-04" dateModified="2026-12-09" authorName="USFinNexus Editorial Team" />
+    <ArticleSchema title={title} description={description} url={url} image={`https://usfinnexus.com${image}`} datePublished="2026-12-04" dateModified="2026-12-15" authorName="USFinNexus Editorial Team" />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(({ question, answer }) => ({ '@type': 'Question', name: question, acceptedAnswer: { '@type': 'Answer', text: answer } })) }) }} />
     <article className="prose prose-slate max-w-none">
       <p>Published December 4, 2026 · USFinNexus Editorial Team</p>
@@ -72,7 +72,7 @@ export default function Page() {
       <p>If you have a purchase contract, look for any separate deadlines governing financing or closing. Ask your real estate agent or attorney how a delay affects those dates and what needs to be documented. The lender’s rate-lock extension and the seller’s agreement to move the closing date are separate conversations. Save the written approvals with the updated quotes so you can reconcile the final paperwork.</p>
 
       <h2>Could a government shutdown delay your mortgage closing?</h2>
-      <p>Current federal funding runs through Friday, December 11, 2026. As of December 9, the House Appropriations Committee has <a href="https://appropriations.house.gov/news/press-releases/committee-releases-bipartisan-measure-keep-government-open-enact-two-full-year">proposed a bill</a> that would extend funding to March 19, 2027. It is not law until both chambers pass it and the President signs it. Most closings with private lenders keep moving during a shutdown, but a step that depends on a federal office can slow down. If your closing is near that date, ask your lender two questions:</p>
+      <p>If a government disruption affects a step in your loan, ask your lender whether your file has any federal verification, guarantee or insurance requirement still outstanding. Timelines depend on your loan program and the specific step. Confirm whether your current lock covers a change to the closing date:</p>
       <ol>
         <li><strong>Which step in my file could be held up by a shutdown?</strong> In past funding gaps, the steps that slowed most often were IRS tax transcript checks, USDA loan guarantee approvals, new flood insurance policies through the National Flood Insurance Program, and employment checks for federal workers.</li>
         <li><strong>If that step stalls, what would a lock extension cost?</strong> Ask for the price of a 7-day and a 15-day extension in writing, and who pays if the delay is not your fault.</li>

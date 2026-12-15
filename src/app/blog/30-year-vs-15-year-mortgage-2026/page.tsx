@@ -29,7 +29,7 @@ export default function BlogPost() {
             description="A 15-year mortgage saves you massive amounts of interest, but is it the smartest financial move? Compare the exact math for 2026."
             url="https://usfinnexus.com/blog/30-year-vs-15-year-mortgage-2026"
             datePublished="2026-05-26"
-            dateModified="2026-12-06"
+            dateModified="2026-12-15"
             authorName="USFinNexus Editorial Team"
             keywords={['15-year vs 30-year mortgage', 'Mortgage Math', 'Investing', '2026']}
         />
@@ -224,7 +224,7 @@ export default function BlogPost() {
 
                     <h3 className="text-2xl font-bold mt-8 mb-4 text-slate-800">2. Buying Down the Rate (Discount Points)</h3>
                     <p className="text-slate-700 mb-4">
-                        In an elevated rate environment, many buyers choose to pay upfront cash to permanently lower their interest rate. This is known as buying "Discount Points." One point costs exactly 1% of the loan amount and typically lowers the interest rate by 0.25%.
+                        In an elevated rate environment, many buyers choose to pay upfront cash to permanently lower their interest rate. This is known as buying "Discount Points." One discount point costs 1% of the loan amount. The rate reduction depends on the lender, the loan and market pricing. Compare quotes with and without points for the same loan and lock period. See the <a href="https://www.consumerfinance.gov/ask-cfpb/how-should-i-use-lender-credits-and-points-also-called-discount-points-en-136/">CFPB’s guide to points</a> or the <Link href="/mortgage-rates">latest weekly U.S. mortgage rates</Link>.
                     </p>
                     <p className="text-slate-700 mb-4">
                         <strong>The Breakeven Math:</strong> If paying $4,000 for one point saves you $80 per month on your payment, your breakeven point is 50 months ($4,000 ÷ $80). If you plan to live in the home (or hold the mortgage without refinancing) for longer than 50 months, buying the point is a mathematically guaranteed positive return on investment. If you sell or refinance before month 50, you lose money on the upfront fee.
@@ -239,7 +239,7 @@ export default function BlogPost() {
                     </p>
                 </div>
 
-                <AuthorBio author={USFinNexusEditorialTeam} updatedDate="May 26, 2026" />
+                <AuthorBio author={USFinNexusEditorialTeam} updatedDate="December 15, 2026" />
             </div>
             <ContextualInternalLinks currentSlug="30-year-vs-15-year-mortgage-2026" />
 
