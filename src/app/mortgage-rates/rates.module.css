@@ -1,0 +1,46 @@
+.shell{max-width:1200px;margin-inline:auto;padding:22px clamp(12px,3vw,32px) 60px;color:#14253b}
+.dash{display:grid;gap:20px;min-width:0}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(14px,3vw,36px);padding:clamp(18px,4vw,43px);border-radius:25px;background:linear-gradient(118deg,#0c2037,#11364a 68%,#105455);color:#fff}
+.hero h1{font-size:clamp(1.9rem,4.1vw,3.55rem);line-height:1.03;letter-spacing:-.052em;font-weight:850;margin:8px 0 14px;color:#fff}
+.hero p{color:#d8eff0;max-width:53ch;font-size:1rem}
+.eyebrow,.kicker{text-transform:uppercase;font-weight:800;font-size:.72rem!important;letter-spacing:.13em;color:#08736b}
+.hero .eyebrow{color:#a4efe2}
+.actions{display:flex;gap:8px 17px;align-items:center;flex-wrap:wrap;margin-top:16px}
+.actions>a,.jump a,.more{display:inline-flex;min-height:44px;align-items:center;font-weight:700;text-underline-offset:4px}
+.hero .actions>a{color:#e9ffff;text-decoration:underline}.hero .actions .primary{background:#a7f3df;color:#102a35;border-radius:11px;padding:0 14px;text-decoration:none}
+.ratePanel{background:#fff;color:#14253b;border-radius:17px;padding:clamp(12px,2vw,20px);border:1px solid #c6e7e5}
+.ratePanel p{color:#355166;font-size:.83rem;margin-bottom:9px}.ratePanel a{color:#06675e;text-decoration:underline}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:9px}
+.rateCard{display:grid;gap:5px;padding:clamp(8px,2vw,14px);border:1px solid #cae1e3;background:#f2faf9;border-radius:12px;line-height:1.2}
+.rateCard>span{font-size:.82rem;font-weight:750}.rateCard>strong{font-size:clamp(1.35rem,3vw,2.55rem);font-variant-numeric:tabular-nums;letter-spacing:-.04em;color:#09273a}
+.rateCard small,.ratePanel>small{font-size:.73rem;color:#40576a}
+.jump{display:flex;flex-wrap:wrap;gap:4px 16px;border-bottom:1px solid #d6e4e7;padding:0 5px 5px}
+.jump a,.more,.panel a,.reading a{color:#07665f;text-decoration:underline}
+.jump a{font-size:.9rem}
+.overview{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:start}
+.payment,.panel,.reading h2{scroll-margin-top:90px;min-width:0}
+.panel,.reading{background:#fff;border:1px solid #d7e5e9;border-radius:19px;padding:clamp(14px,2.8vw,30px);min-width:0}
+.panel h2,.reading h2{font-size:clamp(1.25rem,2.5vw,1.7rem);line-height:1.18;letter-spacing:-.025em;font-weight:800;margin:.45rem 0 .7rem;color:#10273f}
+.panel p,.reading p{line-height:1.6}
+.panel .actions>.light{background:#0b655d;color:#fff;border-radius:10px;padding:0 13px;text-decoration:none}
+.reading{max-width:88ch;width:100%;margin-inline:auto}
+.reading h2:not(:first-child){margin-top:28px}.reading h3{font-size:1.14rem;font-weight:750;margin-top:18px}
+.reading p,.reading ul{margin:.65rem 0}.reading ul{list-style:disc;padding-left:1.15em}
+.dash table{width:100%;border-collapse:collapse;margin:10px 0;font-size:.9rem}
+.dash th,.dash td{text-align:left;padding:8px 9px;line-height:1.4;border-bottom:1px solid #deeaec;vertical-align:top}
+.dash thead{background:#eaf5f3}.dash tbody th{font-weight:700}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px}
+.steps>div{border:1px solid #dbe7e9;border-radius:12px;padding:13px;background:#f7fafb}
+.steps p{font-size:.9rem;margin-top:5px}
+.disclosure{margin-top:10px;border-top:1px solid #d8e7e7}
+.disclosure summary{cursor:pointer;min-height:44px;padding-block:11px;font-weight:700;font-size:.9rem}
+.chart{margin-top:11px}.chart svg{width:100%;height:auto;display:block}
+.legend{display:flex;flex-wrap:wrap;gap:8px 17px;font-size:.85rem;font-weight:750}
+.legend span::before{content:'';display:inline-block;width:19px;height:0;border-top:3px solid #08736b;vertical-align:middle;margin-right:5px}
+.legend span+span::before{border-top:3px dashed #2450ac}
+.caption{font-size:.8rem;color:#40576a}
+.more{margin:6px 0 0;font-size:.9rem}
+.dash :is(a,summary):focus-visible{outline:3px solid #22857c;outline-offset:3px;border-radius:4px}
+.hero a:focus-visible{outline-color:#b8fff0}
+@media(max-width:800px){.hero,.overview{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.dash th,.dash td{padding:7px 4px;font-size:.8rem}.jump{gap:0 13px}}

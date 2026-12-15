@@ -6,6 +6,9 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import { PMMS } from '@/lib/market-data';
 import { calcMonthlyPI } from '@/lib/formulas';
 import CalculatorFAQ from '@/components/CalculatorFAQ';
+import RateImpactExplorer from './RateImpactExplorer';
+import RateHistory from './RateHistory';
+import styles from './rates.module.css';
 import ArticleSchema from '@/components/ArticleSchema';
 const SOURCE_DATE = PMMS.label;
 
@@ -30,11 +33,27 @@ const RATE_FAQS = [
         question: 'Should I choose a 15-year or 30-year mortgage?',
         answer: 'A 15-year loan usually has a lower rate and far less total interest, but a much higher monthly payment. A 30-year loan keeps the payment lower and leaves room in the budget. Compare both payments for your loan amount before deciding.',
     },
+    {
+        question: 'Is 5.25% a good mortgage rate?',
+        answer: 'A rate on its own does not tell you whether the offer is good. Compare same-day Loan Estimates for the same loan and lock period, including points, APR and closing costs. A low advertised rate can require a large upfront payment.',
+    },
+    {
+        question: 'How much is a $100,000 mortgage at 6% for 30 years?',
+        answer: 'About $599.55 per month in principal and interest on a fully amortizing fixed loan. Property taxes, insurance, mortgage insurance, HOA dues and closing costs are not included.',
+    },
+    {
+        question: 'Should I lock my rate or wait for the Fed?',
+        answer: 'Compare the lock period, extension fees and your planned closing date. A Fed move does not automatically move your mortgage rate in the same direction. Ask whether the offer has a float-down option and what it costs.',
+    },
+    {
+        question: 'Does this national average apply to FHA, VA or jumbo loans?',
+        answer: 'No. This benchmark is for conventional, conforming purchase loans. Request quotes for your actual program, loan size and property; it may price differently from the national benchmark.',
+    },
 ];
 
 export const metadata: Metadata = {
     title: 'Current Mortgage Rates: 30-Year & 15-Year Fixed',
-    description: 'Compare current U.S. 30- and 15-year mortgage rates, a dated Freddie Mac benchmark, example payments, lender quotes and the 2027 forecast.',
+    description: 'See current U.S. 30- and 15-year mortgage rates, Freddie Mac’s weekly trend, an interactive payment estimate and how to compare lender offers.',
     alternates: { canonical: '/mortgage-rates' },
     openGraph: {
         type: 'article',
@@ -46,36 +65,56 @@ export const metadata: Metadata = {
 
 export default function MortgageRatesPage() {
     return (
-        <div className="fn-report-page max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-7">
+        <div className={styles.shell}>
             <ArticleSchema title="Current Mortgage Rates: 30-Year & 15-Year Fixed" description="Freddie Mac weekly 30-year and 15-year fixed mortgage rate averages with prior-week and year-ago comparisons." url="https://usfinnexus.com/mortgage-rates" datePublished="2026-08-09" dateModified={PMMS.date > "2026-12-15" ? PMMS.date : "2026-12-15"} authorName="USFinNexus Editorial Team" />
             <Breadcrumbs items={[{ name: 'Mortgage Rates', item: '/mortgage-rates' }]} />
-            <article className="prose prose-slate max-w-none">
-                <header className="fn-inner-intro not-prose mt-5">
-                    <span className="fn-card-topic">Freddie Mac snapshot · {SOURCE_DATE}</span>
-                    <h1 className="text-4xl font-black text-navy-900 mt-2">Current U.S. Mortgage Rates</h1>
-                    <p className="text-lg text-gray-600 mt-3">As of <time dateTime={PMMS.date}>{SOURCE_DATE}</time>, Freddie Mac’s U.S. weekly average is <strong>{PMMS.thirtyYear.toFixed(2)}% for a 30-year fixed mortgage</strong> and <strong>{PMMS.fifteenYear.toFixed(2)}% for a 15-year fixed mortgage</strong>. These are national purchase benchmarks, not daily rates or personal quotes.</p>
+            <article className={styles.dash}>
+                <header className={styles.hero}>
+                    <div>
+                        <p className={styles.eyebrow}>U.S. mortgage dashboard</p>
+                        <h1>Current U.S. mortgage rates</h1>
+                        <p>See the national benchmark, then compare it with the rate a lender quoted you.</p>
+                        <div className={styles.actions}><a className={styles.primary} href="#payment">Estimate my payment</a><a href="#trend">See rate history ↓</a></div>
+                    </div>
+                    <div className={styles.ratePanel} aria-label="Latest weekly rates">
+                        <p><a href="https://www.freddiemac.com/pmms">Freddie Mac PMMS</a> · <time dateTime={PMMS.date}>{SOURCE_DATE}</time></p>
+                        <div className={styles.cards}>
+                            {[[30,PMMS.thirtyYear,PMMS.priorWeek.thirtyYear],[15,PMMS.fifteenYear,PMMS.priorWeek.fifteenYear]].map(([term,rate,prior])=>{
+                                const delta=Math.round((rate-prior)*100);
+                                return <div key={term} className={styles.rateCard}><span>{term}-year fixed</span><strong>{rate.toFixed(2)}%</strong><small>{delta===0?'Unchanged':(delta>0?'Up ':'Down ')+Math.abs(delta)+' '+(Math.abs(delta)===1?'bp':'bps')} vs. prior week</small></div>;
+                            })}
+                        </div>
+                        <small>National purchase averages, not personal quotes. 1 bp = 0.01 percentage point.</small>
+                    </div>
                 </header>
-
-                <div className="not-prose grid sm:grid-cols-2 gap-4 my-8">
-                    <section className="fn-news-utility p-5">
-                        <p className="text-sm text-gray-600">30-year fixed average</p>
-                        <p className="text-4xl font-black text-navy-900">{PMMS.thirtyYear.toFixed(2)}%</p>
-                        <p className="text-sm text-gray-600">Freddie Mac PMMS, {SOURCE_DATE}</p>
+                <nav className={styles.jump} aria-label="On this page"><a href="#trend">Rate trend</a><a href="#payment">Payment tool</a><a href="#quotes">Compare offers</a><a href="#outlook">2027 outlook</a><a href="#questions">Common questions</a></nav>
+                <div className={styles.overview}>
+                    <section id="trend" className={styles.panel} aria-labelledby="trend-heading">
+                        <p className={styles.kicker}>01 · Rate trend</p><h2 id="trend-heading">How mortgage rates have moved</h2>
+                        <RateHistory date={PMMS.date} thirty={PMMS.thirtyYear} fifteen={PMMS.fifteenYear} />
+                        <details className={styles.disclosure}><summary>Compare last week and last year</summary><table><thead><tr><th scope="col">Term</th><th scope="col">This release</th><th scope="col">Prior week</th><th scope="col">Year ago</th></tr></thead><tbody>
+                           <tr><th scope="row">30 years</th><td>{PMMS.thirtyYear.toFixed(2)}%</td><td>{PMMS.priorWeek.thirtyYear.toFixed(2)}%</td><td>{PMMS.yearAgo.thirtyYear.toFixed(2)}%</td></tr>
+                           <tr><th scope="row">15 years</th><td>{PMMS.fifteenYear.toFixed(2)}%</td><td>{PMMS.priorWeek.fifteenYear.toFixed(2)}%</td><td>{PMMS.yearAgo.fifteenYear.toFixed(2)}%</td></tr>
+                        </tbody></table></details>
                     </section>
-                    <section className="fn-news-utility p-5">
-                        <p className="text-sm text-gray-600">15-year fixed average</p>
-                        <p className="text-4xl font-black text-navy-900">{PMMS.fifteenYear.toFixed(2)}%</p>
-                        <p className="text-sm text-gray-600">Freddie Mac PMMS, {SOURCE_DATE}</p>
-                    </section>
+                    <div id="payment" className={styles.payment}><RateImpactExplorer benchmarkRate={PMMS.thirtyYear} benchmark15={PMMS.fifteenYear} benchmarkDate={SOURCE_DATE}/><Link className={styles.more} href="/calculators/mortgage">Include taxes, insurance and HOA in the full calculator →</Link></div>
                 </div>
-
-                <h2>Mortgage rates this week vs. last week and a year ago</h2>
-                <div className="overflow-x-auto"><table><thead><tr><th scope="col">Loan</th><th scope="col">{SOURCE_DATE}</th><th scope="col">Prior week</th><th scope="col">One year ago</th></tr></thead><tbody>
-                    <tr><th scope="row">30-year fixed</th><td>{PMMS.thirtyYear.toFixed(2)}%</td><td>{PMMS.priorWeek.thirtyYear.toFixed(2)}%</td><td>{PMMS.yearAgo.thirtyYear.toFixed(2)}%</td></tr>
-                    <tr><th scope="row">15-year fixed</th><td>{PMMS.fifteenYear.toFixed(2)}%</td><td>{PMMS.priorWeek.fifteenYear.toFixed(2)}%</td><td>{PMMS.yearAgo.fifteenYear.toFixed(2)}%</td></tr>
-                </tbody></table></div>
-                <p>Source: <a href="https://www.freddiemac.com/pmms">Freddie Mac Primary Mortgage Market Survey</a>, weekly averages for conventional, conforming purchase loans.</p>
-
+                <section id="quotes" className={styles.panel}>
+                    <p className={styles.kicker}>02 · Loan Estimates</p>
+                    <h2>Compare lender offers without guessing</h2>
+                    <p>Get written Loan Estimates on the same day. Match the loan amount, program, term and lock period before you compare numbers.</p>
+                    <div className={styles.steps}>
+                        <div><b>01 · Rate &amp; lock</b><p>Find the interest rate and lock status on page 1. Use that interest rate in the payment tool, not APR.</p></div>
+                        <div><b>02 · Upfront costs</b><p>Use page 2 to compare points and origination charges. Check cash to close separately from the cost of borrowing.</p></div>
+                        <div><b>03 · Five-year cost</b><p>On page 3, compare APR and the “In 5 Years” figures for matched terms. Subtract principal paid from the first five-year figure to compare borrowing cost.</p></div>
+                    </div>
+                    <div className={styles.actions}><Link className={styles.light} href="/blog/loan-estimate-comparison-checklist-2026">Open the free comparison worksheet</Link><a href="https://www.consumerfinance.gov/owning-a-home/compare/review-loan-estimates/">CFPB guide ↗</a></div>
+                </section>
+                <section id="questions" className={styles.panel}>
+                    <p className={styles.kicker}>03 · Quick answers</p>
+                    <CalculatorFAQ faqs={RATE_FAQS} title="Common mortgage rate questions" />
+                </section>
+                <div className={styles.reading}>
                 <h2>Why another site can show a different mortgage rate today</h2>
                 <div className="overflow-x-auto"><table><thead><tr><th scope="col">Number you see</th><th scope="col">What it means</th><th scope="col">How to use it</th></tr></thead><tbody>
                     <tr><th scope="row">Freddie Mac PMMS</th><td>Weekly national interest-rate average from conventional, conforming purchase applications.</td><td>Track the market over time.</td></tr>
@@ -123,7 +162,7 @@ export default function MortgageRatesPage() {
                     A lower proposed rate is only one input. Compare closing costs, points, payment savings, remaining loan term and how long you expect to keep the loan. The <Link href="/calculators/refinance">refinance calculator</Link> estimates a simple break-even month from your own quote and cost assumptions.
                 </p>
 
-                <h2>What is the mortgage rate outlook for 2027?</h2>
+                <h2 id="outlook">What is the mortgage rate outlook for 2027?</h2>
                 <p>In its <a href="https://www.fanniemae.com/media/58686/display">December 9, 2026 forecast</a>, Fannie Mae projected the U.S. 30-year fixed mortgage rate to average <strong>7.2% in 2027</strong>, with 7.2% in the first and second quarters and 7.1% in the third and fourth quarters (rounded). This is one forecast, not a live quote or a promise. The <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm">Fed’s December 9 decision</a> raised its own policy range by 0.25 percentage points; it did not set mortgage rates.</p>
                 <p>If you’re planning a 2027 purchase, compare payments at your current quote and again at a rate 0.5 percentage points higher. Use a budget you could afford without depending on a future refinance. For an existing loan, use the <Link href="/blog/should-i-refinance-2026">refinance decision guide</Link> to compare costs against how long you expect to keep it.</p>
 
@@ -131,7 +170,7 @@ export default function MortgageRatesPage() {
                 <p>
                     Source: <a href="https://www.freddiemac.com/pmms" >Freddie Mac Primary Mortgage Market Survey</a>. PMMS is generally published weekly. This page shows the source date prominently and should be refreshed after each new release; it does not predict future rates or represent an offer to lend.
                 </p>
-                <CalculatorFAQ faqs={RATE_FAQS} title="Mortgage rate FAQs" />
+                </div>
             </article>
         </div>
     );
