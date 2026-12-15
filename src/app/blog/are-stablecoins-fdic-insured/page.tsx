@@ -91,7 +91,7 @@ export default function Page() {
         <li><strong>Separate spending cash from savings.</strong> Keep money you can’t afford to have tied up in an insured deposit account.</li>
         <li><strong>Count your coverage.</strong> Use our <Link href="/blog/fdic-deposit-insurance-limits-2026">FDIC insurance limits guide</Link> to add up balances at each bank, and see <Link href="/blog/sipc-vs-fdic-protection-2026">SIPC vs. FDIC protection</Link> for brokerage cash.</li>
       </ol>
-      <p>If you sell crypto or stablecoins at a gain, the sale can be taxable; see our <Link href="/blog/crypto-tax-guide-2026">crypto tax guide</Link>.</p>
+      <p>If you sell crypto or stablecoins at a gain, the sale can be taxable; see our <Link href="/blog/crypto-tax-guide-2026">crypto tax guide</Link>. Use the <Link href="/calculators/crypto-tax">crypto capital gains tax calculator</Link> to estimate the federal tax on an illustrative taxable sale.</p>
       <p>Sources: <a href={rule}>FDIC final rule, 91 FR 82356 (December 14, 2026)</a>; <a href={press}>FDIC press release, December 10, 2026</a>; <a href={insured}>FDIC: Are my deposit accounts insured?</a>; <a href={notInsured}>FDIC: Financial products that are not insured</a>.</p>
     </ReviewedGuide>
   );
