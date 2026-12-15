@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: URL },
-  openGraph: { type: 'article', title, description, url: URL, siteName: 'USFinNexus', publishedTime: '2026-09-15', modifiedTime: '2026-09-15', images: [{ url: IMAGE, width: 1200, height: 630, alt: 'Homebuyers comparing mortgage payment scenarios at a kitchen table' }] },
+  openGraph: { type: 'article', title, description, url: URL, siteName: 'USFinNexus', publishedTime: '2026-09-15', modifiedTime: '2026-12-15', images: [{ url: IMAGE, width: 1200, height: 630, alt: 'Homebuyers comparing mortgage payment scenarios at a kitchen table' }] },
   twitter: { card: 'summary_large_image', title, description, images: [IMAGE] },
 };
 

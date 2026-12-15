@@ -22,7 +22,7 @@ const faqs = [
 
 export const metadata: Metadata = completeEditorialMetadata({
   title, description, alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, siteName: 'USFinNexus', publishedTime: '2026-11-07', modifiedTime: '2026-11-07', images: [{ url: image, width: 1200, height: 630, alt: 'Homebuyers comparing November 2026 mortgage payment scenarios at a dining table' }] },
+  openGraph: { type: 'article', title, description, url, siteName: 'USFinNexus', publishedTime: '2026-11-07', modifiedTime: '2026-12-15', images: [{ url: image, width: 1200, height: 630, alt: 'Homebuyers comparing November 2026 mortgage payment scenarios at a dining table' }] },
   twitter: { card: 'summary_large_image', title, description, images: [image] },
 });
 
