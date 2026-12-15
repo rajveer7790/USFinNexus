@@ -11,6 +11,8 @@ const metadataTitle = title;
 const description = 'How long do you have to dispute a credit card charge? Usually 60 days from the first statement showing it. See steps, timelines and evidence.';
 const faqs = [
   { question: 'How long do I have to dispute a credit card billing error?', answer: 'For Fair Credit Billing Act protections, send a written billing-error notice so the issuer receives it within 60 days after the first statement containing the error. Network and issuer policies may offer other windows, but do not rely on them instead of the statutory process.' },
+  { question: 'Can you dispute a credit card charge after 60 days?', answer: 'Often yes, but without the federal billing-error guarantee. Card networks give issuers their own windows; Visa generally allows 120 calendar days from the transaction processing date, or from the expected delivery date for goods or services not received, up to 540 days. Ask your issuer promptly.' },
+  { question: 'How far back can you dispute a credit card charge?', answer: 'Under federal law, 60 days from the first statement showing the charge. Under Visa network rules, an issuer can usually file within 120 days of processing, and for undelivered goods or services within 120 days of the expected delivery date, but never more than 540 days after the transaction.' },
   { question: 'Should I contact the merchant before the card issuer?', answer: 'For many quality or cancellation problems, contacting the merchant first can resolve the issue faster. For fraud, a lost card or a deadline-sensitive billing error, notify the issuer immediately and preserve your written rights.' },
   { question: 'Do I have to pay the disputed amount while it is investigated?', answer: 'You may generally withhold the disputed amount and related finance charges during a qualifying billing-error investigation, but you must pay undisputed amounts on time.' },
   { question: 'Is a chargeback the same as a refund?', answer: 'No. A refund is issued by the merchant. A chargeback or billing dispute is handled through the card issuer and payment network under legal and contractual rules.' },
@@ -28,11 +30,11 @@ export const metadata: Metadata = {
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} datePublished="2026-10-08" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" image={image} keywords={['credit card dispute 2026', 'chargeback process', '60 day credit card dispute rule', 'billing error dispute letter']} />
+    <ArticleSchema title={title} description={description} url={url} datePublished="2026-10-08" dateModified="2026-12-15" authorName="USFinNexus Editorial Team" image={image} keywords={['credit card dispute 2026', 'chargeback process', '60 day credit card dispute rule', 'billing error dispute letter']} />
     <main className="max-w-4xl mx-auto px-4 py-8">
       <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/credit-card-dispute-chargeback-2026' }]} />
       <article className="prose prose-slate max-w-none">
-        <p className="text-sm font-bold uppercase tracking-wider text-blue-700">Credit cards · Updated December 6, 2026</p>
+        <p className="text-sm font-bold uppercase tracking-wider text-blue-700">Credit cards · Updated December 15, 2026</p>
         <h1>How to Dispute a Credit Card Charge: Steps and Timelines</h1>
         <p className="lead"><strong>Answer first:</strong> If a credit card statement contains an unauthorized charge, wrong amount, duplicate charge, missing credit or another qualifying billing error, notify the issuer immediately and send a written billing-error notice to the address designated for disputes. To preserve federal Fair Credit Billing Act rights, the issuer generally must receive that notice within 60 days after the first statement showing the error.</p>
         <div className="not-prose my-8 overflow-hidden rounded-2xl border border-slate-200 bg-slate-950"><img src="/images/credit-card-dispute-chargeback-2026.webp" alt="Credit card statement, magnifying glass and secure dispute checklist" width="1200" height="630" className="h-auto w-full" /></div>
@@ -45,6 +47,16 @@ export default function Page() {
         <h2>The 60-day written-notice rule</h2>
         <p>The most important deadline is measured from the first periodic statement containing the error, not from the purchase date. Under the Fair Credit Billing Act process described by federal regulators, a written notice should reach the issuer within 60 days. Send it to the billing-inquiries or dispute address shown on the statement, which may be different from the payment address.</p>
         <p>Online and telephone disputes are useful for speed, particularly when the card may be compromised. However, a written notice creates a clearer record for statutory billing-error rights. Include your name, account number, disputed amount, transaction date and a short explanation. Do not send the only copy of a receipt or contract. Use trackable mail or another delivery method that proves when the issuer received it.</p>
+
+        <h2>How far back can you dispute a credit card charge? 60 days vs. 120 and 540 days</h2>
+        <p>There are two clocks. The federal one is yours: the Fair Credit Billing Act protects a written billing-error notice that reaches the issuer within 60 days of the first statement showing the charge. The second clock belongs to the card network and governs how long your issuer has to send a chargeback to the merchant&apos;s bank. Missing the 60-day window does not always end your options, but your issuer is not required to take the case.</p>
+        <div className="overflow-x-auto"><table><caption>Common dispute time limits</caption><thead><tr><th scope="col">Rule</th><th scope="col">Time limit</th><th scope="col">Clock starts</th></tr></thead><tbody>
+        <tr><th scope="row">Federal billing-error notice (FCBA)</th><td>60 days</td><td>Date the first statement showing the error was sent</td></tr>
+        <tr><th scope="row">Visa dispute, most reasons</th><td>120 calendar days</td><td>Transaction processing date</td></tr>
+        <tr><th scope="row">Visa, goods or services not received</th><td>120 calendar days, never more than 540</td><td>Last date you expected delivery or service</td></tr>
+        <tr><th scope="row">Other networks and issuer policies</th><td>Set by the network and card agreement</td><td>Check your cardholder agreement</td></tr>
+        </tbody></table></div>
+        <p>Example: you prepay in January for a cruise departing in October that is canceled. Under Visa&apos;s rules the 120 days can run from the October sailing date rather than the January purchase, as long as the dispute stays within 540 days of the original transaction. The Visa limits are deadlines for your issuer, so report the problem as soon as you know about it; an issuer needs time to collect your evidence before its own deadline. Source: <a href="https://usa.visa.com/dam/VCOM/download/about-visa/visa-rules-public.pdf">Visa Core Rules and Visa Product and Service Rules</a>, 24 October 2026 edition, Dispute Condition 13.1 and dispute time-limit tables.</p>
 
         <h2>Immediate action for fraud or a lost card</h2>
         <p>If the physical card, account number or digital wallet may be compromised, lock the card if the app allows it and contact the issuer immediately. Ask whether a replacement card and new account number are needed. Review recent transactions, recurring payments and authorized-user activity. Change passwords if an account takeover may be involved, and enable transaction alerts and multifactor authentication.</p>

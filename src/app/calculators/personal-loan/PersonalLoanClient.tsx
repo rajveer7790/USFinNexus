@@ -11,6 +11,7 @@ export default function PersonalLoanClient() {
     const [rate, setRate] = useState(10.5);
     const [termMonths, setTermMonths] = useState(36);
     const [originationFee, setOriginationFee] = useState(3);
+    const [extraMonthly, setExtraMonthly] = useState(0);
     const netProceeds = principal * (1 - originationFee / 100);
 
     const monthlyPayment = useMemo(() => {
@@ -41,12 +42,25 @@ export default function PersonalLoanClient() {
         return rows;
     }, [principal, rate, termMonths, monthlyPayment]);
 
+    const extraPlan = useMemo(() => {
+        const r = rate / 100 / 12;
+        let balance = principal, months = 0, interest = 0;
+        if (extraMonthly <= 0 || monthlyPayment <= 0) return null;
+        while (balance > 0.005 && months < 600) {
+            const i = balance * r;
+            interest += i;
+            balance = balance + i - Math.min(monthlyPayment + extraMonthly, balance + i);
+            months++;
+        }
+        return { months, interestSaved: Math.max(0, totalInterest - interest), monthsSaved: Math.max(0, termMonths - months) };
+    }, [principal, rate, monthlyPayment, extraMonthly, totalInterest, termMonths]);
+
     const TERM_OPTIONS = [12, 24, 36, 48, 60, 84];
 
     return (
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 animate-fade-in">
             <div className="mb-8">
-                <h1 className="text-2xl sm:text-3xl md:text-5xl font-black text-navy-900 mb-4">Personal Loan Calculator with Origination Fee &amp; True APR</h1>
+                <h1 className="text-2xl sm:text-3xl md:text-5xl font-black text-navy-900 mb-4">Personal Loan Calculator: Monthly Payment, Fees, APR &amp; Extra Payments</h1>
                 <p className="text-gray-600 max-w-2xl font-medium text-lg">
                     Calculate monthly payments, total interest costs, and view your 2026 debt payoff schedule for personal loans, credit cards, or consolidation.
                 </p>
@@ -91,6 +105,15 @@ export default function PersonalLoanClient() {
                     </div>
 
                     <div><label className="input-label" htmlFor="origination-fee">Origination fee withheld (%)</label><input id="origination-fee" type="number" min={0} max={50} step={0.1} value={originationFee} onChange={e => setOriginationFee(Math.max(0, Math.min(50, +e.target.value)))} className="input-field" /><p className="text-xs mt-2">Net proceeds: {formatCurrency(netProceeds)}. Estimated actuarial APR: {estimatedApr.toFixed(2)}%. Assumes fee deducted upfront; compare the lender&apos;s legally disclosed APR, which may include other charges.</p></div>{/* Payoff visual */}
+                    <div>
+                        <label htmlFor="personalloan-extra" className="input-label">Extra payment each month (optional)</label>
+                        <div className="relative">
+                            <span className="absolute left-3 top-1/2 -translate-y-1/2 text-sm font-semibold text-gray-500">$</span>
+                            <input id="personalloan-extra" type="number" className="input-field pl-7" value={extraMonthly} onChange={e => setExtraMonthly(Math.max(0, +e.target.value || 0))} step={25} min={0} />
+                        </div>
+                        {extraPlan && <p className="mt-2 text-sm" aria-live="polite">Paying {formatCurrency(extraMonthly)} more a month pays the loan off in <strong>{extraPlan.months} months</strong> ({extraPlan.monthsSaved} sooner) and saves about <strong>{formatCurrency(extraPlan.interestSaved)}</strong> in interest. Check that your lender has no prepayment penalty and applies extra money to principal.</p>}
+                    </div>
+
                     <div className="mt-4 p-4 rounded-xl" style={{ background: 'var(--color-bg-secondary)' }}>
                         <div className="flex justify-between text-xs mb-2" style={{ color: 'var(--color-text-muted)' }}>
                             <span>Principal</span>

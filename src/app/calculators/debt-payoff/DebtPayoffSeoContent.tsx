@@ -6,6 +6,8 @@ export default function DebtPayoffSeoContent() {
             <div className="prose prose-lg prose-blue mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
                 <h2>Compare debt snowball and debt avalanche on the same budget</h2>
                 <p>The snowball puts extra money toward the smallest balance. The avalanche targets the highest interest rate. Keep paying every required minimum in both cases. When rates and payment assumptions are fixed, avalanche generally costs less interest; snowball may give you an earlier paid-off account.</p>
+                <h3>Use it as a debt reduction or accelerated payoff calculator</h3>
+                <p>Enter each debt&apos;s balance, APR and minimum payment, then the extra amount you can add each month on top of the minimums. That extra is your accelerated payment: the calculator puts it on the target debt and, when a debt is paid off, rolls its minimum onto the next one. The result shows the payoff month, total interest and order for each method, so you can see how much a debt paydown plan saves against paying minimums alone. If you are unsure which debt to pay off first, the avalanche order (highest APR first) costs the least interest when payments are equal.</p>
                 <h3>Avalanche vs. snowball at a glance</h3>
                 <div className="overflow-x-auto"><table>
                 <thead><tr><th scope="col"></th><th scope="col">Debt avalanche</th><th scope="col">Debt snowball</th></tr></thead>

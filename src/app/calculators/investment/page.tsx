@@ -59,6 +59,10 @@ export default function InvestmentPage() {
             <Breadcrumbs items={[{ name: 'Calculators', item: '/#tools' }, { name: 'Compound Interest', item: '/calculators/investment' }]} />
             <InvestmentClient />
             <section className="mx-auto my-5 max-w-4xl text-sm" aria-labelledby="compound-example">
+                <h2 id="invest-12000" className="text-lg font-semibold">If you invest $12,000 today at 10% a year, how much will you have in 10 years?</h2>
+                <p>About <strong>$31,125</strong> with annual compounding: $12,000 × 1.10<sup>10</sup> = $31,124.91. That assumes a steady 10% every year with no fees, taxes or withdrawals. Real stock returns vary from year to year, and a fund&apos;s expense ratio comes out of the return; enter the fee in the calculator above to see its effect.</p>
+                <h2 id="index-fund-example" className="text-lg font-semibold">Using it as an index fund or investment portfolio calculator</h2>
+                <p>Enter your current portfolio as the initial deposit, your monthly contribution, an assumed annual return and the fund&apos;s expense ratio. Example: investing $500 a month in an index fund for 30 years at an assumed 7% annual return compounded monthly grows to about <strong>$609,985</strong>, of which $180,000 is your own contributions. An assumed return is not a forecast; test a lower rate such as 4% or 5% to see a cautious case.</p>
                 <h2 id="compound-example" className="text-lg font-semibold">Worked example: compounding without new deposits</h2>
                 <p>At an assumed 6% nominal annual return compounded monthly, $10,000 grows to $18,193.97 in 10 years: $10,000 × (1 + 0.06 ÷ 12)<sup>120</sup>. This assumes no additional deposits, fees, taxes or withdrawals. The compounding frequency sets how the rate is applied; the deposit input is monthly regardless of that setting. The example is not a forecast.</p>
                 <p>The general formula is <strong>A = P(1 + r/n)<sup>nt</sup></strong>, where P is the starting amount, r the annual rate, n the compounding periods per year and t the years.</p>
