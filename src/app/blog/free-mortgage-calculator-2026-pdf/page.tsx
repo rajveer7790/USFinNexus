@@ -12,12 +12,12 @@ export const metadata: Metadata = {
     title: "Free Mortgage Calculator 2026: Amortization PDF",
     description: 'Do not trust the bank\'s math. Use our free 2026 mortgage calculator to generate a printable PDF amortization schedule and see exactly where your money goes.',
 
-    alternates: { canonical: 'https://usfinnexus.com/calculators/mortgage' },
+    alternates: { canonical: 'https://usfinnexus.com/calculators/mortgage-calculator' },
     openGraph: {
         type: 'article',
         title: 'Free Mortgage Calculator & Printable Amortization Schedule',
         description: 'Take back control of your financial math. Generate a free, instant PDF of your complete 30-year mortgage amortization schedule.',
-        url: 'https://usfinnexus.com/calculators/mortgage',
+        url: 'https://usfinnexus.com/calculators/mortgage-calculator',
         siteName: 'USFinNexus',
         images: [{ url: 'https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80', width: 800, height: 533, alt: 'Mortgage Calculator PDF' }]
     }
@@ -30,14 +30,14 @@ export default function BlogPost() {
         <ArticleSchema
             title="Free Mortgage Calculator 2026: Print Your Amortization PDF"
             description="Do not trust the bank's math. Use our free mortgage calculator to generate a printable PDF amortization schedule and see exactly where your money goes."
-            url="https://usfinnexus.com/calculators/mortgage"
+            url="https://usfinnexus.com/calculators/mortgage-calculator"
             datePublished="2026-05-26"
             dateModified="2026-05-26"
             authorName="USFinNexus Editorial Team"
             keywords={['Mortgage', 'Calculator', 'Tools', '2026']}
         />
         <div className="max-w-4xl mx-auto px-4 py-7 sm:py-9">
-            <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: 'Mortgage Calculator PDF', item: '/calculators/mortgage' }]} />
+            <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: 'Mortgage Calculator PDF', item: '/calculators/mortgage-calculator' }]} />
             <article className="prose prose-slate max-w-none">
 
             <header className="mb-10">
@@ -124,7 +124,7 @@ export default function BlogPost() {
                     <p className="text-blue-100 mb-8 max-w-xl mx-auto">
                         Stop guessing. Plug your loan amount, interest rate, and property taxes into our free engine. Hit print, and take control of your 30-year financial trajectory.
                     </p>
-                    <Link href="/calculators/mortgage" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
+                    <Link href="/calculators/mortgage-calculator" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
                         Open the Free Mortgage Calculator
                     </Link>
                 </div>
@@ -188,7 +188,7 @@ export default function BlogPost() {
                     }
                 ]} />
         </div>
-        <RelatedCalculators exclude={['/calculators/mortgage']} limit={4} title="Related Calculators" />
+        <RelatedCalculators exclude={['/calculators/mortgage-calculator']} limit={4} title="Related Calculators" />
         <RelatedArticles currentSlug="free-mortgage-calculator-2026-pdf" category="Tools" />
         </>
     );

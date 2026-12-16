@@ -25,6 +25,6 @@ export default function Page() {
         <h2>Check who absorbs a change order</h2>
         <p>Say an allowance is $12,000 and the final quote is $13,500. The difference is $1,500, before markup or tax. That is what you need to reconcile under the contract, even if the builder attributes all or part of it to a tariff. Ask which costs are fixed, when prices can change, what evidence supports a change and whether a substitution or cancellation is allowed.</p>
         <h2>Compare final cash and monthly cost</h2>
-        <p>Ask for the same specification, lock or quote expiration, and completion assumptions from each builder. Test a higher price with the <Link href="/calculators/mortgage">mortgage payment calculator</Link> and track deposit and closing costs separately. Use the <Link href="/mortgage-rates">weekly mortgage-rate page</Link> for market context, not to attribute your lender’s quote to one policy event.</p>
+        <p>Ask for the same specification, lock or quote expiration, and completion assumptions from each builder. Test a higher price with the <Link href="/calculators/mortgage-calculator">mortgage payment calculator</Link> and track deposit and closing costs separately. Use the <Link href="/mortgage-rates">weekly mortgage-rate page</Link> for market context, not to attribute your lender’s quote to one policy event.</p>
     </ReviewedGuide>;
 }

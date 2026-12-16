@@ -6,7 +6,7 @@ import nextDynamic from 'next/dynamic';
 import CalculatorSkeleton from '@/components/ui/CalculatorSkeleton';
 import AmortizationSeoContent from './AmortizationSeoContent';
 
-import MortgageCalculator from '../mortgage/MortgageCalculatorClient';
+import MortgageCalculator from '../mortgage-calculator/MortgageCalculatorClient';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import WebApplicationSchema from '@/components/WebApplicationSchema';
 import SemrushIntentSection from '@/components/seo/SemrushIntentSection';

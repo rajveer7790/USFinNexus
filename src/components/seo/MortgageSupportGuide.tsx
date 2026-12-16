@@ -78,7 +78,7 @@ const guides = {
       ['Can broker fees be negotiated?', 'Some costs may vary, while legal and compensation rules apply. Ask for options and review the disclosures rather than assuming every charge is negotiable.'],
       ['Do brokers guarantee approval?', 'No. The lender makes the credit decision under its underwriting and program rules.'],
     ],
-    links: [['/calculators/mortgage', 'Mortgage calculator'], ['/calculators/closing-costs', 'Closing-cost calculator'], ['/blog/lender-quote-vs-online-calculator', 'Lender quote comparison']],
+    links: [['/calculators/mortgage-calculator', 'Mortgage calculator'], ['/calculators/closing-costs', 'Closing-cost calculator'], ['/blog/lender-quote-vs-online-calculator', 'Lender quote comparison']],
   },
 } as const;
 

@@ -122,7 +122,7 @@ export default function FirstTimeHomebuyerGuidePage() {
                 </div>
 
                 <p className="text-center font-bold text-lg text-navy-900 mt-12 pt-8 border-t border-gray-200">
-                    Ready to do the math? Run your scenarios through our <Link href="/calculators/mortgage" className="text-blue-600 hover:underline">Comprehensive Mortgage Calculator</Link>.
+                    Ready to do the math? Run your scenarios through our <Link href="/calculators/mortgage-calculator" className="text-blue-600 hover:underline">Comprehensive Mortgage Calculator</Link>.
                 </p>
 
                 <section className="mt-10 border-t border-gray-200 pt-6 not-prose">

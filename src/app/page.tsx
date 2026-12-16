@@ -31,7 +31,7 @@ export const metadata: Metadata = {
 };
 
 const TOOLS = [
-    { href: '/calculators/mortgage', icon: Home, title: 'Mortgage Calculator', desc: 'Estimate monthly PITI and view amortization.', badge: 'hot', cat: 'mortgage' },
+    { href: '/calculators/mortgage-calculator', icon: Home, title: 'Mortgage Calculator', desc: 'Estimate monthly PITI and view amortization.', badge: 'hot', cat: 'mortgage' },
     { href: '/calculators/affordability', icon: DollarSign, title: 'Home Affordability Calculator', desc: 'Estimate a home-price range from income, debt and housing assumptions.', badge: 'hot', cat: 'mortgage' },
     { href: '/calculators/refinance', icon: TrendingUp, title: 'Mortgage Refinance Calculator', desc: 'Compare payment savings, costs and break-even timing.', badge: 'hot', cat: 'mortgage' },
     { href: '/calculators/rent-vs-buy', icon: ArrowLeftRight, title: 'Rent vs. Buy Calculator', desc: 'Compare estimated renting and ownership costs.', cat: 'mortgage' },

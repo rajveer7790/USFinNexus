@@ -175,7 +175,7 @@ export default function BlogPost() {
                     <p className="text-orange-100 mb-8 max-w-xl mx-auto">
                         Ready to do the math on your next vehicle? Use our free calculators to model your income, run the 20/4/10 rule, and see exactly how much total interest you will pay on different loan terms.
                     </p>
-                    <Link href="/calculators/mortgage" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
+                    <Link href="/calculators/mortgage-calculator" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
                         Explore Finance Calculators
                     </Link>
                 </div>

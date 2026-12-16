@@ -191,7 +191,7 @@ export default function PostComponent() {
                         <p className="text-blue-100 mb-4 text-sm">
                             Now that you know exactly how the math works, you never have to do it by hand again. Use our advanced Mortgage Calculator to instantly calculate PITI, including taxes, insurance, and PMI for any scenario.
                         </p>
-                        <Link href="/calculators/mortgage" className="inline-flex items-center justify-center px-5 py-2.5 bg-white text-blue-900 font-bold rounded-lg hover:bg-blue-50 transition-colors text-sm">
+                        <Link href="/calculators/mortgage-calculator" className="inline-flex items-center justify-center px-5 py-2.5 bg-white text-blue-900 font-bold rounded-lg hover:bg-blue-50 transition-colors text-sm">
                             Open Advanced Mortgage Calculator
                         </Link>
                     </div>

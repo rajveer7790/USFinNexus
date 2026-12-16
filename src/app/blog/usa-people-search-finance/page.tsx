@@ -252,7 +252,7 @@ export default function UnclaimedMoneyGuideBlog() {
                         to deploy them - toward your mortgage principal, debt payoff, or retirement savings.
                     </p>
                     <div className="flex flex-col sm:flex-row justify-center gap-4">
-                        <Link href="/calculators/mortgage" className="btn-primary py-3 px-6 text-sm">
+                        <Link href="/calculators/mortgage-calculator" className="btn-primary py-3 px-6 text-sm">
                             Mortgage Calculator
                         </Link>
                         <Link href="/calculators/debt-payoff" className="btn-outline py-3 px-6 text-sm">

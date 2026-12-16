@@ -169,7 +169,7 @@ export default function BlogPost() {
                     <p className="text-blue-100 mb-8 max-w-xl mx-auto">
                         Before setting up a direct indexing portfolio, calculate your exact marginal tax rate to ensure the deductions will actually generate cash savings. Use our Income Tax Calculator to model your 2026 liability.
                     </p>
-                    <Link href="/calculators/mortgage" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
+                    <Link href="/calculators/mortgage-calculator" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
                         Explore Finance Calculators
                     </Link>
                 </div>

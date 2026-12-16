@@ -7,9 +7,9 @@ import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import WebApplicationSchema from '@/components/WebApplicationSchema';
 import CalculatorFAQ from '@/components/CalculatorFAQ';
-import MortgageCalculator from '../mortgage/MortgageCalculatorClient';
+import MortgageCalculator from '../mortgage-calculator/MortgageCalculatorClient';
 import NyClosingTaxes from './NyClosingTaxes';
-import LoanLimitCheck from '../mortgage/LoanLimitCheck';
+import LoanLimitCheck from '../mortgage-calculator/LoanLimitCheck';
 
 const STATE_CODES: Record<string,string>={arizona:'AZ',colorado:'CO',georgia:'GA',illinois:'IL',massachusetts:'MA','new-jersey':'NJ','new-york':'NY','north-carolina':'NC',ohio:'OH',pennsylvania:'PA',virginia:'VA',washington:'WA'};
 

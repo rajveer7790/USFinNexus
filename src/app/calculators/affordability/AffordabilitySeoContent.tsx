@@ -217,7 +217,7 @@ export default function AffordabilitySeoContent() {
                     </li>
                     <li>
                         <strong>Calculate your full monthly payment.</strong> Run your specific home price, down payment, and ZIP code through our{' '}
-                        <Link href="/calculators/mortgage" className="text-blue-600 hover:underline">Full PITI Mortgage Calculator</Link>{' '}
+                        <Link href="/calculators/mortgage-calculator" className="text-blue-600 hover:underline">Full PITI Mortgage Calculator</Link>{' '}
                         to get the exact all-in monthly cost including taxes, insurance, and PMI.
                     </li>
                     <li>
@@ -264,7 +264,7 @@ export default function AffordabilitySeoContent() {
                     <h3 className="text-2xl font-bold mb-3 text-white">Know your budget. Run your full payment.</h3>
                     <p className="mb-6 opacity-90">Once you have your max home price, plug it into our full PITI mortgage calculator to see the exact monthly cost - taxes, insurance, and PMI included.</p>
                     <Link
-                        href="/calculators/mortgage"
+                        href="/calculators/mortgage-calculator"
                         className="bg-white text-navy-900 px-6 py-3 rounded-full font-bold hover:bg-gray-100 transition-colors inline-flex items-center gap-2"
                         style={{ color: '#0A192F' }}
                     >

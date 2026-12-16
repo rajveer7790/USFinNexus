@@ -135,7 +135,7 @@ export default function BlogPost() {
                     <p className="text-green-100 mb-8 max-w-xl mx-auto">
                         If you receive a $10,000 grant, you can use it to increase your down payment, which drastically lowers your monthly mortgage bill. Use our Mortgage Calculator to see exactly how much money $10,000 saves you over 30 years.
                     </p>
-                    <Link href="/calculators/mortgage" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
+                    <Link href="/calculators/mortgage-calculator" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
                         Calculate Your Mortgage Savings
                     </Link>
                 </div>
@@ -194,7 +194,7 @@ export default function BlogPost() {
                 </section>
 </article>
         </div>
-        <RelatedCalculators exclude={['/calculators/mortgage']} limit={4} title="Related Calculators" />
+        <RelatedCalculators exclude={['/calculators/mortgage-calculator']} limit={4} title="Related Calculators" />
         <RelatedArticles currentSlug="first-time-homebuyer-programs-grants-2026" category="Home Buying" />
         </>
     );

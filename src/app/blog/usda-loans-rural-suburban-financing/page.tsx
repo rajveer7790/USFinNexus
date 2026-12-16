@@ -142,7 +142,7 @@ export default function PostComponent() {
                         <p className="text-blue-100 mb-4 text-sm">
                             Want to see exactly what your monthly payment looks like when you put 0% down and factor in the USDA's 0.35% annual fee? Run the numbers instantly.
                         </p>
-                        <Link href="/calculators/mortgage" className="inline-flex items-center justify-center px-5 py-2.5 bg-white text-blue-900 font-bold rounded-lg hover:bg-blue-50 transition-colors text-sm">
+                        <Link href="/calculators/mortgage-calculator" className="inline-flex items-center justify-center px-5 py-2.5 bg-white text-blue-900 font-bold rounded-lg hover:bg-blue-50 transition-colors text-sm">
                             Launch Mortgage Calculator
                         </Link>
                     </div>

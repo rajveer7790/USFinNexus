@@ -231,7 +231,7 @@ export default function HomeownerTaxDeductionsBlog() {
                         <p className="text-emerald-100 mb-8 max-w-2xl mx-auto text-lg">
                             See exactly how much mortgage interest and property taxes you pay each year and how they affect your tax situation with our free amortization tool. Should you itemize or take the standard deduction? Let the math decide.
                         </p>
-                        <Link href="/calculators/mortgage" className="inline-block bg-white text-emerald-900 font-bold py-4 px-10 rounded-full hover:bg-gray-100 transition-transform hover:scale-105 shadow-lg">
+                        <Link href="/calculators/mortgage-calculator" className="inline-block bg-white text-emerald-900 font-bold py-4 px-10 rounded-full hover:bg-gray-100 transition-transform hover:scale-105 shadow-lg">
                             Mortgage Interest Calculator
                         </Link>
                     </div>

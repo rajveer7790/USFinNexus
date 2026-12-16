@@ -221,7 +221,7 @@ export default function MethodologyPage() {
                 </section>
 
                 <div className="flex flex-wrap gap-3">
-                    <Link href="/calculators/mortgage" className="btn-primary text-sm">Mortgage Calculator</Link>
+                    <Link href="/calculators/mortgage-calculator" className="btn-primary text-sm">Mortgage Calculator</Link>
                     <Link href="/about" className="btn-outline text-sm">About USFinNexus</Link>
                     <Link href="/disclaimer" className="btn-outline text-sm">Full Disclaimer</Link>
                 </div>

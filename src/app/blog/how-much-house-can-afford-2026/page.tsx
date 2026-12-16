@@ -157,7 +157,7 @@ export default function HowMuchHouseBlog() {
                         <p className="text-slate-300 mb-6">
                             Don't do the math by hand. Use our advanced 2026 mortgage calculator to instantly see your DTI, monthly payments, and amortization schedule based on today's rates.
                         </p>
-                        <Link href="/calculators/mortgage" className="inline-flex items-center justify-center px-6 py-3 bg-indigo-600 hover:bg-indigo-500 text-white font-semibold rounded-xl transition-all shadow-lg hover:shadow-indigo-500/25">
+                        <Link href="/calculators/mortgage-calculator" className="inline-flex items-center justify-center px-6 py-3 bg-indigo-600 hover:bg-indigo-500 text-white font-semibold rounded-xl transition-all shadow-lg hover:shadow-indigo-500/25">
                             Open Mortgage Calculator →
                         </Link>
                     </div>
@@ -268,7 +268,7 @@ export default function HowMuchHouseBlog() {
                             Use our suite of free, high-performance financial calculators to test different down payment scenarios, interest rates, and loan terms. No signup required.
                         </p>
                         <div className="flex flex-col sm:flex-row justify-center gap-4">
-                            <Link href="/calculators/mortgage" className="px-6 py-3 bg-white text-indigo-700 font-bold rounded-xl hover:bg-slate-50 transition-colors shadow-sm">
+                            <Link href="/calculators/mortgage-calculator" className="px-6 py-3 bg-white text-indigo-700 font-bold rounded-xl hover:bg-slate-50 transition-colors shadow-sm">
                                 Mortgage Calculator
                             </Link>
                             <Link href="/calculators/dti" className="px-6 py-3 bg-indigo-800 text-white font-bold rounded-xl hover:bg-indigo-900 transition-colors shadow-sm border border-indigo-700">

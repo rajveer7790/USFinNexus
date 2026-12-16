@@ -74,7 +74,7 @@ export default function OctoberHousingStartsPage() {
         <h2>Three buyer scenarios to test—not forecasts</h2>
         <p>The construction data do not provide a mortgage payment. Buyers still need to model price, down payment, rate, term, property taxes, homeowners insurance, mortgage insurance and HOA dues. Use these three scenario types as a decision framework rather than predictions:</p>
         <div className="overflow-x-auto"><table><thead><tr><th>Scenario</th><th>What to verify</th><th>Decision risk</th><th>Useful tool</th></tr></thead><tbody>
-          <tr><td>Completed builder inventory</td><td>Price, rate buydown, points, lender fees, warranties and closing date</td><td>Incentive may be offset by price or financing cost</td><td><Link href="/calculators/mortgage">Mortgage calculator</Link></td></tr>
+          <tr><td>Completed builder inventory</td><td>Price, rate buydown, points, lender fees, warranties and closing date</td><td>Incentive may be offset by price or financing cost</td><td><Link href="/calculators/mortgage-calculator">Mortgage calculator</Link></td></tr>
           <tr><td>Home under construction</td><td>Completion clause, deposit, upgrade charges and rate-lock period</td><td>Delay can outlast a rate lock or lease</td><td><Link href="/calculators/affordability">Affordability calculator</Link></td></tr>
           <tr><td>Future subdivision phase</td><td>Permit status, release schedule and whether pricing is guaranteed</td><td>A plan is not an available home</td><td><Link href="/calculators/down-payment">Down payment planner</Link></td></tr>
         </tbody></table></div>

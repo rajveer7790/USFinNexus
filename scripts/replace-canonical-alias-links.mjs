@@ -3,7 +3,7 @@ import path from 'node:path';
 
 const replacements = new Map([
   ['/blog/first-time-home-buyer-programs-2026', '/blog/first-time-homebuyer-programs-grants-2026'],
-  ['/blog/free-mortgage-calculator-2026-pdf', '/calculators/mortgage'],
+  ['/blog/free-mortgage-calculator-2026-pdf', '/calculators/mortgage-calculator'],
   ['/blog/how-much-house-can-afford-2026', '/blog/how-much-house-can-i-afford-2026'],
   ['/blog/interest-only-mortgages-explained', '/blog/interest-only-mortgage-pros-cons'],
   ['/blog/mortgage-affordability-28-36-rule', '/blog/28-36-rule-explained-lender-standards'],

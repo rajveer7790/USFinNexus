@@ -153,7 +153,7 @@ export default function BlogPost() {
                     <p className="text-yellow-100 mb-8 max-w-xl mx-auto">
                         Do not assume you have to save 20%. Talk to a local mortgage broker who specializes in your state's Housing Finance Agency programs, and use our Mortgage Calculator to model exactly what a 0% down payment looks like with a slightly higher interest rate.
                     </p>
-                    <Link href="/calculators/mortgage" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
+                    <Link href="/calculators/mortgage-calculator" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
                         Calculate Your Mortgage Options
                     </Link>
                 </div>

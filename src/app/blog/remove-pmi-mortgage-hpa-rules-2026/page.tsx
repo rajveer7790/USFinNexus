@@ -222,7 +222,7 @@ export default function BlogPost() {
                         <p className="text-blue-100 mb-8 max-w-2xl mx-auto text-lg">
                             Do not guess when your loan will hit 80% or 78% LTV. Use our Mortgage Calculator to generate a full amortization schedule. It will show you the exact month and year you will hit the legal thresholds for PMI removal.
                         </p>
-                        <Link href="/calculators/mortgage" className="inline-block bg-white text-navy-900 font-bold py-4 px-10 rounded-full hover:bg-gray-100 transition-transform hover:scale-105 shadow-lg">
+                        <Link href="/calculators/mortgage-calculator" className="inline-block bg-white text-navy-900 font-bold py-4 px-10 rounded-full hover:bg-gray-100 transition-transform hover:scale-105 shadow-lg">
                             View Amortization Schedule
                         </Link>
                     </div>

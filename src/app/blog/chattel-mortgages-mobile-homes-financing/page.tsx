@@ -187,7 +187,7 @@ export default function BlogPost() {
                     <p className="text-blue-100 mb-8 max-w-xl mx-auto">
                         A higher interest rate over a shorter term drastically alters your monthly payment. Use our Mortgage Calculator, enter the 10% chattel interest rate and the 20-year term, and add your expected Lot Rent into the "HOA/Other" field to see your true monthly burden.
                     </p>
-                    <Link href="/calculators/mortgage" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
+                    <Link href="/calculators/mortgage-calculator" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
                         Calculate Your Payment
                     </Link>
                 </div>

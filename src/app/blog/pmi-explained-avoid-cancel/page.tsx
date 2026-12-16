@@ -248,7 +248,7 @@ export default function BlogPost() {
                         <p className="text-slate-300 mb-6">
                             Stop guessing how much a low down payment will cost you. Use our advanced Mortgage Calculator to input your exact down payment percentage and instantly see how much PMI the bank will charge you every month.
                         </p>
-                        <Link href="/calculators/mortgage" className="px-6 py-3 bg-blue-600 text-white font-bold rounded-lg hover:bg-blue-500 transition-colors inline-block">
+                        <Link href="/calculators/mortgage-calculator" className="px-6 py-3 bg-blue-600 text-white font-bold rounded-lg hover:bg-blue-500 transition-colors inline-block">
                             Launch PMI Calculator
                         </Link>
                     </div>

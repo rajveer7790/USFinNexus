@@ -127,7 +127,7 @@ export default function BlogPost() {
                     <p className="text-blue-100 mb-8 max-w-xl mx-auto">
                         A $1.5 million mortgage creates an unimaginably massive monthly payment. Before you start shopping for a luxury estate, use our Mortgage Calculator to determine exactly how much cash flow the bank will demand from you every single month.
                     </p>
-                    <Link href="/calculators/mortgage" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
+                    <Link href="/calculators/mortgage-calculator" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
                         Calculate Jumbo Payment
                     </Link>
                 </div>
@@ -153,7 +153,7 @@ export default function BlogPost() {
                     }
                 ]} />
         </div>
-        <RelatedCalculators exclude={['/calculators/mortgage']} limit={4} title="Related Calculators" />
+        <RelatedCalculators exclude={['/calculators/mortgage-calculator']} limit={4} title="Related Calculators" />
         <RelatedArticles currentSlug="what-is-a-jumbo-loan-2026" category="Luxury Real Estate" />
         </>
     );

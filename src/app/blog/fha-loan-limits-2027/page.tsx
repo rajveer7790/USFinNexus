@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import LoanLimitCheck from '@/app/calculators/mortgage/LoanLimitCheck';
+import LoanLimitCheck from '@/app/calculators/mortgage-calculator/LoanLimitCheck';
 import ArticleSchema from '@/components/ArticleSchema';
 import EditorialImage from '@/components/EditorialImage';
 

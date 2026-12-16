@@ -208,7 +208,7 @@ export default function BlogPost() {
                         <p className="text-indigo-100 mb-8 max-w-2xl mx-auto text-lg">
                             Stop guessing how much cash you need. Use our Mortgage Calculator to run scenarios for 3%, 5%, and 20% down payments. See the exact closing costs required and how different down payments affect your monthly PMI.
                         </p>
-                        <Link href="/calculators/mortgage" className="inline-block bg-white text-navy-900 font-bold py-4 px-10 rounded-full hover:bg-gray-100 transition-transform hover:scale-105 shadow-lg">
+                        <Link href="/calculators/mortgage-calculator" className="inline-block bg-white text-navy-900 font-bold py-4 px-10 rounded-full hover:bg-gray-100 transition-transform hover:scale-105 shadow-lg">
                             Calculate Required Down Payment
                         </Link>
                     </div>

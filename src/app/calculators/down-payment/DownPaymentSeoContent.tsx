@@ -27,7 +27,7 @@ export default function DownPaymentSeoContent() {
                     </p>
                 </div>
                 <p>
-                    A larger down payment reduces what you borrow, but waiting has costs too. Use the <Link href="/calculators/mortgage">mortgage calculator</Link> to compare estimated monthly payments and check your lender’s Loan Estimate for the actual insurance charge.
+                    A larger down payment reduces what you borrow, but waiting has costs too. Use the <Link href="/calculators/mortgage-calculator">mortgage calculator</Link> to compare estimated monthly payments and check your lender’s Loan Estimate for the actual insurance charge.
                 </p>
 
                 <h3 className="text-2xl font-bold mt-10 mb-4 text-navy-800">

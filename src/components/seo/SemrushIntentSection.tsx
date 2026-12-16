@@ -34,7 +34,7 @@ const intentPages = {
     ],
     scenarios: ['Generate a 30-year mortgage amortization table.', 'Compare one extra payment per year with a fixed monthly extra amount.', 'Model the remaining balance before a sale or refinance.'],
     links: [
-      { href: '/calculators/mortgage', label: 'estimate the complete mortgage payment' },
+      { href: '/calculators/mortgage-calculator', label: 'estimate the complete mortgage payment' },
       { href: '/calculators/mortgage-payoff', label: 'plan an early mortgage payoff' },
       { href: '/calculators/refinance', label: 'compare a refinance scenario' },
     ],
@@ -125,7 +125,7 @@ const intentPages = {
     scenarios: ['Compare a 5/6 ARM with a 30-year fixed mortgage.', 'Model the first adjustment at the periodic cap.', 'Model the lifetime-cap rate as a severe stress test.'],
     links: [
       { href: '/blog/adjustable-rate-mortgage-trends-2026', label: 'read the ARM risk and rate guide' },
-      { href: '/calculators/mortgage', label: 'compare a fixed-rate payment' },
+      { href: '/calculators/mortgage-calculator', label: 'compare a fixed-rate payment' },
       { href: '/calculators/refinance', label: 'model a possible refinance' },
     ],
   },
@@ -170,7 +170,7 @@ const intentPages = {
     scenarios: ['Compare the introductory payment with the fully amortizing payment.', 'Test a higher rate at the reset date.', 'Compare total interest with a standard fixed-rate mortgage.'],
     links: [
       { href: '/blog/interest-only-mortgage-pros-cons', label: 'review interest-only mortgage risks' },
-      { href: '/calculators/mortgage', label: 'compare a standard mortgage' },
+      { href: '/calculators/mortgage-calculator', label: 'compare a standard mortgage' },
       { href: '/calculators/arm', label: 'model adjustable-rate scenarios' },
     ],
   },
@@ -260,7 +260,7 @@ const intentPages = {
     scenarios: ['Compare financed and all-cash purchases.', 'Stress-test vacancy and maintenance reserves.', 'Compare cap rate with cash-on-cash return.'],
     links: [
       { href: '/calculators/investment', label: 'compare general investment growth' },
-      { href: '/calculators/mortgage', label: 'estimate rental-property financing' },
+      { href: '/calculators/mortgage-calculator', label: 'estimate rental-property financing' },
       { href: '/blog/short-term-rental-regulations-2026', label: 'review short-term-rental regulations' },
     ],
   },
@@ -291,7 +291,7 @@ const intentPages = {
     links: [
       { href: '/blog/closing-costs-itemized-breakdown-2026', label: 'review an itemized closing-cost guide' },
       { href: '/blog/mortgage-broker-fees', label: 'review mortgage broker fees' },
-      { href: '/calculators/mortgage', label: 'estimate the monthly mortgage payment' },
+      { href: '/calculators/mortgage-calculator', label: 'estimate the monthly mortgage payment' },
     ],
   },
   'income-tax': {

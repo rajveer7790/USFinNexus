@@ -133,7 +133,7 @@ export default function BlogPost() {
                     <p className="text-red-100 mb-8 max-w-xl mx-auto">
                         Do not blindly chase lower payments without understanding the long-term math. Use our Mortgage Calculator to see the exact difference between a fully amortized 30-year payment and the pure interest baseline.
                     </p>
-                    <Link href="/calculators/mortgage" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
+                    <Link href="/calculators/mortgage-calculator" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
                         Run Your Mortgage Scenarios
                     </Link>
                 </div>

@@ -4,7 +4,7 @@ import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 import CaliforniaSeoContent from './CaliforniaSeoContent';
 import SemrushIntentSection from '@/components/seo/SemrushIntentSection';
 
-import MortgageCalculator from '../mortgage/MortgageCalculatorClient';
+import MortgageCalculator from '../mortgage-calculator/MortgageCalculatorClient';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import WebApplicationSchema from '@/components/WebApplicationSchema';
 

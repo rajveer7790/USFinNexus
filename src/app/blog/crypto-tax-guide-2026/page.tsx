@@ -158,7 +158,7 @@ export default function BlogPost() {
                     <p className="text-yellow-100 mb-8 max-w-xl mx-auto">
                         Whether you are holding crypto, real estate, or traditional equities, understanding your total financial picture is critical. Explore our financial calculators to model your net worth and investment growth.
                     </p>
-                    <Link href="/calculators/mortgage" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
+                    <Link href="/calculators/mortgage-calculator" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
                         Explore Finance Calculators
                     </Link>
                 </div>

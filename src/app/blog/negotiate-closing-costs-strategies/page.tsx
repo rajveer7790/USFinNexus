@@ -261,7 +261,7 @@ export default function BlogPost() {
                         <p className="text-emerald-100 mb-8 max-w-2xl mx-auto text-lg">
                             Is it better to pay $10,000 in closing costs today to get a 6.5% rate, or take a 6.875% rate to get the closing costs covered? Use our Mortgage Calculator to run the exact amortization math and see which option saves you the most money over your target timeline.
                         </p>
-                        <Link href="/calculators/mortgage" className="inline-block bg-white text-emerald-900 font-bold py-4 px-10 rounded-full hover:bg-gray-100 transition-transform hover:scale-105 shadow-lg">
+                        <Link href="/calculators/mortgage-calculator" className="inline-block bg-white text-emerald-900 font-bold py-4 px-10 rounded-full hover:bg-gray-100 transition-transform hover:scale-105 shadow-lg">
                             Compare Loan Scenarios
                         </Link>
                     </div>

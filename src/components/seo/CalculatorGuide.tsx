@@ -37,7 +37,7 @@ function Amortization() {
         <H>Amortization schedule example: $300,000 at 6.5% for 30 years</H>
         <p>The monthly principal and interest payment is about <strong>{usd(monthly)}</strong>, and total interest over 360 payments is about <strong>{usd(monthly * 360 - 300000)}</strong>.</p>
         <Table head={['Month', 'Interest', 'Principal', 'Balance']} rows={rows} />
-        <Note>Illustrative fixed-rate loan without taxes, insurance or extra payments. The same method applies to other fixed-rate installment loans. To test extra principal, use the <A href="/calculators/mortgage-payoff">mortgage payoff calculator</A>; for taxes and insurance, use the <A href="/calculators/mortgage">mortgage calculator</A>.</Note>
+        <Note>Illustrative fixed-rate loan without taxes, insurance or extra payments. The same method applies to other fixed-rate installment loans. To test extra principal, use the <A href="/calculators/mortgage-payoff">mortgage payoff calculator</A>; for taxes and insurance, use the <A href="/calculators/mortgage-calculator">mortgage calculator</A>.</Note>
     </>;
 }
 

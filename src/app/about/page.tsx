@@ -129,7 +129,7 @@ export default function AboutPage() {
                 </div>
 
                 <div className="mt-8 flex flex-wrap items-center gap-4">
-                    <Link href="/calculators/mortgage" className="btn-green text-sm">Mortgage Calculator</Link>
+                    <Link href="/calculators/mortgage-calculator" className="btn-green text-sm">Mortgage Calculator</Link>
                     <Link href="/methodology" className="btn-outline text-sm">View Methodology</Link>
                     <Link href="/privacy" className="btn-outline text-sm">Privacy Policy</Link>
                 </div>

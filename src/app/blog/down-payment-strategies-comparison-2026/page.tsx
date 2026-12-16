@@ -225,7 +225,7 @@ export default function BlogPost() {
                         <p className="text-blue-100 mb-8 max-w-2xl mx-auto text-lg">
                             Do not guess how much PMI will cost you or how much interest you will save. Use our Mortgage Calculator to run two side-by-side scenarios: One with 5% down and PMI, and one with 20% down. See exactly how it impacts your monthly budget over the next 30 years.
                         </p>
-                        <Link href="/calculators/mortgage" className="inline-block bg-white text-navy-900 font-bold py-4 px-10 rounded-full hover:bg-gray-100 transition-transform hover:scale-105 shadow-lg">
+                        <Link href="/calculators/mortgage-calculator" className="inline-block bg-white text-navy-900 font-bold py-4 px-10 rounded-full hover:bg-gray-100 transition-transform hover:scale-105 shadow-lg">
                             Run Your Down Payment Math
                         </Link>
                     </div>

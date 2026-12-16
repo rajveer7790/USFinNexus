@@ -46,7 +46,7 @@ export default function BlogPage() {
                 </p>
                 <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 max-w-4xl mx-auto">
                     {[
-                        ['Mortgage Calculator', '/calculators/mortgage'],
+                        ['Mortgage Calculator', '/calculators/mortgage-calculator'],
                         ['Affordability Calc', '/calculators/affordability'],
                         ['Refinance Calc', '/calculators/refinance'],
                         ['Rent vs Buy', '/calculators/rent-vs-buy'],

@@ -131,7 +131,7 @@ export default function BlogPost() {
                     <p className="text-blue-100 mb-8 max-w-xl mx-auto">
                         Before asking a bank to run a hard credit pull, you should know exactly what you can afford. Use our Mortgage Calculator to estimate your full Principal, Interest, Taxes, and Insurance (PITI) payment.
                     </p>
-                    <Link href="/calculators/mortgage" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
+                    <Link href="/calculators/mortgage-calculator" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
                         Calculate Mortgage Affordability
                     </Link>
                 </div>
@@ -174,7 +174,7 @@ export default function BlogPost() {
                 </section>
 </article>
         </div>
-        <RelatedCalculators exclude={['/calculators/mortgage']} limit={4} title="Related Calculators" />
+        <RelatedCalculators exclude={['/calculators/mortgage-calculator']} limit={4} title="Related Calculators" />
         <RelatedArticles currentSlug="first-time-homebuyer-mortgage-guide-2026" category="Home Buying" />
         </>
     );

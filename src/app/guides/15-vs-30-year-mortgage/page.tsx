@@ -126,7 +126,7 @@ export default function FifteenVsThirtyPage() {
                     You take the higher 30-year interest rate, but you artificially double your principal payments. This pays the house off in ~15 years, saving you hundreds of thousands in interest. The massive benefit? <strong>Flexibility.</strong> If you ever lose your job or face a medical emergency, you can immediately drop your payments back down to the cheap 30-year mandatory minimum. You maintain control of your cash flow.
                 </p>
                 <p>
-                    Run your own custom scenarios using our <Link href="/calculators/mortgage" className="text-blue-600 hover:underline">Mortgage Amortization Calculator</Link> to see exactly how extra payments affect your timeline.
+                    Run your own custom scenarios using our <Link href="/calculators/mortgage-calculator" className="text-blue-600 hover:underline">Mortgage Amortization Calculator</Link> to see exactly how extra payments affect your timeline.
                 </p>
 
                 <section className="mt-10 border-t border-gray-200 pt-6 not-prose">

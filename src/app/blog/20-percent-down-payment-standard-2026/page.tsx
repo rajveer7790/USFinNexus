@@ -243,7 +243,7 @@ export default function BlogPost() {
                         <p className="text-emerald-100 mb-8 max-w-2xl mx-auto text-lg">
                             Don't let the 20% myth hold you back. Use our free Mortgage Calculator to model exactly what a 3%, 5%, or 10% down payment looks like—including an accurate estimate of your monthly PMI costs.
                         </p>
-                        <Link href="/calculators/mortgage" className="inline-block bg-white text-emerald-900 font-bold py-4 px-10 rounded-full hover:bg-gray-100 transition-transform hover:scale-105 shadow-lg">
+                        <Link href="/calculators/mortgage-calculator" className="inline-block bg-white text-emerald-900 font-bold py-4 px-10 rounded-full hover:bg-gray-100 transition-transform hover:scale-105 shadow-lg">
                             Run Your Numbers Now
                         </Link>
                     </div>

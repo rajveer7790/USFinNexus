@@ -19,7 +19,7 @@ export default function DtiSeoContentV2() {
                 <p><strong>Worked example:</strong> With $8,000 in gross monthly income and $2,300 of housing and other monthly debt, a qualifying $0 student-loan payment would result in 28.75% DTI. Using the 1% method on a $20,000 deferred loan adds $200 per month, raising total DTI to 31.25%. Enter the figure the lender says it will count, and keep your actual bill separate when constructing your household budget.</p>
                 <p>To compare options, gather a current student-loan statement and payment-plan documentation. Run the calculator once with the payment you actually make and again with the amount your lender expects to count.</p>
                 <h3>Next step</h3>
-                <p>Use the <Link href="/calculators/affordability">Home Affordability Calculator</Link> to add a proposed housing payment, or the <Link href="/calculators/mortgage">Mortgage Calculator</Link> to estimate principal, interest, taxes and insurance.</p>
+                <p>Use the <Link href="/calculators/affordability">Home Affordability Calculator</Link> to add a proposed housing payment, or the <Link href="/calculators/mortgage-calculator">Mortgage Calculator</Link> to estimate principal, interest, taxes and insurance.</p>
                 <h3>Source note</h3>
                 <p>The General QM rule description on this page is based on the Consumer Financial Protection Bureau&apos;s final rule replacing the former 43% DTI limit with price-based thresholds. Updated December 7, 2026.</p>
             </div>

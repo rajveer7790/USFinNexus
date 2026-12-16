@@ -162,7 +162,7 @@ export default function BlogPost() {
                     <p className="text-red-100 mb-8 max-w-xl mx-auto">
                         Ready to see if the discount on a 5/1 or 7/1 ARM is worth it? Use our comprehensive Mortgage Calculator to run the exact amortization schedule and see how much you will save during the fixed period.
                     </p>
-                    <Link href="/calculators/mortgage" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
+                    <Link href="/calculators/mortgage-calculator" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
                         Run Your Mortgage Math
                     </Link>
                 </div>
@@ -205,7 +205,7 @@ export default function BlogPost() {
                 </section>
 </article>
         </div>
-        <RelatedCalculators exclude={['/calculators/mortgage']} limit={4} title="Related Calculators" />
+        <RelatedCalculators exclude={['/calculators/mortgage-calculator']} limit={4} title="Related Calculators" />
         <RelatedArticles currentSlug="adjustable-rate-mortgage-trends-2026" category="Mortgage" />
         </>
     );

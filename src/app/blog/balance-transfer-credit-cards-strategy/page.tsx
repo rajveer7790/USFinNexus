@@ -159,7 +159,7 @@ export default function BlogPost() {
                     <p className="text-blue-100 mb-8 max-w-xl mx-auto">
                         Not sure if a balance transfer is better than taking out a personal loan to consolidate your debt? Use our free financial calculators to compare the total interest costs and find the fastest path to zero.
                     </p>
-                    <Link href="/calculators/mortgage" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
+                    <Link href="/calculators/mortgage-calculator" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
                         Explore Finance Calculators
                     </Link>
                 </div>

@@ -9,7 +9,7 @@ export interface RelatedCalc {
 }
 
 const ALL_CALCS: RelatedCalc[] = [
-    { label: 'Mortgage Calculator', href: '/calculators/mortgage', description: 'Full PITI breakdown + PDF download', emoji: '🏠' },
+    { label: 'Mortgage Calculator', href: '/calculators/mortgage-calculator', description: 'Full PITI breakdown + PDF download', emoji: '🏠' },
     { label: 'Affordability Calculator', href: '/calculators/affordability', description: 'How much house can you afford?', emoji: '💰' },
     { label: 'Refinance Calculator', href: '/calculators/refinance', description: 'Break-even point + savings', emoji: '🔄' },
     { label: 'DTI Calculator', href: '/calculators/dti', description: 'Debt-to-income ratio checker', emoji: '📊' },

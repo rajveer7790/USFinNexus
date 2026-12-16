@@ -133,7 +133,7 @@ export default function BlogPost() {
                     <p className="text-green-100 mb-8 max-w-xl mx-auto">
                         Stop guessing. Use our Amortization Calculator to see exactly how much interest you save by paying an extra $500 a month to your mortgage, and compare it against the compound growth of investing that same $500.
                     </p>
-                    <Link href="/calculators/mortgage" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
+                    <Link href="/calculators/mortgage-calculator" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
                         Calculate Mortgage Payoff
                     </Link>
                 </div>
@@ -159,7 +159,7 @@ export default function BlogPost() {
                     }
                 ]} />
         </div>
-        <RelatedCalculators exclude={['/calculators/mortgage']} limit={4} title="Related Calculators" />
+        <RelatedCalculators exclude={['/calculators/mortgage-calculator']} limit={4} title="Related Calculators" />
         <RelatedArticles currentSlug="paying-off-mortgage-early-vs-investing" category="Financial Strategy" />
         </>
     );

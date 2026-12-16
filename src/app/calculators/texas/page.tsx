@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 import TexasSeoContent from './TexasSeoContent';
 
-import MortgageCalculator from '../mortgage/MortgageCalculatorClient';
+import MortgageCalculator from '../mortgage-calculator/MortgageCalculatorClient';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import WebApplicationSchema from '@/components/WebApplicationSchema';
 

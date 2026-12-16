@@ -186,7 +186,7 @@ export default function HomeHeroWidget() {
 
             {/* CTA */}
             <Link
-                href="/calculators/mortgage"
+                href="/calculators/mortgage-calculator"
                 className="flex items-center justify-center gap-1.5 mt-3 min-h-[44px] rounded-xl font-extrabold text-[13px] tracking-wide transition-opacity hover:opacity-90 no-underline"
                 style={{
                     background: 'linear-gradient(135deg, #00E8FC 0%, #0da6f2 55%, #1a4d9a 100%)',

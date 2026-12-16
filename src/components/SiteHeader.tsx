@@ -16,7 +16,7 @@ const NAV_CALCULATORS = [
         category: 'Mortgage & Housing',
         color: '#0da6f2',
         items: [
-            { href: '/calculators/mortgage', label: 'Mortgage Calculator', icon: Home, desc: 'Full PITI + amortization' },
+            { href: '/calculators/mortgage-calculator', label: 'Mortgage Calculator', icon: Home, desc: 'Full PITI + amortization' },
             { href: '/calculators/mortgage-payoff', label: 'Mortgage Payoff', icon: Target, desc: 'Extra payments & interest saved' },
             { href: '/calculators/affordability', label: 'Affordability', icon: DollarSign, desc: 'How much can I afford?' },
             { href: '/calculators/refinance', label: 'Refinance', icon: TrendingUp, desc: 'Savings & break-even' },

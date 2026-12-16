@@ -4,7 +4,7 @@ import LogoIcon from './LogoIcon';
 
 const MORTGAGE_LINKS = [
     { href: '/mortgage-rates', label: 'Current Mortgage Rates' },
-    { href: '/calculators/mortgage', label: 'Mortgage Calculator' },
+    { href: '/calculators/mortgage-calculator', label: 'Mortgage Calculator' },
     { href: '/calculators/mortgage-payoff', label: 'Mortgage Payoff Calculator' },
     { href: '/calculators/affordability', label: 'Affordability Calculator' },
     { href: '/calculators/refinance', label: 'Refinance Calculator' },
@@ -67,7 +67,7 @@ const LEGAL = [
 ];
 const PRIMARY = [
     { title: 'Home loans', links: [
-        { href: '/calculators/mortgage', label: 'Mortgage Calculator' }, { href: '/mortgage-rates', label: 'Mortgage Rates' },
+        { href: '/calculators/mortgage-calculator', label: 'Mortgage Calculator' }, { href: '/mortgage-rates', label: 'Mortgage Rates' },
         { href: '/calculators/affordability', label: 'Affordability' }, { href: '/calculators/refinance', label: 'Refinance' },
     ] },
     { title: 'Money tools', links: [

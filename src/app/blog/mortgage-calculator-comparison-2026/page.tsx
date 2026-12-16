@@ -125,7 +125,7 @@ export default function PostComponent() {
                         <p className="text-blue-100 mb-4 text-sm">
                             We built our Mortgage Calculator because we were tired of tools that hide the truth. Our calculator requires you to account for Taxes, Insurance, PMI, and HOA fees to give you a 100% accurate PITI estimate.
                         </p>
-                        <Link href="/calculators/mortgage" className="inline-flex items-center justify-center px-5 py-2.5 bg-white text-blue-900 font-bold rounded-lg hover:bg-blue-50 transition-colors text-sm">
+                        <Link href="/calculators/mortgage-calculator" className="inline-flex items-center justify-center px-5 py-2.5 bg-white text-blue-900 font-bold rounded-lg hover:bg-blue-50 transition-colors text-sm">
                             Launch Advanced Mortgage Calculator
                         </Link>
                     </div>

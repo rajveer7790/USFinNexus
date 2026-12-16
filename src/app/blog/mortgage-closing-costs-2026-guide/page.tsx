@@ -242,7 +242,7 @@ export default function PostComponent() {
                             Stop guessing. Use our advanced 2026 Mortgage Calculator to instantly estimate your monthly principal, interest, taxes, insurance, and exact amortization schedule.
                         </p>
                         <div className="flex flex-col sm:flex-row justify-center gap-4">
-                            <Link href="/calculators/mortgage" className="px-6 py-3 bg-blue-600 text-white font-bold rounded-lg hover:bg-blue-500 transition-colors">
+                            <Link href="/calculators/mortgage-calculator" className="px-6 py-3 bg-blue-600 text-white font-bold rounded-lg hover:bg-blue-500 transition-colors">
                                 Standard Mortgage Calculator
                             </Link>
                             <Link href="/calculators/comparison" className="px-6 py-3 bg-slate-700 text-white font-bold rounded-lg hover:bg-slate-600 transition-colors border border-slate-600">

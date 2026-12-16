@@ -156,7 +156,7 @@ export default function BlogPost() {
                     <p className="text-red-100 mb-8 max-w-xl mx-auto">
                         Not sure if a consolidation loan is better than a 0% APR Balance Transfer card? Use our free financial calculators to run the math on origination fees, interest rates, and payoff timelines.
                     </p>
-                    <Link href="/calculators/mortgage" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
+                    <Link href="/calculators/mortgage-calculator" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
                         Explore Finance Calculators
                     </Link>
                 </div>

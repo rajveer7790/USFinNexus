@@ -168,7 +168,7 @@ export default function Page() {
 
           <h2 id="borrowing">If you plan to apply for a mortgage or loan soon</h2>
           <p>Review reports well before an application when possible. A last-minute dispute can complicate underwriting because a lender may need updated documentation or a completed investigation. Do not conceal the dispute. Ask the lender what documents it needs and whether it must use a rapid-rescore process; consumers generally cannot order that lender service directly.</p>
-          <p>Correct data first, then model affordability. The <Link href="/calculators/mortgage">mortgage calculator</Link> estimates principal, interest and selected housing costs, while the <Link href="/calculators/dti">debt-to-income calculator</Link> helps organize monthly obligations. Neither tool predicts approval or a credit score. For revolving balances, use the <Link href="/calculators/credit-card">credit-card payoff calculator</Link> to compare payment scenarios without assuming that paying a balance instantly changes every credit report.</p>
+          <p>Correct data first, then model affordability. The <Link href="/calculators/mortgage-calculator">mortgage calculator</Link> estimates principal, interest and selected housing costs, while the <Link href="/calculators/dti">debt-to-income calculator</Link> helps organize monthly obligations. Neither tool predicts approval or a credit score. For revolving balances, use the <Link href="/calculators/credit-card">credit-card payoff calculator</Link> to compare payment scenarios without assuming that paying a balance instantly changes every credit report.</p>
 
           <h2 id="checklist">Credit report dispute checklist</h2>
           <ol>

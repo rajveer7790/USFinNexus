@@ -1,4 +1,4 @@
-import LoanLimitCheck from "@/app/calculators/mortgage/LoanLimitCheck";
+import LoanLimitCheck from "@/app/calculators/mortgage-calculator/LoanLimitCheck";
 import CalculatorBenchmarks from '@/components/CalculatorBenchmarks';
 import type { Metadata } from 'next';
 import Link from 'next/link';
@@ -18,12 +18,12 @@ export const revalidate = 86400;
 export const metadata: Metadata = {
     title: 'Mortgage Calculator with Taxes, Insurance & PMI',
     description: 'Estimate your monthly mortgage payment with taxes, insurance, PMI and HOA fees. Adjust your down payment, compare loan terms and see your payoff schedule.',
-    alternates: { canonical: '/calculators/mortgage' },
+    alternates: { canonical: '/calculators/mortgage-calculator' },
     openGraph: {
         type: 'website',
         title: 'Mortgage Calculator with Taxes, Insurance & PMI',
         description: 'Estimate monthly mortgage payments including principal, interest, taxes, insurance, PMI and HOA fees.',
-        url: 'https://usfinnexus.com/calculators/mortgage',
+        url: 'https://usfinnexus.com/calculators/mortgage-calculator',
         images: [{ url: 'https://usfinnexus.com/icon-512.png', width: 512, height: 512, alt: 'USFinNexus Mortgage Calculator' }],
     },
     twitter: {
@@ -71,10 +71,10 @@ export default function MortgagePage() {
             <WebApplicationSchema
                 name="Mortgage Calculator"
                 description="Estimate your monthly mortgage payment with principal, interest, taxes, insurance, PMI and HOA fees."
-                url="https://usfinnexus.com/calculators/mortgage"
+                url="https://usfinnexus.com/calculators/mortgage-calculator"
                 dateModified="2026-12-13"
             />
-            <Breadcrumbs items={[{ name: 'Calculators', item: '/calculators' }, { name: 'Mortgage Calculator', item: '/calculators/mortgage' }]} />
+            <Breadcrumbs items={[{ name: 'Calculators', item: '/calculators' }, { name: 'Mortgage Calculator', item: '/calculators/mortgage-calculator' }]} />
             <p className="text-xs text-gray-500 mt-1 mb-4">Rates and loan limits checked December 11, 2026</p>
             <LoanTypeTabs />
             <MortgageCalculatorClient heading="Mortgage Calculator with Taxes, Insurance and PMI" />

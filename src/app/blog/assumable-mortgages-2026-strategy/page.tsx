@@ -142,7 +142,7 @@ export default function BlogPost() {
                     <p className="text-green-100 mb-8 max-w-xl mx-auto">
                         Use the mortgage calculator for each balance, rate and term separately. If the assumption needs a second loan, add the two payments and compare fees and remaining balances at the date you expect to sell or refinance.
                     </p>
-                    <Link href="/calculators/mortgage" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
+                    <Link href="/calculators/mortgage-calculator" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
                         Estimate Mortgage Payments
                     </Link>
                 </div>

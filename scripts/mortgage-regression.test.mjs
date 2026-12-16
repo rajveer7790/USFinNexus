@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { calcMortgageSummary, calcPMIRate, calcAmortization, calcMonthlyPI, calcRefinance } from '../src/lib/formulas.ts';
-import { readMortgageShare } from '../src/app/calculators/mortgage/mortgageShare.ts';
+import { readMortgageShare } from '../src/app/calculators/mortgage-calculator/mortgageShare.ts';
 
 test('default and high-cost payment estimates are unchanged and do not classify eligibility', () => {
     const assumptions = {

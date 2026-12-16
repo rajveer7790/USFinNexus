@@ -154,7 +154,7 @@ export default function BlogPost() {
                 </section>
 </article>
         </div>
-        <RelatedCalculators exclude={['/calculators/mortgage']} limit={4} title="Related Calculators" />
+        <RelatedCalculators exclude={['/calculators/mortgage-calculator']} limit={4} title="Related Calculators" />
         <RelatedArticles currentSlug="biweekly-mortgage-payments-savings" category="Mortgage" />
         </>
     );

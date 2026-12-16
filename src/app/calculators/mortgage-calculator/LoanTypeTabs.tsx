@@ -1,7 +1,7 @@
 import Link from 'next/link';
 
 const TYPES = [
-    { href: '/calculators/mortgage', label: 'Conventional', note: 'PMI under 20% down', current: true },
+    { href: '/calculators/mortgage-calculator', label: 'Conventional', note: 'PMI under 20% down', current: true },
     { href: '/calculators/fha', label: 'FHA', note: '3.5% down, upfront + annual MIP' },
     { href: '/calculators/va', label: 'VA', note: 'No down payment, funding fee' },
     { href: '/calculators/fha-va-usda', label: 'USDA', note: 'Rural, guarantee fee' },

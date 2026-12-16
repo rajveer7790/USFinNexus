@@ -196,7 +196,7 @@ export default function BlogPost() {
                         <p className="text-indigo-100 mb-8 max-w-2xl mx-auto text-lg">
                             Stop guessing. Use our advanced Mortgage Calculator to see exactly how much PMI will cost you every month, and what month and year it will finally fall off your loan.
                         </p>
-                        <Link href="/calculators/mortgage" className="inline-block bg-white text-navy-900 font-bold py-4 px-10 rounded-full hover:bg-gray-100 transition-transform hover:scale-105 shadow-lg">
+                        <Link href="/calculators/mortgage-calculator" className="inline-block bg-white text-navy-900 font-bold py-4 px-10 rounded-full hover:bg-gray-100 transition-transform hover:scale-105 shadow-lg">
                             Calculate My PMI
                         </Link>
                     </div>

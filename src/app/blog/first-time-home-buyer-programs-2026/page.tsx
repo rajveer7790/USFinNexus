@@ -132,7 +132,7 @@ export default function BlogPost() {
                     <p className="text-blue-100 mb-8 max-w-xl mx-auto">
                         If you qualify for a USDA loan, you must understand how a 0% down payment affects your monthly budget. Use our Mortgage Calculator, set the down payment to $0, and see exactly what your monthly PITI obligation will be.
                     </p>
-                    <Link href="/calculators/mortgage" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
+                    <Link href="/calculators/mortgage-calculator" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
                         Run Your Monthly Payment Math
                     </Link>
                 </div>
@@ -180,7 +180,7 @@ export default function BlogPost() {
                     }
                 ]} />
         </div>
-        <RelatedCalculators exclude={['/calculators/mortgage']} limit={4} title="Related Calculators" />
+        <RelatedCalculators exclude={['/calculators/mortgage-calculator']} limit={4} title="Related Calculators" />
         <RelatedArticles currentSlug="first-time-home-buyer-programs-2026" category="Home Buying" />
         </>
     );

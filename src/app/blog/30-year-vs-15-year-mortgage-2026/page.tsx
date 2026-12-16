@@ -200,7 +200,7 @@ export default function BlogPost() {
                     <p className="text-blue-100 mb-8 max-w-xl mx-auto">
                         Ready to see the exact difference between a 15-year and 30-year term for your specific home price and local interest rates? Use our Mortgage Calculator to instantly generate side-by-side amortization schedules.
                     </p>
-                    <Link href="/calculators/mortgage" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
+                    <Link href="/calculators/mortgage-calculator" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
                         Open Mortgage Calculator
                     </Link>
                 </div>

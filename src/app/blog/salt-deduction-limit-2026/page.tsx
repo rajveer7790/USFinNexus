@@ -168,7 +168,7 @@ export default function SaltDeductionLimit2026Page() {
 
                     <h2>SALT and mortgage-interest planning</h2>
                     <p>Homeowners frequently evaluate SALT with deductible mortgage interest because both can appear on Schedule A. They remain separate deductions with separate tests. Mortgage interest depends on debt use, acquisition-debt limits, secured-property rules and documentation; it does not consume the SALT cap.</p>
-                    <p>Use the <Link href="/blog/mortgage-interest-tax-deduction-2026">2026 mortgage interest deduction guide</Link> for those rules. If you are estimating whether a future purchase will make itemizing worthwhile, run the payment through the <Link href="/calculators/mortgage">mortgage calculator</Link> and obtain a lender&apos;s actual amortization schedule. The entire monthly payment is never a federal deduction.</p>
+                    <p>Use the <Link href="/blog/mortgage-interest-tax-deduction-2026">2026 mortgage interest deduction guide</Link> for those rules. If you are estimating whether a future purchase will make itemizing worthwhile, run the payment through the <Link href="/calculators/mortgage-calculator">mortgage calculator</Link> and obtain a lender&apos;s actual amortization schedule. The entire monthly payment is never a federal deduction.</p>
 
                     <div className="not-prose my-10 rounded-3xl bg-slate-950 p-7 text-white">
                         <p className="text-sm font-black uppercase tracking-widest text-blue-300">Itemizing decision</p>

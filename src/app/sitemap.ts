@@ -9,7 +9,7 @@ import { canonicalPath } from '@/lib/canonical-routes';
 export const dynamic = 'force-static';
 
 const CALC_PRIORITY: Record<string, number> = {
-    '/calculators/mortgage': 0.95,
+    '/calculators/mortgage-calculator': 0.95,
     '/calculators/affordability': 0.95,
     '/calculators/refinance': 0.95,
     '/calculators/rent-vs-buy': 0.90,
@@ -148,7 +148,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     const calculators: MetadataRoute.Sitemap = Object.entries(CALC_PRIORITY).map(([route, priority]) => ({
         url: `${baseUrl}${route}`,
-        ...(['/calculators/mortgage', '/calculators/fha', '/calculators/new-york'].includes(route)
+        ...(['/calculators/mortgage-calculator', '/calculators/fha', '/calculators/new-york'].includes(route)
             ? { lastModified: new Date('2026-12-11') }
             : route === '/calculators/auto-loan'
             ? { lastModified: new Date('2026-12-15') }

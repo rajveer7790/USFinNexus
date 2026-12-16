@@ -148,7 +148,7 @@ export default function BlogPost() {
                     <p className="text-orange-100 mb-8 max-w-xl mx-auto">
                         Don't let the dealership do the math for you. Use our Auto Loan Calculator to input your exact trade-in value, negative equity, and down payment to see your true total cost.
                     </p>
-                    <Link href="/calculators/mortgage" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
+                    <Link href="/calculators/mortgage-calculator" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
                         Calculate Your Auto Loan
                     </Link>
                 </div>

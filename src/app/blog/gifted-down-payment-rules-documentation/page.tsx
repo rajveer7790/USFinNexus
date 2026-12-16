@@ -227,7 +227,7 @@ export default function BlogPost() {
                         <p className="text-purple-100 mb-8 max-w-2xl mx-auto text-lg">
                             If your parents are gifting you enough money to hit the 20% threshold, you can completely avoid paying Private Mortgage Insurance (PMI). Use our free Mortgage Calculator to see exactly how much money a 20% down payment saves you over the next 30 years compared to a 5% down payment.
                         </p>
-                        <Link href="/calculators/mortgage" className="inline-block bg-white text-purple-900 font-bold py-4 px-10 rounded-full hover:bg-gray-100 transition-transform hover:scale-105 shadow-lg">
+                        <Link href="/calculators/mortgage-calculator" className="inline-block bg-white text-purple-900 font-bold py-4 px-10 rounded-full hover:bg-gray-100 transition-transform hover:scale-105 shadow-lg">
                             Calculate Your Mortgage
                         </Link>
                     </div>

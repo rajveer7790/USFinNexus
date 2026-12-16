@@ -70,7 +70,7 @@ export default function ContactPage() {
             </div>
 
             <div className="mt-10 flex flex-wrap gap-3">
-                <Link href="/calculators/mortgage" className="btn-green">Start Mortgage Calculator</Link>
+                <Link href="/calculators/mortgage-calculator" className="btn-green">Start Mortgage Calculator</Link>
                 <Link href="/about" className="btn-outline">About Us</Link>
             </div>
         </div>

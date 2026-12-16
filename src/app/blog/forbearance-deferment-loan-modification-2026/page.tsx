@@ -70,7 +70,7 @@ export default function BlogPost() {
                 <h2>What the December 2026 CFPB servicing rule changes</h2>
                 <p>The <a href="https://www.consumerfinance.gov/about-us/newsroom/cfpb-announces-finalization-of-rule-to-streamline-mortgage-servicing-for-borrowers-experiencing-payment-difficulties/">CFPB announced a final Regulation X rule on December 10, 2026</a>. It expands the circumstances in which servicers may evaluate incomplete mortgage relief applications, building on existing exceptions, and extends procedural safeguards to certain offers based on those applications. The rule also changes some early intervention notices for borrowers in forbearance.</p>
                 <p>The <a href="https://public-inspection.federalregister.gov/2026-25387.pdf">Federal Register public-inspection text</a> specifies an effective date 75 days after publication and a mandatory compliance date of December 13, 2027. Publication is scheduled for December 14, 2026. Borrowers who need help now should contact their servicer now and follow the instructions and deadlines for their account.</p>
-                <p>Ask which documents are outstanding, when they are due, and what payment is currently expected while the servicer reviews your request. Request any offer in writing and check how it handles overdue amounts and escrow. If your loan recently moved to a new company, use our <Link href="/blog/mortgage-servicing-transfer-checklist-2026">mortgage servicing transfer checklist</Link> to confirm where payments and documents should go. Use the <Link href="/calculators/mortgage">mortgage payment calculator</Link> to estimate how a proposed rate or term might affect payments, then compare the estimate with the servicer’s written terms.</p>
+                <p>Ask which documents are outstanding, when they are due, and what payment is currently expected while the servicer reviews your request. Request any offer in writing and check how it handles overdue amounts and escrow. If your loan recently moved to a new company, use our <Link href="/blog/mortgage-servicing-transfer-checklist-2026">mortgage servicing transfer checklist</Link> to confirm where payments and documents should go. Use the <Link href="/calculators/mortgage-calculator">mortgage payment calculator</Link> to estimate how a proposed rate or term might affect payments, then compare the estimate with the servicer’s written terms.</p>
 
                 <p><strong>What to ask first:</strong> If your $1,800 payment is reduced to $800 for three months, the $3,000 difference is not forgiven. Ask the servicer in writing when it is due, how escrow and interest are handled, which exit options apply and how the account will be reported. The <a href="https://www.consumerfinance.gov/ask-cfpb/what-is-mortgage-forbearance-en-289/">CFPB forbearance guide</a> describes different repayment arrangements.</p>
                 <h2 className="text-2xl font-bold mt-12 mb-4">What Is Forbearance (The Pause Button)?</h2>
@@ -151,7 +151,7 @@ export default function BlogPost() {
                     <p className="text-red-100 mb-8 max-w-xl mx-auto">
                         If you are applying for a modification, you can estimate which payment would fit your budget, without assuming the servicer must offer a particular rate. Use our Mortgage Calculator to reverse-engineer your required rate based on your new, lower income.
                     </p>
-                    <Link href="/calculators/mortgage" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
+                    <Link href="/calculators/mortgage-calculator" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
                         Estimate a Mortgage Payment
                     </Link>
                 </div>
@@ -210,7 +210,7 @@ export default function BlogPost() {
                 </section>
 </article>
         </div>
-        <RelatedCalculators exclude={['/calculators/mortgage']} limit={4} title="Related Calculators" />
+        <RelatedCalculators exclude={['/calculators/mortgage-calculator']} limit={4} title="Related Calculators" />
         <RelatedArticles currentSlug="forbearance-deferment-loan-modification-2026" category="Debt Management" />
         </>
     );

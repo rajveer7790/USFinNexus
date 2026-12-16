@@ -43,7 +43,7 @@ export default function QuickMortgageEstimate() {
                     {error && <p className="fn-estimate-error">{error}</p>}
                     {result !== null && <div className="fn-estimate-result">
                         <p><strong>{dollars.format(result)}</strong> / month</p>
-                        <p>Principal and interest only. For taxes, insurance, PMI and HOA, <Link href="/calculators/mortgage">open the full mortgage calculator</Link>.</p>
+                        <p>Principal and interest only. For taxes, insurance, PMI and HOA, <Link href="/calculators/mortgage-calculator">open the full mortgage calculator</Link>.</p>
                     </div>}
                 </div>
             </form>

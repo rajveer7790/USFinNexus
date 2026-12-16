@@ -187,7 +187,7 @@ export default function BlogPost() {
                     <p className="text-blue-100 mb-8 max-w-xl mx-auto">
                         Use the mortgage calculator to estimate a conventional scenario. For FHA, VA or USDA, use the <Link href="/calculators/fha-va-usda">government-backed loan calculator</Link>. Compare written quotes at the same term and include cash to close.
                     </p>
-                    <Link href="/calculators/mortgage" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
+                    <Link href="/calculators/mortgage-calculator" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
                         Run Your Loan Scenarios
                     </Link>
                 </div>
@@ -230,7 +230,7 @@ export default function BlogPost() {
                 </section>
 </article>
         </div>
-        <RelatedCalculators exclude={['/calculators/mortgage']} limit={4} title="Related Calculators" />
+        <RelatedCalculators exclude={['/calculators/mortgage-calculator']} limit={4} title="Related Calculators" />
         <RelatedArticles currentSlug="conventional-fha-va-mortgages-guide" category="Mortgage" />
         </>
     );

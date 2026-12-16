@@ -124,7 +124,7 @@ export default function BlogPost() {
                     <Calculator className="w-12 h-12 mx-auto text-indigo-300 mb-4" />
                     <h3 className="text-2xl font-bold mb-3 text-white">Estimate Your VA Loan Payment</h3>
                     <p className="text-indigo-100 mb-8 max-w-xl mx-auto">
-                        Test the down payment, funding fee and monthly payment on a VA purchase. For a conventional scenario, use the <Link href="/calculators/mortgage" className="underline">conventional mortgage calculator</Link> with your actual rate and closing estimates.
+                        Test the down payment, funding fee and monthly payment on a VA purchase. For a conventional scenario, use the <Link href="/calculators/mortgage-calculator" className="underline">conventional mortgage calculator</Link> with your actual rate and closing estimates.
                     </p>
                     <Link href="/calculators/va" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
                         Calculate a VA Loan Payment

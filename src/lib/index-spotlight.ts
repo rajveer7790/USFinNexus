@@ -12,7 +12,7 @@ export const SPOTLIGHT_TITLES: Record<string, string> = {
 };
 
 export const INDEX_SPOTLIGHT: Record<string, string[]> = {
-    '/calculators/mortgage': [B('how-to-calculate-monthly-mortgage-payment'), '/guides/15-vs-30-year-mortgage', B('lender-quote-vs-online-calculator')],
+    '/calculators/mortgage-calculator': [B('how-to-calculate-monthly-mortgage-payment'), '/guides/15-vs-30-year-mortgage', B('lender-quote-vs-online-calculator')],
     '/calculators/affordability': [B('how-much-house-can-i-afford-2026'), B('28-36-rule-explained-lender-standards'), '/guides/first-time-homebuyer-guide'],
     '/calculators/affordability/by-salary': [B('how-much-house-can-i-afford-2026'), B('save-for-down-payment-faster-strategies')],
     '/calculators/dti': [B('28-36-rule-explained-lender-standards'), B('how-to-buy-a-house-with-bad-credit'), B('how-much-house-can-i-afford-2026')],

@@ -206,7 +206,7 @@ export default function BlogPost() {
                         <p className="text-indigo-100 mb-8 max-w-2xl mx-auto text-lg">
                             Borrowing 100% of a home's value means your monthly payments will be significantly higher than if you put money down. Use our advanced calculator to run the numbers on VA, USDA, and FHA loans to make sure you won't be house-poor.
                         </p>
-                        <Link href="/calculators/mortgage" className="inline-block bg-white text-navy-900 font-bold py-4 px-10 rounded-full hover:bg-gray-100 transition-transform hover:scale-105 shadow-lg">
+                        <Link href="/calculators/mortgage-calculator" className="inline-block bg-white text-navy-900 font-bold py-4 px-10 rounded-full hover:bg-gray-100 transition-transform hover:scale-105 shadow-lg">
                             Run 0% Down Scenarios
                         </Link>
                     </div>

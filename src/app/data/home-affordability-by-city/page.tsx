@@ -28,7 +28,7 @@ export default function AffordabilityByCityPage() {
                 <h2>Worked example: a 5× ratio can imply different payments</h2>
                 <p>A $400,000 median price divided by $80,000 in median household income gives a 5.0 ratio. Now compare two illustrative loan scenarios at 20% down with a 30-year term. Principal and interest is {formatCurrency(lowerRate)} per month at 6% versus {formatCurrency(higherRate)} at 7%, a difference of about {formatCurrency(higherRate - lowerRate)} even though the price-to-income ratio did not change. Taxes, insurance, maintenance and dues are separate.</p>
                 <h2>Use the ratio to shortlist, then check the actual budget</h2>
-                <ul><li>Compare the same source, data year, price measure and income measure across metros.</li><li>Use your quoted rate, down payment and address-specific costs in the <Link href="/calculators/mortgage">mortgage payment calculator</Link>.</li><li>Compare the <Link href="/data/home-affordability-by-state">effect of local taxes and insurance</Link> and budget separately for closing costs and repairs.</li></ul>
+                <ul><li>Compare the same source, data year, price measure and income measure across metros.</li><li>Use your quoted rate, down payment and address-specific costs in the <Link href="/calculators/mortgage-calculator">mortgage payment calculator</Link>.</li><li>Compare the <Link href="/data/home-affordability-by-state">effect of local taxes and insurance</Link> and budget separately for closing costs and repairs.</li></ul>
             </article>
         </div>
     );

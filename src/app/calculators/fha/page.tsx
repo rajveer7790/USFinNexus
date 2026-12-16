@@ -1,4 +1,4 @@
-import LoanLimitCheck from "@/app/calculators/mortgage/LoanLimitCheck";
+import LoanLimitCheck from "@/app/calculators/mortgage-calculator/LoanLimitCheck";
 import CalculatorBenchmarks from '@/components/CalculatorBenchmarks';
 import type { Metadata } from 'next';
 import ContextualInternalLinks from '@/components/ContextualInternalLinks';

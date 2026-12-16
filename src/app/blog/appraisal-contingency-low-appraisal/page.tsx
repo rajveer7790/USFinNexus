@@ -217,7 +217,7 @@ export default function BlogPost() {
                         <p className="text-blue-100 mb-8 max-w-2xl mx-auto text-lg">
                             If you have to cover an appraisal gap, it fundamentally alters your down payment percentages and loan structure. Use our Mortgage Calculator to run the numbers and see how a lower loan amount affects your monthly payment and triggers PMI.
                         </p>
-                        <Link href="/calculators/mortgage" className="inline-block bg-white text-navy-900 font-bold py-4 px-10 rounded-full hover:bg-gray-100 transition-transform hover:scale-105 shadow-lg">
+                        <Link href="/calculators/mortgage-calculator" className="inline-block bg-white text-navy-900 font-bold py-4 px-10 rounded-full hover:bg-gray-100 transition-transform hover:scale-105 shadow-lg">
                             Calculate Mortgage Scenarios
                         </Link>
                     </div>

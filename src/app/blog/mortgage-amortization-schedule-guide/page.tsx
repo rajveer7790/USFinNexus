@@ -162,7 +162,7 @@ export default function BlogPost() {
                     <p className="text-sm mb-6" style={{ color: 'var(--color-text-muted)' }}>
                         Enter your loan details and get a full month-by-month breakdown with PDF export.
                     </p>
-                    <Link href="/calculators/mortgage" className="btn-primary py-3 px-6 text-sm inline-block">
+                    <Link href="/calculators/mortgage-calculator" className="btn-primary py-3 px-6 text-sm inline-block">
                         Generate My Schedule
                     </Link>
                 </div>
@@ -184,7 +184,7 @@ export default function BlogPost() {
                 </section>
 </article>
         </div>
-        <RelatedCalculators exclude={['/calculators/mortgage']} limit={4} title="Related Calculators" />
+        <RelatedCalculators exclude={['/calculators/mortgage-calculator']} limit={4} title="Related Calculators" />
         <RelatedArticles currentSlug="mortgage-amortization-schedule-guide" category="Education" />
         </>
     );

@@ -211,7 +211,7 @@ export default function BlogPost() {
                         <p className="text-blue-100 mb-4 text-sm">
                             Do not let an escrow shortage blindside you. Use our Advanced Mortgage Calculator to input your exact local property tax millage rate and see precisely how much cash the bank will demand for your monthly escrow bucket.
                         </p>
-                        <Link href="/calculators/mortgage" className="inline-flex items-center justify-center px-5 py-2.5 bg-white text-blue-900 font-bold rounded-lg hover:bg-blue-50 transition-colors text-sm">
+                        <Link href="/calculators/mortgage-calculator" className="inline-flex items-center justify-center px-5 py-2.5 bg-white text-blue-900 font-bold rounded-lg hover:bg-blue-50 transition-colors text-sm">
                             Calculate True PITI Payment
                         </Link>
                     </div>

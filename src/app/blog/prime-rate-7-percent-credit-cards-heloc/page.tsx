@@ -69,7 +69,7 @@ export default function Page() {
 
         <h2>Prime does not equal a fixed mortgage rate</h2>
         <p>A 30-year fixed mortgage is not usually priced as prime plus a margin. Longer-term Treasury yields, mortgage-backed securities, inflation expectations, prepayment risk, loan characteristics and lender pricing play larger roles. Mortgage rates can rise on a day the Fed holds, fall before a Fed cut or barely move after a decision because markets had already priced the news.</p>
-        <p>For a home purchase, compare the Loan Estimate, APR, points, lender credits and lock terms. Our <Link href="/blog/fed-vs-mortgage-rates-10-year-treasury-2026">Fed-versus-mortgage-rate guide</Link> explains the longer-term connection, and the <Link href="/calculators/mortgage">mortgage calculator</Link> shows payment sensitivity.</p>
+        <p>For a home purchase, compare the Loan Estimate, APR, points, lender credits and lock terms. Our <Link href="/blog/fed-vs-mortgage-rates-10-year-treasury-2026">Fed-versus-mortgage-rate guide</Link> explains the longer-term connection, and the <Link href="/calculators/mortgage-calculator">mortgage calculator</Link> shows payment sensitivity.</p>
 
         <h2>What about auto and personal loans?</h2>
         <p>Some business and variable loans use prime explicitly, but many consumer auto and personal loans have fixed rates established at origination. A Fed hold does not rewrite a fixed loan contract. New-loan offers can still change as lenders update funding costs, credit models and competition.</p>

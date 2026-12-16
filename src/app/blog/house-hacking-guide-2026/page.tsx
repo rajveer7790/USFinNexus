@@ -140,7 +140,7 @@ export default function HouseHackingBlog() {
                         Use our calculator to see how rental income offsets your monthly mortgage payment and changes your buying power.
                     </p>
                     <div className="flex flex-col sm:flex-row justify-center gap-4">
-                        <Link href="/calculators/mortgage" className="btn-primary py-3 px-6 text-sm">
+                        <Link href="/calculators/mortgage-calculator" className="btn-primary py-3 px-6 text-sm">
                             Run the Numbers
                         </Link>
                     </div>

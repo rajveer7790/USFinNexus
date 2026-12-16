@@ -37,7 +37,7 @@ export default function Page() {
         <h2>Why your offer may be different</h2>
         <p>Lenders price loans using borrower and property details. Credit history, down payment, loan-to-value ratio, property type, occupancy, loan size, points, lock period and lender fees can affect the rate or APR. A low advertised rate may assume discount points or a narrow borrower profile. Compare the APR, cash to close and total cost, not only the headline rate.</p>
         <h2>Compare a payment using your own assumptions</h2>
-        <p>Keep the loan amount and term the same when testing different rates. The <Link href="/calculators/mortgage">mortgage calculator</Link> estimates principal and interest; property taxes, homeowners insurance, mortgage insurance and HOA dues should be added separately. Compare the full estimated payment with your monthly budget and emergency savings.</p>
+        <p>Keep the loan amount and term the same when testing different rates. The <Link href="/calculators/mortgage-calculator">mortgage calculator</Link> estimates principal and interest; property taxes, homeowners insurance, mortgage insurance and HOA dues should be added separately. Compare the full estimated payment with your monthly budget and emergency savings.</p>
         <ol><li>Request Loan Estimates from multiple lenders close together in time.</li><li>Compare the same loan type, term, points and lock period.</li><li>Review origination fees, third-party charges, cash to close and APR.</li><li>Ask how long the quote is valid and what can change before closing.</li></ol>
 <CalculatorFAQ faqs={faqs} title="October 2026 Mortgage Rate FAQs" />
         <h2>Source and disclaimer</h2>

@@ -119,7 +119,7 @@ export default function BlogPost() {
                     <p className="text-blue-100 mb-8 max-w-xl mx-auto">
                         Because Non-QM loans carry significantly higher interest rates, your monthly payment will be brutal. Use our Mortgage Calculator to run the numbers at an 8.5% interest rate to verify you can actually afford the house before applying.
                     </p>
-                    <Link href="/calculators/mortgage" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
+                    <Link href="/calculators/mortgage-calculator" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
                         Calculate High-Interest Payment
                     </Link>
                 </div>

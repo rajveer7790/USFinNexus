@@ -17,7 +17,7 @@ interface CalculatorLink {
 }
 
 const CALCULATORS: CalculatorLink[] = [
-    { href: '/calculators/mortgage', label: 'Mortgage Calculator', description: 'Estimate payment, interest and amortization.', keywords: ['mortgage', 'home', 'housing', 'house', 'jumbo', 'fha', 'va', 'usda', 'loan-limit', 'closing', 'pmi', 'refinance', 'escrow', 'down-payment', 'appraisal', 'broker', 'seller', 'buy'] },
+    { href: '/calculators/mortgage-calculator', label: 'Mortgage Calculator', description: 'Estimate payment, interest and amortization.', keywords: ['mortgage', 'home', 'housing', 'house', 'jumbo', 'fha', 'va', 'usda', 'loan-limit', 'closing', 'pmi', 'refinance', 'escrow', 'down-payment', 'appraisal', 'broker', 'seller', 'buy'] },
     { href: '/calculators/fha', label: 'FHA Loan Calculator', description: 'FHA payment with upfront and annual MIP, 3.5% down.', keywords: ['fha', 'mip', 'first-time', 'down-payment', 'credit'] },
     { href: '/calculators/affordability', label: 'Home Affordability Calculator', description: 'Estimate a home price that fits your budget.', keywords: ['affordability', 'home', 'housing', 'house', 'buyer', 'buy', 'mortgage', 'down-payment', 'income'] },
     { href: '/calculators/refinance', label: 'Refinance Calculator', description: 'Compare break-even timing and potential savings.', keywords: ['refinance', 'mortgage', 'rate', 'heloc', 'equity', 'loan'] },
@@ -39,18 +39,18 @@ const CALCULATORS: CalculatorLink[] = [
 ];
 
 const CALCULATOR_OVERRIDES: Record<string, string[]> = {
-    pmi: ['/calculators/mortgage', '/calculators/fha', '/calculators/refinance'],
-    'biweekly-mortgage': ['/calculators/mortgage', '/calculators/mortgage-payoff', '/calculators/amortization'],
-    fha: ['/calculators/mortgage', '/calculators/down-payment', '/calculators/dti'],
+    pmi: ['/calculators/mortgage-calculator', '/calculators/fha', '/calculators/refinance'],
+    'biweekly-mortgage': ['/calculators/mortgage-calculator', '/calculators/mortgage-payoff', '/calculators/amortization'],
+    fha: ['/calculators/mortgage-calculator', '/calculators/down-payment', '/calculators/dti'],
     'personal-loan': ['/calculators/debt-payoff', '/calculators/credit-card', '/calculators/budget'],
     'credit-card': ['/calculators/debt-payoff', '/calculators/personal-loan', '/calculators/budget'],
-    heloc: ['/calculators/mortgage', '/calculators/refinance', '/calculators/closing-costs'],
-    affordability: ['/calculators/mortgage', '/calculators/fha', '/calculators/dti'],
-    'down-payment': ['/calculators/mortgage', '/calculators/fha', '/calculators/closing-costs'],
-    'closing-costs': ['/calculators/mortgage', '/calculators/down-payment', '/calculators/refinance'],
-    refinance: ['/calculators/mortgage', '/calculators/closing-costs', '/calculators/heloc'],
+    heloc: ['/calculators/mortgage-calculator', '/calculators/refinance', '/calculators/closing-costs'],
+    affordability: ['/calculators/mortgage-calculator', '/calculators/fha', '/calculators/dti'],
+    'down-payment': ['/calculators/mortgage-calculator', '/calculators/fha', '/calculators/closing-costs'],
+    'closing-costs': ['/calculators/mortgage-calculator', '/calculators/down-payment', '/calculators/refinance'],
+    refinance: ['/calculators/mortgage-calculator', '/calculators/closing-costs', '/calculators/heloc'],
     'student-loan': ['/calculators/debt-payoff', '/calculators/budget', '/calculators/personal-loan'],
-    'mortgage-interest-tax-deduction-2026': ['/calculators/income-tax', '/calculators/mortgage', '/calculators/affordability'],
+    'mortgage-interest-tax-deduction-2026': ['/calculators/income-tax', '/calculators/mortgage-calculator', '/calculators/affordability'],
     'negative-equity-upside-down-car-loan': ['/calculators/auto-loan', '/calculators/debt-payoff', '/calculators/dti'],
     'pay-off-student-loans-vs-invest-decision': ['/calculators/student-loan', '/calculators/investment', '/calculators/debt-payoff'],
     'personal-loan-calculator-amount': ['/calculators/personal-loan', '/calculators/debt-payoff', '/calculators/budget'],
@@ -64,6 +64,9 @@ function getBlogSuggestions(currentSlug: string): BlogPostEntry[] {
     return getRelatedBlogPosts(currentSlug, 3);
 }
 
+/** Pages whose URL differs from their content slug. */
+const SELF_HREF: Record<string, string> = { mortgage: '/calculators/mortgage-calculator' };
+
 function getCalculatorSuggestions(currentSlug: string): CalculatorLink[] {
     let overrideHrefs = CALCULATOR_OVERRIDES[currentSlug] || TOPIC_CALCULATORS[editorialTopic(currentSlug)]?.map(slug => `/calculators/${slug}`);
     // FHA, first-time buyer and low-down-payment readers need the FHA (MIP) calculator, not only the conventional one.
@@ -72,7 +75,7 @@ function getCalculatorSuggestions(currentSlug: string): CalculatorLink[] {
     }
     if (overrideHrefs) {
         return overrideHrefs
-            .filter((href) => href !== `/calculators/${currentSlug}`)
+            .filter((href) => href !== (SELF_HREF[currentSlug] ?? `/calculators/${currentSlug}`))
             .map((href) => CALCULATORS.find((calculator) => calculator.href === href) || {
                 href, label: href.split('/').pop()!.split('-').map(word => word.charAt(0).toUpperCase() + word.slice(1)).join(' ') + ' Calculator',
                 description: 'Explore an educational estimate with your own inputs.', keywords: [],

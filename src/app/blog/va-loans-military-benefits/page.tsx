@@ -138,7 +138,7 @@ export default function PostComponent() {
                         <p className="text-blue-100 mb-4 text-sm">
                             Want to see exactly what your monthly payment will be with a 0% down VA Loan (and the Funding Fee rolled in)? Use our advanced 2026 Mortgage Calculator.
                         </p>
-                        <Link href="/calculators/mortgage" className="inline-flex items-center justify-center px-5 py-2.5 bg-white text-blue-900 font-bold rounded-lg hover:bg-blue-50 transition-colors text-sm">
+                        <Link href="/calculators/mortgage-calculator" className="inline-flex items-center justify-center px-5 py-2.5 bg-white text-blue-900 font-bold rounded-lg hover:bg-blue-50 transition-colors text-sm">
                             Launch Mortgage Calculator
                         </Link>
                     </div>

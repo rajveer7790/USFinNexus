@@ -61,7 +61,7 @@ export default function PostComponent() {
                     </header>
 
                     <p className="lead text-2xl text-gray-700 mb-10 font-light leading-relaxed">
-                        <strong>Answer first:</strong> Mortgage points can be worth buying when the upfront cost is recovered through monthly principal-and-interest savings before you sell or refinance, and the payment still fits your cash reserves. Compare the lender’s written options and calculate the break-even month in our <Link href="/calculators/mortgage" className="text-blue-700 underline">mortgage calculator</Link>.
+                        <strong>Answer first:</strong> Mortgage points can be worth buying when the upfront cost is recovered through monthly principal-and-interest savings before you sell or refinance, and the payment still fits your cash reserves. Compare the lender’s written options and calculate the break-even month in our <Link href="/calculators/mortgage-calculator" className="text-blue-700 underline">mortgage calculator</Link>.
                     </p>
 
                     <p>
@@ -134,7 +134,7 @@ export default function PostComponent() {
                         <p className="text-blue-100 mb-4 text-sm">
                             Don't do the math by hand. Use our Mortgage Calculator to run Scenario A (no points) and Scenario B (with points) to instantly see the break-even timeline for your exact loan amount.
                         </p>
-                        <Link href="/calculators/mortgage" className="inline-flex items-center justify-center px-5 py-2.5 bg-white text-blue-900 font-bold rounded-lg hover:bg-blue-50 transition-colors text-sm">
+                        <Link href="/calculators/mortgage-calculator" className="inline-flex items-center justify-center px-5 py-2.5 bg-white text-blue-900 font-bold rounded-lg hover:bg-blue-50 transition-colors text-sm">
                             Launch Mortgage Calculator
                         </Link>
                     </div>

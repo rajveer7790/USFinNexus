@@ -31,9 +31,9 @@ export function meaningfulTerms(slug: string): Set<string> {
 }
 
 export const TOPIC_CALCULATORS: Record<string, string[]> = {
-    affordability: ['affordability','dti','mortgage'], insurance: ['pmi-removal','fha','mortgage'],
-    equity: ['refinance','heloc','mortgage'], homebuying: ['mortgage','down-payment','closing-costs'],
-    mortgage: ['mortgage','mortgage-payoff','amortization'], housing: ['rent-vs-buy','affordability','mortgage'],
+    affordability: ['affordability','dti','mortgage-calculator'], insurance: ['pmi-removal','fha','mortgage-calculator'],
+    equity: ['refinance','heloc','mortgage-calculator'], homebuying: ['mortgage-calculator','down-payment','closing-costs'],
+    mortgage: ['mortgage-calculator','mortgage-payoff','amortization'], housing: ['rent-vs-buy','affordability','mortgage-calculator'],
     debt: ['debt-payoff','credit-card','personal-loan'], auto: ['auto-loan','dti','budget'],
     banking: ['investment','budget'], investing: ['investment','retirement'], retirement: ['retirement','investment'],
     crypto: ['crypto-tax','investment'], tax: ['income-tax','paycheck'], benefits: ['budget','retirement'],

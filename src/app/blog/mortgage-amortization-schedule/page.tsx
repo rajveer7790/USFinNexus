@@ -139,7 +139,7 @@ export default function PostComponent() {
                         <p className="text-blue-100 mb-4 text-sm">
                             Want to see the exact breakdown for your loan? Our Mortgage Calculator automatically generates a full 360-month amortization table so you can see exactly when you hit the tipping point.
                         </p>
-                        <Link href="/calculators/mortgage" className="inline-flex items-center justify-center px-5 py-2.5 bg-white text-blue-900 font-bold rounded-lg hover:bg-blue-50 transition-colors text-sm">
+                        <Link href="/calculators/mortgage-calculator" className="inline-flex items-center justify-center px-5 py-2.5 bg-white text-blue-900 font-bold rounded-lg hover:bg-blue-50 transition-colors text-sm">
                             View Amortization Calculator
                         </Link>
                     </div>
