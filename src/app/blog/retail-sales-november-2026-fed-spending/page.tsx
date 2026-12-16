@@ -148,17 +148,17 @@ export default function Page() {
       <p>The table holds the same data as the chart, plus the change from November 2025. Holiday-type categories did well on the month: <strong>clothing rose 1.8%</strong>, sporting goods and hobby stores 1.9%, and electronics and appliance stores 1.1%. <strong>Online and other nonstore retailers</strong> gained 0.9% and are up 11.7% on the year, the fastest annual growth of any group except gas stations. Restaurants and bars, a common gauge of spending people can easily cut, rose 0.8%.</p>
 
       <h3>Why did gas station sales fall 5.3%?</h3>
-      <p>Gas station receipts dropped from $68.3 billion in October to <strong>$64.7 billion</strong> in November. Because the data are in dollars, cheaper fuel lowers sales even when people buy the same amount. The BLS gasoline price index fell 8.6% from October to November, seasonally adjusted, so lower pump prices explain the drop. Station receipts are still 19.5% above a year earlier, the largest annual rise of any category, and the gasoline index itself was 22.2% higher than in November 2025, before seasonal adjustment. For a household, a month of lower pump spending frees cash that may show up in other categories.</p>
+      <p>Gas station receipts dropped from $68.3 billion in October to <strong>$64.7 billion</strong> in November. Because the data are in dollars, cheaper fuel lowers sales even when people buy the same amount. The BLS gasoline price index fell 8.6% from October to November, seasonally adjusted, which helps explain why station receipts fell. The Census figures measure sales at those businesses, including purchases other than fuel, and cannot tell us how many gallons drivers bought. Station receipts are still 19.5% above a year earlier, the largest annual rise of any category, and the gasoline index itself was 22.2% higher than in November 2025, before seasonal adjustment. For a household, a month of lower pump spending frees cash that may show up in other categories.</p>
 
       <h2>Are Americans really spending more after inflation?</h2>
-      <p>Probably, but by less than the 6.2% headline suggests. The Bureau of Labor Statistics <a href={blsCpi}>consumer price index</a> was <strong>3.7% higher in November 2026</strong> than a year earlier, before seasonal adjustment. Subtracting that from retail growth gives a rough sense that the volume of goods and meals bought grew by about 2.5% over the year. This is only an approximation: the CPI also covers rent, medical care and other services that retail sales leave out, and prices rose faster for some goods, such as fuel, than for others.</p>
+      <p>The retail report measures dollars received. Estimating real spending requires prices matched to the goods and services in the spending measure. The Bureau of Labor Statistics <a href={blsCpi}>consumer price index</a> was <strong>3.7% higher in November 2026</strong> than a year earlier, before seasonal adjustment, but its basket includes categories such as rent that the retail survey excludes. The gap between the two headline percentages cannot tell you how much the volume of retail purchases changed.</p>
       <p>Many news reports on November spending also cite the CNBC/NRF Retail Monitor, a private measure based on card and bank transaction data that came out earlier in December. It uses different methods and definitions, so its growth rates and dollar totals do not match the Census figures. When you compare numbers, check which source is quoted. Census also reports unadjusted dollars in the same table, and those differ from the seasonally adjusted totals used here.</p>
 
       <h2>Why does the Federal Reserve watch retail sales?</h2>
       <p>The Fed sets interest rates to keep inflation near 2% while supporting jobs. Strong spending can keep pressure on prices, and weak spending can signal a slowing economy. In its <a href={fomcStatement}>December 9, 2026 statement</a>, the Federal Open Market Committee said domestic spending &quot;has been resilient&quot; as it raised its target range to 4% to 4.25%. November&apos;s report adds one more data point; it does not by itself decide the next move. For what the hike means for your loans and savings, read our <Link href="/blog/fed-december-2026-decision-heloc-cards-cds">December 2026 Fed decision guide</Link> and the <Link href="/blog/fed-dot-plot-december-2026-rate-projections">December dot plot guide</Link>. This article reports past data and does not forecast rates or markets.</p>
 
       <h2>What should your household check after a big shopping month?</h2>
-      <p>National totals say little about one family, but November and December are when many budgets slip. For example, consider a family that put $1,200 of holiday gifts on a card charging 22% interest: paying it off over 12 months instead of in January would add about $148 in interest. Some practical checks:</p>
+      <p>Compare what actually left your accounts with what is already committed for January. A lower fuel bill can free up cash, but pending card charges, payments due after the holidays and refunds that have yet to post can change how much of that cash you can use. Start with bills due before your next paycheck, then look at the remaining card balance.</p>
       <ul>
         <li><strong>Card balances:</strong> plan a payoff date for holiday charges in the <Link href="/calculators/credit-card">credit card payoff calculator</Link>.</li>
         <li><strong>Pay-in-four plans:</strong> list every installment date; our <Link href="/blog/buy-now-pay-later-holiday-budget">buy now, pay later holiday guide</Link> shows how.</li>
@@ -167,6 +167,22 @@ export default function Page() {
         <li><strong>Big purchases:</strong> if a car is on the list, price the loan first in the <Link href="/calculators/auto-loan">auto loan calculator</Link>.</li>
         <li><strong>Prices:</strong> see which costs rose most in our <Link href="/blog/november-2026-cpi-household-budget">November 2026 CPI guide</Link>.</li>
       </ul>
+
+      <h3>Compare three payoff timelines for the same holiday purchases</h3>
+      <p>Suppose you carry $1,200 in holiday purchases into January at a hypothetical 22% annual percentage rate. The table assumes a fixed rate, equal end-of-month payments, interest estimated at the annual rate divided by 12, and zero fees or new purchases. Payments and total interest are rounded separately. Your card issuer&apos;s daily balance and billing dates can change the actual interest charge.</p>
+      <div className="overflow-x-auto">
+        <table>
+          <caption>Estimated monthly payment and total interest on a $1,200 balance</caption>
+          <thead><tr><th scope="col">Payoff term</th><th scope="col">Monthly payment</th><th scope="col">Total interest</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">3 months</th><td>$414.76</td><td>$44.27</td></tr>
+            <tr><th scope="row">6 months</th><td>$213.03</td><td>$78.17</td></tr>
+            <tr><th scope="row">12 months</th><td>$112.31</td><td>$147.76</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The six-month plan costs about $34 more in interest than the three-month plan and calls for about $202 less per month. If that lower payment leaves enough for rent, groceries and all other required payments, it may be easier to sustain. Use the balance and APR from your own statement when running the calculation. Check whether a promotional rate ends during your chosen payoff period.</p>
+      <p>Review your holiday spending by purchase date to see where you went over budget, then review it by payment date to plan January cash flow. A December purchase with January and February installments belongs in both views. Count the purchase once in your spending total and enter each installment only in the cash-flow month when it is due.</p>
 
       <h2>Where can you read the full report?</h2>
       <p>All retail figures here come from the U.S. Census Bureau&apos;s <a href={censusPdf}>Advance Monthly Sales for Retail and Food Services, November 2026</a> (release CB26-203, December 16, 2026), Tables 1 and 2. Percentage changes are calculated from the seasonally adjusted dollar figures in Table 1 and match the Census published rates. The inflation comparison uses the BLS all-items CPI for urban consumers, not seasonally adjusted, and the gasoline figures use the BLS gasoline (all types) index, and the Fed quotation comes from the FOMC statement of December 9, 2026. The December report is due January 15, 2027, when November will be revised. This article is general information, not financial or investment advice.</p>
