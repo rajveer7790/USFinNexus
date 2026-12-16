@@ -26,7 +26,6 @@ export const INDEX_SPOTLIGHT: Record<string, string[]> = {
     '/calculators/points-buydown': [B('mortgage-points-buydown-calculator'), B('assumable-mortgages-2026-strategy')],
     '/calculators/mortgage-payoff': [B('pay-off-mortgage-early-strategy'), B('30-year-vs-15-year-mortgage-2026')],
     '/calculators/amortization': [B('how-to-calculate-monthly-mortgage-payment'), B('30-year-vs-15-year-mortgage-2026'), '/guides/15-vs-30-year-mortgage'],
-    '/calculators/extra-payment': [B('pay-off-mortgage-early-strategy')],
     '/calculators/biweekly-mortgage': [B('pay-off-mortgage-early-strategy')],
     '/calculators/pmi-removal': [B('pmi-explained-cost-removal-2026')],
     '/calculators/arm': [B('should-i-refinance-2026'), B('30-year-vs-15-year-mortgage-2026')],

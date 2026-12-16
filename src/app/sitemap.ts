@@ -56,7 +56,6 @@ const CALC_PRIORITY: Record<string, number> = {
     '/calculators/affordability/salary-120000': 0.80,
     '/calculators/affordability/salary-150000': 0.80,
     '/calculators/affordability/salary-200000': 0.80,
-    '/calculators/extra-payment': 0.88,
     '/calculators/biweekly-mortgage': 0.82,
     '/calculators/arizona': 0.72,
     '/calculators/colorado': 0.72,

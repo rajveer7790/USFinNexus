@@ -24,7 +24,8 @@
 /2-1-buydown-calculator /calculators/temporary-buydown 301
 /home-affordability-calculator /calculators/affordability 301
 /calculators/biweekly /calculators/biweekly-mortgage 301
-/extra-payment-mortgage-calculator /calculators/extra-payment 301
+/extra-payment-mortgage-calculator /calculators/mortgage-payoff 301
+/calculators/extra-payment /calculators/mortgage-payoff 301
 /biweekly-mortgage-calculator /calculators/biweekly-mortgage 301
 /blog/how-much-house-can-afford-2026 /blog/how-much-house-can-i-afford-2026 301
 /blog/interest-only-mortgages-explained /blog/interest-only-mortgage-pros-cons 301

@@ -6,6 +6,7 @@ import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 import MortgageSeoContentV2 from './MortgageSeoContentV2';
 
 import MortgageCalculatorClient from './MortgageCalculatorClient';
+import LoanTypeTabs from './LoanTypeTabs';
 import CalculatorFAQ from '@/components/CalculatorFAQ';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import WebApplicationSchema from '@/components/WebApplicationSchema';
@@ -58,6 +59,10 @@ const MORTGAGE_FAQS = [
         question: 'What is the monthly payment on a $400,000 mortgage?',
         answer: 'At 7.23%, Freddie Mac\'s 30-year average for December 10, 2026, principal and interest on a $400,000, 30-year fixed loan is about $2,723 a month. On a 15-year loan at the 6.51% average it is about $3,487. Property tax, homeowners insurance, PMI and HOA dues come on top.',
     },
+    {
+        question: 'Does this mortgage calculator work for an FHA loan?',
+        answer: 'It estimates conventional PMI, not FHA mortgage insurance. For an FHA loan, use the FHA loan calculator: a standard FHA purchase adds a 1.75% upfront MIP that is usually financed, plus annual MIP, which is 0.55% for most 30-year loans of $726,200 or less with under 5% down.',
+    },
 ];
 
 export default function MortgagePage() {
@@ -71,6 +76,7 @@ export default function MortgagePage() {
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/calculators' }, { name: 'Mortgage Calculator', item: '/calculators/mortgage' }]} />
             <p className="text-xs text-gray-500 mt-1 mb-4">Rates and loan limits checked December 11, 2026</p>
+            <LoanTypeTabs />
             <MortgageCalculatorClient heading="Mortgage Calculator with Taxes, Insurance and PMI" />
             <p className="mx-auto my-4 max-w-4xl text-sm">This calculator estimates payments. It does not determine loan eligibility. See the <Link className="underline" href="/blog/2027-conforming-loan-limits">2027 conforming loan limits</Link> and <Link className="underline" href="/blog/fha-loan-limits-2027">2027 FHA loan limits</Link>, then confirm the applicable limit with your lender. For a loan with 3.5% down and FHA mortgage insurance, use the <Link className="underline" href="/calculators/fha">FHA mortgage calculator with MIP</Link>, which adds the upfront and annual FHA premiums for you.</p>
             <section className="prose prose-slate mx-auto my-8 max-w-4xl" aria-labelledby="mortgage-formula">

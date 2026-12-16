@@ -18,6 +18,7 @@ interface CalculatorLink {
 
 const CALCULATORS: CalculatorLink[] = [
     { href: '/calculators/mortgage', label: 'Mortgage Calculator', description: 'Estimate payment, interest and amortization.', keywords: ['mortgage', 'home', 'housing', 'house', 'jumbo', 'fha', 'va', 'usda', 'loan-limit', 'closing', 'pmi', 'refinance', 'escrow', 'down-payment', 'appraisal', 'broker', 'seller', 'buy'] },
+    { href: '/calculators/fha', label: 'FHA Loan Calculator', description: 'FHA payment with upfront and annual MIP, 3.5% down.', keywords: ['fha', 'mip', 'first-time', 'down-payment', 'credit'] },
     { href: '/calculators/affordability', label: 'Home Affordability Calculator', description: 'Estimate a home price that fits your budget.', keywords: ['affordability', 'home', 'housing', 'house', 'buyer', 'buy', 'mortgage', 'down-payment', 'income'] },
     { href: '/calculators/refinance', label: 'Refinance Calculator', description: 'Compare break-even timing and potential savings.', keywords: ['refinance', 'mortgage', 'rate', 'heloc', 'equity', 'loan'] },
     { href: '/calculators/dti', label: 'DTI Calculator', description: 'Check housing and total debt-to-income ratios.', keywords: ['dti', 'debt', 'mortgage', 'income', 'qualification', 'credit', 'loan'] },
@@ -39,13 +40,13 @@ const CALCULATORS: CalculatorLink[] = [
 
 const CALCULATOR_OVERRIDES: Record<string, string[]> = {
     pmi: ['/calculators/mortgage', '/calculators/fha', '/calculators/refinance'],
-    'extra-payment': ['/calculators/mortgage', '/calculators/mortgage-payoff', '/calculators/debt-payoff'],
     'biweekly-mortgage': ['/calculators/mortgage', '/calculators/mortgage-payoff', '/calculators/amortization'],
     fha: ['/calculators/mortgage', '/calculators/down-payment', '/calculators/dti'],
     'personal-loan': ['/calculators/debt-payoff', '/calculators/credit-card', '/calculators/budget'],
     'credit-card': ['/calculators/debt-payoff', '/calculators/personal-loan', '/calculators/budget'],
     heloc: ['/calculators/mortgage', '/calculators/refinance', '/calculators/closing-costs'],
-    affordability: ['/calculators/mortgage', '/calculators/dti', '/calculators/down-payment'],
+    affordability: ['/calculators/mortgage', '/calculators/fha', '/calculators/dti'],
+    'down-payment': ['/calculators/mortgage', '/calculators/fha', '/calculators/closing-costs'],
     'closing-costs': ['/calculators/mortgage', '/calculators/down-payment', '/calculators/refinance'],
     refinance: ['/calculators/mortgage', '/calculators/closing-costs', '/calculators/heloc'],
     'student-loan': ['/calculators/debt-payoff', '/calculators/budget', '/calculators/personal-loan'],
@@ -64,7 +65,11 @@ function getBlogSuggestions(currentSlug: string): BlogPostEntry[] {
 }
 
 function getCalculatorSuggestions(currentSlug: string): CalculatorLink[] {
-    const overrideHrefs = CALCULATOR_OVERRIDES[currentSlug] || TOPIC_CALCULATORS[editorialTopic(currentSlug)]?.map(slug => `/calculators/${slug}`);
+    let overrideHrefs = CALCULATOR_OVERRIDES[currentSlug] || TOPIC_CALCULATORS[editorialTopic(currentSlug)]?.map(slug => `/calculators/${slug}`);
+    // FHA, first-time buyer and low-down-payment readers need the FHA (MIP) calculator, not only the conventional one.
+    if (overrideHrefs && currentSlug !== 'fha' && /fha|mip|first-time|down-payment|bad-credit|credit-score/.test(currentSlug) && !overrideHrefs.includes('/calculators/fha')) {
+        overrideHrefs = [overrideHrefs[0], '/calculators/fha', ...overrideHrefs.slice(1, 2)];
+    }
     if (overrideHrefs) {
         return overrideHrefs
             .filter((href) => href !== `/calculators/${currentSlug}`)
