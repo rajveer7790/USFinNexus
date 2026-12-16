@@ -55,7 +55,7 @@ export default function PersonalLoanClient() {
         return { months, interestSaved: Math.max(0, totalInterest - interest), monthsSaved: Math.max(0, termMonths - months) };
     }, [principal, rate, monthlyPayment, extraMonthly, totalInterest, termMonths]);
 
-    const TERM_OPTIONS = [12, 24, 36, 48, 60, 84];
+    const TERM_OPTIONS = [12, 24, 36, 48, 60, 84, 120];
 
     return (
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 animate-fade-in">
