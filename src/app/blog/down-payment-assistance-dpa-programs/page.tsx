@@ -1,204 +1,187 @@
-import ContextualInternalLinks from '@/components/ContextualInternalLinks';
-import { completeEditorialMetadata } from '@/lib/editorial-metadata';
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { Target, HandCoins, AlertCircle, Building, MapPin, Calculator, ShieldCheck } from 'lucide-react';
-import AuthorBio, { USFinNexusEditorialTeam } from '@/components/AuthorBio';
-import Breadcrumbs from '@/components/Breadcrumbs';
-import ArticleSchema from '@/components/ArticleSchema';
+import ReviewedGuide from '@/components/ReviewedGuide';
+import { completeEditorialMetadata } from '@/lib/editorial-metadata';
+import DpaTradeoffCalculator from './DpaTradeoffCalculator';
+
+const path = '/blog/down-payment-assistance-dpa-programs';
+const url = 'https://usfinnexus.com' + path;
+const title = 'Down Payment Assistance 2027: $18K Average, 2,110 Programs';
+const description = 'How down payment assistance works, what the average $18,000 benefit saves you, which programs must be repaid, and state examples with income limits.';
+const image = '/images/down-payment-assistance-dpa-programs.webp';
+const alt = 'Chart of 2,833 US homebuyer programs by type, led by 1,581 second-mortgage programs, with an $18,000 average benefit';
+const published = '2026-05-26';
+const modified = '2026-12-17';
+const dpr = 'https://downpaymentresource.com/professional-resource/down-payment-programs-reach-record-levels-in-q3-2026-as-grants-grow-and-program-flexibility-increases/';
+const nc = 'https://www.nchfa.com/home-buyers/buy-home/nc-home-advantage-mortgage';
+const nc1st = 'https://www.nchfa.com/home-buyers/home-buyer-mortgage-products/nc-1st-home-advantage-down-payment';
+const fl = 'https://www.floridahousing.org/programs/homebuyer-overview-page';
+const wa = 'https://heretohome.org/downpayment-assistance/';
 
 export const metadata: Metadata = completeEditorialMetadata({
-    title: "Down Payment Assistance (DPA) Programs: The 2026 Guide",
-    description: 'Stop waiting years to save 20%. Learn how state and federal Down Payment Assistance (DPA) programs can give you free grants or forgivable loans to buy a house in 2026.',
-    alternates: { canonical: 'https://usfinnexus.com/blog/down-payment-assistance-dpa-programs' },
-    openGraph: {
-        type: 'article',
-        title: 'Down Payment Assistance: Getting Free Money for a House',
-        description: 'Millions of dollars in state grants and forgivable loans are left unclaimed every year. Here is exactly how to qualify for DPA in 2026.',
-        url: 'https://usfinnexus.com/blog/down-payment-assistance-dpa-programs',
-        siteName: 'USFinNexus',
-        images: [{ url: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80', width: 800, height: 533, alt: 'Down Payment Assistance' }]
-    }
+    title, description, alternates: { canonical: url },
+    openGraph: { type: 'article', url, title, description, publishedTime: published, modifiedTime: modified, images: [{ url: 'https://usfinnexus.com' + image, width: 1200, height: 630, alt }] },
+    twitter: { card: 'summary_large_image', title, description, images: [{ url: 'https://usfinnexus.com' + image, alt }] },
 });
 
-export default function BlogPost() {
+const faqs: [string, string][] = [
+    ['How does down payment assistance work?', 'A state housing agency, city, nonprofit or lender gives you money toward the down payment or closing costs, usually as a grant or a second loan recorded behind your first mortgage. You still need to qualify for the first mortgage, and most programs set income limits, price limits and a homebuyer education requirement.'],
+    ['Do you have to pay back down payment assistance?', 'It depends on the type. Grants are not repaid. Forgivable loans are wiped out if you keep the home long enough. Deferred loans have no monthly payment but are due when you sell, refinance or pay off the first mortgage. Repayable second loans have a monthly payment. Second-mortgage programs are the largest group, at 1,581 of 2,833 programs tracked by Down Payment Resource in Q3 2026.'],
+    ['What is the biggest downside of down payment assistance?', 'The money usually comes with strings: a second lien that may be due if you sell or refinance early, extra paperwork and education requirements, and sometimes a higher first-mortgage rate or fees. Funding also runs out; in Q3 2026, 696 of 2,833 tracked programs (25%) were on a waitlist, temporarily suspended or inactive.'],
+    ['Is down payment assistance a good idea?', 'It is usually worth it if you plan to stay past any forgiveness or repayment trigger and the program does not raise your rate or fees by more than it saves. Compare two Loan Estimates, one with and one without the assistance, and run both through the calculator on this page.'],
+    ['Can I get down payment assistance if I am not a first-time buyer?', 'Often, yes. Down Payment Resource found that 1,080 of 2,833 programs (38%) have no first-time homebuyer requirement. North Carolina’s Home Advantage Mortgage and Washington’s Home Advantage DPA, for example, do not require first-time buyer status.'],
+    ['Is there an income limit for down payment assistance?', 'Most programs have one, but limits can be high. North Carolina’s Home Advantage Mortgage allows incomes up to $158,000 and Washington’s Home Advantage DPA up to $215,000. Only 311 programs, or 11%, have no income restriction at all.'],
+    ['How much is a 3.5% down payment on a $300,000 house?', 'It is $10,500. That is the minimum down payment on an FHA loan for borrowers with a credit score of 580 or higher. Many assistance programs can cover all or part of it, and some also help with closing costs.'],
+];
+
+const types: [string, number][] = [
+    ['Second mortgage', 1581], ['Combined assistance', 290], ['First mortgage', 255], ['Grant', 239],
+    ['Below-market / resale-restricted', 155], ['Housing choice voucher', 93], ['Matched savings', 66], ['Mortgage credit certificate', 49],
+];
+const status: [string, number, string][] = [
+    ['Active and funded', 2137, '#0f766e'], ['Waitlist', 141, '#d97706'], ['Temporarily suspended', 203, '#ea580c'], ['Inactive', 352, '#94a3b8'],
+];
+const states: { state: string; program: string; amount: string; type: string; firstTime: string; income: string; src: string }[] = [
+    { state: 'North Carolina', program: 'NC Home Advantage Mortgage', amount: 'Up to 3% of the loan', type: 'Deferred, forgiven 20% a year in years 11–15', firstTime: 'No (first-time and move-up)', income: 'Up to $158,000', src: nc },
+    { state: 'North Carolina', program: 'NC 1st Home Advantage Down Payment', amount: '$15,000', type: '0% deferred second, forgiven in years 11–15', firstTime: 'Yes, or veteran', income: 'See agency limits', src: nc1st },
+    { state: 'Florida', program: 'Florida Assist', amount: 'Up to $10,000', type: '0% deferred second, not forgiven', firstTime: 'Yes (no home in 3 years)', income: 'County limits', src: fl },
+    { state: 'Florida', program: 'HFA Preferred / Advantage PLUS', amount: '3%, 4% or 5% of the loan', type: 'Forgivable second, 20% a year over 5 years', firstTime: 'Yes (no home in 3 years)', income: 'County limits', src: fl },
+    { state: 'Florida', program: 'FL HLP Second Mortgage', amount: '$12,500', type: 'Repayable, 3% over 30 years', firstTime: 'Yes (no home in 3 years)', income: 'County limits', src: fl },
+    { state: 'Washington', program: 'Home Advantage DPA', amount: '3%, 4% or 5% of the loan', type: '0% deferred, due on sale, refinance or payoff', firstTime: 'No', income: 'Up to $215,000', src: wa },
+];
+const maxType = types[0][1];
+const statusTotal = status.reduce((s, r) => s + r[1], 0);
+
+export default function Page() {
     return (
-        <>
-        <ArticleSchema
-            title="Down Payment Assistance (DPA) Programs: The 2026 Guide"
-            description="Stop waiting years to save 20%. Learn how state and federal Down Payment Assistance (DPA) programs can give you free grants or forgivable loans."
-            url="https://usfinnexus.com/blog/down-payment-assistance-dpa-programs"
-            datePublished="2026-05-26"
-            dateModified="2026-05-26"
-            authorName="USFinNexus Editorial Team"
-            keywords={['Home Buying', 'Mortgage', 'Down Payment', '2026']}
-        />
-        <div className="max-w-4xl mx-auto px-4 py-7 sm:py-9">
-            <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: 'DPA Programs Guide', item: '/blog/down-payment-assistance-dpa-programs' }]} />
-            <article className="prose prose-slate max-w-none">
+        <ReviewedGuide title={title} description={description} path={path} published={published} modified={modified} image={image} alt={alt} faqs={faqs}
+            answer={<><strong>Down payment assistance (DPA)</strong> is money from a state housing agency, city, nonprofit or lender toward your down payment or closing costs. Down Payment Resource counted <strong>2,110 down payment and closing-cost programs</strong> as of October 1, 2026, with an <strong>average benefit of $18,000</strong>. Most of it comes as a second loan, not free cash, so check whether yours is a grant, forgivable, deferred or repayable before you sign.</>}>
 
-            <header className="mb-10">
-                <span className="inline-block px-3 py-1 rounded-full text-xs font-bold mb-4" style={{ background: 'rgba(234, 179, 8, 0.12)', color: '#ca8a04' }}>
-                    Home Buying Programs
-                </span>
-                <h1 className="text-3xl md:text-5xl font-black mb-6 leading-tight" style={{ color: 'var(--color-text)' }}>
-                    Down Payment Assistance (DPA) Programs: The 2026 Guide
-                </h1>
-                <div className="flex flex-wrap items-center gap-3 text-sm font-medium" style={{ color: 'var(--color-text-muted)' }}>
-                    <span>By {USFinNexusEditorialTeam.name}</span>
-                    <span>·</span>
-                    <span>May 26, 2026</span>
-                    <span>·</span>
-                    <span>9 min read</span>
-                </div>
-            </header>
-
-            <div className="prose prose-lg max-w-none" style={{ color: 'var(--color-text)' }}>
-                <p className="lead text-xl font-medium mb-8" style={{ color: 'var(--color-text-muted)' }}>
-                    With national home prices holding steady at historic highs in 2026, the biggest barrier to homeownership is no longer the monthly payment—it is the massive pile of cash required to close the deal.
-                </p>
-
-                <p>
-                    Most Americans assume that if they do not have $15,000 saved up, they are banned from the housing market. They are completely unaware that every single state in the US operates a Housing Finance Agency (HFA) tasked with giving away millions of dollars to homebuyers every year.
-                </p>
-                <p>
-                    These are <strong>Down Payment Assistance (DPA)</strong> programs. Depending on your income and location, you could receive a $10,000 grant that never has to be repaid. Here is the definitive guide to how DPA works in 2026, how to qualify, and the hidden traps you must avoid.
-                </p>
-
-                <h2 className="text-2xl font-bold mt-12 mb-4">What Are the Three Types of DPA?</h2>
-                <p>
-                    Not all assistance is created equal. When your loan officer says they found a DPA program for you, you must immediately ask: <em>"Which of the three types is it?"</em>
-                </p>
-
-                <h3 className="text-xl font-bold mt-8 mb-3">What Are Grants (Free Money)?</h3>
-                <p>
-                    A grant is the holy grail of real estate. The state government simply gives you a lump sum of cash (e.g., $7,500) to use toward your down payment or closing costs. You never have to pay it back, there is no interest charged, and there are no liens placed on your house. It is a pure gift.
-                </p>
-
-                <h3 className="text-xl font-bold mt-8 mb-3">What Are Forgivable Loans (The Golden Handcuffs)?</h3>
-                <p>
-                    This is the most common form of DPA. The state loans you the down payment (e.g., $10,000) and places a second lien on your house. However, this loan has a 0% interest rate, and you do not make any monthly payments on it.
-                </p>
-                <p>
-                    Instead, the loan is <strong>forgiven over time</strong>. For example, a 5-year forgivable loan will forgive 20% of the balance every year you live in the house. If you stay in the house for 5 years, the balance hits $0, and the lien vanishes.
-                </p>
-                <p>
-                    <em>The Catch:</em> If you sell the house, refinance the mortgage, or move out during year 3, you must instantly repay the remaining unforgiven balance.
-                </p>
-
-                <h3 className="text-xl font-bold mt-8 mb-3">What Are Deferred Repayment Loans?</h3>
-                <p>
-                    This is a true second mortgage, but with deferred payments. The state loans you $15,000 at 0% interest to cover your down payment. You do not make any monthly payments on this second loan.
-                </p>
-                <p>
-                    However, the loan is <strong>never forgiven</strong>. It just sits quietly in the background. Years later, when you finally sell the house or refinance it, you must pay the entire $15,000 back to the state out of your home's equity.
-                </p>
-
-                <h2 className="text-2xl font-bold mt-12 mb-4">Check the assistance agreement for payoff triggers</h2><p>Before accepting help, ask whether the assistance is a grant or creates a recorded second lien. For a forgivable or deferred balance, obtain written answers on sale, refinance, conversion to a rental and early move-out. Verify whether payoff is reduced over time or due in full. <a href="https://www.consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/">See CFPB’s mortgage definitions</a> for the difference between assistance and a junior lien.</p>
-                <h2 className="text-2xl font-bold mt-12 mb-4">Who Actually Qualifies for DPA?</h2>
-                <p>
-                    Because these funds are heavily subsidized by taxpayers, they are restricted to specific demographics. You must typically meet three strict criteria:
-                </p>
-
-                <ul className="list-disc pl-6 space-y-4 mb-8">
-                    <li>
-                        <strong>First-Time Homebuyer Status:</strong> Most DPA programs are exclusively for first-time buyers. However, the federal government legally defines a "first-time buyer" as anyone who has not owned a primary residence in the past <strong>three years</strong>. If you owned a home in 2018, sold it, and have been renting since, you are officially a first-time buyer again in 2026.
-                    </li>
-                    <li>
-                        <strong>Income Limits:</strong> DPA is designed for low-to-moderate-income families. Programs enforce strict income caps based on the median income of the specific county you are buying in. If you make $150,000 a year, you will almost certainly be disqualified.
-                    </li>
-                    <li>
-                        <strong>Purchase Price Limits:</strong> The state will not give you free money to buy a million-dollar mansion. DPA programs have strict caps on the maximum purchase price of the home, ensuring the funds are used for starter homes and affordable housing.
-                    </li>
-                </ul>
-
-                <div className="card p-6 mb-8 border-l-4 border-red-500 bg-red-50">
-                    <div className="flex gap-4">
-                        <AlertCircle className="w-6 h-6 shrink-0 text-red-600 mt-1" />
-                        <div>
-                            <h3 className="font-bold mb-2">What Is the Trade-Off: Higher Interest Rates?</h3>
-                            <p className="text-sm m-0 text-gray-700">
-                                Nothing in finance is truly free. When you use a state-sponsored DPA program, you are required to use a specific primary mortgage tied to that program.
-                                <br/><br/>
-                                Because the state is absorbing the massive risk of your 0% down payment, they usually charge a slightly higher interest rate on your main 30-year mortgage. If the current market rate is 6.25%, a DPA mortgage might charge 6.75%. You must run the math to see if getting $10,000 upfront is worth paying a higher interest rate for the next decade.
-                            </p>
+            <div className="not-prose my-6 overflow-hidden rounded-2xl bg-gradient-to-br from-slate-900 via-slate-800 to-sky-900 p-5 text-white shadow-lg sm:p-7">
+                <p className="text-xs font-bold uppercase tracking-widest text-sky-300">By the numbers · Q3 2026</p>
+                <p className="mt-2 text-2xl font-black leading-tight sm:text-3xl">Thousands of programs, but most buyers never ask</p>
+                <dl className="mt-5 grid grid-cols-2 gap-3 lg:grid-cols-4">
+                    {[
+                        ['2,833', 'homebuyer programs nationwide'],
+                        ['$18,000', 'average benefit per buyer'],
+                        ['38%', 'have no first-time buyer rule'],
+                        ['25%', 'waitlisted, suspended or inactive'],
+                    ].map(([n, l]) => (
+                        <div key={l} className="rounded-xl bg-white/10 p-3 ring-1 ring-white/15 sm:p-4">
+                            <dt className="sr-only">{l}</dt>
+                            <dd className="m-0 text-2xl font-black text-white sm:text-3xl">{n}</dd>
+                            <dd className="m-0 mt-1 text-xs text-slate-200 sm:text-sm">{l}</dd>
                         </div>
-                    </div>
-                </div>
-
-                <h2 className="text-2xl font-bold mt-12 mb-4">What Are Targeted Profession Programs?</h2>
-                <p>
-                    In addition to broad low-income programs, many states offer hyper-specific DPA grants for critical community professions. If you fall into one of these categories, you often receive VIP access to larger grants with looser income restrictions:
-                </p>
-                <ul className="list-disc pl-6 space-y-2 mb-8">
-                    <li><strong>Teachers and Educators</strong> (e.g., the "Good Neighbor Next Door" program).</li>
-                    <li><strong>First Responders</strong> (Police, Firefighters, EMTs).</li>
-                    <li><strong>Healthcare Workers and Nurses.</strong></li>
-                    <li><strong>Active Military and Veterans.</strong></li>
-                </ul>
-
-                <h2 className="text-2xl font-bold mt-12 mb-4">What Are First-Generation Homebuyer Initiatives?</h2>
-                <p>
-                    New in 2026 are highly publicized "First-Generation" programs. These programs recognize that generational wealth is primarily built through real estate. If your parents never owned a home, you do not have a safety net to help you with a down payment.
-                </p>
-                <p>
-                    Several states now offer specialized $15,000 to $25,000 grants explicitly for buyers whose parents do not currently own residential real estate, attempting to break the cycle of generational renting.
-                </p>
-
-                <hr className="my-10 border-gray-200" />
-
-                <div className="card p-6 sm:p-10 text-center bg-gradient-to-br from-yellow-900 to-orange-900 text-white rounded-3xl shadow-xl">
-                    <Building className="w-12 h-12 mx-auto text-yellow-300 mb-4" />
-                    <h3 className="text-2xl font-bold mb-3 text-white">How Do You Find Your DPA Eligibility?</h3>
-                    <p className="text-yellow-100 mb-8 max-w-xl mx-auto">
-                        Do not assume you have to save 20%. Talk to a local mortgage broker who specializes in your state's Housing Finance Agency programs, and use our Mortgage Calculator to model exactly what a 0% down payment looks like with a slightly higher interest rate.
-                    </p>
-                    <Link href="/calculators/mortgage-calculator" className="inline-block bg-white text-navy-900 font-bold py-4 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
-                        Calculate Your Mortgage Options
-                    </Link>
-                </div>
-
-
-                <hr className="my-12 border-gray-200" />
-
-                <div className="bg-white p-8 rounded-3xl border border-slate-200 my-10 shadow-sm">
-                    <h2 className="text-3xl font-black mb-6 text-slate-900">What Are Advanced Strategies for Navigating DPA Programs?</h2>
-                    <p className="text-lg text-slate-700 mb-6">
-                        Securing Down Payment Assistance requires precise timing and coordination with the right professionals. Here are the critical strategies for maximizing your free home-buying funds in 2026.
-                    </p>
-
-                    <h3 className="text-2xl font-bold mt-8 mb-4 text-slate-800">How Do You Find a DPA-Certified Loan Officer?</h3>
-                    <p className="text-slate-700 mb-4">
-                        Not every mortgage broker can or will offer Down Payment Assistance programs. Because DPA loans require extra paperwork and state compliance, many big-box banks simply won't bother. You must explicitly seek out a local mortgage broker who is registered as a "Participating Lender" with your specific state's Housing Finance Agency. A standard loan officer might tell you "you don't qualify" simply because their bank doesn't offer the program.
-                    </p>
-
-                    <h3 className="text-2xl font-bold mt-8 mb-4 text-slate-800">How Do You Combine DPA with Seller Concessions?</h3>
-                    <p className="text-slate-700 mb-4">
-                        To truly buy a house with zero money out of pocket, you must understand how to stack assistance. You can use state DPA funds to cover your 3% or 3.5% down payment. Simultaneously, your real estate agent can negotiate for the seller to pay your closing costs (called "Seller Concessions"). If structured correctly in a buyer's market, the combination of DPA and seller concessions can mean you get the keys to the house while bringing literally $0 to the closing table.
-                    </p>
-
-                    <h3 className="text-2xl font-bold mt-8 mb-4 text-slate-800">Should You Be Prepared for Slower Closing Timelines?</h3>
-                    <p className="text-slate-700 mb-4">
-                        DPA programs introduce a third party (the state housing agency) into your real estate transaction. Because the state must underwrite and approve the assistance grant separately from your primary mortgage, these loans often take 40 to 45 days to close, rather than the standard 30 days. When making an offer on a house, your agent must write a realistic closing date into the contract so the seller isn't spooked by the longer timeline.
-                    </p>
-                </div>
-
-                <AuthorBio author={USFinNexusEditorialTeam} updatedDate="May 26, 2026" />
+                    ))}
+                </dl>
+                <p className="mt-4 text-xs text-slate-300">Source: <a className="underline" style={{ color: '#7dd3fc' }} href={dpr}>Down Payment Resource Homeownership Program Index</a>, data as of October 1, 2026.</p>
             </div>
-            <ContextualInternalLinks currentSlug="down-payment-assistance-dpa-programs" />
 
+            <nav aria-label="On this page" className="not-prose my-6 rounded-xl border border-slate-200 bg-slate-50 p-4 text-sm">
+                <p className="m-0 font-bold text-slate-900">On this page</p>
+                <ol className="mt-2 grid gap-1 pl-5 text-slate-700 sm:grid-cols-2">
+                    <li><a href="#how-much" className="underline">How much it can save you</a></li>
+                    <li><a href="#types" className="underline">The four types and who repays</a></li>
+                    <li><a href="#calculator" className="underline">Calculator: is it worth it?</a></li>
+                    <li><a href="#programs" className="underline">Where the programs are</a></li>
+                    <li><a href="#states" className="underline">State examples and income limits</a></li>
+                    <li><a href="#apply" className="underline">How to find and claim it</a></li>
+                </ol>
+            </nav>
 
-                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
-                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
-                    <ul className="list-disc pl-6 space-y-2 text-sm">
-                    <li><a href="https://www.hud.gov/buying/loans" target="_blank" rel="noopener noreferrer">HUD, homebuying programs</a></li>
-                    <li><a href="https://www.consumerfinance.gov/owning-a-home/" target="_blank" rel="noopener noreferrer">Consumer Financial Protection Bureau, buying a house</a></li>
-                    </ul>
-                </section>
-</article>
-        </div>
+            <h2 id="how-much">How much can down payment assistance save you?</h2>
+            <p>Take a $350,000 home bought with 3.5% of your own money ($12,250) and a 30-year fixed loan at 6.5%. If an $18,000 award, the national average, is applied to the purchase, your first mortgage falls by $18,000:</p>
+            <div className="overflow-x-auto">
+                <table>
+                    <caption>$350,000 home, $12,250 of your own cash, 30-year fixed at 6.5%, principal and interest only</caption>
+                    <thead><tr><th scope="col"><span className="sr-only">Item</span></th><th scope="col">Without help</th><th scope="col">With $18,000</th></tr></thead>
+                    <tbody>
+                        <tr><th scope="row">First mortgage</th><td>$337,750</td><td>$319,750</td></tr>
+                        <tr><th scope="row">Monthly payment</th><td>$2,134.81</td><td>$2,021.04</td></tr>
+                        <tr><th scope="row">Interest over 30 years</th><td>$430,782</td><td>$407,824</td></tr>
+                        <tr><th scope="row">Loan-to-value</th><td>96.5%</td><td>91.4%</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p>That is <strong>$113.77 less a month and $22,958 less interest</strong> over the full term, before mortgage insurance, which can also fall with a lower loan-to-value. The rate here is an illustration, not a quote. If the assistance is a repayable second loan, subtract its payment: $18,000 at 3% over 30 years costs about $75.89 a month.</p>
+            <p>Many buyers use assistance differently: to cover the minimum down payment instead of their own savings. That keeps the loan the same size but lets you buy sooner, which is why the payoff terms matter more than the headline amount.</p>
 
+            <h2 id="types">The four types of down payment assistance, and who pays it back</h2>
+            <div className="not-prose my-5 grid gap-3 sm:grid-cols-2">
+                {[
+                    ['Grant', 'Not repaid. Usually smaller, and only 239 programs (8%) are grants.', 'border-emerald-300 bg-emerald-50'],
+                    ['Forgivable loan', 'A second lien that is forgiven if you keep the home for the full term; leave early and you may owe some or all of it.', 'border-sky-300 bg-sky-50'],
+                    ['Deferred loan', 'No monthly payment, often 0% interest, but the full amount is due when you sell, refinance or pay off the first mortgage.', 'border-amber-300 bg-amber-50'],
+                    ['Repayable second loan', 'A small second mortgage with its own monthly payment, usually at a low fixed rate.', 'border-rose-300 bg-rose-50'],
+                ].map(([h, t, c]) => (
+                    <div key={h} className={`rounded-xl border p-4 text-slate-900 ${c}`}>
+                        <p className="m-0 font-black">{h}</p>
+                        <p className="m-0 mt-1 text-sm text-slate-700">{t}</p>
+                    </div>
+                ))}
+            </div>
+            <p>Ask the lender which of these your offer is, what triggers repayment and whether the first-mortgage rate or fees are higher because of the assistance. All of it appears on the Loan Estimate and the program’s own documents.</p>
 
-        </>
+            <h2 id="calculator">Calculator: is the assistance worth it for you?</h2>
+            <DpaTradeoffCalculator />
+
+            <h2 id="programs">Where the programs are: most help is a second mortgage</h2>
+            <p>Down Payment Resource tracked <strong>2,833 homeownership programs</strong> as of October 1, 2026, up 87 from the second quarter. Of those, 2,110 (74%) help with the down payment or closing costs. Second-mortgage programs dominate:</p>
+            <figure className="not-prose my-6 rounded-2xl border border-slate-200 bg-white p-4 sm:p-6">
+                <figcaption className="text-base font-bold text-slate-900">Homebuyer programs by type, Q3 2026</figcaption>
+                <ul className="mt-4 space-y-3" aria-label="Second mortgage 1,581; combined assistance 290; first mortgage 255; grant 239; below-market or resale-restricted 155; housing choice voucher 93; matched savings 66; mortgage credit certificate 49">
+                    {types.map(([label, n], i) => (
+                        <li key={label} className="grid grid-cols-[minmax(0,8.5rem)_1fr] items-center gap-3 text-sm sm:grid-cols-[13rem_1fr]">
+                            <span className="text-right text-slate-700">{label}</span>
+                            <span className="flex items-center gap-2">
+                                <span className="h-5 rounded" style={{ width: `${Math.max(2, (n / maxType) * 70)}%`, background: i === 0 ? '#2a78d6' : '#93c5fd' }} />
+                                <strong className="whitespace-nowrap text-slate-900">{n.toLocaleString('en-US')}</strong>
+                            </span>
+                        </li>
+                    ))}
+                </ul>
+                <p className="mt-2 text-xs text-slate-600">Source: <a className="underline" href={dpr}>Down Payment Resource</a>. Categories as published; a program counts once.</p>
+            </figure>
+
+            <h3>Not every program has money right now</h3>
+            <figure className="not-prose my-5 rounded-2xl border border-slate-200 bg-white p-4 sm:p-6">
+                <figcaption className="text-base font-bold text-slate-900">Program status, Q3 2026 (2,833 programs)</figcaption>
+                <div className="mt-3 flex h-6 overflow-hidden rounded-full" role="img" aria-label="75% active and funded, 5% waitlist, 7% temporarily suspended, 12% inactive">
+                    {status.map(([l, n, c]) => <div key={l} style={{ width: `${(n / statusTotal) * 100}%`, background: c }} />)}
+                </div>
+                <ul className="mt-3 grid gap-1 text-sm text-slate-800 sm:grid-cols-2">
+                    {status.map(([l, n, c]) => <li key={l}><span className="mr-2 inline-block h-3 w-3 rounded-full align-middle" style={{ background: c }} />{l}: <strong>{n.toLocaleString('en-US')}</strong> ({Math.round((n / statusTotal) * 100)}%)</li>)}
+                </ul>
+            </figure>
+            <p>Funding moves in cycles, so a program that is suspended today may reopen. Apply early in a funding year when you can, and ask your lender to confirm funds are reserved before you rely on them.</p>
+
+            <h2 id="states">State examples: amounts, terms and income limits</h2>
+            <p>Every state has a housing finance agency, and many cities and counties run their own programs. These examples were checked on each agency’s site in December 2026:</p>
+            <div className="overflow-x-auto">
+                <table className="min-w-[880px]" style={{ overflowWrap: 'normal', wordBreak: 'normal' }}>
+                    <caption>Selected state down payment assistance programs</caption>
+                    <thead><tr><th scope="col">State</th><th scope="col">Program</th><th scope="col">Amount</th><th scope="col">Type and payoff</th><th scope="col">First-time buyers only?</th><th scope="col">Income limit</th></tr></thead>
+                    <tbody>{states.map(s => <tr key={s.program}><th scope="row">{s.state}</th><td><a href={s.src}>{s.program}</a></td><td>{s.amount}</td><td>{s.type}</td><td>{s.firstTime}</td><td>{s.income}</td></tr>)}</tbody>
+                </table>
+            </div>
+            <p>Program terms change, and income and price limits often vary by county and household size. Confirm current figures with the agency or a participating lender before you apply.</p>
+
+            <h2 id="apply">How to find and claim down payment assistance</h2>
+            <ol>
+                <li><strong>Start with your state housing finance agency.</strong> It lists its programs and participating lenders; a lender approved by the agency already knows the paperwork.</li>
+                <li><strong>Check city, county and employer programs.</strong> Local programs can be combined with a state program in some areas.</li>
+                <li><strong>Take the homebuyer education course early.</strong> Most programs require it, and Florida and Washington both list it as a requirement.</li>
+                <li><strong>Get two Loan Estimates.</strong> Compare one with assistance and one without; look at the rate, fees and cash to close, not just the payment. Our <Link href="/blog/loan-estimate-comparison-checklist-2026">Loan Estimate comparison checklist</Link> shows what to line up.</li>
+                <li><strong>Read the repayment terms.</strong> Note when the lien is forgiven or due, and what happens if you refinance.</li>
+            </ol>
+
+            <h2 id="tools">Plan the rest of your purchase</h2>
+            <ul>
+                <li>See how much cash you need with the <Link href="/calculators/down-payment">down payment calculator</Link> and the <Link href="/calculators/closing-costs">closing costs calculator</Link>.</li>
+                <li>Model an FHA loan, the most common pairing for assistance, with the <Link href="/calculators/fha">FHA loan calculator</Link>, or a conventional loan with the <Link href="/calculators/mortgage-calculator">mortgage calculator</Link>.</li>
+                <li>Check your budget with the <Link href="/calculators/affordability">home affordability calculator</Link>.</li>
+                <li>Using family money too? Read the <Link href="/blog/gifted-down-payment-rules-documentation">gift letter and documentation rules</Link>, or compare <Link href="/blog/no-down-payment-mortgages-va-usda-fha">VA and USDA loans with no down payment</Link>.</li>
+            </ul>
+        </ReviewedGuide>
     );
 }
