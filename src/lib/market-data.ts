@@ -1,12 +1,11 @@
-/** Official, source-dated context. Calculator inputs remain editable scenarios. */
-export const PMMS = {
-    date: '2026-12-10', label: 'December 10, 2026',
-    thirtyYear: 7.23, fifteenYear: 6.51,
-    /** Same survey, prior week (Dec 3, 2026) and one year earlier, from the PMMS release. */
-    priorWeek: { thirtyYear: 7.21, fifteenYear: 6.50 },
-    yearAgo: { thirtyYear: 6.22, fifteenYear: 5.54 },
-    source: 'https://www.freddiemac.com/pmms',
-} as const;
+import { derivePmms } from './pmms-snapshot';
+import snapshot from './pmms-current.json';
+
+/** Source: https://www.freddiemac.com/pmms/archive and FRED MORTGAGE30US / MORTGAGE15US.
+ * Refresh the paired snapshot with scripts/refresh-pmms.mjs after checking the official release.
+ * Keep this checked-in snapshot unchanged if a release is not verified or paired.
+ */
+export const PMMS = derivePmms(snapshot);
 
 export const FEDERAL_2026 = {
     conformingBaseline: 832750, conformingHighCost: 1249125,

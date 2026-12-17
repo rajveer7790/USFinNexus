@@ -54,7 +54,7 @@ export default function ArmCalculatorClient() {
                         ARM Calculator
                     </h1>
                     <p className="text-gray-500 max-w-2xl font-medium text-lg">
-                        Understand the risks and rewards of an adjustable rate mortgage. See your initial payment, worst-case scenario, and fully indexed expected payment.
+                        Estimate your initial payment, modeled first adjustment and lifetime-cap stress scenario. These are illustrations, not the maximum payment under your loan contract.
                     </p>
                 </div>
 

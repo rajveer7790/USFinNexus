@@ -23,7 +23,7 @@ export default function ArmSeoContent() {
                 </ul>
                 
                 <h3 className="text-2xl font-bold mt-10 mb-4 text-navy-800">
-                    Understanding the &quot;Worst-Case Scenario&quot; Caps
+                    How this calculator models the rate caps
                 </h3>
                 <p>
                     Many contracts show separate first-adjustment, subsequent-adjustment and lifetime caps. See the <a href="https://www.consumerfinance.gov/ask-cfpb/what-are-rate-caps-with-an-adjustable-rate-mortgage-arm-and-how-do-they-work-en-1951/">CFPB guide to ARM rate caps</a>.
@@ -36,7 +36,7 @@ export default function ArmSeoContent() {
                     </ul>
                 </div>
                 <p>
-                    <strong>The Golden Rule of ARMs:</strong> Before signing an ARM, you must calculate the exact monthly payment if the rate hits its Lifetime Cap. If you cannot afford that &quot;Worst-Case&quot; payment, you should not take the loan. The calculator applies the lifetime rate cap to the first-reset balance as a stress illustration. It does not simulate the entire reset schedule.
+                    <strong>What the stress test shows:</strong> This tool applies the lifetime rate cap to the balance and term at the first reset as an illustration, even if that rate cannot be reached then. It does not simulate later resets or calculate the maximum payment under your contract. Check the highest disclosed payment in your <a href="https://www.consumerfinance.gov/owning-a-home/loan-estimate/">Loan Estimate</a> and review the <a href="https://www.consumerfinance.gov/ask-cfpb/what-are-rate-caps-with-an-adjustable-rate-mortgage-arm-and-how-do-they-work-en-1951/">CFPB guide to ARM rate caps</a>.
                 </p>
 
                 <h3 className="text-2xl font-bold mt-10 mb-4 text-navy-800">

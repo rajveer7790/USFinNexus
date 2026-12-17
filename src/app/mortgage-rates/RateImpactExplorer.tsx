@@ -14,11 +14,12 @@ export function monthlyPrincipalInterest(amount: number, annualRate: number, yea
 export default function RateImpactExplorer({ benchmarkRate, benchmarkDate, benchmark15 }: Props) {
     const [amount, setAmount] = useState('400000');
     const [term, setTerm] = useState<15 | 30>(30);
-    const [quote, setQuote] = useState(String(benchmarkRate));
+    const [quote, setQuote] = useState('');
     const balance = Number(amount);
     const rate = Number(quote);
     const amountValid = amount.trim() !== '' && Number.isFinite(balance) && balance >= 1 && balance <= 100_000_000;
-    const quoteValid = quote.trim() !== '' && Number.isFinite(rate) && rate >= 0 && rate <= 100;
+    const hasQuote = quote.trim() !== '';
+    const quoteValid = hasQuote && Number.isFinite(rate) && rate >= 0 && rate <= 100;
     const benchmark = term === 15 ? benchmark15 : benchmarkRate;
     const hasBenchmark = typeof benchmark === 'number' && Number.isFinite(benchmark) && benchmark >= 0 && benchmark <= 100;
     const quotePayment = amountValid && quoteValid ? monthlyPrincipalInterest(balance, rate, term) : undefined;
@@ -43,15 +44,15 @@ export default function RateImpactExplorer({ benchmarkRate, benchmarkDate, bench
                         </select>
                     </label>
                     <label className="flex min-w-0 flex-col justify-between gap-1.5 text-sm font-semibold text-slate-900">Quoted interest rate (%)
-                        <input type="number" inputMode="decimal" step="any" min="0" max="100" value={quote} onChange={e => setQuote(e.target.value)} aria-invalid={!quoteValid} aria-describedby="rate-impact-help" className="min-h-11 min-w-0 text-base rounded-xl border border-slate-400 bg-white px-3 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-700" />
+                        <input type="number" inputMode="decimal" step="any" min="0" max="100" value={quote} onChange={e => setQuote(e.target.value)} aria-invalid={hasQuote && !quoteValid} aria-describedby="rate-impact-help" className="min-h-11 min-w-0 text-base rounded-xl border border-slate-400 bg-white px-3 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-700" />
                     </label>
                 </div>
-                <p id="rate-impact-help" className="text-sm text-slate-600">The rate starts at the 30-year benchmark. Replace it with your quoted interest rate, not APR. Switching terms keeps your entry.</p>
+                <p id="rate-impact-help" className="text-sm text-slate-600">Enter the lender&apos;s interest rate (the note rate), not APR. Switching terms keeps any rate you entered.</p>
                 <div className="grid gap-3 sm:grid-cols-2">
                     <div className="rounded-xl bg-slate-100 p-4 text-slate-900"><p className="text-sm font-semibold">Freddie Mac benchmark</p><p className="mt-1 break-words text-xl font-bold tabular-nums">{benchmarkPayment === undefined ? '—' : money.format(benchmarkPayment) + ' / month'}</p><p className="mt-1 text-xs text-slate-700">{hasBenchmark ? `${benchmark.toFixed(2)}% · ${benchmarkDate}` : `No ${term}-year benchmark provided`}</p></div>
                     <div className="rounded-xl bg-teal-50 p-4 text-slate-900"><p className="text-sm font-semibold">Your quote</p><p className="mt-1 break-words text-xl font-bold tabular-nums">{quotePayment === undefined ? '—' : money.format(quotePayment) + ' / month'}</p></div>
                 </div>
-                <p role="status" className="text-sm font-semibold text-slate-800">{!amountValid || !quoteValid ? 'Enter a valid loan amount and interest rate to compare payments.' : difference === undefined ? 'There is no matching benchmark for this term.' : difference === 0 ? 'The estimated monthly payments match.' : `Your quote is ${money.format(Math.abs(difference))} ${difference > 0 ? 'more' : 'less'} per month than the benchmark.`}</p>
+                <p role="status" className="text-sm font-semibold text-slate-800">{!amountValid ? 'Enter a valid loan amount.' : !hasQuote ? 'Enter your lender’s note rate to compare payments.' : !quoteValid ? 'Enter an interest rate between 0% and 100%.' : difference === undefined ? 'There is no matching benchmark for this term.' : difference === 0 ? 'The estimated monthly payments match.' : `Your quote is ${money.format(Math.abs(difference))} ${difference > 0 ? 'more' : 'less'} per month than the benchmark.`}</p>
                 <p className="border-t border-slate-200 pt-3 text-xs leading-relaxed text-slate-600">Estimates exclude property taxes, insurance, mortgage insurance, HOA dues, points and closing costs. The benchmark is a national weekly average, not a lender offer.</p>
             </div>
         </section>

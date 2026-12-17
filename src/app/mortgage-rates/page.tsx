@@ -91,7 +91,7 @@ export default function MortgageRatesPage() {
                 <div className={styles.overview}>
                     <section id="trend" className={styles.panel} aria-labelledby="trend-heading">
                         <p className={styles.kicker}>01 · Rate trend</p><h2 id="trend-heading">How mortgage rates have moved</h2>
-                        <RateHistory date={PMMS.date} thirty={PMMS.thirtyYear} fifteen={PMMS.fifteenYear} />
+                        <RateHistory list={PMMS.observations} />
                         <details className={styles.disclosure}><summary>Compare last week and last year</summary><table><thead><tr><th scope="col">Term</th><th scope="col">This release</th><th scope="col">Prior week</th><th scope="col">Year ago</th></tr></thead><tbody>
                            <tr><th scope="row">30 years</th><td>{PMMS.thirtyYear.toFixed(2)}%</td><td>{PMMS.priorWeek.thirtyYear.toFixed(2)}%</td><td>{PMMS.yearAgo.thirtyYear.toFixed(2)}%</td></tr>
                            <tr><th scope="row">15 years</th><td>{PMMS.fifteenYear.toFixed(2)}%</td><td>{PMMS.priorWeek.fifteenYear.toFixed(2)}%</td><td>{PMMS.yearAgo.fifteenYear.toFixed(2)}%</td></tr>
@@ -113,6 +113,11 @@ export default function MortgageRatesPage() {
                 <section id="questions" className={styles.panel}>
                     <p className={styles.kicker}>03 · Quick answers</p>
                     <CalculatorFAQ faqs={RATE_FAQS} title="Common mortgage rate questions" />
+                    <section aria-labelledby="compare-arm">
+                        <h2 id="compare-arm">How do I compare a fixed mortgage with an ARM?</h2>
+                        <p>The rates and payment comparison above are for fixed loans. An adjustable-rate mortgage (ARM) can start lower, but the rate and payment can change after the initial period. Compare same-day Loan Estimates for the same loan amount. Check upfront costs, the first adjustment date and caps, and the highest disclosed payment before you count on selling or refinancing.</p>
+                        <p>See the <Link href="/blog/adjustable-rate-mortgage-trends-2026">ARM guide and worked example</Link>, test a reset in the <Link href="/calculators/arm">ARM calculator</Link>, or check <a href="https://www.freddiemac.com/research/indices/adjustable-rate-mortgage">Freddie Mac&apos;s separate ARM series</a>.</p>
+                    </section>
                 </section>
                 <div className={styles.reading}>
                 <h2>Why another site can show a different mortgage rate today</h2>
