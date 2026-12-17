@@ -42,7 +42,7 @@ export default function BlogPost() {
           <li>Verify the bank and ownership category, then count your other deposits at the same bank when checking FDIC coverage.</li>
           <li>Estimate taxable interest and confirm account-specific rules before using an advertised yield as your take-home return.</li>
         </ol>
-        <p>See the <a href="https://www.consumerfinance.gov/ask-cfpb/what-is-a-certificate-of-deposit-cd-en-917/">CFPB certificate of deposit overview</a> and the <a href="https://www.helpwithmybank.gov/help-topics/bank-accounts/certificates-of-deposit/cd-penalties.html">OCC explanation of early-withdrawal penalties</a>. For account coverage, start with the <Link href="/blog/fdic-deposit-insurance-limits-2026">FDIC coverage examples</Link>. This article is general education, not a deposit recommendation or a current rate quote.</p>
+        <p>See the <a href="https://www.consumerfinance.gov/ask-cfpb/what-is-a-certificate-of-deposit-cd-en-917/">CFPB certificate of deposit overview</a> and the <a href="https://www.helpwithmybank.gov/help-topics/bank-accounts/certificates-of-deposit/cd-penalties.html">OCC explanation of early-withdrawal penalties</a>. For account coverage, start with the <Link href="/blog/fdic-insurance-limit">FDIC coverage examples</Link>. This article is general education, not a deposit recommendation or a current rate quote.</p>
         <AuthorBio author={USFinNexusEditorialTeam} updatedDate="December 6, 2026" />
       </article>
     </div>

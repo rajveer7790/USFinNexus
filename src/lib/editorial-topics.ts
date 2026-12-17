@@ -43,6 +43,6 @@ export const TOPIC_CALCULATORS: Record<string, string[]> = {
 export const CURATED_RELATED: Record<string, string[]> = {
     'credit-card-grace-period-interest': ['deferred-interest-vs-zero-apr-store-cards-2026', 'pay-mortgage-with-credit-card', 'credit-card-payoff-calculator-strategies'],
     'buy-now-pay-later-holiday-budget': ['deferred-interest-vs-zero-apr-store-cards-2026', 'credit-card-grace-period-interest', 'emergency-fund-how-much-2026'],
-    'treasury-bill-ladder': ['treasury-bills-vs-high-yield-savings-2026', 'fdic-deposit-insurance-limits-2026', 'emergency-fund-how-much-2026'],
+    'treasury-bill-ladder': ['treasury-bills-vs-high-yield-savings-2026', 'fdic-insurance-limit', 'emergency-fund-how-much-2026'],
     'ai-personal-finance-investing-2026': ['tax-loss-harvesting-calculator-strategy', 'sp500-vs-real-estate-investing-2026', 'treasury-bills-vs-high-yield-savings-2026'],
 };

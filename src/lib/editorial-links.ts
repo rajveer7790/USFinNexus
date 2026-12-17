@@ -38,7 +38,7 @@ export const EDITORIAL_LINKS: Record<string, EditorialLink[]> = {
  investment: [item('For money needed soon, compare ', 'Treasury bills and high-yield savings', 'treasury-bills-vs-high-yield-savings-2026', '.'), item('For longer-term choices, consider ', 'stock index investing versus direct real estate', 'sp500-vs-real-estate-investing-2026', '.'), item('Before following an automated recommendation, read ', 'the limits of AI investing tools', 'ai-personal-finance-investing-2026', '.')],
  'crypto-tax': [item('Before relying on the estimate, organize records using ', 'the crypto tax reporting guide', 'crypto-tax-guide-2026', '.')],
  'student-loan': [item('Check your servicer’s instructions alongside ', 'the IDR recertification checklist', 'student-loan-idr-recertification-2026', '.')],
- 'treasury-bills-vs-high-yield-savings-2026': [item('If you choose a bank account, verify ', 'FDIC deposit-insurance ownership categories and limits', 'fdic-deposit-insurance-limits-2026', '.')],
+ 'treasury-bills-vs-high-yield-savings-2026': [item('If you choose a bank account, verify ', 'FDIC deposit-insurance ownership categories and limits', 'fdic-insurance-limit', '.')],
  'how-much-house-can-i-afford-2026': [
   { before: 'For a state-specific payment scenario, start with the ', anchor: 'Arizona mortgage calculator', href: '/calculators/arizona', after: ' and replace assumptions with your property’s actual costs.' },
   { before: 'Buying in Ohio? Use the ', anchor: 'Ohio mortgage calculator', href: '/calculators/ohio', after: ' with a local tax bill and an insurance quote.' },

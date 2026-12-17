@@ -103,7 +103,7 @@ export default function Page() {
 
         <h2>How to reduce disruption next time</h2>
         <p>Maintain a current list of direct deposits and automatic payments. Keep a small emergency reserve at a second insured institution if that is practical, and do not rely on a single debit card for every essential expense. Read messages requesting updated identity or business information and respond through official channels. Keep addresses, tax identification and beneficial ownership information current.</p>
-        <p>Using two institutions adds complexity, so reconcile both accounts and avoid unnecessary fees. Verify deposit insurance coverage with official tools; our <Link href="/blog/fdic-deposit-insurance-limits-2026">FDIC insurance guide</Link> explains ownership categories but does not replace the FDIC&apos;s estimator.</p>
+        <p>Using two institutions adds complexity, so reconcile both accounts and avoid unnecessary fees. Verify deposit insurance coverage with official tools; our <Link href="/blog/fdic-insurance-limit">FDIC insurance guide</Link> explains ownership categories but does not replace the FDIC&apos;s estimator.</p>
 
         <h2>Frequently asked questions</h2>
         {faqs.map(f => <section key={f.question}><h3>{f.question}</h3><p>{f.answer}</p></section>)}

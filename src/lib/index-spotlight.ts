@@ -48,7 +48,7 @@ export const INDEX_SPOTLIGHT: Record<string, string[]> = {
 
     [B('social-security-payment-schedule-2027')]: [B('social-security-cola-increase-2026')],
     [B('medicare-part-b-premium-deductible-2026')]: [B('social-security-cola-increase-2026')],
-    [B('fdic-deposit-insurance-limits-2026')]: [B('safe-yields-bonds-treasuries-2026')],
+    [B('fdic-insurance-limit')]: [B('safe-yields-bonds-treasuries-2026')],
     [B('sipc-vs-fdic-protection-2026')]: [B('safe-yields-bonds-treasuries-2026'), B('dividend-vs-growth-investing-2026')],
     [B('conventional-fha-va-mortgages-guide')]: [B('va-loan-benefits-2026-military-guide'), B('streamline-refinance-fha-va-usda'), B('2026-loan-limits-conforming')],
     [B('jumbo-mortgages-over-loan-limit')]: [B('2026-loan-limits-conforming')],
