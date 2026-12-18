@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useId, useRef, useState } from 'react';
 import { FileDown, Table2, Link2, Check } from 'lucide-react';
 import { toast } from 'sonner';
 import type { AmortizationRow, MortgageSummary } from '@/lib/formulas';
@@ -24,6 +24,19 @@ export default function DownloadButtons({
 }: DownloadButtonsProps) {
     const [pdfLoading, setPdfLoading] = useState(false);
     const [copied, setCopied] = useState(false);
+    const [showShareFallback, setShowShareFallback] = useState(false);
+    const shareField = useRef<HTMLInputElement>(null);
+    const copyTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+    const shareFieldId = useId();
+    const privacyNoteId = useId();
+
+    useEffect(() => {
+        if (showShareFallback) shareField.current?.focus({ preventScroll: false });
+    }, [showShareFallback]);
+
+    useEffect(() => () => {
+        if (copyTimer.current !== null) clearTimeout(copyTimer.current);
+    }, []);
 
     const handleCSV = () => {
         if (!amortization.length) {
@@ -56,11 +69,15 @@ export default function DownloadButtons({
         const url = formState ? buildShareUrl(formState) : window.location.href;
         const success = await copyToClipboard(url);
         if (success) {
+            setShowShareFallback(false);
             setCopied(true);
-            toast.success('Link copied! Share it with your spouse, realtor, or lender.');
-            setTimeout(() => setCopied(false), 3000);
+            toast.success('Link copied.');
+            if (copyTimer.current !== null) clearTimeout(copyTimer.current);
+            copyTimer.current = setTimeout(() => setCopied(false), 3000);
         } else {
-            toast.error('Could not copy link. Please copy manually from the address bar.');
+            setCopied(false);
+            if (showShareFallback) shareField.current?.focus();
+            setShowShareFallback(true);
         }
     };
 
@@ -97,12 +114,30 @@ export default function DownloadButtons({
 
             {/* Share Link */}
             <button
+                type="button"
                 onClick={handleShare}
+                aria-describedby={formState ? privacyNoteId : undefined}
                 className="btn-outline flex-1 min-w-0 sm:min-w-[120px] text-sm"
             >
                 {copied ? <Check size={16} style={{ color: '#00C853' }} /> : <Link2 size={16} />}
                 {copied ? 'Copied!' : 'Copy Share Link'}
             </button>
+            {formState && <p id={privacyNoteId} className="w-full text-xs" style={{ color: 'var(--color-text-muted)' }}>
+                A scenario link includes the entered assumptions. Anyone with the link can open them.
+            </p>}
+            {showShareFallback && <div className="w-full min-w-0 space-y-2">
+                <p role="status" className="text-sm">Automatic copying is unavailable. Copy the link below.</p>
+                <label htmlFor={shareFieldId} className="block text-xs font-semibold">Share link</label>
+                <input
+                    ref={shareField}
+                    id={shareFieldId}
+                    type="text"
+                    readOnly
+                    value={formState ? buildShareUrl(formState) : window.location.href}
+                    onFocus={e => e.currentTarget.select()}
+                    className="input-field w-full min-w-0"
+                />
+            </div>}
         </div>
     );
 }
