@@ -17,6 +17,7 @@ const singleFilerExamples = [
 ];
 const dollars = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
 const faqs = [
+  { question: 'Does IRS notice CP321J mean I qualify for the Saver’s Match?', answer: 'No. The IRS used 2025 tax-return information to identify people who might qualify. The notice is not approval or a payment notice. Actual eligibility depends on your 2027 facts, and any eligible match is claimed on your 2027 return filed in 2028.' },
   { question: "How much is the match if I am single and my 2027 MAGI is $28,000?", answer: "At $28,000 of 2027 MAGI, a qualifying single filer has a 25% match rate. That is an estimated $500 on $2,000 of qualified contributions after any applicable distribution reductions." },
   { question: "What is the Saver's Match starting in 2027?", answer: "It is a federal retirement-savings match for eligible low- and moderate-income savers. The match is generally up to 50% of as much as $2,000 of qualified contributions, for a maximum of $1,000 per eligible person, and is generally deposited into a designated retirement account." },
   { question: "When will I receive a match for a 2027 contribution?", answer: "You claim the match on your 2027 federal return, normally filed in 2028. It is not an immediate employer match and should not be included in a 2027 spending plan as cash in hand." },
@@ -30,13 +31,13 @@ export const metadata: Metadata = {
   title: "Saver's Match 2027: Income Limits and $1,000 Match",
   description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-22', modifiedTime: '2026-12-06', images: [{ url: image, width: 1200, height: 630, alt: "Couple reviewing retirement savings beside two equal stacks of coins representing the 2027 Saver's Match" }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-22', modifiedTime: '2026-12-18', images: [{ url: image, width: 1200, height: 630, alt: "Couple reviewing retirement savings beside two equal stacks of coins representing the 2027 Saver's Match" }] },
   twitter: { card: 'summary_large_image', title, description, images: [image] },
 };
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-22" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" keywords={["Saver's Match 2027", "2027 retirement match", "Saver's Match income limits", "government retirement match"]} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-22" dateModified="2026-12-18" authorName="USFinNexus Editorial Team" keywords={["Saver's Match 2027", "2027 retirement match", "Saver's Match income limits", "government retirement match"]} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <main className="mx-auto max-w-4xl px-4 py-8"><Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/savers-match-2027-retirement-match' }]} />
       <article className="prose prose-slate max-w-none">
@@ -129,6 +130,7 @@ export default function Page() {
         <p>The federal match is generally not included in gross income when deposited. Later distributions attributable to matching funds can be taxable unless moved in a permitted rollover or transfer. Early or nonqualified distributions can also trigger recovery-tax and additional-tax rules. Treat the deposit as retirement money, not a short-term emergency-fund bonus.</p>
         <p>A match does not select investments for you. Fees, diversification, time horizon and risk tolerance remain separate decisions. If emergency savings are thin or high-cost debt is growing, coordinate the contribution with the rest of the household plan rather than chasing the maximum in isolation.</p>
 
+        <p>Received <a href="https://www.irs.gov/individuals/understanding-your-cp321j-notice">IRS notice CP321J</a>? Keep it as a heads-up, not a decision. The IRS looked at whether you claimed the Saver&apos;s Credit on your 2025 return or whether your 2025 income was in range. Use the <a href="https://www.irs.gov/newsroom/planning-to-save-for-retirement-in-2027-what-to-know-about-the-savers-match">IRS 2027 planning guidance</a> to check what you&apos;ll need to claim the match when you file in 2028.</p>
         <h2>Frequently asked questions</h2>{faqs.map(f => <section key={f.question}><h3>{f.question}</h3><p>{f.answer}</p></section>)}
         <h2>Sources and financial disclaimer</h2>
         <p>The <a href="https://www.irs.gov/credits-deductions/savers-match">IRS Saver&apos;s Match overview</a>, <a href="https://www.irs.gov/pub/irs-drop/n-26-48.pdf">Notice 2026-48</a>, and the <a href="https://www.irs.gov/pub/irs-news/9-28-2026-report-to-congress.pdf">September 28, 2026 Treasury and IRS report to Congress</a> were reviewed for this guide. Additional regulations, forms and provider procedures can change implementation before claims begin. This article is general federal tax and retirement education, not tax, legal or investment advice. Confirm eligibility, MAGI, contribution coding and the receiving account with the final IRS instructions and qualified professionals.</p>
