@@ -7,7 +7,7 @@ import type { BlogPostEntry } from '@/lib/blogs';
 
 const PAGE_SIZE = 12;
 const STORY = 'closing-costs-itemized-breakdown-2026';
-const TOPICS = ['Mortgage', 'Housing Market', 'Taxes', 'Banking', 'Retirement', 'Personal Finance'];
+const TOPICS = ['Mortgage', 'Housing Market', 'Taxes', 'Banking', 'Retirement', 'Personal Finance', 'Investing'];
 
 function DateLine({ post }: { post: BlogPostEntry }) {
     return <span className="fn-story-meta">{post.dateISO ? <time dateTime={post.dateISO}>{post.date}</time> : 'Guide'}<span aria-hidden="true"> · </span>{post.readTime} read</span>;
@@ -50,24 +50,30 @@ export default function BlogDirectory({ posts }: { posts: BlogPostEntry[] }) {
     const feed = defaultView ? filtered.filter(post => post.slug !== hero?.slug && !latest.some(item => item.slug === post.slug)) : filtered;
     const remaining = feed.slice(limit);
 
-    function chooseTopic(topic: string) {
+    function chooseTopic(topic: string, resetQuery = false, jumpToArchive = false) {
         setCategory(topic);
         setLimit(PAGE_SIZE);
         const url = new URL(window.location.href);
         if (topic === 'All') url.searchParams.delete('topic'); else url.searchParams.set('topic', topic);
+        if (resetQuery) {
+            setQuery('');
+            url.searchParams.delete('q');
+        }
+        if (jumpToArchive) url.hash = 'blog-library';
         window.history.replaceState(window.history.state, '', url);
+        if (jumpToArchive) requestAnimationFrame(() => document.getElementById('blog-library')?.scrollIntoView());
     }
 
     return <>
         <nav className="fn-topic-bar" aria-label="Blog topics">
             {TOPICS.filter(topic => categories.includes(topic)).map(topic => <a href={`/blog?topic=${encodeURIComponent(topic)}#blog-library`} onClick={e => {
                 if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
-                e.preventDefault(); setQuery(''); chooseTopic(topic);
-                const url = new URL(window.location.href); url.searchParams.delete('q'); url.hash = 'blog-library';
-                window.history.replaceState(window.history.state, '', url);
-                document.getElementById('blog-library')?.scrollIntoView();
+                e.preventDefault(); chooseTopic(topic, true, true);
             }} key={topic}>{topic}</a>)}
-            <a href="#blog-library">All topics <ArrowRight size={15} aria-hidden="true" /></a>
+            <a href="/blog#blog-library" onClick={e => {
+                if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+                e.preventDefault(); chooseTopic('All', true, true);
+            }}>All topics <ArrowRight size={15} aria-hidden="true" /></a>
         </nav>
 
         {defaultView && hero && <section className="fn-news-lead" aria-label="Featured and latest stories">
@@ -88,10 +94,7 @@ export default function BlogDirectory({ posts }: { posts: BlogPostEntry[] }) {
             <div className="fn-news-controls">
                 <label htmlFor="blog-search">Find a guide <span><Search size={18} aria-hidden="true" /><input id="blog-search" type="search" value={query} onChange={e => { setQuery(e.target.value); setLimit(PAGE_SIZE); }} placeholder="Search mortgage, tax, retirement…" maxLength={100} /></span></label>
                 <label htmlFor="blog-category">Category <select id="blog-category" value={category} onChange={e => chooseTopic(e.target.value)}>{categories.map(c => <option key={c} value={c}>{c === 'All' ? 'All categories' : c}</option>)}</select></label>
-                {!defaultView && <button type="button" className="fn-button fn-button-secondary" onClick={() => {
-                    setQuery(''); chooseTopic('All');
-                    const url = new URL(window.location.href); url.searchParams.delete('q'); window.history.replaceState(window.history.state, '', url);
-                }}>Clear filters</button>}
+                {!defaultView && <button type="button" className="fn-button fn-button-secondary" onClick={() => chooseTopic('All', true)}>Clear filters</button>}
             </div>
             <div className="fn-news-grid">{feed.slice(0, limit).map(post => <StoryCard post={post} key={post.slug} />)}</div>
             {!feed.length && <p className="fn-news-empty">No matching stories. Try a shorter search or another category.</p>}

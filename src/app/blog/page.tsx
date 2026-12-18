@@ -29,6 +29,7 @@ export default function BlogPage() {
                 <h2 id="planning-2027" className="text-2xl font-black mb-3">2027 U.S. Finance Guides</h2>
                 <ul className="grid gap-3 sm:grid-cols-2">
                     <li><Link href="/blog/federal-tax-brackets-standard-deduction-2027">2027 federal tax brackets and standard deduction</Link></li>
+                    <li><Link href="/blog/social-security-payment-schedule-2027">2027 Social Security payment dates (SSI &amp; SSDI)</Link></li>
                     <li><Link href="/blog/401k-contribution-limits-2027">2027 401(k) contribution and catch-up limits</Link></li>
                     <li><Link href="/blog/2027-conforming-loan-limits">2027 conforming mortgage loan limits</Link></li>
                     <li><Link href="/blog/fha-loan-limits-2027">2027 FHA loan limits and case numbers</Link></li>

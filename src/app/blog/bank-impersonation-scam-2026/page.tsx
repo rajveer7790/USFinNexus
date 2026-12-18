@@ -82,6 +82,7 @@ export default function Page() { return <>
       <p>From a clean device, change the bank and primary email passwords. Sign out other sessions, remove unknown devices, reset security questions and enable multifactor authentication. If remote-access software was installed, disconnect the device from the internet and obtain reputable technical help before using it for financial logins.</p>
       <h3>3. Preserve evidence</h3>
       <p>Save screenshots, phone numbers, usernames, wallet addresses, transfer confirmations, emails and chat logs. Write a timeline while details are fresh. Do not delete the conversation until the bank and investigators say it is no longer needed.</p>
+      <p>If you physically mailed cash, <Link href="/blog/mailed-cash-to-a-scammer">use the mailed-cash checklist for USPS or your private carrier</Link>. A carrier intercept and an electronic dispute are different steps.</p>
       <h3>4. Report the fraud</h3>
       <p>File at <a href="https://reportfraud.ftc.gov/" target="_blank" rel="noopener noreferrer">ReportFraud.ftc.gov</a>. If personal information was exposed, use <a href="https://www.identitytheft.gov/" target="_blank" rel="noopener noreferrer">IdentityTheft.gov</a> for a recovery plan. Large, ongoing or local losses may also warrant a police report and an FBI Internet Crime Complaint Center report.</p>
       <h3>5. Watch for a second scam</h3>
