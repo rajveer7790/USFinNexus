@@ -1,35 +1,31 @@
 'use client';
 
 import { useState, useMemo } from 'react';
-import { calcMonthlyPI, formatCurrency } from '@/lib/formulas';
+import { formatCurrency } from '@/lib/formulas';
+import { estimatePersonalLoanApr, parsePersonalLoanNumber, personalLoanAnnuityFactor } from '@/lib/personal-loan';
 import DisclaimerBanner from '@/components/DisclaimerBanner';
 import { exportGenericCSV } from '@/lib/csvExporter';
 import { Table2 } from 'lucide-react';
 
 export default function PersonalLoanClient() {
     const [principal, setPrincipal] = useState(15000);
-    const [rate, setRate] = useState(10.5);
+    const [rateText, setRateText] = useState('10.5');
     const [termMonths, setTermMonths] = useState(36);
-    const [originationFee, setOriginationFee] = useState(3);
+    const [feeText, setFeeText] = useState('3');
     const [extraMonthly, setExtraMonthly] = useState(0);
+    const parsedRate = parsePersonalLoanNumber(rateText, 0, 36);
+    const parsedFee = parsePersonalLoanNumber(feeText, 0, 50);
+    const rate = parsedRate ?? 0;
+    const originationFee = parsedFee ?? 0;
+    const valid = Number.isFinite(principal) && principal > 0 && parsedRate !== null && parsedFee !== null;
     const netProceeds = principal * (1 - originationFee / 100);
-
-    const monthlyPayment = useMemo(() => {
-        if (principal <= 0 || rate < 0) return 0;
-        return calcMonthlyPI(principal, rate, termMonths / 12);
-    }, [principal, rate, termMonths]);
-
-    const totalInterest = monthlyPayment * termMonths - principal;
+    const monthlyPayment = valid ? principal / personalLoanAnnuityFactor(rate / 1200, termMonths) : 0;
     const totalCost = monthlyPayment * termMonths;
-    let low = 0, high = 10;
-    for (let i = 0; i < 100; i++) {
-        const mid = (low + high) / 2;
-        const pv = monthlyPayment * (1 - Math.pow(1 + mid, -termMonths)) / mid;
-        if (pv > netProceeds) low = mid; else high = mid;
-    }
-    const estimatedApr = originationFee === 0 ? rate : (low + high) / 2 * 1200;
+    const totalInterest = Math.max(0, totalCost - principal);
+    const estimatedApr = valid ? estimatePersonalLoanApr(monthlyPayment, rate, termMonths, netProceeds, originationFee) : null;
 
     const amortization = useMemo(() => {
+        if (!valid) return [];
         const r = rate / 100 / 12;
         let balance = principal;
         const rows = [];
@@ -40,7 +36,7 @@ export default function PersonalLoanClient() {
             rows.push({ month: m, payment: monthlyPayment, principal: principalPaid, interest, balance: Math.max(0, balance) });
         }
         return rows;
-    }, [principal, rate, termMonths, monthlyPayment]);
+    }, [valid, principal, rate, termMonths, monthlyPayment]);
 
     const extraPlan = useMemo(() => {
         const r = rate / 100 / 12;
@@ -82,10 +78,10 @@ export default function PersonalLoanClient() {
                     <div>
                         <label htmlFor="personalloan-annual-note-interest-rate-excludes-fees" className="input-label">Annual Note Interest Rate (excludes fees)</label>
                         <div className="relative">
-                            <input id="personalloan-annual-note-interest-rate-excludes-fees" type="number" className="input-field pr-8" value={rate} onChange={e => setRate(+e.target.value)} step={0.1} min={0.1} max={36} />
+                            <input id="personalloan-annual-note-interest-rate-excludes-fees" type="number" className="input-field pr-8" value={rateText} onChange={e => setRateText(e.target.value)} step={0.1} min={0} max={36} />
                             <span className="absolute right-3 top-1/2 -translate-y-1/2 text-sm font-semibold text-gray-500">%</span>
                         </div>
-                        <input aria-label="Annual Note Interest Rate (excludes fees) slider" type="range" min={1} max={36} step={0.5} value={rate} onChange={e => setRate(+e.target.value)} className="slider w-full mt-2" style={{ '--value': `${((rate - 1) / 35) * 100}%` } as React.CSSProperties} />
+                        <input aria-label="Annual Note Interest Rate (excludes fees) slider" type="range" min={0} max={36} step={0.5} value={rate} onChange={e => setRateText(e.target.value)} className="slider w-full mt-2" style={{ '--value': `${(rate / 36) * 100}%` } as React.CSSProperties} />
                     </div>
 
                     <div>
@@ -104,7 +100,7 @@ export default function PersonalLoanClient() {
                         </div>
                     </div>
 
-                    <div><label className="input-label" htmlFor="origination-fee">Origination fee withheld (%)</label><input id="origination-fee" type="number" min={0} max={50} step={0.1} value={originationFee} onChange={e => setOriginationFee(Math.max(0, Math.min(50, +e.target.value)))} className="input-field" /><p className="text-xs mt-2">Net proceeds: {formatCurrency(netProceeds)}. Estimated actuarial APR: {estimatedApr.toFixed(2)}%. Assumes fee deducted upfront; compare the lender&apos;s legally disclosed APR, which may include other charges.</p></div>{/* Payoff visual */}
+                    <div><label className="input-label" htmlFor="origination-fee">Origination fee withheld (%)</label><input id="origination-fee" type="number" min={0} max={50} step={0.1} value={feeText} onChange={e => setFeeText(e.target.value)} className="input-field" />{estimatedApr !== null && <p className="text-xs mt-2">Net proceeds: {formatCurrency(netProceeds)}. Estimated actuarial APR: {estimatedApr.toFixed(2)}%. Assumes fee deducted upfront; compare the lender&apos;s legally disclosed APR, which may include other charges.</p>}</div>{/* Payoff visual */}
                     <div>
                         <label htmlFor="personalloan-extra" className="input-label">Extra payment each month (optional)</label>
                         <div className="relative">
@@ -114,7 +110,7 @@ export default function PersonalLoanClient() {
                         {extraPlan && <p className="mt-2 text-sm" aria-live="polite">Paying {formatCurrency(extraMonthly)} more a month pays the loan off in <strong>{extraPlan.months} months</strong> ({extraPlan.monthsSaved} sooner) and saves about <strong>{formatCurrency(extraPlan.interestSaved)}</strong> in interest. Check that your lender has no prepayment penalty and applies extra money to principal.</p>}
                     </div>
 
-                    <div className="mt-4 p-4 rounded-xl" style={{ background: 'var(--color-bg-secondary)' }}>
+                    {valid && <div className="mt-4 p-4 rounded-xl" style={{ background: 'var(--color-bg-secondary)' }}>
                         <div className="flex justify-between text-xs mb-2" style={{ color: 'var(--color-text-muted)' }}>
                             <span>Principal</span>
                             <span>Interest Cost</span>
@@ -127,11 +123,11 @@ export default function PersonalLoanClient() {
                             <span style={{ color: '#0A2540' }} className="font-bold">{((principal / totalCost) * 100).toFixed(0)}%</span>
                             <span style={{ color: '#00C853' }} className="font-bold">{((totalInterest / totalCost) * 100).toFixed(0)}%</span>
                         </div>
-                    </div>
+                    </div>}
                 </div>
 
                 <div className="lg:col-span-3 space-y-5 lg:self-start">
-                    <div className="card p-6 animate-slide-up">
+                    {valid ? <div className="card p-6 animate-slide-up">
                         <div className="text-center mb-6">
                             <p className="text-xs font-bold uppercase tracking-widest mb-1 text-gray-500">Monthly Payment</p>
                             <div className="payment-amount">{formatCurrency(monthlyPayment)}</div>
@@ -167,7 +163,7 @@ export default function PersonalLoanClient() {
                                 </tbody>
                             </table>
                         </div>
-                    </details></div>
+                    </details></div> : <p role="alert" className="card p-6 text-sm font-semibold">{rateText.trim() === '' ? 'Enter the annual note interest rate, or 0 for a 0% loan.' : feeText.trim() === '' ? 'Enter the origination fee percentage, or 0 if there is no fee.' : 'Enter a positive loan amount, a note rate from 0% to 36%, and a fee from 0% to 50%.'}</p>}
                     <DisclaimerBanner calculatorName="the Personal Loan Calculator" />
                 </div>
             </div>
