@@ -52,6 +52,8 @@ export default function Page() {
         <p>The old statement may list a recordkeeper, trustee, bank, insurer or investment platform. Use contact information from that provider&apos;s official website—not an unsolicited email—and ask for the plan&apos;s current status, the authorized administrator, your account balance and any distribution restriction. Update your mailing address through a verified channel.</p>
         <p>Ask whether the plan is active, terminating, merged into another plan or being handled under the Abandoned Plan Program. Those are different situations. A delayed distribution by itself does not prove the assets are missing.</p>
 
+        <p>If you only know you left a job and have lost track of the account, the <Link href="/blog/retirement-savings-lost-and-found">Retirement Savings Lost and Found guide</Link> explains how to trace the plan and determine whether it still holds your money.</p>
+
         <h3>3. Search the official abandoned-plan database</h3>
         <p>Use the Department of Labor&apos;s <a href="https://www.dol.gov/agencies/ebsa/employers-and-advisers/plan-administration-and-compliance/abandoned-plan-program">Abandoned Plan Search</a>. Search both the employer and plan names. A listing can identify the qualified termination administrator and whether termination is in progress or complete.</p>
         <p>If you cannot find a listing, that does not settle the issue. The plan may not have entered the program, the employer may have used a different legal name, or another fiduciary may remain. Contact an EBSA Benefits Advisor at <strong>1-866-444-3272</strong> or through <a href="https://askebsa.dol.gov/">Ask EBSA</a>.</p>
