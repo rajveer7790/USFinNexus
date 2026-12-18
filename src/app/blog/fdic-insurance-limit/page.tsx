@@ -11,7 +11,7 @@ const description = 'The FDIC limit is $250,000 per depositor, per bank, per own
 const image = '/images/fdic-deposit-insurance-2026.webp';
 const alt = 'Family reviewing savings and checking accounts protected by FDIC insurance';
 const published = '2026-09-10';
-const modified = '2026-12-17';
+const modified = '2026-12-18';
 
 const glance = 'https://www.fdic.gov/resources/deposit-insurance/brochures/deposits-at-a-glance';
 const products = 'https://www.fdic.gov/resources/deposit-insurance/financial-products-insured';
@@ -117,11 +117,13 @@ export default function Page() {
                     </div>
                 ))}
             </div>
-            <p>Source: <a href={glance}>FDIC Deposit Insurance at a Glance</a> and <a href={products}>Financial Products That Are Insured by the FDIC</a>. Trust coverage uses this formula: owners × distinct beneficiaries × $250,000, capped at $1,250,000 per owner for all trust accounts at the bank. The cap took effect on April 1, 2024.</p>
+            <p>Source: <a href={glance}>FDIC Deposit Insurance at a Glance</a> and <a href={products}>Financial Products That Are Insured by the FDIC</a>. For each trust owner, count distinct eligible beneficiaries across that owner’s trust deposits at the bank. The limit is $250,000 per eligible beneficiary, up to $1,250,000 for that owner. Multiplying by the number of owners is only a shortcut when each owner has the same eligible beneficiary count; pooled deposits can still overstate coverage when owners have unequal balances. The rule took effect April 1, 2024.</p>
 
             <h2 id="calculator">FDIC coverage calculator</h2>
             <p>Enter your balances at one bank to see how much is insured and how much sits above the limit. Run it again for each bank you use.</p>
             <FdicCoverageCalculator />
+            <h3>Why three co-owners do not always mean $750,000 is insured</h3>
+            <p>In <a href="https://www.fdic.gov/deposit-insurance/your-insured-deposits-brochure-english#page=10">the FDIC’s joint-account example</a>, Mary and John share two accounts totaling $480,000. They also share a separate $270,000 CD with Robert. At the same bank, Mary and John each have $330,000 in joint deposits, and Robert has $90,000. That leaves $80,000 uninsured for Mary and $80,000 for John: <strong>$590,000 insured and $160,000 uninsured</strong>. Robert’s unused limit cannot cover someone else’s deposits.</p>
 
             <h2 id="couple">Example: how a married couple can insure $2.5 million at one bank</h2>
             <p>The categories stack. A married couple with two children could hold these accounts at one FDIC-insured bank and be fully covered:</p>
@@ -135,7 +137,7 @@ export default function Page() {
                     </tbody>
                 </table>
             </div>
-            <p>The trust line is 2 owners × 2 beneficiaries × $250,000. If the couple skips the trust, the total is $1.5 million. Each spouse’s single accounts are added together, so a third savings account in Spouse A’s name would not add coverage.</p>
+            <p>The trust line assumes the spouses have equal shares and each names the same two eligible beneficiaries. The example uses $500,000 of trust coverage per spouse. If the couple skips the trust, the total is $1.5 million. Each spouse’s single accounts are added together, so a third savings account in Spouse A’s name would not add coverage.</p>
 
             <h2 id="history">FDIC insurance limit history since 1934</h2>
             <p>The limit has risen seven times. The last increase was in 2008, during the financial crisis:</p>

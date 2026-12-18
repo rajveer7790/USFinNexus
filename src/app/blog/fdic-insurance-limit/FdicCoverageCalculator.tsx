@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import { coverageScopes } from './coverageScopes';
 
 const LIMIT = 250_000;
 const TRUST_CAP_BENEFICIARIES = 5;
@@ -44,6 +45,9 @@ export default function FdicCoverageCalculator() {
     const [trustOwners, setTrustOwners] = useState(1);
     const [beneficiaries, setBeneficiaries] = useState(2);
     const [business, setBusiness] = useState(0);
+    const [jointConfirmed, setJointConfirmed] = useState(false);
+    const [trustConfirmed, setTrustConfirmed] = useState(false);
+    const { jointSupported, trustSupported, showCoverage } = coverageScopes(joint, jointConfirmed, trust, trustConfirmed);
 
     const trustCover = trustOwners * Math.min(beneficiaries, TRUST_CAP_BENEFICIARIES) * LIMIT;
     const rows = [
@@ -64,22 +68,41 @@ export default function FdicCoverageCalculator() {
         <div className="not-prose my-6 rounded-2xl border border-teal-200 bg-gradient-to-b from-teal-50 to-white p-4 shadow-sm sm:p-6">
             <p className="text-xs font-bold uppercase tracking-widest text-teal-700">Coverage estimator · one bank</p>
             <p className="mt-1 text-lg font-black text-slate-900">Enter what you hold at a single FDIC-insured bank</p>
-            <p className="mt-1 text-sm text-slate-600">Add every account in each category together, including CDs and interest earned. Leave unused rows at $0.</p>
+            <p className="mt-1 text-sm text-slate-600">Add balances and accrued interest for the same owner and category at that bank. The prefilled values are examples. Leave unused rows at $0. Joint and trust estimates require you to confirm the ownership assumptions below.</p>
 
             <div className="mt-4 grid items-start gap-3 sm:grid-cols-2 lg:grid-cols-3">
                 <Money label="Single accounts, owner 1" value={singleA} onChange={setSingleA} />
                 <Money label="Single accounts, owner 2" value={singleB} onChange={setSingleB} />
-                <Money label="Joint accounts (total)" value={joint} onChange={setJoint} hint="Assumes equal shares for each co-owner" />
-                <Count label="Joint account co-owners" value={jointOwners} onChange={setJointOwners} min={2} max={4} />
+                <Money label="Joint accounts (total)" value={joint} onChange={value => { setJoint(value); setJointConfirmed(false); }} hint="Only pool accounts with the identical set of qualifying co-owners and equal shares." />
+                <Count label="Joint account co-owners" value={jointOwners} onChange={value => { setJointOwners(value); setJointConfirmed(false); }} min={2} max={4} />
                 <Money label="IRA deposits, owner 1" value={iraA} onChange={setIraA} />
                 <Money label="IRA deposits, owner 2" value={iraB} onChange={setIraB} />
-                <Money label="Trust accounts (total)" value={trust} onChange={setTrust} hint="POD, revocable and irrevocable trusts combined" />
-                <Count label="Trust owners" value={trustOwners} onChange={setTrustOwners} min={1} max={2} />
-                <Count label="Distinct beneficiaries" value={beneficiaries} onChange={setBeneficiaries} min={1} max={10} />
-                <Money label="Corporation or LLC accounts" value={business} onChange={setBusiness} hint="Not a sole proprietorship; that counts as single" />
+                <Money label="Trust accounts (total)" value={trust} onChange={value => { setTrust(value); setTrustConfirmed(false); }} hint="Only pool supported trusts with the same owners and eligible beneficiaries; see below." />
+                <Count label="Trust owners" value={trustOwners} onChange={value => { setTrustOwners(value); setTrustConfirmed(false); }} min={1} max={2} />
+                <Count label="Distinct beneficiaries" value={beneficiaries} onChange={value => { setBeneficiaries(value); setTrustConfirmed(false); }} min={1} max={10} />
+                <Money label="Corporation or LLC accounts" value={business} onChange={setBusiness} hint="Combine accounts only for the same qualifying corporation or LLC. A sole proprietorship counts as single ownership." />
             </div>
 
-            <div className="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-3">
+            {(joint > 0 || trust > 0) && <fieldset className="mt-4 space-y-3 rounded-xl border border-slate-300 bg-white p-3">
+                <legend className="px-1 text-sm font-bold text-slate-900">Confirm that the simplified model applies</legend>
+                {joint > 0 && <label className="flex items-start gap-2 text-sm text-slate-800">
+                    <input className="mt-1 shrink-0" type="checkbox" checked={jointConfirmed} onChange={e => setJointConfirmed(e.target.checked)} />
+                    <span>All joint deposits at this bank for these co-owners are included. Every account has the same co-owners, with equal ownership shares and equal withdrawal rights, and qualifies for FDIC joint coverage.</span>
+                </label>}
+                {trust > 0 && <label className="flex items-start gap-2 text-sm text-slate-800">
+                    <input className="mt-1 shrink-0" type="checkbox" checked={trustConfirmed} onChange={e => setTrustConfirmed(e.target.checked)} />
+                    <span>All trust deposits at this bank for these owners are included. Every deposit qualifies for the FDIC trust category and has the same owner or same equal-share owners. Every owner names the identical set of eligible beneficiaries, and that same set applies to every included deposit.</span>
+                </label>}
+            </fieldset>}
+            {!showCoverage && <div role="status" className="mt-4 rounded-xl border border-amber-200 bg-amber-50 p-3 text-sm text-amber-950">
+                <p><strong>Coverage not estimated.</strong> {!jointSupported && 'For mixed joint ownership, add each person’s shares across accounts before applying their limit. '}{!trustSupported && 'Trust deposits with different owners, shares or eligible beneficiaries need an owner-by-owner review. '}
+                    Confirm the assumptions only if they match your deposits. Otherwise use <a className="font-semibold underline" href="https://edie.fdic.gov">the FDIC’s EDIE estimator</a> or check with the FDIC.
+                </p>
+                <p className="mt-2">Total balances entered: <strong>{usd(total)}</strong>. That is not an amount insured.</p>
+            </div>}
+
+            {showCoverage && <>
+            <div className="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-3" aria-live="polite">
                 <div className="rounded-xl bg-slate-900 p-4 text-white"><p className="text-xs uppercase tracking-wider text-slate-300">Total at this bank</p><p className="text-2xl font-black">{usd(total)}</p></div>
                 <div className="rounded-xl bg-teal-700 p-4 text-white"><p className="text-xs uppercase tracking-wider text-teal-100">Estimated insured</p><p className="text-2xl font-black">{usd(insured)}</p></div>
                 <div className={`rounded-xl p-4 ${over > 0 ? 'bg-rose-600 text-white' : 'bg-emerald-100 text-emerald-900'}`}><p className={`text-xs uppercase tracking-wider ${over > 0 ? 'text-rose-100' : 'text-emerald-700'}`}>Above the limit</p><p className="text-2xl font-black">{usd(over)}</p></div>
@@ -97,7 +120,8 @@ export default function FdicCoverageCalculator() {
                     </li>
                 ))}
             </ul>
-            <p className="mt-4 text-xs text-slate-500">Estimate only. It assumes equal ownership shares, that each trust beneficiary is a living person or eligible charity with an equal interest, and that the bank’s records show each owner. The FDIC’s own <a className="text-teal-700 underline" href="https://edie.fdic.gov">EDIE estimator</a> handles more cases.</p>
+            </>}
+            <p className="mt-4 text-xs text-slate-600">Educational estimate, not a coverage determination. Ownership, trust eligibility and bank records matter. The <a className="text-teal-700 underline" href="https://edie.fdic.gov">FDIC’s EDIE estimator</a> handles more cases.</p>
         </div>
     );
 }
