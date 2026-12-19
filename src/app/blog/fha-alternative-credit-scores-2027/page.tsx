@@ -9,6 +9,7 @@ const url = 'https://usfinnexus.com/blog/fha-alternative-credit-scores-2027';
 const image = 'https://usfinnexus.com/images/fha-alternative-credit-scores-2027.webp';
 const faqs = [
   { question: 'When do FHA alternative credit scores start?', answer: 'Mortgagee Letter 2026-11 applies to FHA-insured Title II single-family mortgage case numbers assigned on or after January 1, 2027. A preapproval or application date by itself does not establish that the new policy applies; ask the lender about the FHA case-number assignment date.' },
+  { question: 'Can a lender request a new FHA case number after a December assignment?', answer: 'Yes. HUD says the lender may cancel the existing case and request a new number on or after January 1, 2027, to submit the new score models through the FHA TOTAL Scorecard. A January closing alone does not change the original assignment date. Ask the lender about appraisal usability, rate lock, costs and closing timing before changing the case.' },
   { question: 'Which credit score models will FHA accept in 2027?', answer: 'For covered loans, FHA permits Classic FICO, FICO Score 10T and VantageScore 4.0 as eligible model types. A lender may submit one or more model types, subject to FHA rules and the lender’s operational readiness.' },
   { question: 'Will a lender use my highest credit score?', answer: 'Not when multiple model types are submitted. The lender first selects a representative score within each model type, then the borrower-level score is the lowest of those selected model scores. For multiple borrowers, the transaction MDCS is the lowest borrower-level score among borrowers who have scores.' },
   { question: 'Did FHA lower its minimum credit-score thresholds?', answer: 'No. FHA says existing thresholds remain unchanged regardless of model type. An MDCS below 500 is ineligible; 500–579 is limited to 90% loan-to-value; and 580 or above is eligible for maximum FHA financing, subject to all other underwriting requirements.' },
@@ -20,18 +21,18 @@ export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-28', modifiedTime: '2026-12-06', siteName: 'USFinNexus', images: [{ url: image, width: 1200, height: 630, alt: 'First-time homebuyer and housing counselor comparing credit trends for an FHA mortgage' }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-28', modifiedTime: '2026-12-19', siteName: 'USFinNexus', images: [{ url: image, width: 1200, height: 630, alt: 'First-time homebuyer and housing counselor comparing credit trends for an FHA mortgage' }] },
   twitter: { card: 'summary_large_image', title, description, images: [image] },
 };
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-28" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" keywords={['FHA alternative credit scores 2027', 'FHA VantageScore 4.0 FICO 10T', 'FHA credit score requirements 2027', 'FHA minimum decision credit score', 'FHA case number January 2027']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-28" dateModified="2026-12-19" authorName="USFinNexus Editorial Team" keywords={['FHA alternative credit scores 2027', 'FHA VantageScore 4.0 FICO 10T', 'FHA credit score requirements 2027', 'FHA minimum decision credit score', 'FHA case number January 2027']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <main className="mx-auto max-w-4xl px-4 py-8">
       <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/fha-alternative-credit-scores-2027' }]} />
       <article className="prose prose-slate max-w-none">
-        <p className="text-sm font-semibold text-blue-700">Homebuying · Published and reviewed October 28, 2026 · USFinNexus Editorial Team</p>
+        <p className="text-sm font-semibold text-blue-700">Homebuying · Published October 28, 2026 · Updated December 19, 2026 · USFinNexus Editorial Team</p>
         <h1>{title}</h1>
         <p className="lead"><strong>Answer first:</strong> FHA will allow Classic FICO, FICO Score 10T and VantageScore 4.0 for covered Title II forward-mortgage case numbers assigned on or after January 1, 2027. The change expands acceptable scoring models; it does not guarantee that every lender will offer every model, select your highest score, approve the loan or reduce the rate. FHA&apos;s 500 and 580 decision thresholds remain unchanged.</p>
         <figure><img src="/images/fha-alternative-credit-scores-2027.webp" width="1200" height="630" alt="First-time homebuyer and housing counselor comparing credit trends for an FHA mortgage" className="h-auto w-full rounded-2xl" /><figcaption>Original editorial photograph. Charts are illustrative and contain no real credit scores, lender data or government and scoring-company branding.</figcaption></figure>
@@ -41,6 +42,12 @@ export default function Page() {
         <h2>The new FHA credit-score policy in plain English</h2>
         <p>On October 8, 2026, FHA published Mortgagee Letter 2026-11. It formalizes FICO Score 10T and VantageScore 4.0 alongside Classic FICO as acceptable credit-score model types. The rule applies to FHA-insured Title II single-family mortgage programs for case numbers assigned on or after January 1, 2027.</p>
         <p>That effective-date language matters. A buyer may begin shopping, apply or receive a preliminary preapproval before January while the FHA case number is assigned later. Another transaction may receive its number before January and remain under the earlier method. Ask the lender which case-number date controls rather than assuming the contract or closing date decides.</p>
+        <h3 id="december-fha-case-number">Already have a December FHA case number?</h3>
+        <ul>
+          <li><strong>December preapproval, no case number yet:</strong> If the lender first gets a case number on January 4, 2027, that assignment is inside the new scoring window. Ask which models the lender supports.</li>
+          <li><strong>Case assigned in December, closing in January:</strong> The January closing does not by itself change the assignment date. <a href="https://www.hud.gov/sites/default/files/Housing/documents/Alternate-Credit-Scores-Q-A.pdf#page=5">HUD’s implementation Q&amp;A, question 10</a>, says the lender can cancel the existing case in FHA Connection and request a new number on or after January 1, 2027, to submit the new models through the FHA TOTAL Scorecard.</li>
+        </ul>
+        <p>Before agreeing to a change, ask the lender to confirm what it would mean for your existing appraisal, rate lock, any fees, closing deadline and underwriting. Ask which <a href="https://www.hud.gov/news/hud-no-26-103">FHA loan limit</a> would apply for your county and unit count. A new case number is not an automatic conversion, a promise of appraisal reuse or a loan approval.</p>
         <p>Ask which FHA-approved score models the lender can submit for your case. If the lender supports only one model, ask which one; if it can submit more than one, confirm it will apply the same model types to every borrower. The policy applies to FHA Title II programs and is designed for forward mortgages processed through the TOTAL Mortgage Scorecard. FHA says HECM reverse mortgages do not rely on a credit score as an underwriting component. Streamline refinances and assumptions also have separate treatment under the handbook.</p>
 
         <h2>How FHA will calculate the score used for the transaction</h2>
