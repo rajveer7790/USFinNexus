@@ -148,7 +148,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     const calculators: MetadataRoute.Sitemap = Object.entries(CALC_PRIORITY).map(([route, priority]) => ({
         url: `${baseUrl}${route}`,
-        ...(['/calculators/mortgage-calculator', '/calculators/fha', '/calculators/new-york'].includes(route)
+        ...(route === '/calculators/new-york'
+            ? { lastModified: new Date('2026-12-18') }
+            : ['/calculators/mortgage-calculator', '/calculators/fha'].includes(route)
             ? { lastModified: new Date('2026-12-11') }
             : route === '/calculators/auto-loan'
             ? { lastModified: new Date('2026-12-15') }
