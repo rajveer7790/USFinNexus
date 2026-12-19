@@ -15,18 +15,18 @@ const faqs = [
   { question: 'Do catastrophic plans cover preventive care?', answer: 'Yes. Federal rules require specified preventive services without cost sharing, and catastrophic plans cover at least three primary-care visits before the deductible. Other covered care generally faces the high deductible first.' },
   { question: 'Can premium tax credits pay for a catastrophic plan?', answer: 'No. Marketplace premium tax credits cannot be applied to catastrophic-plan premiums. A subsidized Bronze or Silver plan may therefore cost less and offer better cost sharing.' },
   { question: 'Are 2027 catastrophic plans HSA eligible?', answer: 'Plan design and federal HSA rules must both be satisfied. Do not assume eligibility from the word catastrophic; confirm the plan is labeled HSA-eligible and verify your other coverage does not disqualify contributions.' },
-  { question: 'When is 2027 Marketplace open enrollment?', answer: 'For HealthCare.gov, 2027 open enrollment runs November 1, 2026 through January 15, 2027. State-based Marketplaces may use different deadlines.' },
+  { question: 'When is 2027 Marketplace open enrollment?', answer: 'For HealthCare.gov, 2027 Open Enrollment runs through January 31, 2027. Enroll by December 22 for January 1 coverage. State-based Marketplaces may use different deadlines.' },
 ];
 
 export const metadata: Metadata = completeEditorialMetadata({
   title, description, alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-11-02', modifiedTime: '2026-11-02', siteName: 'USFinNexus', images: [{ url: image, width: 1200, height: 630, alt: 'Health-plan comparison materials, calculator and first-aid kit on a kitchen table' }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-11-02', modifiedTime: '2026-12-18', siteName: 'USFinNexus', images: [{ url: image, width: 1200, height: 630, alt: 'Health-plan comparison materials, calculator and first-aid kit on a kitchen table' }] },
   twitter: { card: 'summary_large_image', title, description, images: [image] },
 });
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-11-02" dateModified="2026-11-02" authorName="USFinNexus Editorial Team" keywords={['catastrophic health insurance 2027', 'catastrophic plan eligibility', 'affordability exemption 2027', 'Marketplace catastrophic plan', 'Bronze vs catastrophic plan']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-11-02" dateModified="2026-12-18" authorName="USFinNexus Editorial Team" keywords={['catastrophic health insurance 2027', 'catastrophic plan eligibility', 'affordability exemption 2027', 'Marketplace catastrophic plan', 'Bronze vs catastrophic plan']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <main className="mx-auto max-w-4xl px-4 py-8">
       <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/catastrophic-health-insurance-plans-2027' }]} />
@@ -36,7 +36,7 @@ export default function Page() {
         <p className="lead"><strong>Answer first:</strong> A 2027 catastrophic Marketplace plan can be purchased when it is available locally and the enrollee is <strong>under age 30</strong> or has an approved <strong>hardship or affordability exemption</strong>. HealthCare.gov lists the 2027 affordability test as more than <strong>8.5% of household income</strong> for the lowest-priced available coverage. The lower premium is not automatically the cheapest total choice: premium tax credits cannot be used on catastrophic plans, and the deductible is intentionally high.</p>
         <figure><img src="/images/catastrophic-health-insurance-plans-2027.webp" width="1200" height="630" alt="Health-plan comparison materials, calculator and first-aid kit on a kitchen table" className="h-auto w-full rounded-2xl" /><figcaption>Original USFinNexus editorial image showing a household health-plan comparison.</figcaption></figure>
 
-        <aside className="not-prose my-8 rounded-2xl border border-blue-200 bg-blue-50 p-5 text-sm leading-6 text-blue-950"><strong>Enrollment window:</strong> HealthCare.gov open enrollment for 2027 runs November 1, 2026 through January 15, 2027. State Marketplace deadlines can differ. An exemption application can add processing time, so do not wait until the final day.</aside>
+        <aside className="not-prose my-8 rounded-2xl border border-blue-200 bg-blue-50 p-5 text-sm leading-6 text-blue-950"><strong>Enrollment window:</strong> HealthCare.gov Open Enrollment runs through January 31, 2027. See the <Link href="/blog/aca-open-enrollment-2027">2027 Marketplace enrollment deadlines</Link> if you need January 1 coverage. State Marketplace deadlines can differ. An exemption application can add processing time, so do not wait until the final day.</aside>
 
         <h2>What a catastrophic plan covers</h2>
         <p>Catastrophic plans are Affordable Care Act qualified health plans designed around a low-premium, high-deductible structure. They still cover the ACA&apos;s essential health benefits and cannot exclude a person for a pre-existing condition. Federal rules also require preventive services without cost sharing and at least three primary-care visits before the deductible is met.</p>

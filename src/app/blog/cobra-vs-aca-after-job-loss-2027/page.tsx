@@ -20,13 +20,13 @@ export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-31', modifiedTime: '2026-10-31', siteName: 'USFinNexus', images: [{ url: image, width: 1200, height: 630, alt: 'Couple comparing COBRA and ACA health coverage costs after a job loss' }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-31', modifiedTime: '2026-12-18', siteName: 'USFinNexus', images: [{ url: image, width: 1200, height: 630, alt: 'Couple comparing COBRA and ACA health coverage costs after a job loss' }] },
   twitter: { card: 'summary_large_image', title, description, images: [image] },
 };
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-31" dateModified="2026-10-31" authorName="USFinNexus Editorial Team" keywords={['COBRA vs ACA after job loss', 'COBRA vs Marketplace 2027', 'health insurance after job loss', 'COBRA 60 day deadline', 'ACA special enrollment period']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-31" dateModified="2026-12-18" authorName="USFinNexus Editorial Team" keywords={['COBRA vs ACA after job loss', 'COBRA vs Marketplace 2027', 'health insurance after job loss', 'COBRA 60 day deadline', 'ACA special enrollment period']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <main className="mx-auto max-w-4xl px-4 py-8">
       <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/cobra-vs-aca-after-job-loss-2027' }]} />
@@ -64,7 +64,7 @@ export default function Page() {
         <p>The Marketplace application evaluates potential premium tax credits and cost-sharing reductions using household, tax and income information. After job loss, use a reasonable estimate of full-year household income, including income earned earlier in the year and expected income for the remaining months. Update the application if the estimate changes. Advance credits are reconciled on the federal tax return.</p>
 
         <h2>2027 Open Enrollment creates another path</h2>
-        <p>For states using HealthCare.gov, 2027 Open Enrollment runs from November 1, 2026 through January 15, 2027. The federal deadline for coverage beginning January 1 is December 15, 2026. State-based Marketplaces may use different dates. Our <Link href="/blog/aca-open-enrollment-2027">ACA Open Enrollment 2027 guide</Link> covers that annual timeline and application checklist.</p>
+        <p>For states using HealthCare.gov, 2027 Open Enrollment runs through January 31, 2027. Enroll by December 22, 2026 for January 1 coverage. State-based Marketplaces may use different dates. Our <Link href="/blog/aca-open-enrollment-2027">ACA Open Enrollment 2027 guide</Link> covers that annual timeline and application checklist.</p>
         <p>Open Enrollment matters because voluntarily ending COBRA does not normally create a Special Enrollment Period. If annual Open Enrollment is available, however, you can select a Marketplace plan under that separate enrollment right. Coordinate the end of COBRA and start of the new plan to avoid a gap or overlapping premiums.</p>
 
         <h2>Can you switch from COBRA to Marketplace coverage later?</h2>

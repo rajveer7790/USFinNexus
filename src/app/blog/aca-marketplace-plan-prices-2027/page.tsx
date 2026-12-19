@@ -12,7 +12,7 @@ const image = 'https://usfinnexus.com/images/aca-marketplace-plan-prices-2027.we
 const faqs = [
   { question: 'How much will a 2027 Marketplace plan cost?', answer: 'There is no single national price. Your premium depends on location, age, household members, tobacco rating where permitted, plan choice and any premium tax credit. HealthCare.gov shows estimated prices after basic information and exact prices after the full application.' },
   { question: 'Will everyone on HealthCare.gov find a plan for $50 or less?', answer: 'No. CMS says more than 75% of HealthCare.gov consumers will have access to premiums at or below $50 in 2027. That is an access statistic, not a guarantee for every household, and it reflects applicable savings for eligible consumers.' },
-  { question: 'When is 2027 Marketplace Open Enrollment?', answer: 'For HealthCare.gov, Open Enrollment begins November 1, 2026 and runs through January 15, 2027. Enroll or renew by December 15 for coverage intended to start January 1. State-based Marketplace dates can differ.' },
+  { question: 'When is 2027 Marketplace Open Enrollment?', answer: 'For HealthCare.gov, Open Enrollment runs through January 31, 2027. Enroll by December 22 for January 1 coverage. State-based Marketplace dates can differ.' },
   { question: 'Should I automatically choose the plan with the lowest premium?', answer: 'No. Compare the net premium, deductible, copays, coinsurance, out-of-pocket maximum, provider network and prescription formulary. A higher-premium plan can cost less overall when regular treatment or expensive prescriptions are expected.' },
   { question: 'Are all 2027 Marketplace plans HSA eligible?', answer: 'No. CMS says every HealthCare.gov consumer has access to HSA-eligible choices, including Bronze and Catastrophic Marketplace plans. Individual contribution eligibility has separate IRS rules. Confirm the exact plan and your other coverage before contributing.' },
   { question: 'Can my final premium differ from the preview price?', answer: 'Yes. The preview uses limited information and estimated savings. The application asks for more details about household, income and coverage offers. The official eligibility determination and selected plan produce the price you should use.' },
@@ -22,23 +22,23 @@ export const metadata: Metadata = completeEditorialMetadata({
   title,
   description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-11-01', modifiedTime: '2026-12-12', siteName: 'USFinNexus', images: [{ url: image, width: 1200, height: 630, alt: 'Couple comparing 2027 Marketplace health plan premiums and household costs' }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-11-01', modifiedTime: '2026-12-18', siteName: 'USFinNexus', images: [{ url: image, width: 1200, height: 630, alt: 'Couple comparing 2027 Marketplace health plan premiums and household costs' }] },
   twitter: { card: 'summary_large_image', title, description, images: [image] },
 });
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-11-01" dateModified="2026-12-12" authorName="USFinNexus Editorial Team" keywords={['2027 ACA Marketplace plan prices', 'HealthCare.gov premiums 2027', '2027 health insurance cost', 'Marketplace subsidy 2027', 'ACA plans 2027']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-11-01" dateModified="2026-12-18" authorName="USFinNexus Editorial Team" keywords={['2027 ACA Marketplace plan prices', 'HealthCare.gov premiums 2027', '2027 health insurance cost', 'Marketplace subsidy 2027', 'ACA plans 2027']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <main className="mx-auto max-w-4xl px-4 py-8">
       <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/aca-marketplace-plan-prices-2027' }]} />
       <article className="prose prose-slate max-w-none">
-        <p className="text-sm font-semibold text-blue-700">Health insurance · Updated December 12, 2026 · USFinNexus Editorial Team</p>
+        <p className="text-sm font-semibold text-blue-700">Health insurance · Updated December 18, 2026 · USFinNexus Editorial Team</p>
         <h1>{title}</h1>
         <p className="lead"><strong>Answer first:</strong> HealthCare.gov consumers can now compare 2027 plans, but there is no universal “ACA price.” CMS says more than 75% of HealthCare.gov shoppers will have access to a premium at or below $50 after applicable savings, while the average consumer will see about 100 plans from five to six insurers. Your real cost still depends on ZIP code, age, household, income, tax-credit eligibility, deductible, network and prescriptions.</p>
         <figure><img src="/images/aca-marketplace-plan-prices-2027.webp" width="1200" height="630" alt="Couple comparing 2027 Marketplace health plan premiums and household costs" className="h-auto w-full rounded-2xl" /><figcaption>Original editorial image. Plan summaries are unbranded and contain no personal information.</figcaption></figure>
 
-        <aside className="not-prose my-8 rounded-2xl border border-blue-200 bg-blue-50 p-5 text-sm leading-6 text-blue-950"><strong>Enrollment window:</strong> HealthCare.gov Open Enrollment runs November 1, 2026 through January 15, 2027. Select or renew by December 15 for coverage intended to begin January 1. State-based Marketplaces may use different dates.</aside>
+        <aside className="not-prose my-8 rounded-2xl border border-blue-200 bg-blue-50 p-5 text-sm leading-6 text-blue-950"><strong>Enrollment window:</strong> HealthCare.gov Open Enrollment runs through January 31, 2027. Select or renew by December 22 for January 1 coverage. See the <Link href="/blog/aca-open-enrollment-2027">2027 Marketplace enrollment deadlines</Link> and verify dates with your state Marketplace if it runs its own exchange.</aside>
 
         <h2>What CMS says about 2027 plan access</h2>
         <p>CMS published its Plan Year 2027 Marketplace Plans and Prices fact sheet on October 30. The national figures describe availability across HealthCare.gov, not a promise about a particular county or household. The agency reports:</p>

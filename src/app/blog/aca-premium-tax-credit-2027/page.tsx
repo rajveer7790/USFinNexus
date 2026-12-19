@@ -19,21 +19,21 @@ const faqs = [
   { question: 'How is the 2027 premium tax credit calculated?', answer: 'In simplified terms, the credit compares the benchmark second-lowest-cost Silver-plan premium with an expected household contribution based on income as a percentage of poverty. The applicable percentage ranges from 2.15% to 10.22% in 2027, subject to eligibility and monthly coverage rules.' },
   { question: 'What is the employer coverage affordability percentage for 2027?', answer: 'The 2027 required-contribution percentage is 10.22% of household income. Employee affordability generally uses the employee cost of self-only coverage; affordability for offered family members is tested using the family premium amount.' },
   { question: 'What happens if I receive too much advance premium tax credit in 2027?', answer: 'Advance credit is reconciled with the final credit on Form 8962. For tax years after 2025 there is no income-based repayment cap, so the full excess generally reduces a refund or increases the balance due.' },
-  { question: 'When is 2027 Marketplace Open Enrollment?', answer: 'On HealthCare.gov, open enrollment runs from November 1, 2026 through January 15, 2027. Enroll or change plans by December 15 for coverage starting January 1; later state-exchange deadlines can differ.' },
+  { question: 'When is 2027 Marketplace Open Enrollment?', answer: 'On HealthCare.gov, Open Enrollment runs through January 31, 2027. Enroll or change plans by December 22 for coverage starting January 1. State-based Marketplace deadlines can differ.' },
 ];
 
 export const metadata: Metadata = completeEditorialMetadata({
   title,
   description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', locale: 'en_US', title, description, url, siteName: 'USFinNexus', publishedTime: date, modifiedTime: '2026-12-06', images: [{ url: image, width: 1200, height: 630, alt }] },
+  openGraph: { type: 'article', locale: 'en_US', title, description, url, siteName: 'USFinNexus', publishedTime: date, modifiedTime: '2026-12-18', images: [{ url: image, width: 1200, height: 630, alt }] },
   twitter: { card: 'summary_large_image', title, description, images: [{ url: image, alt }] },
 });
 
 export default function AcaPremiumTaxCredit2027Page() {
   return (
     <>
-      <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-11-16" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" keywords={['ACA premium tax credit 2027', '2027 Marketplace subsidy income limits', '2027 federal poverty level health insurance', '2027 Marketplace tax credit eligibility']} />
+      <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-11-16" dateModified="2026-12-18" authorName="USFinNexus Editorial Team" keywords={['ACA premium tax credit 2027', '2027 Marketplace subsidy income limits', '2027 federal poverty level health insurance', '2027 Marketplace tax credit eligibility']} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((faq) => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) }) }} />
 
       <div className="max-w-4xl mx-auto py-7 sm:py-9">
@@ -105,7 +105,7 @@ export default function AcaPremiumTaxCredit2027Page() {
           <p>A family of four at $130,000 is below the $132,000 general 400% ceiling for the contiguous states and D.C. Income alone does not guarantee a credit. At 300%–400% FPL, the applicable percentage is 10.22%; if the benchmark premium is not greater than the expected household contribution, the calculated credit may be zero. Employer coverage or other minimum essential coverage can also make family members ineligible.</p>
 
           <h2 id="deadlines">2027 Marketplace enrollment dates</h2>
-          <p><a href="https://www.healthcare.gov/quick-guide/dates-and-deadlines/">HealthCare.gov</a> opened enrollment on November 1, 2026. Enroll or change plans by December 15 for coverage that starts January 1. Open enrollment ends January 15, 2027, and coverage selected from December 16 through January 15 generally starts February 1 after the first premium is paid. State-based Marketplaces can use different deadlines.</p>
+          <p>On HealthCare.gov, enroll by December 22 for January 1 coverage. After that cutoff, enroll by January 31, 2027 for February 1 coverage. Pay your first premium on time. See the <Link href="/blog/aca-open-enrollment-2027">2027 Marketplace enrollment deadlines</Link> for the federal cutoff times and check your state exchange’s own dates.</p>
           <p>Do not auto-renew without comparing the new benchmark plan, premium, deductible, network, prescriptions and estimated tax credit. Even with unchanged income, plan premiums and the second-lowest-cost Silver benchmark can change. Use the related <Link href="/blog/aca-marketplace-plan-prices-2027">2027 Marketplace plan-price comparison guide</Link> and <Link href="/blog/aca-open-enrollment-2027">open-enrollment checklist</Link>.</p>
 
           <h2 id="checklist">2027 premium tax credit checklist</h2>
