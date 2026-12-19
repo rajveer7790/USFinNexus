@@ -19,7 +19,7 @@ export const metadata: Metadata = completeEditorialMetadata({
   description,
   authors: [{ name: 'USFinNexus Editorial Team', url: 'https://usfinnexus.com/about' }],
   alternates: { canonical: url },
-  openGraph: { type: 'article', url, title, description, siteName: 'USFinNexus', publishedTime: '2026-12-15', modifiedTime: '2026-12-15', images: [{ url: `https://usfinnexus.com${image}`, width: 1200, height: 630, alt }] },
+  openGraph: { type: 'article', url, title, description, siteName: 'USFinNexus', publishedTime: '2026-12-15', modifiedTime: '2026-12-19', images: [{ url: `https://usfinnexus.com${image}`, width: 1200, height: 630, alt }] },
   twitter: { card: 'summary_large_image', title, description, images: [`https://usfinnexus.com${image}`] },
 });
 
@@ -27,7 +27,7 @@ const faqs: [string, string][] = [
   ['How much is US household net worth in 2026?', 'The Federal Reserve’s Financial Accounts (Z.1) put the net worth of households and nonprofit organizations at $196.3 trillion at the end of September 2026. That was $1.3 trillion lower than at the end of June, but about $15.6 trillion higher than a year earlier. A separate households-only series on FRED, which leaves out nonprofits, shows about $186.0 trillion.'],
   ['Why did household net worth fall in the third quarter of 2026?', 'The Fed said the drop reflected lower values of directly and indirectly held stocks and debt securities. Stock holdings fell by about $1.0 trillion and bond holdings by about $0.4 trillion, while deposits and real estate were little changed and liabilities rose by about $0.2 trillion.'],
   ['Does a fall in national net worth mean my own wealth fell?', 'Not necessarily. The Z.1 figure is a national total. The Fed notes that stocks are concentrated among higher-income households, so price swings do not hit every family the same way. A renter with savings in an insured bank account and no investments would see little direct change from a quarter like this one.'],
-  ['When is the next Fed household net worth report?', 'The Fed says Financial Accounts data for the fourth quarter of 2026 will be published on Thursday, March 11, 2027, at 12:00 noon. Its Distributional Financial Accounts, which split wealth by income and wealth groups, are due to be updated on Friday, December 18, 2026.'],
+  ['When is the next Fed household net worth report?', 'The Fed says Financial Accounts data for the fourth quarter of 2026 will be published on Thursday, March 11, 2027, at 12:00 noon. Its Distributional Financial Accounts, which split wealth by income and wealth groups, were updated on December 18, 2026.'],
 ];
 
 // Federal Reserve, Financial Accounts of the United States (Z.1), December 10, 2026.
@@ -91,7 +91,7 @@ export default function Page() {
       description={description}
       path={path}
       published="2026-12-15"
-      modified="2026-12-15"
+      modified="2026-12-19"
       image={image}
       alt={alt}
       answer={<>US <strong>household net worth fell by $1.3 trillion to $196.3 trillion</strong> in the third quarter of 2026, according to the Federal Reserve&apos;s <strong>Financial Accounts (Z.1)</strong> released December 10. The drop came mainly from <strong>lower stock values (about $1.0 trillion)</strong> and lower bond values, while deposits and real estate were little changed. Household debt grew at a 3.9% annual rate, slower than the 4.8% pace in the second quarter. Net worth is still about $15.6 trillion higher than a year earlier.</>}
@@ -134,7 +134,7 @@ export default function Page() {
       <h2>Does the drop affect every household the same way?</h2>
       <p>No. The Fed points out that stocks are concentrated among higher-income households, so not all families feel changes in asset prices equally. Homeowners have most of their wealth in their house, renters often hold mostly deposits, and many younger workers hold stocks only through a 401(k). For example, consider a retirement account with $100,000 in stock funds: the 1.3% fall in the total value of household stock holdings between June and September would equal about $1,320 on that balance. Your own result depends on what you hold and when you bought it.</p>
       <p>A national total divided by the number of homes also says little about a typical family. The Fed&apos;s <a href={scfPdf}>2025 Survey of Consumer Finances</a> put <strong>median family net worth</strong> at $215,900, while the mean was $1,241,500, because a small group of very wealthy families pulls the average up. Our <Link href="/blog/fed-survey-consumer-finances-2025-late-payments">Survey of Consumer Finances guide</Link> covers those results.</p>
-      <p>The Fed plans to update its <strong>Distributional Financial Accounts</strong>, which split wealth by income and wealth group, on December 18, 2026. Those figures will show which groups lost the most in the quarter. This article reports past data only and does not predict where markets or home prices go next.</p>
+      <p>The Fed updated its <strong>Distributional Financial Accounts</strong>, which split wealth by income and wealth group, on December 18, 2026. They put the top 1% at 29.0% of household wealth and show the bottom half gaining slightly in the quarter; our guide to the <Link href="/blog/top-1-percent-wealth-share-q3-2026-fed">top 1% share of US wealth in Q3 2026</Link> has the full breakdown. This article reports past data only and does not predict where markets or home prices go next.</p>
 
       <h2>What should your household check now?</h2>
       <ul>
