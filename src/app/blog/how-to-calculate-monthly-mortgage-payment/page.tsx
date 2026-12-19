@@ -10,10 +10,10 @@ import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = completeEditorialMetadata({
     title: 'Monthly Mortgage Payment Formula with Example',
-    description: 'Stop relying on black-box calculators. Learn the exact mathematical formula to calculate your monthly mortgage payment by hand, and see what the banks hide in PITI.',
+    description: 'Calculate monthly mortgage principal and interest by hand, add estimated taxes and insurance, and see how optional extra payments affect principal.',
     openGraph: {
         title: 'How to Calculate a Monthly Mortgage Payment (Step-by-Step)',
-        description: 'Stop relying on black-box calculators. Learn the exact mathematical formula to calculate your monthly mortgage payment by hand, and see what the banks hide in PITI.',
+        description: 'Calculate monthly mortgage principal and interest by hand, add estimated taxes and insurance, and see how optional extra payments affect principal.',
         url: 'https://usfinnexus.com/blog/how-to-calculate-monthly-mortgage-payment',
         type: 'article',
         siteName: 'USFinNexus',
@@ -30,7 +30,7 @@ export default function PostComponent() {
                 description="Learn the exact mathematical formula to calculate your monthly mortgage payment."
                 url="https://usfinnexus.com/blog/how-to-calculate-monthly-mortgage-payment"
                 datePublished="2026-05-26"
-                dateModified="2026-12-07"
+                dateModified="2026-12-19"
                 authorName="USFinNexus Editorial Team"
                 keywords={['mortgage formula', 'PITI', 'calculate mortgage by hand']}
             />
@@ -54,7 +54,7 @@ export default function PostComponent() {
                         <div className="flex items-center text-sm text-gray-600 gap-4">
                             <span className="font-semibold text-blue-700">By {USFinNexusEditorialTeam.name}</span>
                             <span>·</span>
-                            <span>Updated for 2026</span>
+                            <span>Updated <time dateTime="2026-12-19">December 19, 2026</time></span>
                             <span>·</span>
                             <span>9 min read</span>
                         </div>
@@ -92,7 +92,7 @@ export default function PostComponent() {
                     <ul className="space-y-4">
                         <li><strong>M = Monthly Payment:</strong> This is the final dollar amount you will pay every month for Principal and Interest.</li>
                         <li><strong>P = Principal Loan Amount:</strong> This is the total amount you are borrowing from the bank. (Purchase Price minus Down Payment).</li>
-                        <li><strong>i = Monthly Interest Rate:</strong> You must take your Annual Percentage Rate (APR) and divide it by 12, then convert it to a decimal.</li>
+                        <li><strong>i = Monthly Interest Rate:</strong> Divide the annual interest rate on the loan note by 12 and express it as a decimal. Do not use the <a href="https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-a-mortgage-interest-rate-and-an-apr-en-135/">fee-inclusive APR</a>.</li>
                         <li><strong>n = Number of Months:</strong> The total number of payments in the loan. (30 years × 12 = 360).</li>
                     </ul>
 
@@ -102,7 +102,7 @@ export default function PostComponent() {
                     </h2>
 
                     <p>
-                        Let's run the math on a very common scenario in 2026: You are buying a <strong>$500,000 house</strong>. You put <strong>20% down</strong> ($100,000). Your interest rate is <strong>6.5%</strong> on a <strong>30-year fixed</strong> loan.
+                        For an illustration, suppose you are buying a <strong>$500,000 house</strong>. You put <strong>20% down</strong> ($100,000). Your interest rate is <strong>6.5%</strong> on a <strong>30-year fixed</strong> loan.
                     </p>
 
                     <div className="bg-emerald-50 p-8 rounded-xl border border-emerald-200 my-8">
@@ -138,7 +138,7 @@ export default function PostComponent() {
                     </div>
 
                     <p>
-                        Congratulations. You just calculated the exact Principal & Interest payment a bank's underwriting software would generate. Your monthly payment to the bank to service the debt is <strong>$2,528</strong>.
+                        Under these assumptions, monthly principal and interest is about <strong>$2,528.27</strong>, before taxes and insurance. The budget example below rounds to the nearest dollar.
                     </p>
                     <p>
                         Do not use principal and interest alone to set your housing budget. Add estimated property taxes and insurance, then include applicable mortgage insurance, HOA dues and a maintenance reserve.
@@ -152,10 +152,10 @@ export default function PostComponent() {
                     </h2>
 
                     <p>
-                        The math formula only calculates <strong>P&I</strong> (Principal & Interest). But when you get a mortgage, the lender forces you to pay for <strong>PITI</strong> (Principal, Interest, Taxes, and Insurance).
+                        The formula calculates <strong>P&amp;I</strong> (principal and interest). <strong>PITI</strong> adds property taxes and homeowners insurance to show more of your monthly housing cost.
                     </p>
                     <p>
-                        The bank does not trust you to pay your property taxes and homeowners insurance once a year. If you default on your taxes, the county seizes the house, and the bank loses its collateral. Therefore, the bank takes your annual tax and insurance bills, divides them by 12, and forcibly adds them to your monthly payment. They hold this money in an <Link href="/blog/how-does-mortgage-escrow-work" className="text-blue-600 underline">Escrow Account</Link>.
+                        If your loan has an <Link href="/blog/how-does-mortgage-escrow-work" className="text-blue-600 underline">escrow account</Link>, the mortgage servicer collects amounts for taxes and insurance with your payment and pays those bills when due. Without escrow, you generally pay them separately. See <a href="https://www.consumerfinance.gov/ask-cfpb/what-is-piti-en-152/">the CFPB&rsquo;s PITI explanation</a>.
                     </p>
 
                     <h3 className="text-2xl font-bold mt-8 mb-4">How Do You Add Escrow to the Equation?</h3>
@@ -225,11 +225,11 @@ export default function PostComponent() {
                 <CalculatorFAQ title="Frequently asked questions" faqs={[
                     {
                         "question": "What is the formula to calculate a mortgage payment?",
-                        "answer": "The formula for Principal and Interest is: M = P [ i(1 + i)^n ] / [ (1 + i)^n – 1]. M is the monthly payment, P is the principal loan amount, i is your monthly interest rate, and n is the number of months."
+                        "answer": "The formula for Principal and Interest is: M = P [ i(1 + i)^n ] / [ (1 + i)^n – 1]. M is the monthly payment, P is the principal loan amount, i is the annual note rate expressed as a decimal and divided by 12 (not APR), and n is the number of months."
                     },
                     {
                         "question": "What is included in a full mortgage payment?",
-                        "answer": "A full mortgage payment is known as PITI: Principal, Interest, Taxes, and Insurance. While the mathematical formula only calculates Principal and Interest, your lender will also add Property Taxes, Homeowners Insurance, and potentially PMI and HOA dues."
+                        "answer": "PITI means principal, interest, property taxes and homeowners insurance. Your mortgage bill can include escrow and applicable mortgage insurance. Without escrow, you generally pay taxes and insurance separately. Budget for any HOA dues, which are usually billed separately."
                     },
                     {
                         "question": "Why is my mortgage payment so high at the beginning?",
@@ -255,15 +255,15 @@ export default function PostComponent() {
                         For many conventional mortgages, <a href="https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/">CFPB explains</a> that you can request cancellation at 80% of original value when conditions are met, and automatic termination generally occurs on the scheduled date the balance reaches 78% of original value if you are current. If asking based on a higher current value, ask the servicer about the investor’s separate rules and valuation requirements.
                     </p>
 
-                    <h3 className="text-2xl font-bold mt-8 mb-4 text-slate-800">How Does Bi-Weekly Payment Optimization Work?</h3>
+                    <h3 id="biweekly-extra-principal" className="text-2xl font-bold mt-8 mb-4 text-slate-800">How do biweekly and extra principal payments differ?</h3>
                     <p className="text-slate-700 mb-4">
-                        One of the most effective, yet legally simple ways to slash the total interest you pay is switching from a monthly payment schedule to a bi-weekly payment schedule. Instead of making one full payment on the 1st of the month, you pay exactly half of your monthly payment every two weeks.
+                        Keep paying the required mortgage bill by its due date unless your servicer confirms a different arrangement. Twenty-six half-payments add up to thirteen full payments on paper, but a servicer may credit, return or hold partial payments. Ask what amount will be drafted, when it will be credited, how extra funds are applied and whether fees or prepayment restrictions apply. See the <a href="https://www.consumerfinance.gov/ask-cfpb/my-mortgage-servicer-refuses-to-accept-my-payment-what-can-i-do-en-221/">CFPB&rsquo;s guidance on partial payments</a>.
                     </p>
                     <p className="text-slate-700 mb-4">
-                        Because there are 52 weeks in a year, making a payment every two weeks results in 26 half-payments, which mathematically equates to <strong>13 full monthly payments per year</strong>. By effortlessly making one "extra" payment directly toward the principal balance annually, you can shave approximately 4 to 5 years off a standard 30-year fixed mortgage, saving tens of thousands of dollars in interest.
+                        To model roughly one extra <strong>principal-and-interest payment</strong> per year, divide monthly P&amp;I by 12, not the bill that includes escrow. Using the rounded example above, $2,528 ÷ 12 is about <strong>$210.67 extra each month</strong>, not $275.25 ($3,303 ÷ 12). Keep the normal $3,303 bill in the budget. If permitted, designate the extra amount for principal and check that your statement shows it was applied as requested.
                     </p>
                     <p className="text-slate-700 mb-4">
-                        <em>Warning:</em> Do not pay a third-party company to set up bi-weekly payments. Many banks charge setup fees for this service. You can achieve the exact same mathematical result for free by simply taking your total monthly payment, dividing it by 12, and adding that amount as an "additional principal payment" every single month.
+                        Equal extra dollars over a year do not guarantee equal savings: posting dates matter. The <Link href="/calculators/biweekly-mortgage">biweekly mortgage calculator</Link> estimates the monthly extra-principal approach. It does not simulate your servicer’s 14-day posting schedule.
                     </p>
 
                     <h3 className="text-2xl font-bold mt-8 mb-4 text-slate-800">How Do You Understand the Amortization Curve?</h3>
@@ -274,7 +274,7 @@ export default function PostComponent() {
                         Mortgage interest is front-loaded. In the first year of a 30-year loan at 6.5%, nearly <strong>85% of your monthly payment</strong> goes directly to interest. You are essentially renting the money from the bank. It takes over a decade of payments before the amortization curve finally "crosses over" and the majority of your monthly payment begins aggressively paying down the principal balance.
                     </p>
                     <p className="text-slate-700 mb-4">
-                        This is why making extra principal payments in the first 5 years of the loan is drastically more impactful than making extra payments in year 25. Every dollar of extra principal paid in year 1 permanently erases 29 years of future interest charges on that specific dollar.
+                        This is why making extra principal payments in the first 5 years of the loan is drastically more impactful than making extra payments in year 25. The savings depend on your rate, remaining balance, and when the servicer applies the extra principal.
                     </p>
 
                     <h3 className="text-2xl font-bold mt-8 mb-4 text-slate-800">What Are Escrow Shortages and Payment Shocks?</h3>
