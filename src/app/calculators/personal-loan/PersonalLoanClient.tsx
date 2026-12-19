@@ -2,7 +2,7 @@
 
 import { useState, useMemo } from 'react';
 import { formatCurrency } from '@/lib/formulas';
-import { estimatePersonalLoanApr, parsePersonalLoanNumber, personalLoanAnnuityFactor } from '@/lib/personal-loan';
+import { estimatePersonalLoanApr, parsePersonalLoanNumber, personalLoanScheduledCosts } from '@/lib/personal-loan';
 import DisclaimerBanner from '@/components/DisclaimerBanner';
 import { exportGenericCSV } from '@/lib/csvExporter';
 import { Table2 } from 'lucide-react';
@@ -18,10 +18,8 @@ export default function PersonalLoanClient() {
     const rate = parsedRate ?? 0;
     const originationFee = parsedFee ?? 0;
     const valid = Number.isFinite(principal) && principal > 0 && parsedRate !== null && parsedFee !== null;
-    const netProceeds = principal * (1 - originationFee / 100);
-    const monthlyPayment = valid ? principal / personalLoanAnnuityFactor(rate / 1200, termMonths) : 0;
-    const totalCost = monthlyPayment * termMonths;
-    const totalInterest = Math.max(0, totalCost - principal);
+    const { fee, netProceeds, monthlyPayment, totalRepaid, totalInterest, costAboveCash } =
+        personalLoanScheduledCosts(valid ? principal : 0, rate, termMonths, originationFee);
     const estimatedApr = valid ? estimatePersonalLoanApr(monthlyPayment, rate, termMonths, netProceeds, originationFee) : null;
 
     const amortization = useMemo(() => {
@@ -58,7 +56,7 @@ export default function PersonalLoanClient() {
             <div className="mb-8">
                 <h1 className="text-2xl sm:text-3xl md:text-5xl font-black text-navy-900 mb-4">Personal Loan Calculator: Monthly Payment, Fees, APR &amp; Extra Payments</h1>
                 <p className="text-gray-600 max-w-2xl font-medium text-lg">
-                    Calculate monthly payments, total interest costs, and view your 2026 debt payoff schedule for personal loans, credit cards, or consolidation.
+                    Estimate your fixed-rate personal loan payment, see how much cash you receive after a fee, and check what extra payments could save.
                 </p>
             </div>
 
@@ -116,12 +114,12 @@ export default function PersonalLoanClient() {
                             <span>Interest Cost</span>
                         </div>
                         <div className="h-4 rounded-full overflow-hidden flex">
-                            <div className="h-full" style={{ width: `${(principal / totalCost) * 100}%`, background: '#0A2540' }} />
-                            <div className="h-full" style={{ width: `${(totalInterest / totalCost) * 100}%`, background: '#00C853' }} />
+                            <div className="h-full" style={{ width: `${(principal / totalRepaid) * 100}%`, background: '#0A2540' }} />
+                            <div className="h-full" style={{ width: `${(totalInterest / totalRepaid) * 100}%`, background: '#00C853' }} />
                         </div>
                         <div className="flex justify-between text-xs mt-1">
-                            <span style={{ color: '#0A2540' }} className="font-bold">{((principal / totalCost) * 100).toFixed(0)}%</span>
-                            <span style={{ color: '#00C853' }} className="font-bold">{((totalInterest / totalCost) * 100).toFixed(0)}%</span>
+                            <span style={{ color: '#0A2540' }} className="font-bold">{((principal / totalRepaid) * 100).toFixed(0)}%</span>
+                            <span style={{ color: '#00C853' }} className="font-bold">{((totalInterest / totalRepaid) * 100).toFixed(0)}%</span>
                         </div>
                     </div>}
                 </div>
@@ -129,13 +127,13 @@ export default function PersonalLoanClient() {
                 <div className="lg:col-span-3 space-y-5 lg:self-start">
                     {valid ? <div className="card p-6 animate-slide-up">
                         <div className="text-center mb-6">
-                            <p className="text-xs font-bold uppercase tracking-widest mb-1 text-gray-500">Monthly Payment</p>
-                            <div className="payment-amount">{formatCurrency(monthlyPayment)}</div>
+                            <p className="text-xs font-bold uppercase tracking-widest mb-1 text-gray-500">Scheduled monthly payment</p>
+                            <div className="payment-amount">{formatCurrency(monthlyPayment, 2)}</div>
                         </div>
                         <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-5">
                             {[
-                                ['Total Interest', formatCurrency(totalInterest), 'text-red-500'],
-                                ['Total Cost', formatCurrency(totalCost), ''],
+                                ['Total interest', formatCurrency(totalInterest, 2), 'text-red-500'],
+                                ['Total repaid', formatCurrency(totalRepaid, 2), ''],
                                 ['Loan Term', `${termMonths} months`, ''],
                             ].map(([l, v, cls]) => (
                                 <div key={String(l)} className="p-3 rounded-xl text-center" style={{ background: 'var(--color-bg-secondary)' }}>
@@ -143,6 +141,13 @@ export default function PersonalLoanClient() {
                                     <p className={`text-sm font-bold ${cls}`}>{v}</p>
                                 </div>
                             ))}
+                        </div>
+                        <div className="mb-5 rounded-xl p-4 text-sm" style={{ background: 'var(--color-bg-secondary)' }}>
+                            <p>Cash received: <strong>{formatCurrency(netProceeds, 2)}</strong></p>
+                            <p>Cost above cash received: <strong>{formatCurrency(costAboveCash, 2)}</strong></p>
+                            <p className="mt-1 text-xs" style={{ color: 'var(--color-text-muted)' }}>
+                                Scheduled interest plus the {formatCurrency(fee, 2)} fee withheld upfront. The results and schedule here exclude optional extra payments.
+                            </p>
                         </div>
                         <button onClick={() => exportGenericCSV(['Month', 'Payment', 'Principal', 'Interest', 'Balance'], amortization.map(r => [r.month, r.payment.toFixed(2), r.principal.toFixed(2), r.interest.toFixed(2), r.balance.toFixed(2)]), 'USFinNexus-PersonalLoan.csv')} className="btn-outline w-full mb-4">
                             <Table2 size={16} /> Download Payoff Schedule (CSV)

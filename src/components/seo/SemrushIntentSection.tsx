@@ -184,7 +184,7 @@ const intentPages = {
     ],
     scenarios: ['Compare 36-, 48- and 60-month loan terms.', 'Model the proceeds after an origination fee.', 'Compare a personal loan with existing credit-card debt.'],
     links: [
-      { href: '/calculators/comparison', label: 'compare loan offers' },
+      { href: '/blog/personal-loan-apr-origination-fees-2026#compare-equal-cash', label: 'compare personal loan offers with the same cash received' },
       { href: '/calculators/debt-payoff', label: 'build a debt-payoff plan' },
       { href: '/calculators/credit-card', label: 'estimate credit-card payoff' },
     ],

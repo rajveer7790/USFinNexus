@@ -15,11 +15,11 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: 'Personal Loan Calculator: Payment, Estimated APR & Extra Payments',
+    title: 'Personal Loan Calculator: Payment, Fees & Estimated APR',
     description: 'Free personal loan calculator: monthly payment, total interest, origination fee and estimated APR, extra payments, and how much you can borrow for your budget.',
     openGraph: {
         type: 'website',
-        title: 'Personal Loan Calculator: Payment, Estimated APR & Extra Payments',
+        title: 'Personal Loan Calculator: Payment, Fees & Estimated APR',
         description: 'Free personal loan calculator: monthly payment, total interest, origination fee and estimated APR, extra payments, and how much you can borrow for your budget.',
         url: 'https://usfinnexus.com/calculators/personal-loan',
         images: [{ url: 'https://usfinnexus.com/images/og/personal-loan.webp', width: 1200, height: 630, alt: 'Personal Loan Calculator' }],
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     alternates: { canonical: 'https://usfinnexus.com/calculators/personal-loan' },
     twitter: {
         card: 'summary_large_image',
-        title: 'Personal Loan Calculator: Payment, Estimated APR & Extra Payments',
+        title: 'Personal Loan Calculator: Payment, Fees & Estimated APR',
         description: 'Free personal loan calculator: monthly payment, total interest, origination fee and estimated APR, extra payments, and how much you can borrow for your budget.',
         images: ['https://usfinnexus.com/images/og/personal-loan.webp'],
     },
@@ -75,7 +75,7 @@ export default function PersonalLoanPage() {
                 name="Personal Loan Calculator"
                 description="Calculate your monthly personal loan payment, total interest, origination fee and estimated APR."
                 url="https://usfinnexus.com/calculators/personal-loan"
-                dateModified="2026-12-16"
+                dateModified="2026-12-19"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/calculators' }, { name: 'Personal Loan Calculator', item: '/calculators/personal-loan' }]} />
             <PersonalLoanClient />

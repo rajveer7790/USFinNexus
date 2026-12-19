@@ -148,7 +148,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     const calculators: MetadataRoute.Sitemap = Object.entries(CALC_PRIORITY).map(([route, priority]) => ({
         url: `${baseUrl}${route}`,
-        ...(route === '/calculators/new-york'
+        ...(route === '/calculators/personal-loan'
+            ? { lastModified: new Date('2026-12-19') }
+            : route === '/calculators/new-york'
             ? { lastModified: new Date('2026-12-18') }
             : ['/calculators/mortgage-calculator', '/calculators/fha'].includes(route)
             ? { lastModified: new Date('2026-12-11') }
@@ -156,7 +158,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
             ? { lastModified: new Date('2026-12-15') }
             : route === '/calculators/dti'
             ? { lastModified: new Date('2026-12-14') }
-            : ['/calculators/debt-payoff', '/calculators/student-loan', '/calculators/personal-loan', '/calculators/points-buydown', '/calculators/affordability/by-salary', '/calculators/refinance', '/calculators/budget', '/calculators/pmi-removal'].includes(route) || /^\/calculators\/affordability\/salary-/.test(route)
+            : ['/calculators/debt-payoff', '/calculators/student-loan', '/calculators/points-buydown', '/calculators/affordability/by-salary', '/calculators/refinance', '/calculators/budget', '/calculators/pmi-removal'].includes(route) || /^\/calculators\/affordability\/salary-/.test(route)
             ? { lastModified: new Date('2026-12-06') }
             : route === '/calculators/va'
             ? { lastModified: new Date('2026-11-17') }

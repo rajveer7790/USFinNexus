@@ -24,3 +24,13 @@ export function estimatePersonalLoanApr(payment: number, annualNoteRate: number,
     }
     return (low + high) / 2 * 1200;
 }
+
+/** The withheld fee lowers proceeds; it is not another scheduled payment. */
+export function personalLoanScheduledCosts(principal: number, annualNoteRate: number, months: number, withheldFee: number) {
+    const fee = principal * (withheldFee / 100);
+    const netProceeds = principal - fee;
+    const monthlyPayment = principal / personalLoanAnnuityFactor(annualNoteRate / 1200, months);
+    const totalRepaid = monthlyPayment * months;
+    const totalInterest = Math.max(0, totalRepaid - principal);
+    return { fee, netProceeds, monthlyPayment, totalRepaid, totalInterest, costAboveCash: totalInterest + fee };
+}

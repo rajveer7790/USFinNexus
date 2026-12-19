@@ -27,10 +27,10 @@ export const metadata: Metadata = {
 };
 
 export default function Page() { return <>
-  <ArticleSchema title={title} description={description} url={url} datePublished="2026-10-13" dateModified="2026-10-13" authorName="USFinNexus Editorial Team" image={image} keywords={['personal loan APR', 'personal loan origination fee', 'APR vs interest rate', 'personal loan fees 2026', 'compare personal loan offers']} />
+  <ArticleSchema title={title} description={description} url={url} datePublished="2026-10-13" dateModified="2026-12-19" authorName="USFinNexus Editorial Team" image={image} keywords={['personal loan APR', 'personal loan origination fee', 'APR vs interest rate', 'personal loan fees 2026', 'compare personal loan offers']} />
   <main className="max-w-4xl mx-auto px-4 py-8"><Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/personal-loan-apr-origination-fees-2026' }]} />
     <article className="prose prose-slate max-w-none">
-      <p className="text-sm font-bold uppercase tracking-wider text-blue-700">Personal Loans · Reviewed October 13, 2026</p>
+      <p className="text-sm font-bold uppercase tracking-wider text-blue-700">Personal Loans · Updated December 19, 2026</p>
       <h1>{title}</h1>
       <p className="lead"><strong>Answer first:</strong> Do not select a personal loan from the advertised interest rate alone. Compare the APR, origination fee, cash you actually receive, monthly payment, repayment term and total scheduled payments. A loan with a lower stated rate can be more expensive when a large fee is deducted from the proceeds or the term is extended.</p>
       <div className="not-prose my-8 overflow-hidden rounded-2xl border border-slate-200 bg-slate-100"><img src="/images/personal-loan-apr-origination-fees-2026.webp" alt="Borrower comparing personal loan APR, fees and monthly payments" width="1200" height="630" className="h-auto w-full" /></div>
@@ -39,7 +39,7 @@ export default function Page() { return <>
       <h2>Interest rate vs. APR: the practical difference</h2>
       <p>The interest rate is the percentage used to calculate interest on the outstanding principal. The annual percentage rate, or APR, is a broader standardized measure of borrowing cost. The Consumer Financial Protection Bureau explains that APR combines the interest rate with additional lender charges such as origination costs.</p>
       <p>This distinction matters because online advertisements often emphasize the lowest possible interest rate. That rate may be available only to a small group of applicants, may exclude fees and may require a shorter term with a higher payment. The quote you receive after the lender evaluates credit, income and other factors is what matters.</p>
-      <p>Use our <Link href="/calculators/personal-loan">personal loan calculator</Link> to test principal, rate and term. If the lender deducts a fee, model the full note amount for the payment and separately record the smaller net proceeds that arrive in your account.</p>
+      <p>Use our <Link href="/calculators/personal-loan">personal loan calculator</Link> to enter the full note amount, the note rate, the term and any fee the lender withholds. The calculator shows both cash received and scheduled repayment.</p>
 
       <h2>How an origination fee changes the loan</h2>
       <p>An origination fee is a charge for making or processing the loan. CFPB guidance lists origination, documentation, credit insurance, disability insurance, non-filing insurance and late charges among fees that may appear on personal installment loans. Some products are optional, so do not assume every line is required.</p>
@@ -55,7 +55,17 @@ export default function Page() { return <>
       <p>Offer B has a smaller payment and lower scheduled payment total, but it delivers $1,000 less cash. Relative to the $19,000 received, the scheduled repayment exceeds proceeds by about $3,895.81. Offer A delivers the full $20,000 and costs about $3,232.37 above principal. This is why a borrower should not compare payment or rate in isolation.</p>
       <p>The official APR should incorporate applicable finance charges into a standardized annual measure. Still, compare the dollar outcome because APR can be hard to translate into a household budget.</p>
 
-      <p><strong>Compare equal cash received:</strong> If you need $10,000 and the lender withholds 5% from the note amount, a $10,000 loan delivers only $9,500. The same percentage would require about $10,526.32 of gross principal to net $10,000, assuming no other deductions. Compare the APR and total payments on comparable cash proceeds.</p>
+      <h2 id="compare-equal-cash" className="scroll-mt-24">Compare the same $20,000 in cash</h2>
+      <p>Ask both lenders for the same cash deposit and repayment term. With only a percentage fee withheld, divide the cash you need by one minus the fee rate. To receive $20,000 after a 5% fee, Offer B would need a note of about $21,052.63 ($20,000 ÷ 0.95), with about $1,052.63 withheld.</p>
+      <div className="not-prose overflow-x-auto my-6"><table className="min-w-full border-collapse text-sm">
+        <caption className="pb-2 text-left">Both offers deliver $20,000 and run for 36 months.</caption>
+        <thead><tr className="bg-slate-100"><th scope="col" className="border p-3 text-left">Offer</th><th scope="col" className="border p-3 text-left">Note amount</th><th scope="col" className="border p-3 text-left">Monthly payment</th><th scope="col" className="border p-3 text-left">Total repaid</th><th scope="col" className="border p-3 text-left">Cost above cash</th></tr></thead>
+        <tbody>
+          <tr><th scope="row" className="border p-3 text-left">A: 10%, no fee</th><td className="border p-3">$20,000.00</td><td className="border p-3">$645.34</td><td className="border p-3">$23,232.37</td><td className="border p-3">$3,232.37</td></tr>
+          <tr><th scope="row" className="border p-3 text-left">B: 9%, 5% withheld</th><td className="border p-3">$21,052.63</td><td className="border p-3">$669.47</td><td className="border p-3">$24,100.85</td><td className="border p-3">$4,100.85</td></tr>
+        </tbody>
+      </table></div>
+      <p><strong>At the same cash amount, the lower-rate offer costs $868.48 more using the rounded totals above.</strong> Cost above cash is total repaid minus cash received; do not add the withheld fee a second time. This assumes Offer B keeps its rate and fee percentage at the larger amount, with no other charges or early payments. Totals use unrounded installments; actual quotes and rounding can differ.</p>
       <h2>Seven numbers to copy from every offer</h2>
       <ol><li><strong>Loan amount:</strong> the principal on which payments are based.</li><li><strong>Net proceeds:</strong> cash delivered after deducted fees.</li><li><strong>Interest rate:</strong> the contractual rate used to calculate interest.</li><li><strong>APR:</strong> the standardized borrowing-cost measure including applicable fees.</li><li><strong>Monthly payment:</strong> the required installment, not an estimated minimum.</li><li><strong>Number of payments:</strong> a lower payment over more months can cost more overall.</li><li><strong>Total of payments:</strong> the scheduled dollar amount if every payment is made on time.</li></ol>
       <p>Put the offers side by side using identical assumptions. If one lender quotes 36 months and another quotes 60 months, request matching terms. Otherwise the longer loan may appear cheaper only because repayment is stretched out.</p>
