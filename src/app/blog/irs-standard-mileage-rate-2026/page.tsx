@@ -1,3 +1,4 @@
+import MileageEstimate2026 from './MileageEstimate2026';
 import type { Metadata } from 'next';
 import Image from '@/components/EditorialImage';
 import Link from 'next/link';
@@ -19,7 +20,7 @@ export const metadata: Metadata = {
         description: 'Use the correct first-half and second-half 2026 mileage rates, calculate a deduction and document every eligible trip.',
         url: URL,
         publishedTime: '2026-07-30',
-        modifiedTime: '2026-07-30',
+        modifiedTime: '2026-12-19',
         images: [{ url: IMAGE, width: 1200, height: 630, alt: 'Self-employed American business owner recording mileage in a parked car' }],
     },
     twitter: {
@@ -65,7 +66,7 @@ export default function IrsStandardMileageRate2026Page() {
                 description="A practical guide to the two 2026 IRS mileage-rate periods, eligible driving, recordkeeping and standard-versus-actual expense decisions."
                 url={URL}
                 datePublished="2026-07-30"
-                dateModified="2026-07-30"
+                dateModified="2026-12-19"
                 authorName="USFinNexus Editorial Team"
                 image={IMAGE}
                 keywords={[
@@ -99,7 +100,7 @@ export default function IrsStandardMileageRate2026Page() {
 
             <article>
                 <header className="mx-auto mb-8 max-w-4xl">
-                    <p className="text-sm font-black uppercase tracking-[0.2em] text-blue-700">Taxes • Updated July 30, 2026</p>
+                    <p className="text-sm font-black uppercase tracking-[0.2em] text-blue-700">Taxes • Updated December 19, 2026</p>
                     <h1 className="mt-3 text-4xl font-black tracking-tight text-slate-950 sm:text-5xl">
                         IRS Standard Mileage Rate 2026: Use the New July Rate Correctly
                     </h1>
@@ -146,7 +147,9 @@ export default function IrsStandardMileageRate2026Page() {
                     <h2>How to calculate a 2026 mileage deduction</h2>
                     <p>Split the log at midnight on June 30. Multiply eligible first-half miles by the first rate, multiply eligible second-half miles by the revised rate, then add the results. Do not average the two rates or apply 76 cents to trips that occurred before July.</p>
                     <p><strong>Example:</strong> A sole proprietor records 5,000 eligible business miles through June 30 and 7,000 from July 1 through December 31. The first portion is 5,000 × $0.725 = $3,625. The second is 7,000 × $0.76 = $5,320. The preliminary standard-mileage deduction is $8,945.</p>
-                    <p>That $8,945 is a deduction, not an $8,945 tax credit. It generally reduces business income before the applicable federal income and self-employment tax calculations. The actual tax effect depends on the complete return. Use the <Link href="/calculators/income-tax">Income Tax Calculator</Link> only as a planning estimate, not a substitute for the filed forms.</p>
+                    <MileageEstimate2026 />
+                    <p>With $120 in eligible parking and $85 in eligible tolls, the example totals <strong>$9,150</strong>. The <a href="https://www.irs.gov/instructions/i1040sc">2026 IRS Schedule C instructions</a> put the two mileage amounts plus qualifying parking and tolls on line 9. This is a business deduction, not a tax credit or refund.</p>
+                    <p>Do not add business-use vehicle loan interest or vehicle personal property tax to this subtotal. When deductible, the instructions report them separately on lines 16b and 23, respectively. Follow the line 9 instructions for vehicle-use information in Schedule C Part IV or Form 4562, as applicable. See <a href="https://www.irs.gov/taxtopics/tc510">IRS Topic 510</a> for eligibility.</p>
 
                     <h2>Who may use the business mileage rate?</h2>
                     <h3>Self-employed people and business owners</h3>
