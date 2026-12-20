@@ -31,17 +31,17 @@ export const metadata: Metadata = {
   title: "Saver's Match 2027: Income Limits and $1,000 Match",
   description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-22', modifiedTime: '2026-12-18', images: [{ url: image, width: 1200, height: 630, alt: "Couple reviewing retirement savings beside two equal stacks of coins representing the 2027 Saver's Match" }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-22', modifiedTime: '2026-12-20', images: [{ url: image, width: 1200, height: 630, alt: "Couple reviewing retirement savings beside two equal stacks of coins representing the 2027 Saver's Match" }] },
   twitter: { card: 'summary_large_image', title, description, images: [image] },
 };
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-22" dateModified="2026-12-18" authorName="USFinNexus Editorial Team" keywords={["Saver's Match 2027", "2027 retirement match", "Saver's Match income limits", "government retirement match"]} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-22" dateModified="2026-12-20" authorName="USFinNexus Editorial Team" keywords={["Saver's Match 2027", "2027 retirement match", "Saver's Match income limits", "government retirement match"]} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <main className="mx-auto max-w-4xl px-4 py-8"><Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/savers-match-2027-retirement-match' }]} />
       <article className="prose prose-slate max-w-none">
-        <p className="text-sm font-semibold text-blue-700">Retirement savings · Published October 22, 2026 · Updated December 4, 2026 · USFinNexus Editorial Team</p>
+        <p className="text-sm font-semibold text-blue-700">Retirement savings · Published October 22, 2026 · Updated December 20, 2026 · USFinNexus Editorial Team</p>
         <h1>{title}</h1>
         <p className="lead"><strong>Answer first:</strong> Starting with 2027 contributions, an eligible saver can receive a federal match of up to 50% of the first $2,000 saved—up to $1,000 per person. The percentage phases down as modified adjusted gross income rises. You claim it on the 2027 return filed in 2028, and the money generally goes into a designated retirement account rather than your checking account.</p>
         <figure><EditorialImage src="/images/savers-match-2027-retirement-match.webp" width={1200} height={630} priority alt="Couple reviewing retirement savings beside two equal stacks of coins representing the 2027 Saver's Match" className="h-auto w-full rounded-2xl" /><figcaption>Original AI-generated editorial photograph; no real taxpayer, account statement or financial company is shown.</figcaption></figure>
@@ -71,6 +71,9 @@ export default function Page() {
           <p className="mt-4 text-sm text-slate-700">Each bar is scaled to the $1,000 maximum. Examples assume the filer meets the eligibility rules and has no distributions reducing the contribution base.</p>
         </figure>
         <p>To work through a different filing status, subtract its full-rate income threshold from your estimated MAGI. If the result is positive, divide it by that status’s phaseout range, multiply by 50, and round the reduction down to a whole percentage point. Subtract the reduction from 50%, with a floor of zero. Then multiply the rate by your qualifying contribution base, capped at $2,000. See <a href="https://uscode.house.gov/us/usc/119-118/t26/s6433/">26 U.S.C. § 6433</a> for the statutory calculation.</p>
+        <h3 id="savers-match-magi">Which income number goes into the Saver&apos;s Match chart?</h3>
+        <p>Use <a href="https://www.irs.gov/credits-deductions/savers-match">Saver&apos;s Match modified adjusted gross income (MAGI)</a>, not ordinary adjusted gross income (AGI). Start with AGI and add back qualified retirement contributions to the extent they were deducted or excluded for 2027. That can include deductible traditional IRA contributions and qualifying pre-tax workplace contributions. Do not add Roth contributions again if they are already reflected in AGI. Certain excluded foreign or territory income can also change this number under the statute.</p>
+        <p><strong>Example:</strong> An otherwise eligible single filer has $19,800 in ordinary AGI after deducting a $2,000 traditional IRA contribution. With no other adjustments or distributions that reduce the contribution base, adding back the $2,000 brings Saver&apos;s Match MAGI to <strong>$21,800</strong>. That is $1,300 above the $20,500 full-rate threshold. The reduction is $1,300 ÷ $15,000 × 50 = about 4.33 percentage points, rounded down to 4. The estimated match is <strong>46% × $2,000 = $920</strong>, not the $1,000 that ordinary AGI would suggest. Use the final IRS Form 8880-A instructions when claiming the match.</p>
         <h3>Official IRS example: a $285 match</h3>
         <p>The IRS illustrates a single filer with $30,000 of 2027 MAGI and a $1,500 traditional IRA contribution. Under the phaseout formula, the applicable percentage is 19%, so the match is $285. A saver should not multiply every contribution by 50% after income has entered the phaseout range.</p>
         <h3>Official joint-return example</h3>
