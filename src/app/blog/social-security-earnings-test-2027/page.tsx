@@ -21,17 +21,17 @@ export const metadata: Metadata = {
   title: 'Social Security Earnings Test 2027: Work Limits',
   description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-23', modifiedTime: '2026-12-06', images: [{ url: image, width: 1200, height: 630, alt: 'Older professional reviewing work income and retirement benefit documents at a home office' }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-23', modifiedTime: '2026-12-20', images: [{ url: image, width: 1200, height: 630, alt: 'Older professional reviewing work income and retirement benefit documents at a home office' }] },
   twitter: { card: 'summary_large_image', title, description, images: [image] },
 };
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-23" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" keywords={['Social Security earnings test 2027', 'how much can I earn on Social Security 2027', 'Social Security work limit 2027', '2027 taxable wage base']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-23" dateModified="2026-12-20" authorName="USFinNexus Editorial Team" keywords={['Social Security earnings test 2027', 'how much can I earn on Social Security 2027', 'Social Security work limit 2027', '2027 taxable wage base']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <main className="mx-auto max-w-4xl px-4 py-8"><Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/social-security-earnings-test-2027' }]} />
       <article className="prose prose-slate max-w-none">
-        <p className="text-sm font-semibold text-blue-700">Social Security · Published and reviewed October 23, 2026 · USFinNexus Editorial Team</p>
+        <p className="text-sm font-semibold text-blue-700">Social Security · Published October 23, 2026 · Updated December 20, 2026 · USFinNexus Editorial Team</p>
         <h1>{title}</h1>
         <p className="lead"><strong>Answer first:</strong> If you collect Social Security retirement benefits before full retirement age and work in 2027, you can earn up to $25,560 before the standard earnings test starts withholding benefits. Social Security generally withholds $1 for every $2 above that limit. In the calendar year you reach full retirement age, the limit is $67,920 and the withholding rate is $1 for every $3 above it—but only earnings before your full-retirement-age month count. From that month forward, the earnings test ends.</p>
         <figure><EditorialImage src="/images/social-security-earnings-test-2027.webp" width={1200} height={630} priority alt="Older professional reviewing work income and retirement benefit documents at a home office" className="h-auto w-full rounded-2xl" /><figcaption>Original AI-generated editorial image illustrating the balance between wages and retirement benefits; no real benefit statement is shown.</figcaption></figure>
@@ -60,6 +60,12 @@ export default function Page() {
         <p>The test generally counts wages from employment and net earnings from self-employment. A bonus, commission or vacation pay can count as wages, while business profit follows self-employment rules. Special timing rules may apply to compensation earned before retirement but paid later, so keep payroll records when a payment straddles the retirement date.</p>
         <p>Pension payments, annuities, Social Security benefits, interest, dividends, capital gains and most rental or investment income generally are not earnings for this test. But “not counted by the earnings test” does not mean “ignored everywhere.” These amounts can affect the federal taxation of benefits, adjusted gross income, and future Medicare income-related surcharges.</p>
         <p>A spouse&apos;s wages do not get combined with yours for your individual earnings test. Each beneficiary&apos;s own work and benefit record matters. If family benefits are paid on your record, however, your excess earnings and withheld benefit can affect dependent payments too; ask Social Security to model the household result.</p>
+
+        <h3 id="special-wage-payment">Does a January bonus for last year’s work count?</h3>
+        <p>For the retirement earnings test, employee wages generally count when earned, not when paid. If your former employer pays a bonus or accrued leave after you retire and you finished the work that earned it before you stopped working, SSA may treat it as a <a href="https://www.ssa.gov/pubs/EN-05-10063.pdf">special wage payment</a>. A January deposit alone does not establish the year that counts. Ask SSA how it applies to your claim.</p>
+        <p><strong>Example:</strong> A worker retires from one job in December 2026, starts Social Security retirement benefits in 2027 and stays below full retirement age all year. They earn $24,000 in countable 2027 part-time wages, and their former employer pays a $6,000 January bonus for work completed in 2026. If SSA excludes the bonus from 2027 earnings, $24,000 is below the $25,560 annual limit, so the estimated annual-test reduction is <strong>$0</strong>. If the $6,000 were instead earned from countable work in 2027, $30,000 would exceed the limit by $4,440, producing an estimated <strong>$2,220</strong> annual reduction at $1 for every $2 over the limit.</p>
+        <p>Keep the pay statement, W-2 and any employer record of the amount, payment date and when you last performed the work that earned it. If the payment appears in SSA’s earnings estimate, contact SSA to confirm its treatment. Your employer may need to complete <a href="https://www.ssa.gov/forms/ssa-131.pdf">Form SSA-131</a> if SSA needs more evidence; it is not required in every case.</p>
+        <p>This example uses the annual test, not the separate first-year monthly rule below. It does not predict a specific check or change how the bonus is reported for taxes. SSI and SSDI have different work rules.</p>
 
         <h2>Withheld benefits are not simply gone</h2>
         <p>SSA explains that benefits withheld under the retirement earnings test are not permanently lost. At full retirement age, the agency recalculates the monthly benefit to account for months in which checks were withheld. Conceptually, the adjustment reduces the early-claiming penalty associated with those months.</p>
