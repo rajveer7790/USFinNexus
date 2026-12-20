@@ -156,7 +156,7 @@ export default function Page() {
 
       <h3>Why do the two delinquency figures move differently?</h3>
       <p>The 5.0% figure counts all debt that is currently late, including older troubled balances, and the comparison is with the previous quarter. The 2.64% figure counts balances newly becoming seriously late, compared with the same quarter of 2025. One can rise while the other falls, so quoting either alone gives an incomplete picture.</p>
-      <p>Over the latest quarter, the New York Fed describes serious-delinquency flows as slightly better for credit cards and student loans, flat for auto loans and HELOCs, and worse for mortgages, though still modest by historical standards. Early delinquency ticked up for auto loans and mortgages and improved slightly for cards. Separately, 10.9% of student loan balances were 90 or more days past due, up from 10.6%.</p>
+      <p>Over the latest quarter, the New York Fed describes serious-delinquency flows as slightly better for credit cards and student loans, flat for auto loans and HELOCs, and worse for mortgages, though still modest by historical standards. Early delinquency ticked up for auto loans and mortgages and improved slightly for cards. Bank filings tell a similar story: see the Fed&apos;s <Link href="/blog/credit-card-delinquency-rate-q3-2026-fed">credit card delinquency rate for Q3 2026</Link>. Separately, 10.9% of student loan balances were 90 or more days past due, up from 10.6%.</p>
       <p>Donghoon Lee, an Economic Research Advisor at the New York Fed, said housing delinquency flows have crept up while &quot;the overall credit quality of these loans remains strong.&quot;</p>
 
       <h2>What happened to new borrowing and credit limits?</h2>
