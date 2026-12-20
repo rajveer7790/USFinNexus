@@ -161,7 +161,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
             : ['/calculators/debt-payoff', '/calculators/student-loan', '/calculators/points-buydown', '/calculators/affordability/by-salary', '/calculators/refinance', '/calculators/budget', '/calculators/pmi-removal'].includes(route) || /^\/calculators\/affordability\/salary-/.test(route)
             ? { lastModified: new Date('2026-12-06') }
             : route === '/calculators/va'
-            ? { lastModified: new Date('2026-11-17') }
+            ? { lastModified: new Date('2026-12-20') }
             : ['/calculators/amortization', '/calculators/rent-vs-buy'].includes(route)
             ? { lastModified: new Date('2026-11-13') }
             : ['/calculators/income-tax'].includes(route)
