@@ -23,7 +23,7 @@ export const metadata: Metadata = completeEditorialMetadata({
   authors: [{ name: 'USFinNexus Editorial Team', url: 'https://usfinnexus.com/about' }],
   alternates: { canonical: url },
   openGraph: {
-    type: 'article', title, description, url, publishedTime: date, modifiedTime: date,
+    type: 'article', title, description, url, publishedTime: date, modifiedTime: '2026-12-21',
     images: [{ url: 'https://usfinnexus.com' + image, width: 1200, height: 630, alt }],
   },
   twitter: { card: 'summary_large_image', title, description, images: [{ url: 'https://usfinnexus.com' + image, alt }] },
@@ -38,7 +38,7 @@ const faqs: [string, string][] = [
 
 export default function Page() {
   return (
-    <ReviewedGuide title={title} description={description} path={path} published="2026-12-19" modified="2026-12-19"
+    <ReviewedGuide title={title} description={description} path={path} published="2026-12-19" modified="2026-12-21"
       image={image} alt={alt} faqs={faqs}
       answer={<>Direct deposit can settle on Thursday, December 24, 2026, even though federal executive offices are closing. Standard ACH settlement pauses on Friday, December 25. If Friday is your normal payday, ask payroll whether your employer moved it to Thursday. Monday, December 28, is the next regular settlement day.</>}
     >
@@ -73,6 +73,7 @@ export default function Page() {
       <h2>Check which bills need cash before Monday</h2>
       <p>Start with the money already available. Take out any purchases or debits you know are coming that are still missing from that balance. List the bills, groceries and transportation you need to cover through the latest date payroll gives you. Check each biller’s own terms for its due date and how to change an automatic payment. If there’s a shortfall, contact the biller while you still have time to ask whether the payment can move and how that would affect fees or service. Leave room for charges that might clear in a different order than you expected.</p>
       <p>For example, with $240 available and $125, $65 and $90 in expenses before the next deposit, you’re $40 short. If a delay adds another $45 expense before payday, the gap becomes $85. With $320 available and expenses of $125, $60 and $90, you have $45 left. These are cash planning examples. Recalculate using your own dates and amounts. Use the <Link href="/calculators/paycheck">paycheck calculator to estimate take-home pay</Link> if hours or deductions changed, then use the net amount shown in your payroll portal once the stub is available. For future holiday weeks, see <Link href="/blog/save-per-paycheck-for-annual-bills">how to set aside money each payday for annual bills</Link> so a change in deposit timing has less effect on when you can pay them.</p>
+      <p>If your next regular pay date is January 1, see <Link href="/blog/biweekly-vs-semimonthly-pay#new-year-payday">when a New Year payday counts toward 2026 or 2027</Link>.</p>
     </ReviewedGuide>
   );
 }

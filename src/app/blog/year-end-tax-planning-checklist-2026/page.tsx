@@ -20,20 +20,20 @@ export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-28', modifiedTime: '2026-12-06', siteName: 'USFinNexus', images: [{ url: image, width: 1200, height: 630, alt: 'American couple organizing records for a 2026 year-end federal tax review' }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-28', modifiedTime: '2026-12-21', siteName: 'USFinNexus', images: [{ url: image, width: 1200, height: 630, alt: 'American couple organizing records for a 2026 year-end federal tax review' }] },
   twitter: { card: 'summary_large_image', title, description, images: [image] },
 };
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-28" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" keywords={['year end tax planning checklist 2026', '2026 tax checklist', 'tax moves before December 31 2026', '2027 tax filing preparation', 'estimated tax January 2027']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-28" dateModified="2026-12-21" authorName="USFinNexus Editorial Team" keywords={['year end tax planning checklist 2026', '2026 tax checklist', 'tax moves before December 31 2026', '2027 tax filing preparation', 'estimated tax January 2027']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <main className="mx-auto max-w-4xl px-4 py-8">
       <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/year-end-tax-planning-checklist-2026' }]} />
       <article className="prose prose-slate max-w-none">
-        <p className="text-sm font-semibold text-blue-700">Taxes · Published and reviewed October 28, 2026 · USFinNexus Editorial Team</p>
+        <p className="text-sm font-semibold text-blue-700">Taxes · Published October 28, 2026 · Updated December 21, 2026 · USFinNexus Editorial Team</p>
         <h1>{title}</h1>
-        <p className="lead"><strong>Answer first:</strong> A useful 2026 year-end tax review has three jobs: estimate the federal tax on income you have actually earned, fix a withholding or estimated-payment gap while time remains, and preserve the records needed to support the return. Then review only the transactions you can still control—payroll deferrals, investment sales, charitable gifts and certain business purchases—without forcing a move that damages your cash flow or long-term plan.</p>
+        <p className="lead"><strong>Answer first:</strong> A useful 2026 year-end tax review has three jobs: estimate the federal tax on income that belongs on your 2026 return, fix a withholding or estimated-payment gap while time remains, and preserve the records needed to support the return. Then review only the transactions you can still control—payroll deferrals, investment sales, charitable gifts and certain business purchases—without forcing a move that damages your cash flow or long-term plan.</p>
         <figure><img src="/images/year-end-tax-planning-checklist-2026.webp" width="1200" height="630" alt="American couple organizing records for a 2026 year-end federal tax review" className="h-auto w-full rounded-2xl" /><figcaption>Original editorial photograph. Papers are illustrative and show no real taxpayer information, account numbers or government branding.</figcaption></figure>
 
         <aside className="not-prose my-8 rounded-2xl border border-blue-200 bg-blue-50 p-5 text-sm leading-6 text-blue-950"><strong>Start with facts, not a deduction list.</strong> The IRS&apos;s October 23 reminder emphasizes withholding, estimated payments, recordkeeping, online tools and information security. A December transaction can change tax, but it cannot repair missing documentation or make an unsuitable investment decision prudent.</aside>

@@ -23,17 +23,17 @@ const faqs = [
 
 export const metadata: Metadata = completeEditorialMetadata({
   title, description, alternates: { canonical: url },
-  openGraph: { type: 'article', locale: 'en_US', title, description, url, siteName: 'USFinNexus', publishedTime: date, modifiedTime: date, images: [{ url: image, width: 1200, height: 630, alt }] },
+  openGraph: { type: 'article', locale: 'en_US', title, description, url, siteName: 'USFinNexus', publishedTime: date, modifiedTime: '2026-12-21', images: [{ url: image, width: 1200, height: 630, alt }] },
   twitter: { card: 'summary_large_image', title, description, images: [{ url: image, alt }] },
 });
 
 export default function BiweeklyVsSemimonthlyPayPage() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-11-18" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" keywords={['biweekly vs semimonthly pay', '26 vs 24 paychecks', 'salary to paycheck', 'biweekly take home pay calculator']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-11-18" dateModified="2026-12-21" authorName="USFinNexus Editorial Team" keywords={['biweekly vs semimonthly pay', '26 vs 24 paychecks', 'salary to paycheck', 'biweekly take home pay calculator']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <div className="max-w-4xl mx-auto py-7 sm:py-9"><Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/biweekly-vs-semimonthly-pay' }]} />
       <article className="prose prose-slate max-w-none">
-        <header className="fn-article-head"><span className="fn-article-kicker">Paychecks &amp; job offers</span><h1>{title}</h1><p className="fn-article-deck">Turn an annual salary into the right per-paycheck number, then budget around the timing of 26 biweekly or 24 semimonthly deposits.</p><div className="fn-article-byline"><span>By <Link href="/about">USFinNexus Editorial Team</Link></span><span>Published and reviewed <time dateTime={date}>November 18, 2026</time></span></div></header>
+        <header className="fn-article-head"><span className="fn-article-kicker">Paychecks &amp; job offers</span><h1>{title}</h1><p className="fn-article-deck">Turn an annual salary into the right per-paycheck number, then budget around the timing of 26 biweekly or 24 semimonthly deposits.</p><div className="fn-article-byline"><span>By <Link href="/about">USFinNexus Editorial Team</Link></span><span>Published <time dateTime={date}>November 18, 2026</time> · Updated <time dateTime="2026-12-21">December 21, 2026</time></span></div></header>
         <figure><EditorialImage src="/images/biweekly-vs-semimonthly-pay.webp" alt={alt} width={1200} height={630} priority sizes="(min-width: 1050px) 790px, 100vw" className="w-full h-auto rounded-xl my-5" /><figcaption>Original AI-generated editorial image of comparing salary and paycheck schedules.</figcaption></figure>
 
         <p><strong>Quick answer:</strong> Biweekly pay normally means 26 paychecks per year, while semimonthly pay means 24. For the same annual salary, divide by 26 for biweekly gross pay or by 24 for semimonthly gross pay. A $78,000 salary is $3,000 biweekly or $3,250 semimonthly before taxes and deductions. The annual gross amount is the same; the paycheck size and calendar are different.</p>
@@ -94,6 +94,15 @@ export default function BiweeklyVsSemimonthlyPayPage() {
         <p>If the employer changes frequency during the year, reconcile year-to-date gross wages rather than multiplying a transition paycheck by 24 or 26. Partial periods, benefit catch-ups and one-time adjustments can make the first new check unrepresentative.</p>
 
         <p><strong>Ask payroll before budgeting a 27th payment:</strong> On $78,000 annual gross pay, 26 equal checks are $3,000; 27 equal checks would be about $2,888.89 if the employer divides the same salary across all 27. Whether the employer adjusts the amount, and whether deductions apply to the extra date, depends on its payroll policy. The <a href="https://www.irs.gov/publications/p15t">IRS withholding tables</a> use a standard 26-period biweekly and 24-period semimonthly convention; they do not settle how your employer allocates salary.</p>
+        <h3 id="new-year-payday">Will a January 1 payday count as a 27th paycheck in 2026?</h3>
+        <p>If your every-other-Friday pay cycle started January 2, 2026, December 18 was check 26. The next regular payday falls on Friday, January 1, 2027, a <a href="https://www.frbservices.org/about/holiday-schedules/2027-new-years-day-holiday-instructions/">Federal Reserve holiday</a>.</p>
+        <ul>
+          <li><strong>Paid Thursday, December 31, 2026:</strong> 27 checks are paid in 2026. The last check normally belongs on the 2026 W-2.</li>
+          <li><strong>Paid Monday, January 4, 2027:</strong> 26 checks are paid in 2026. If the wages were not available earlier, the January check normally belongs on the 2027 W-2, even for December work.</li>
+        </ul>
+        <p>The <a href="https://www.irs.gov/instructions/iw2w3">IRS W-2 instructions</a> distinguish the payment year from the work period. A pending bank alert is not proof that wages were <a href="https://www.irs.gov/publications/p525">available without restriction</a>. Check the revised payroll calendar and pay stub. If the pay date and the date you could actually access the money differ, ask payroll which W-2 will report the wages.</p>
+        <p>If your Friday cycle instead started January 9, 2026, check 26 was nominally December 25 and the next regular payday is January 8, 2027. Moving the Christmas check within December does not add a 27th check in this example. Both scenarios assume no other schedule changes.</p>
+
         <h2>Paycheck comparison checklist</h2>
         <ul>
           <li>Annual base salary or hourly rate and expected hours</li>
@@ -109,7 +118,7 @@ export default function BiweeklyVsSemimonthlyPayPage() {
 
         <h2>Frequently asked questions</h2>{faqs.map(f => <section key={f.question}><h3>{f.question}</h3><p>{f.answer}</p></section>)}
         <h2>Sources, methodology and disclaimer</h2>
-        <p>Reviewed November 18, 2026 using IRS Publication 15, IRS Publication 15-T and the U.S. Department of Labor state payday resource linked above. Salary conversions and deduction examples were independently calculated from the stated assumptions. Educational estimates only—not payroll, tax, employment or legal advice. Your employer&apos;s payroll records, plan documents, state labor agency and filed tax return control your actual result.</p>
+        <p>Reviewed November 18, 2026 using IRS Publication 15, IRS Publication 15-T and the U.S. Department of Labor state payday resource linked above. The New Year paycheck example was checked December 21, 2026 against IRS wage-reporting guidance and the Federal Reserve holiday schedule. Salary conversions and deduction examples were independently calculated from the stated assumptions. Educational estimates only—not payroll, tax, employment or legal advice. Your employer&apos;s payroll records, plan documents, state labor agency and filed tax return control your actual result.</p>
         <ContextualInternalLinks currentSlug="biweekly-vs-semimonthly-pay" />
       </article></div>
   </>;
