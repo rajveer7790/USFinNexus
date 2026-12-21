@@ -6,7 +6,7 @@ import CalculatorFAQ from '@/components/CalculatorFAQ';
 
 const url = 'https://usfinnexus.com/blog/credit-card-dispute-chargeback-2026';
 const image = 'https://usfinnexus.com/images/credit-card-dispute-chargeback-2026.webp';
-const title = 'Credit Card Dispute Deadline: The 60-Day Billing Error Rule';
+const title = 'Credit Card Dispute Time Limit: 60 Days, 120 Days or More';
 const metadataTitle = title;
 const description = 'How long do you have to dispute a credit card charge? Usually 60 days from the first statement showing it. See steps, timelines and evidence.';
 const faqs = [
