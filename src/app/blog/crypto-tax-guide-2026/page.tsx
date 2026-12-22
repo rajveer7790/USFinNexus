@@ -14,7 +14,7 @@ export const metadata: Metadata = completeEditorialMetadata({
     openGraph: {
         type: 'article',
         publishedTime: '2026-05-26',
-        modifiedTime: '2026-12-13',
+        modifiedTime: '2026-12-22',
         title: 'The 2026 Crypto Tax Guide: IRS Rules Explained',
         description: 'Distinguish covered basis, gross proceeds and taxpayer records for 2026 digital-asset transactions.',
         url: 'https://usfinnexus.com/blog/crypto-tax-guide-2026',
@@ -31,7 +31,7 @@ export default function BlogPost() {
             description="Understand 2026 digital asset proceeds and covered-basis reporting, Form 1099-DA, transaction records and taxable dispositions."
             url="https://usfinnexus.com/blog/crypto-tax-guide-2026"
             datePublished="2026-05-26"
-            dateModified="2026-12-13"
+            dateModified="2026-12-22"
             authorName="USFinNexus Editorial Team"
             keywords={['Crypto', 'Taxes', 'Investing', '2026']}
         />
@@ -49,7 +49,7 @@ export default function BlogPost() {
                 <div className="flex flex-wrap items-center gap-3 text-sm font-medium" style={{ color: 'var(--color-text-muted)' }}>
                     <span>By {USFinNexusEditorialTeam.name}</span>
                     <span>·</span>
-                    <span>Updated December 13, 2026</span>
+                    <span>Updated December 22, 2026</span>
                     <span>·</span>
                     <span>10 min read</span>
                 </div>
@@ -74,6 +74,31 @@ export default function BlogPost() {
                 <p>
                     A reporting form is not a complete gain calculation. Match sales to your acquisition and transfer records, confirm whether basis was reported, and follow the Form 8949 and Schedule D instructions where applicable. Satisfy the federal return's digital asset question and report taxable transactions even if a broker did not issue a form. If a form looks wrong, ask the broker for a correction rather than forcing your records to match it.
                 </p>
+
+                <section>
+                    <h2 className="text-2xl font-bold mt-12 mb-4">Missing cost basis on Form 1099-DA: reconcile a transferred lot</h2>
+                    <p>If your 1099-DA shows proceeds but no basis, reconstruct the acquisition record before filing. A blank broker field does not establish a zero basis. The <a href="https://www.irs.gov/businesses/small-businesses-self-employed/form-1099-da-broker-reporting">IRS broker reporting guide</a> explains why assets acquired before 2026 or transferred into a broker account can be noncovered. A broker may lack the purchase details even though you have them.</p>
+                    <h3>Build a trail from purchase to sale</h3>
+                    <p>Export the purchase confirmation from the original exchange, the withdrawal record, the receiving wallet or exchange deposit and the sale confirmation. Match units, timestamps and transaction identifiers. Keep the original acquisition date and dollar cost with the units as they move. A transfer between your own accounts generally is not a sale, although paying a transfer fee in digital assets can have separate tax consequences. See the <a href="https://www.irs.gov/individuals/international-taxpayers/frequently-asked-questions-on-digital-asset-transactions">IRS digital asset transaction FAQs</a> for the recordkeeping and identification rules.</p>
+                    <p>Suppose you bought one unit for $2,000, moved it to your own wallet, and later sold it for $2,600. Ignoring fees, the gain is $600. The move does not reset the purchase price to the value on the transfer date. If the receiving exchange has no purchase record, keep the original confirmation alongside the sale record. Check the holding period using the acquisition and sale dates.</p>
+                    <div className="overflow-x-auto">
+                        <table>
+                            <caption>Illustrative sales with documented basis, in dollars, excluding fees</caption>
+                            <thead><tr><th scope="col">Example</th><th scope="col">Proceeds</th><th scope="col">Basis</th><th scope="col">Gain or loss</th></tr></thead>
+                            <tbody>
+                                <tr><th scope="row">Transferred unit</th><td>$2,600</td><td>$2,000</td><td>$600 gain</td></tr>
+                                <tr><th scope="row">Older purchase</th><td>$1,400</td><td>$1,900</td><td>$500 loss</td></tr>
+                                <tr><th scope="row">Sale at cost</th><td>$800</td><td>$800</td><td>$0</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p>These are separate hypothetical sales. In each case, subtract documented adjusted basis from proceeds. The result is a transaction gain or loss, before applying return-level rules. Use the <Link href="/calculators/crypto-tax">crypto tax calculator</Link> to explore an estimate with your own inputs. The calculator cannot establish which units you sold or recover missing records.</p>
+                    <h3>Check the form against your records</h3>
+                    <p>First compare the broker’s proceeds with your sale ledger. Then check whether basis was reported to the IRS and whether the form marks the asset as covered. If basis was not reported, use your substantiated records when completing the applicable lines of Form 8949. The <a href="https://www.irs.gov/instructions/i8949">Form 8949 instructions</a> explain how to report transactions with and without basis reported to the IRS. If the broker reported incorrect information, contact the broker about a correction and keep the correspondence.</p>
+                    <p>If you bought multiple lots, do not simply choose the most expensive purchase after the sale. The IRS FAQs describe identification requirements and default rules for units held in a wallet or account. Match the disposed units to the applicable records. If you cannot establish the basis, retrieve archived statements or transaction exports and discuss the remaining uncertainty with a tax professional. The <Link href="/blog/capital-gains-tax-rates-2026">capital gains tax rates guide</Link> explains why the holding period matters once you have calculated the gain.</p>
+                    <h3>Keep transfers from becoming duplicate sales</h3>
+                    <p>Tax software can import a withdrawal from one service and a deposit from another as separate events. Match the two records before accepting the software’s totals. Record any fee separately and check its treatment. If you sold only part of a transferred lot, retain the remaining units and their associated basis for later transactions. Review the final Form 8949 totals and Schedule D against your ledger before filing.</p>
+                </section>
 
                 <h2 className="text-2xl font-bold mt-12 mb-4">What if you already filed and left out crypto income?</h2>
                 <p>Start by comparing your filed return with the corrected transaction records for that tax year. The <a href="https://www.irs.gov/newsroom/irs-reminder-taxpayers-can-correct-digital-asset-reporting-errors">IRS’s December 11, 2026 reminder</a> says taxpayers who discover digital asset reporting errors can correct a prior return and pay any additional tax owed. Taxable transactions still belong on the return when a broker did not send a Form 1099-DA.</p>
@@ -184,7 +209,7 @@ export default function BlogPost() {
                         Record what you transferred and received, when it occurred, and the contemporaneous dollar value. The tax treatment of wrapping, lending and liquidity-pool transactions can depend on the facts. If treatment is uncertain, seek qualified tax advice rather than treating a software label as a legal determination.</p>
                 </div>
 
-                <AuthorBio author={USFinNexusEditorialTeam} updatedDate="December 6, 2026" />
+                <AuthorBio author={USFinNexusEditorialTeam} updatedDate="December 22, 2026" />
             </div>
             <ContextualInternalLinks currentSlug="crypto-tax-guide-2026" />
 
