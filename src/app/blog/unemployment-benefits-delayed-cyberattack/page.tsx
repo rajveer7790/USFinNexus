@@ -21,6 +21,9 @@ const mePay = 'https://www.maine.gov/labor/news_events/article.shtml?id=13370213
 const meUi = 'https://www.maine.gov/unemployment/';
 const mdFaq = 'https://labor.maryland.gov/unemployment-insurance/beacon-cybersecurity-faqs.shtml';
 const ks = 'https://content.govdelivery.com/accounts/KSOG/bulletins/4368105';
+const ksOrder = 'https://content.govdelivery.com/attachments/KSOG/2026/12/21/file_attachments/3905562/EO%2026-08%20KDOL%20Cyberattack%20Response%20Executed.pdf';
+const ksNews = 'https://www.wibw.com/2026/12/21/gov-kelly-issues-disaster-declaration-executive-order-response-kdol-ai-cyberattack/';
+const ksCertify = 'https://www.dol.ks.gov/unemployment/file-weekly-certification';
 const irs = 'https://www.irs.gov/identity-theft-fraud-scams/identity-theft-and-unemployment-benefits';
 const cnbc = 'https://www.cnbc.com/2026/12/17/cyberattacks-unemployment-benefits.html';
 const ap = 'https://www.pbs.org/newshour/nation/cyberattacks-hit-unemployment-claims-and-government-payroll-systems-in-multiple-states';
@@ -46,7 +49,7 @@ const offline: [string, string, number][] = [
 const faqs: [string, string][] = [
   ['Will I lose unemployment benefits because my state system was down?', 'The states covered here say no. Kansas says claimants will not lose benefits they are otherwise eligible for because the system is offline, Maine says claimants will not lose benefits for eligible weeks, and Maryland says residents will receive all the benefits they qualify for. You still need to certify for each week once your state opens a way to do it, by phone, a temporary portal or the restored system.'],
   ['When will Connecticut unemployment payments arrive?', 'On December 20, 2026, the Connecticut Department of Labor said it had submitted 9,700 held payments, totaling $5.1 million, for continuing claims filed December 11 to 13, with money reaching bank accounts starting Monday, December 21. It estimated that ReEmployCT would go live on Tuesday, December 22, for filers with an existing claim. After the system is back, deposits can take 24 to 48 hours to appear.'],
-  ['Can I file a new unemployment claim during the outage?', 'It depends on the state. Maine is taking claims by phone at 1-800-593-7660. Maryland said it could not accept new claims while BEACON is offline. Connecticut said new applications are waiting on a verification process because the Social Security Administration verification system is down. Check your own state labor department website before you assume you cannot apply.'],
+  ['Can I file a new unemployment claim during the outage?', 'It depends on the state. Maine is taking claims by phone at 1-800-593-7660. Maryland said it could not accept new claims while BEACON is offline, and new claims were still closed in Kansas as of December 21. Connecticut said new applications are waiting on a verification process because the Social Security Administration verification system is down. Check your own state labor department website before you assume you cannot apply.'],
   ['How do I know if someone filed an unemployment claim in my name?', 'Warning signs listed by the IRS include mail about an unemployment claim you did not file, an unexpected payment or debit card, and a Form 1099-G showing benefits you did not receive. Report it to the state agency that issued the form and ask for a corrected 1099-G. When you file taxes, report only the unemployment income you actually received.'],
   ['Should I freeze my credit after an unemployment data breach?', 'Connecticut recommends that affected filers notify their bank and place a freeze with Experian, TransUnion and Equifax. A freeze is free and stops most new credit accounts from being opened in your name until you lift it. If your state notifies you that your data was exposed, accept the credit monitoring it offers and watch your bank account for changes you did not make.'],
 ];
@@ -68,7 +71,7 @@ function OfflineChart() {
         ))}
         <line x1="0.5" x2="0.5" y1="20" y2="168" stroke="#475569" />
       </svg>
-      <p className="mt-2 text-sm text-slate-600">Sources: <a className="underline" href={ks}>Kansas Department of Labor (Dec. 15)</a>, <a className="underline" href={ctData}>Connecticut DOL (Dec. 16)</a>, <a className="underline" href={meOffline}>Maine DOL (Dec. 14)</a>. Counts include the start date. Maryland is left out because its notices do not give a start date. Bars start at zero.</p>
+      <p className="mt-2 text-sm text-slate-600">Sources: <a className="underline" href={ks}>Kansas Department of Labor (Dec. 15)</a>, <a className="underline" href={ksNews}>WIBW (Dec. 21)</a>, <a className="underline" href={ctData}>Connecticut DOL (Dec. 16)</a>, <a className="underline" href={meOffline}>Maine DOL (Dec. 14)</a>. Counts include the start date. Maryland is left out because its notices do not give a start date. Bars start at zero.</p>
     </figure>
   );
 }
@@ -78,7 +81,7 @@ function StatCards() {
     ['17+', 'states reported attacks on unemployment systems', 'AP, via CNBC, Dec. 17'],
     ['66,399', 'Connecticut filers had personal and banking data exposed', 'CTDOL, Dec. 16'],
     ['$5.1M', 'in held Connecticut payments released to 9,700 claims', 'CTDOL, Dec. 20'],
-    ['14 days', 'Kansas public access had been off as of Dec. 21', 'KDOL, Dec. 15'],
+    ['14 days', 'Kansas public access had been off as of Dec. 21', 'KDOL, via WIBW, Dec. 21'],
   ];
   return (
     <div className="not-prose my-6 grid gap-3 sm:grid-cols-2">
@@ -107,14 +110,14 @@ export default function Page() {
         <ul className="mt-2 list-disc space-y-1 pl-5 text-sm">
           <li>Kansas, Maine and Maryland say an outage does not cost you benefits for weeks you were eligible.</li>
           <li>Connecticut planned to reopen ReEmployCT on December 22 for existing claims, with a required password change.</li>
-          <li>New claims are the hardest part: Maryland was not accepting them, and Connecticut was waiting on Social Security verification.</li>
-          <li>State agencies do not handle claims by text or social media. Treat any link offering to &ldquo;fix&rdquo; your claim as a scam.</li>
+          <li>New claims are the hardest part: Maryland and Kansas were not accepting them, and Connecticut was waiting on Social Security verification.</li>
+          <li>Connecticut says it does not do claims or account work by text or social media. In any state, do not click a link offering to &ldquo;fix&rdquo; your claim.</li>
           <li>A 1099-G for benefits you never got is a sign of identity theft. Ask the state for a corrected form.</li>
         </ul>
       </div>
 
       <h2>Which state unemployment systems are down?</h2>
-      <p>The table lists what each labor department said in its own notices. Status can change daily, so open the linked page before you act. CNBC reported on December 17 that Texas, Missouri and Mississippi had also limited online access. Its report also listed Arizona, Colorado, Indiana, Louisiana, Michigan, New Jersey, Oregon, South Carolina, Virginia and Wisconsin as states that saw suspicious activity but stayed online. We could not open those states&apos; official pages, so they are not in the table.</p>
+      <p>The table lists what each labor department said in its own notices. Status can change daily, so open the linked page before you act. CNBC reported on December 17 that Texas, Missouri and Mississippi had also limited online access. Its report also listed Arizona, Colorado, Indiana, Louisiana, Michigan, New Jersey, Oregon, South Carolina, Virginia and Wisconsin as states that saw suspicious activity but stayed online. The table covers only the four states whose official notices we read. The official pages for Texas, Missouri and Mississippi would not load for us, and we did not check the other states&apos; pages.</p>
       <div className="overflow-x-auto">
         <table className="min-w-[640px] text-sm [&_caption]:text-left [&_td:last-child]:whitespace-nowrap [&_td]:![overflow-wrap:normal] [&_td]:![word-break:normal] [&_th]:![overflow-wrap:normal] [&_th]:![word-break:normal]">
           <caption>Official unemployment system status in four states, December 2026</caption>
@@ -123,7 +126,7 @@ export default function Page() {
             <tr><th scope="row">Connecticut</th><td>ReEmployCT shut Dec. 13. Go-live estimated for Tue., Dec. 22, for existing claims. Held payments for Dec. 11–13 claims released.</td><td>Existing claims: sign in after go-live and change your password. New claims: waiting on a verification process.</td><td><a href={ctPay}>Dec. 20</a></td></tr>
             <tr><th scope="row">Maine</th><td>ReEmployME offline since Dec. 14. Dec. 13 claims reviewed and paid. Later claims still delayed.</td><td>Phone 1-800-593-7660 (TTY 711). In person Thursdays, 9 a.m.–1 p.m., at five CareerCenters.</td><td><a href={mePay}>Dec. 19</a></td></tr>
             <tr><th scope="row">Maryland</th><td>BEACON offline. Continuing claimants can certify the week ending Dec. 19. Dec. 5 and Dec. 12 weeks to be added.</td><td>Temporary certification portal or 667-207-6520: 7 a.m.–7 p.m. Dec. 21–23, 8 a.m.–4 p.m. Dec. 24, closed Dec. 25. New claims are not accepted yet.</td><td><a href={mdFaq}>FAQ page</a></td></tr>
-            <tr><th scope="row">Kansas</th><td>Public access disabled Dec. 8. The agency confirmed AI was used to get in and says no claim records appear changed.</td><td>Planned to resume claims, certifications and payments by phone in the week of Dec. 21, subject to security testing.</td><td><a href={ks}>Dec. 15</a></td></tr>
+            <tr><th scope="row">Kansas</th><td>Public access off since Dec. 8, with no date for full return. A Dec. 21 order lets the state accept backdated claims.</td><td>Existing claims: file weekly certifications at <a href={ksCertify}>dol.ks.gov</a>. New claims still could not be filed as of Dec. 21.</td><td><a href={ksOrder}>Dec. 21</a></td></tr>
           </tbody>
         </table>
       </div>
@@ -150,13 +153,14 @@ export default function Page() {
 
       <h2>What if your data was exposed in the attack?</h2>
       <p>Connecticut said the attack exposed personal and banking information for 66,399 people, about 3% of its 2.2 million past and present filers, most of them without an open claim. It is notifying them, offering credit monitoring and recommending that they <a href={ctLive}>tell their bank and freeze their credit files</a> with Experian, TransUnion and Equifax. Our guide to a <Link href="/blog/credit-freeze-vs-fraud-alert-2026">credit freeze vs. a fraud alert</Link> explains the difference and how to lift a freeze when you need new credit.</p>
+      <p>Kansas now says an AI agent obtained some personal information, and that anyone who filed a claim there between July 1, 2018, and December 9, 2026, <a href={ksNews}>may have had information accessed</a>. The state is mailing letters to people who may be affected and offering free credit and identity monitoring.</p>
       <p>Tax season adds one more check. The <a href={irs}>IRS says</a> a Form 1099-G showing unemployment pay you did not receive, or more than you received, can be a sign that someone filed a claim in your name. Report it to the state agency that issued the form and ask for a corrected 1099-G. When you file, report only the benefits you actually received, even if the corrected form has not arrived. The IRS says you do not need Form 14039 for this unless your e-filed return is rejected as a duplicate, and it suggests victims consider an <Link href="/blog/irs-ip-pin-2027">IRS Identity Protection PIN</Link>.</p>
 
       <h2>Why new claims are taking longer</h2>
       <p>Unemployment agencies verify identity partly by checking Social Security numbers with the Social Security Administration. Connecticut said that, with the SSA verification system down, it is still working on a way to verify new applications. CNBC reported that the SSA confirmed it had <a href={cnbc}>temporarily suspended connections with state unemployment systems</a> to protect its data. Until that is resolved, people who just lost a job may wait longer to start a claim than people who already had one. If that is you, write down the date you first tried to apply and ask the agency how it will treat that date once filing reopens. Our explainer on <Link href="/blog/initial-vs-continuing-jobless-claims">initial vs. continuing jobless claims</Link> covers the difference.</p>
 
       <h2>Sources</h2>
-      <p>U.S. Department of Labor <a href={dol}>statement, Dec. 11, 2026</a>. Connecticut Department of Labor updates of <a href={ctData}>Dec. 16</a> and <a href={ctPay}>Dec. 20</a>. Maine Department of Labor notices of <a href={meOffline}>Dec. 14</a> and <a href={mePay}>Dec. 19</a>, and its <a href={meUi}>unemployment page</a>. Maryland Department of Labor <a href={mdFaq}>BEACON cybersecurity FAQ</a>. Kansas Department of Labor <a href={ks}>update of Dec. 15</a>. IRS, <a href={irs}>identity theft and unemployment benefits</a>. News coverage: <a href={cnbc}>CNBC, Dec. 17</a> and <a href={ap}>AP via PBS NewsHour</a>.</p>
+      <p>U.S. Department of Labor <a href={dol}>statement, Dec. 11, 2026</a>. Connecticut Department of Labor updates of <a href={ctData}>Dec. 16</a> and <a href={ctPay}>Dec. 20</a>. Maine Department of Labor notices of <a href={meOffline}>Dec. 14</a> and <a href={mePay}>Dec. 19</a>, and its <a href={meUi}>unemployment page</a>. Maryland Department of Labor <a href={mdFaq}>BEACON cybersecurity FAQ</a>. Kansas Department of Labor <a href={ks}>update of Dec. 15</a>. Kansas <a href={ksOrder}>Executive Order 26-08, Dec. 21</a>, with details reported by <a href={ksNews}>WIBW</a>. IRS, <a href={irs}>identity theft and unemployment benefits</a>. News coverage: <a href={cnbc}>CNBC, Dec. 17</a> and <a href={ap}>AP via PBS NewsHour</a>.</p>
     </ReviewedGuide>
   );
 }
