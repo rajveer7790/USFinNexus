@@ -10,13 +10,13 @@ const URL = 'https://usfinnexus.com/blog/estimated-tax-payment-dates-2026';
 const IMAGE = 'https://usfinnexus.com/images/estimated-tax-payment-dates-2026.webp';
 
 export const metadata: Metadata = {
-    title: '2026 Estimated Tax Payment Dates: IRS Deadlines & Safe',
-    description: 'See every 2026 estimated tax due date, including September 15, plus IRS safe-harbor rules, payment methods and penalty-avoidance steps.',
+    title: '2026 Estimated Tax Payment Dates and Safe-Harbor Rules',
+    description: 'See every 2026 estimated tax due date, including the last one on January 15, 2027, plus IRS safe-harbor rules, payment methods and penalty steps.',
     alternates: { canonical: URL },
     openGraph: {
         type: 'article', title: '2026 Estimated Tax Payment Dates and Safe-Harbor Rules',
         description: 'An IRS-sourced guide to 2026 quarterly deadlines, the $1,000 test, 90%/100%/110% safe harbors and uneven income.',
-        url: URL, publishedTime: '2026-09-02', modifiedTime: '2026-12-06',
+        url: URL, publishedTime: '2026-09-02', modifiedTime: '2026-12-22',
         images: [{ url: IMAGE, width: 1200, height: 630, alt: 'Independent business owner planning 2026 estimated tax payment dates at a home-office desk' }],
     },
     twitter: { card: 'summary_large_image', title: '2026 Estimated Tax Payment Dates and Safe Harbor', description: 'Know when to pay, how much may be required and which IRS safe harbor can reduce penalty risk.', images: [IMAGE] },
@@ -27,14 +27,14 @@ const faqs = [
     { question: 'What are all four 2026 estimated tax payment dates?', answer: 'The general calendar-year due dates are April 15, 2026; June 15, 2026; September 15, 2026; and January 15, 2027. Weekend and legal-holiday rules can move a deadline to the next business day.' },
     { question: 'Who generally needs to pay estimated taxes for 2026?', answer: 'An individual generally needs estimated payments when they expect to owe at least $1,000 after withholding and refundable credits and those prepayments will be below the smaller of 90% of 2026 tax or 100% of 2025 tax. Special rules can change the percentage.' },
     { question: 'What is the 110% estimated tax safe harbor?', answer: 'If 2025 adjusted gross income exceeded $150,000, or $75,000 for married filing separately in 2026, the prior-year safe-harbor percentage generally becomes 110% instead of 100%. The prior return must cover a full 12-month year, and special farmer and fisher rules apply.' },
-    { question: 'Can I pay 2026 estimated taxes online?', answer: 'Yes. The IRS accepts estimated tax through options such as an IRS online account or bank transfer, EFTPS, approved card processors and other listed electronic methods. A check or money order may also be mailed with the appropriate Form 1040-ES voucher.' },
+    { question: 'Can I pay 2026 estimated taxes online?', answer: 'Yes. The IRS accepts estimated tax through options such as an IRS Online Account, Direct Pay from a bank account, approved card processors and other listed electronic methods. A check or money order may also be mailed with the appropriate Form 1040-ES voucher.' },
     { question: 'Can I skip the January 15, 2027 estimated payment if I file early?', answer: 'Yes. You do not have to make that installment if you file your 2026 Form 1040 or 1040-SR by January 31, 2027 and pay the remaining tax due with the return.' },
 ];
 
 export default function EstimatedTaxPaymentDates2026Page() {
     return (
         <main id="main-content" className="mx-auto max-w-5xl px-4 py-8 sm:px-6">
-            <ArticleSchema title="2026 Estimated Tax Payment Dates: IRS Deadlines, Safe Harbor and Payment Guide" description="IRS-sourced guide to 2026 estimated tax deadlines, who must pay, 90%/100%/110% safe harbors, uneven-income calculations and payment methods." url={URL} datePublished="2026-09-02" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['2026 estimated tax payment dates', 'September 15 2026 estimated tax deadline', 'quarterly taxes 2026', 'estimated tax safe harbor', 'Form 1040-ES 2026', 'IRS estimated tax payment']} />
+            <ArticleSchema title="2026 Estimated Tax Payment Dates: IRS Deadlines, Safe Harbor and Payment Guide" description="IRS-sourced guide to 2026 estimated tax deadlines, who must pay, 90%/100%/110% safe harbors, uneven-income calculations and payment methods." url={URL} datePublished="2026-09-02" dateModified="2026-12-22" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['2026 estimated tax payment dates', 'September 15 2026 estimated tax deadline', 'quarterly taxes 2026', 'estimated tax safe harbor', 'Form 1040-ES 2026', 'IRS estimated tax payment']} />
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((faq) => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) }) }} />
             <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: '2026 Estimated Tax Dates', item: '/blog/estimated-tax-payment-dates-2026' }]} />
             <article>
@@ -102,11 +102,11 @@ export default function EstimatedTaxPaymentDates2026Page() {
                     <ol>
                         <li>Complete the current Form 1040-ES worksheet or a defensible equivalent projection.</li>
                         <li>Select the correct tax year and payment type when paying electronically.</li>
-                        <li>Use an IRS-listed method: online account or bank transfer, EFTPS, an approved card processor, or mail with the correct voucher.</li>
+                        <li>Use an IRS-listed method: IRS Online Account, Direct Pay from a bank account, an approved card processor, or mail with the correct voucher.</li>
                         <li>Save the confirmation number, amount, date and bank record.</li>
                         <li>Record the payment in tax software and reconcile all installments before filing.</li>
                     </ol>
-                    <p>Electronic payments reduce mailing uncertainty, but card processors may charge fees. EFTPS enrollment can take time, so do not wait until the due date to discover an account is not ready. The IRS does not charge a fee for Direct Pay from a bank account.</p>
+                    <p>Electronic payments reduce mailing uncertainty, but card processors may charge fees. EFTPS stopped taking payments from individuals on November 12, 2026, so do not wait until the due date to discover another method is not ready. The IRS does not charge a fee for Direct Pay from a bank account.</p>
 
                     <h2>If an installment is late or too small</h2>
                     <p>The federal underpayment charge is generally based on the amount and duration of a shortfall for each payment period. You can owe it even if you later receive a refund, because timing matters. Form 2210 determines whether a penalty applies and supports certain exceptions or the annualized method.</p>
