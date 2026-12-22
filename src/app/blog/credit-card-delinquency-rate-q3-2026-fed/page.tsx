@@ -200,7 +200,7 @@ export default function Page() {
       </ul>
 
       <h2>What does this data not tell you?</h2>
-      <p>It ends in September 2026, before the Fed <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm">raised its target range to 4% to 4.25%</a> on December 9. Many card rates move with the prime rate, so the effect on payments would appear in later data. Read <Link href="/blog/fed-december-2026-decision-heloc-cards-cds">what the December increase means for cards, HELOCs and CDs</Link>. Past rates are also revised: the Fed now shows 2.98% for the third quarter of 2025, compared with 2.99% in the <a href="https://alfred.stlouisfed.org/series?seid=DRCCLACBS">St. Louis Fed archive</a> before this update.</p>
+      <p>It ends in September 2026, before the Fed <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm">raised its target range to 4% to 4.25%</a> on December 9. Many card rates move with the prime rate, so the effect on payments would appear in later data. Read <Link href="/blog/fed-december-2026-decision-heloc-cards-cds">what the December increase means for cards, HELOCs and CDs</Link>. For how banks changed card approvals by credit score, see our <Link href="/blog/senior-loan-officer-survey-october-2026-credit-cards">October 2026 loan officer survey guide</Link>. Past rates are also revised: the Fed now shows 2.98% for the third quarter of 2025, compared with 2.99% in the <a href="https://alfred.stlouisfed.org/series?seid=DRCCLACBS">St. Louis Fed archive</a> before this update.</p>
     </ReviewedGuide>
   );
 }
