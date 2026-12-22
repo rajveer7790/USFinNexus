@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { getRelatedBlogPosts, type BlogPostEntry } from '@/lib/blogs';
+import { getRelatedBlogPosts, getTopicRotation, type BlogPostEntry } from '@/lib/blogs';
 import { AUDIT_INCOMING_LINKS, EDITORIAL_LINKS } from '@/lib/editorial-links';
 import { editorialTopic, TOPIC_CALCULATORS } from '@/lib/editorial-topics';
 
@@ -87,12 +87,13 @@ function getCalculatorSuggestions(currentSlug: string): CalculatorLink[] {
 
 export default function ContextualInternalLinks({ currentSlug, showBlogs = true, showCalculators = true }: ContextualInternalLinksProps) {
     const blogs = showBlogs ? getBlogSuggestions(currentSlug) : [];
+    const moreOnTopic = getTopicRotation(currentSlug).filter(post => !blogs.some(blog => blog.slug === post.slug));
     const calculators = showCalculators ? getCalculatorSuggestions(currentSlug) : [];
     const nextSteps = [...new Map(
         [...(AUDIT_INCOMING_LINKS[currentSlug] ?? []), ...(EDITORIAL_LINKS[currentSlug] ?? [])]
             .map(link => [link.href, link] as const),
     ).values()];
-    if (blogs.length === 0 && calculators.length === 0) return null;
+    if (blogs.length === 0 && calculators.length === 0 && moreOnTopic.length === 0) return null;
 
     return (
         <section className="not-prose mt-10 rounded-2xl border border-slate-200 bg-white p-4 sm:p-5" aria-label="Related financial guides and calculators" data-nosnippet="true">
@@ -117,6 +118,14 @@ export default function ContextualInternalLinks({ currentSlug, showBlogs = true,
                     </div>
                 )}
             </div>
+            {moreOnTopic.length > 0 && (
+                <div className="mt-4 border-t border-slate-200 pt-4">
+                    <h3 className="text-sm font-bold text-slate-900">More on this topic</h3>
+                    <ul className="mt-2 grid gap-2 sm:grid-cols-2">
+                        {moreOnTopic.map(post => <li key={post.slug}><Link prefetch={false} className="text-sm font-semibold text-blue-700 hover:underline" href={`/blog/${post.slug}`}>{post.title}</Link></li>)}
+                    </ul>
+                </div>
+            )}
         </section>
     );
 }
