@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 
 export const metadata: Metadata = {
-    title: 'High-Yield Checking Accounts: Beating Inflation Without',
+    title: 'High-Yield Checking Accounts: Rates, Rules and Trade-Offs',
     description: 'Compare high-yield checking accounts by balance cap, qualifying transactions, direct deposit and net interest after fees.',
     openGraph: {
         title: 'High-Yield Checking Accounts in 2026',
