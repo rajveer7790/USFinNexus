@@ -5,8 +5,8 @@ import { completeEditorialMetadata } from '@/lib/editorial-metadata';
 
 const path = '/blog/christmas-eve-direct-deposit-2026';
 const url = 'https://usfinnexus.com' + path;
-const title = 'Christmas Eve Direct Deposit 2026: When Will You Be Paid?';
-const description = 'Direct deposit can settle on Dec. 24, 2026. See what to confirm for a Christmas Day payday, when ACH settlement resumes and what to do if pay is missing.';
+const title = 'Will I Get Paid on Christmas Eve 2026? Direct Deposit Dates';
+const description = 'Yes. A Dec. 24, 2026 payday is a normal deposit day. See when you get paid if payday is Dec. 23, 24, 25, 28 or Jan. 1, and what to do if pay is missing.';
 const image = '/images/christmas-eve-direct-deposit-2026.webp';
 const alt = 'Hands checking a banking app beside a circled desk calendar and pay stub on a winter morning';
 const date = '2026-12-19';
@@ -23,13 +23,16 @@ export const metadata: Metadata = completeEditorialMetadata({
   authors: [{ name: 'USFinNexus Editorial Team', url: 'https://usfinnexus.com/about' }],
   alternates: { canonical: url },
   openGraph: {
-    type: 'article', title, description, url, publishedTime: date, modifiedTime: '2026-12-21',
+    type: 'article', title, description, url, publishedTime: date, modifiedTime: '2026-12-23',
     images: [{ url: 'https://usfinnexus.com' + image, width: 1200, height: 630, alt }],
   },
   twitter: { card: 'summary_large_image', title, description, images: [{ url: 'https://usfinnexus.com' + image, alt }] },
 });
 
 const faqs: [string, string][] = [
+  ['Will I get paid early because of Christmas?', 'Only if your payday is December 25. Payroll for that Friday usually settles on Thursday, December 24. A payday on December 23 or 24 stays on its normal date, because both are regular settlement days. Some banks release direct deposits early under their own policy.'],
+  ['Will I get paid on Christmas Eve or the day before?', 'If December 24 is your payday, expect the money on December 24. You might see it on December 23 or earlier if your bank offers early direct deposit and your employer sent the payroll file in time.'],
+  ['When will I get paid if my payday is January 1, 2027?', 'January 1, 2027 is a Friday and a bank holiday, so most employers pay on Thursday, December 31. If your employer does not pay early, the next regular settlement day is Monday, January 4. Check your payroll calendar.'],
   ['Will direct deposits go through on Christmas Eve 2026?', 'Standard payroll direct deposits can settle Thursday, December 24, 2026. The Federal Reserve says its payment services will operate on their regular schedules that day. Confirm that your employer scheduled your deposit for Thursday and submitted payroll in time. Your bank can explain when a received payment will become available.'],
   ['If I normally get paid on Friday, should I expect my paycheck on December 24?', 'Thursday is a common adjustment when the regular Friday payday falls on Christmas Day. Check the date for your pay group in your payroll portal or ask payroll directly. If payroll missed a submission deadline, ask for the revised date and whether your employer has another way to pay you.'],
   ['If FedACH resumes on Sunday, can I count on a Sunday paycheck?', 'No. The service reopening on Sunday evening allows processing to resume. Monday, December 28, is the next regular ACH settlement day. Your bank might make qualifying funds available early under its own policy. Confirm the available balance before spending.'],
@@ -38,10 +41,20 @@ const faqs: [string, string][] = [
 
 export default function Page() {
   return (
-    <ReviewedGuide title={title} description={description} path={path} published="2026-12-19" modified="2026-12-21"
+    <ReviewedGuide title={title} description={description} path={path} published="2026-12-19" modified="2026-12-23"
       image={image} alt={alt} faqs={faqs}
-      answer={<>Direct deposit can settle on Thursday, December 24, 2026, even though federal executive offices are closing. Standard ACH settlement pauses on Friday, December 25. If Friday is your normal payday, ask payroll whether your employer moved it to Thursday. Monday, December 28, is the next regular settlement day.</>}
+      answer={<><strong>Yes. If your payday is Thursday, December 24, 2026, you should get paid that day.</strong> Christmas Eve is a normal direct deposit day for banks. If your payday is Friday, December 25, most employers pay on Thursday, December 24, because deposits do not settle on Christmas Day. A payment that misses Thursday can arrive Monday, December 28.</>}
     >
+      <h2>When will I get paid Christmas week?</h2>
+      <p>Find your normal payday in the first column. Your employer&apos;s payroll notice always wins if it shows a different date.</p>
+      <div className="overflow-x-auto"><table className="min-w-[560px] text-sm [&_caption]:text-left [&_td]:![overflow-wrap:normal] [&_td]:![word-break:normal] [&_th]:![overflow-wrap:normal] [&_th]:![word-break:normal]"><caption>Christmas and New Year direct deposit dates, 2026 to 2027</caption><thead><tr><th scope="col">Your normal payday</th><th scope="col">Expect the deposit</th><th scope="col">Why</th></tr></thead><tbody>
+<tr><th scope="row">Wednesday, Dec. 23</th><td>Wednesday, Dec. 23</td><td>Regular settlement day. The holiday does not move it earlier.</td></tr>
+<tr><th scope="row">Thursday, Dec. 24</th><td>Thursday, Dec. 24</td><td>Christmas Eve is a regular settlement day.</td></tr>
+<tr><th scope="row">Friday, Dec. 25</th><td>Usually Thursday, Dec. 24</td><td>No settlement on Christmas Day. Ask payroll whether it paid early.</td></tr>
+<tr><th scope="row">Monday, Dec. 28</th><td>Monday, Dec. 28</td><td>First regular settlement day after the holiday.</td></tr>
+<tr><th scope="row">Friday, Jan. 1</th><td>Usually Thursday, Dec. 31</td><td>New Year&apos;s Day is also a bank holiday.</td></tr>
+</tbody></table></div>
+      <div className="not-prose my-6 rounded-xl border border-amber-300 bg-amber-50 p-4 text-slate-900"><p className="font-bold">Key takeaways</p><ul className="mt-2 list-disc space-y-1 pl-5 text-sm"><li>A December 24 payday stays on December 24. It does not move to the 23rd because of the holiday.</li><li>A December 25 payday usually moves one day earlier, but your employer decides.</li><li>Banks with early direct deposit may show the money one or two days sooner. That is a bank feature, not a rule.</li><li>If nothing arrives by the end of Thursday, call payroll first, then your bank.</li></ul></div>
       <h2>What the Christmas Eve closure means for payroll</h2>
       <p>The <a href={federalOrder}>December 11 executive order</a>, published in the <a href="https://www.federalregister.gov/d/2026-25792">Federal Register on December 17</a>, closes federal executive departments and agencies on Thursday, December 24, subject to exceptions for offices and staff needed for public business. The <a href={fedCalendar}>Federal Reserve’s December calendar</a> separately confirms regular Reserve Bank payment and cash service schedules for that Thursday. If you saw a headline saying federal offices will close, use your employer’s payroll calendar to decide when your own wages are due.</p>
       <p>Christmas Day is different for payroll. Friday, December 25, is a holiday on the <a href={fedAch}>Federal Reserve Financial Services schedule</a>. FedACH lists its Christmas processing break from 11:30 p.m. Eastern on Thursday, December 24, until 5:30 p.m. Eastern on Sunday, December 27. Those are service hours. Your employer has a separate deadline for submitting payroll, and the Sunday restart is distinct from Monday settlement. A deposit that misses Thursday settlement could arrive Monday or later, depending on whether payroll has a valid file ready.</p>

@@ -1,42 +1,69 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import ArticleSchema from '@/components/ArticleSchema';
-import Breadcrumbs from '@/components/Breadcrumbs';
+import ReviewedGuide from '@/components/ReviewedGuide';
+import { completeEditorialMetadata } from '@/lib/editorial-metadata';
+import ClosureNextStep from './ClosureNextStep';
 
-const title = 'Bank Closed Your Account? What to Do Next';
-const description = 'A bank-account closure checklist: protect your cash, reroute deposits and bills, request records, review consumer reports and file the right complaint.';
-const url = 'https://usfinnexus.com/blog/bank-closed-account-what-to-do';
-const image = 'https://usfinnexus.com/images/bank-closed-account-what-to-do.webp';
-const faqs = [
-  { question: 'Can a bank close my checking account without my permission?', answer: 'Yes. The CFPB says a bank or credit union can close a checking account without the customer’s permission. The account agreement, state law and circumstances affect notice and handling, and suspected fraud, inactivity, unpaid fees or other risk concerns may be factors.' },
-  { question: 'What should I do first when my bank closes my account?', answer: 'Confirm the closure through an official channel, ask how the remaining balance will be returned, open a replacement account if possible, redirect payroll or benefits, and update essential automatic payments before the next due date. Save the notice and a contact log.' },
-  { question: 'How long does a bank have to return money from a closed account?', answer: 'There is no single universal timeline that fits every closure. Holds, pending transactions, disputes, legal process and the deposit agreement can affect timing. Ask for the return method and date in writing, and escalate to the appropriate regulator if the bank does not provide a clear status.' },
-  { question: 'Will a closed checking account hurt my credit score?', answer: 'A routine deposit-account closure does not directly appear as a traditional credit-card or loan account on the three nationwide credit reports. But an unpaid negative balance may be sent to collections, and account history may be reported to a specialty checking-account reporting company.' },
-  { question: 'Can I dispute a checking-account consumer report?', answer: 'Yes. Under the Fair Credit Reporting Act, you can request your file from a consumer reporting company and dispute information you believe is inaccurate or incomplete. Send supporting records and dispute with both the reporting company and the financial institution that supplied the information.' },
-  { question: 'Where do I complain about a wrongful bank-account closure?', answer: 'Complain to the bank in writing first. Then identify the regulator using FDIC BankFind or the OCC’s regulator tools. National banks and federal savings associations can be reported to the OCC; other institutions may be supervised by the FDIC, Federal Reserve, NCUA or a state regulator. The CFPB also accepts consumer complaints.' },
-];
+const path = '/blog/bank-closed-account-what-to-do';
+const url = `https://usfinnexus.com${path}`;
+const title = 'Bank Closed Your Account? How to Get Your Money Back';
+const description = 'What happens to your money, paycheck and bills when a bank closes your account, whether you can reopen it, and what to do if the bank holds your balance.';
+const image = '/images/bank-closed-account-what-to-do.webp';
+const alt = 'Couple reviewing a bank account closure notice and updating payments';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = completeEditorialMetadata({
   title,
   description,
+  authors: [{ name: 'USFinNexus Editorial Team', url: 'https://usfinnexus.com/about' }],
   alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-30', modifiedTime: '2026-12-07', siteName: 'USFinNexus', images: [{ url: image, width: 1200, height: 630, alt: 'Couple reviewing a bank account closure notice and updating payments' }] },
-  twitter: { card: 'summary_large_image', title, description, images: [image] },
-};
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-10-30', modifiedTime: '2026-12-23', images: [{ url: `https://usfinnexus.com${image}`, width: 1200, height: 630, alt }] },
+  twitter: { card: 'summary_large_image', title, description, images: [`https://usfinnexus.com${image}`] },
+});
+
+const faqs: [string, string][] = [
+  ['Can you reopen a closed bank account?', 'Sometimes. It depends on the bank and the reason. An account closed for inactivity or a small unpaid fee has the best chance if you act quickly. Accounts closed for suspected fraud or a policy violation usually stay closed. Many banks will ask you to open a new account instead.'],
+  ['What happens to my direct deposit if my account is closed?', 'The bank normally returns the deposit to the sender. Ohio State University, for example, tells its employees that a bank usually returns the pay within 2 to 4 business days and that payroll then reissues it. Give payroll your new account details as soon as you learn about the closure.'],
+  ['Can a bank close my account and keep my money?', 'A bank can deduct fees or a negative balance you owe under your agreement, and it can hold funds during a fraud review or legal process. It should otherwise return your balance. Ask for the amount, the reason and the next review date in writing.'],
+  ['Can a bank close my account without telling me why?', 'Yes, in many cases. The CFPB says a bank can close an account without your permission, and some states require notice. A bank may also limit what it says during a fraud review. You can still ask for the closure date, your balance and how it will be paid.'],
+  ['How long does a bank have to return money from a closed account?', 'There is no single universal timeline that fits every closure. Holds, pending transactions, disputes, legal process and the deposit agreement can affect timing. Ask for the return method and date in writing, and escalate to the appropriate regulator if the bank does not provide a clear status.'],
+  ['Will a closed checking account hurt my credit score?', 'A routine deposit-account closure does not directly appear as a traditional credit-card or loan account on the three nationwide credit reports. But an unpaid negative balance may be sent to collections, and account history may be reported to a specialty checking-account reporting company.'],
+  ['Where do I complain about a wrongful bank-account closure?', 'Complain to the bank in writing first. Then identify the regulator using FDIC BankFind or the OCC’s regulator tools. National banks and federal savings associations can be reported to the OCC; other institutions may be supervised by the FDIC, Federal Reserve, NCUA or a state regulator. The CFPB also accepts consumer complaints.'],
+];
 
 export default function Page() {
-  return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-10-30" dateModified="2026-12-07" authorName="USFinNexus Editorial Team" keywords={['bank closed my account what to do', 'bank account closed without notice', 'debanking 2026', 'checking account closure', 'bank closed account with money']} />
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
-    <main className="mx-auto max-w-4xl px-4 py-8">
-      <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/bank-closed-account-what-to-do' }]} />
-      <article className="prose prose-slate max-w-none">
-        <p className="text-sm font-semibold text-blue-700">Banking · Updated December 7, 2026 · USFinNexus Editorial Team</p>
-        <h1>{title}</h1>
-        <p className="lead"><strong>Answer first:</strong> If a bank closes your account, protect cash flow before arguing about the reason. Verify the notice through the bank&apos;s official number, ask how and when the remaining balance will be returned, open a replacement account, reroute direct deposits, stop or move automatic payments, and preserve every record. Then request the bank&apos;s written explanation and use the correct regulator or consumer-report dispute process.</p>
-        <figure><img src="/images/bank-closed-account-what-to-do.webp" width="1200" height="630" alt="Couple reviewing a bank account closure notice and updating payments" className="h-auto w-full rounded-2xl" /><figcaption>Original editorial photograph. Screens and papers contain no real customer data and no bank branding.</figcaption></figure>
+  return (
+    <ReviewedGuide title={title} description={description} path={path} published="2026-10-30" modified="2026-12-23" image={image} alt={alt} faqs={faqs}
+      answer={<>When a bank closes your account, it normally <strong>mails you a check for the remaining balance</strong>, minus anything you owe. New deposits are sent back and automatic payments fail. Ask the bank when and where it will send your money, give payroll a new account today, and move your bills before the next due date.</>}
+    >
+        <div className="not-prose my-6 rounded-xl border border-amber-300 bg-amber-50 p-4 text-slate-900"><p className="font-bold">Key takeaways</p><ul className="mt-2 list-disc space-y-1 pl-5 text-sm"><li>Your balance is still yours. The bank can take fees you owe or hold money during a fraud review.</li><li>A paycheck sent to a closed account normally goes back to your employer, who can reissue it.</li><li>You can sometimes reopen an account closed for inactivity. After a fraud closure, plan on a new bank.</li><li>Old money the bank could not deliver may be with your state. Claiming it is free.</li></ul></div>
+        <ClosureNextStep />
 
-        <aside className="not-prose my-8 rounded-2xl border border-blue-200 bg-blue-50 p-5 text-sm leading-6 text-blue-950"><strong>Current context:</strong> On October 14, 2026, the OCC published a review of debanking practices at nine large national banks, and the CFPB announced a related initiative. Those announcements do not prohibit every account closure or create an automatic right to reinstatement. They do make objective criteria, accurate records and the complaint process especially important.</aside>
+        <h2>What happens when a bank closes your account?</h2>
+        <div className="overflow-x-auto"><table className="min-w-[560px] text-sm [&_caption]:text-left [&_td]:![overflow-wrap:normal] [&_td]:![word-break:normal] [&_th]:![overflow-wrap:normal] [&_th]:![word-break:normal]"><caption>What happens to each kind of payment</caption><thead><tr><th scope="col">Item</th><th scope="col">What usually happens</th><th scope="col">What you should do</th></tr></thead><tbody>
+<tr><th scope="row">Your balance</th><td>Returned by check or transfer, minus what you owe</td><td>Confirm the amount, date and mailing address</td></tr>
+<tr><th scope="row">Paycheck</th><td>Sent back to your employer</td><td>Give payroll new details and ask when it will reissue</td></tr>
+<tr><th scope="row">Tax refund</th><td>Sent back, then the IRS mails a CP53E notice</td><td>Add new bank details in your IRS account within 30 days</td></tr>
+<tr><th scope="row">Automatic bills</th><td>Payment fails</td><td>Pay another way before the due date</td></tr>
+<tr><th scope="row">Checks you wrote</th><td>Returned unpaid</td><td>Contact the person and replace the check</td></tr>
+<tr><th scope="row">Negative balance</th><td>May go to collections and to a checking-account report</td><td>Ask for an itemized balance, then pay or dispute it</td></tr>
+</tbody></table></div>
+
+        <h2>Can you reopen a closed bank account?</h2>
+        <p>Sometimes. No federal rule gives you a right to have an account reopened, so the bank decides. Your chances depend on why it closed:</p>
+        <ul>
+          <li><strong>Inactivity:</strong> the best case. Ask soon, before the bank sends the balance to the state.</li>
+          <li><strong>Unpaid fees or overdrafts:</strong> the bank will usually want the balance paid first. It may offer a new account instead.</li>
+          <li><strong>Suspected fraud or a policy violation:</strong> it usually stays closed. Put your effort into getting the balance released and opening an account elsewhere.</li>
+          <li><strong>You closed it yourself:</strong> a new account at the same bank is often quicker than reopening the old one.</li>
+        </ul>
+        <p>Before you ask, find out whether you owe anything and whether the closure was reported to a checking-account reporting company. Both affect the answer you get from any bank.</p>
+
+        <h2>Why is the bank holding my money?</h2>
+        <p>This comes up again and again in bank customer forums. A frequent cause is a recent deposit the bank does not trust yet, such as a large mobile check or a transfer from someone else. The bank that sent the money may still be able to dispute it, so your bank waits. A hold can also come from a court order, a debt levy or an identity check.</p>
+        <p>Ask four questions and write down the answers: How much is on hold? Which deposit caused it? What document would help? When is the next review? If you were paid by check, a copy of the invoice, pay stub or bill of sale can help show the deposit was real.</p>
+
+        <h2>How do I claim money from an old closed account?</h2>
+        <p>If a bank cannot reach you for long enough, state law makes it turn the balance over to the state as unclaimed property. The money does not expire for you just because the account is gone. Search every state where you have lived through <a href="https://unclaimed.org/">the National Association of Unclaimed Property Administrators</a>, which links to official state sites. Searching and claiming are free, so ignore anyone who asks for an upfront fee.</p>
 
         <h2>Can a bank close an account without your permission?</h2>
         <p>Yes. The Consumer Financial Protection Bureau says a bank or credit union can close a checking account without the customer&apos;s permission. The OCC says closure without prior notice may be lawful in circumstances that can include inactivity, low use or suspected fraud. Your deposit agreement describes the institution&apos;s policies, and some states may require notice in particular situations.</p>
@@ -87,7 +114,8 @@ export default function Page() {
         <h3>Submit a consumer complaint</h3>
         <p>The <a href="https://www.consumerfinance.gov/complaint/">CFPB complaint portal</a> accepts complaints about checking and savings accounts. Attach a concise timeline and supporting documents. A complaint does not guarantee reinstatement, damages or immediate release of disputed funds, but it creates a formal record and routes the issue to the appropriate response process.</p>
 
-        <h2>What the 2026 debanking report does—and does not—mean</h2>
+        <h2>What does the 2026 debanking report mean for you?</h2>
+        <aside className="not-prose my-8 rounded-2xl border border-blue-200 bg-blue-50 p-5 text-sm leading-6 text-blue-950">On October 14, 2026, the OCC published a review of debanking practices at nine large national banks, and the CFPB announced a related initiative. Those announcements do not prohibit every account closure or create an automatic right to reinstatement. They do make objective criteria, accurate records and the complaint process especially important.</aside>
         <p>The OCC said its October 14 review examined nearly 100,000 complaints and about 50,000 documents at nine large national banks. It found that the reviewed banks had policies between 2020 and September 2025 that could deny or limit services based on political or religious beliefs or lawful business activities. The agency said it continues to assess changes to the supervisory framework.</p>
         <p>For an individual consumer, this is context—not proof that a particular closure was unlawful. Banks still make risk-based decisions and are not required to serve every customer. A strong complaint connects the facts of your case to inaccurate information, inconsistent treatment, the deposit agreement or an applicable law. Avoid claiming discrimination without documenting the basis.</p>
 
@@ -105,12 +133,9 @@ export default function Page() {
         <p>Maintain a current list of direct deposits and automatic payments. Keep a small emergency reserve at a second insured institution if that is practical, and do not rely on a single debit card for every essential expense. Read messages requesting updated identity or business information and respond through official channels. Keep addresses, tax identification and beneficial ownership information current.</p>
         <p>Using two institutions adds complexity, so reconcile both accounts and avoid unnecessary fees. Verify deposit insurance coverage with official tools; our <Link href="/blog/fdic-insurance-limit">FDIC insurance guide</Link> explains ownership categories but does not replace the FDIC&apos;s estimator.</p>
 
-        <h2>Frequently asked questions</h2>
-        {faqs.map(f => <section key={f.question}><h3>{f.question}</h3><p>{f.answer}</p></section>)}
-
-        <h2>Sources and banking disclaimer</h2>
-        <p>Primary sources reviewed October 30, 2026: the CFPB&apos;s guidance on <a href="https://www.consumerfinance.gov/ask-cfpb/the-bankcredit-union-closed-my-checking-account-even-though-i-did-not-want-them-to-can-the-bankcredit-union-do-that-en-959/">involuntary checking-account closure</a>, <a href="https://www.consumerfinance.gov/about-us/newsroom/cfpb-announces-new-initiative-to-address-occ-uncovered-debanking-by-large-banks/">October 14 debanking initiative</a>, <a href="https://www.consumerfinance.gov/complaint/">consumer complaints</a> and <a href="https://www.consumerfinance.gov/consumer-tools/credit-reports-and-scores/consumer-reporting-companies/">consumer reporting companies</a>; the OCC&apos;s <a href="https://www.occ.treas.gov/news-issuances/news-releases/2026/nr-occ-2026-90.html">October 14 debanking report release</a> and <a href="https://www2.helpwithmybank.gov/help-topics/bank-accounts/opening-closing-inactive-bank-accounts/closing-a-bank-account/closing-closed-account.html">account-closure guidance</a>; and FDIC BankFind. This article is general financial and consumer education, not legal advice. Account agreements, state law and individual facts differ; verify deadlines and remedies with the institution and appropriate regulator.</p>
-      </article>
-    </main>
-  </>;
+        <h2>Sources</h2>
+        <p>Primary sources: the CFPB&apos;s guidance on <a href="https://www.consumerfinance.gov/ask-cfpb/the-bankcredit-union-closed-my-checking-account-even-though-i-did-not-want-them-to-can-the-bankcredit-union-do-that-en-959/">involuntary checking-account closure</a>, <a href="https://www.consumerfinance.gov/about-us/newsroom/cfpb-announces-new-initiative-to-address-occ-uncovered-debanking-by-large-banks/">October 14 debanking initiative</a>, <a href="https://www.consumerfinance.gov/complaint/">consumer complaints</a> and <a href="https://www.consumerfinance.gov/consumer-tools/credit-reports-and-scores/consumer-reporting-companies/">consumer reporting companies</a>; the OCC&apos;s <a href="https://www.occ.treas.gov/news-issuances/news-releases/2026/nr-occ-2026-90.html">October 14 debanking report release</a> and <a href="https://www2.helpwithmybank.gov/help-topics/bank-accounts/opening-closing-inactive-bank-accounts/closing-a-bank-account/closing-closed-account.html">account-closure guidance</a>; and FDIC BankFind. Account agreements, state law and individual facts differ; verify deadlines and remedies with the institution and appropriate regulator.</p>
+        <p className="text-sm">Also used: <a href="https://busfin.osu.edu/faq/what-happens-if-i-closed-my-bank-account-didnt-cancel-my-direct-deposit-or-notify-payroll">Ohio State University payroll guidance on closed accounts</a> and the <a href="https://www.irs.gov/individuals/understanding-your-cp53e-notice">IRS CP53E notice page</a>. We also read recent public forum threads to see which questions people ask. We did not use them as a source of facts.</p>
+    </ReviewedGuide>
+  );
 }
