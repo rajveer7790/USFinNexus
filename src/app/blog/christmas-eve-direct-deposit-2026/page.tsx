@@ -47,7 +47,7 @@ export default function Page() {
     >
       <h2>When will I get paid Christmas week?</h2>
       <p>Find your normal payday in the first column. Your employer&apos;s payroll notice always wins if it shows a different date.</p>
-      <div className="overflow-x-auto"><table className="min-w-[560px] text-sm [&_caption]:text-left [&_td]:![overflow-wrap:normal] [&_td]:![word-break:normal] [&_th]:![overflow-wrap:normal] [&_th]:![word-break:normal]"><caption>Christmas and New Year direct deposit dates, 2026 to 2027</caption><thead><tr><th scope="col">Your normal payday</th><th scope="col">Expect the deposit</th><th scope="col">Why</th></tr></thead><tbody>
+      <div className="overflow-x-auto"><table className="min-w-[400px] text-sm [&_caption]:text-left [&_td]:![overflow-wrap:normal] [&_td]:![word-break:normal] [&_th]:![overflow-wrap:normal] [&_th]:![word-break:normal]"><caption>Christmas and New Year direct deposit dates, 2026 to 2027</caption><thead><tr><th scope="col">Your normal payday</th><th scope="col">Expect the deposit</th><th scope="col">Why</th></tr></thead><tbody>
 <tr><th scope="row">Wednesday, Dec. 23</th><td>Wednesday, Dec. 23</td><td>Regular settlement day. The holiday does not move it earlier.</td></tr>
 <tr><th scope="row">Thursday, Dec. 24</th><td>Thursday, Dec. 24</td><td>Christmas Eve is a regular settlement day.</td></tr>
 <tr><th scope="row">Friday, Dec. 25</th><td>Usually Thursday, Dec. 24</td><td>No settlement on Christmas Day. Ask payroll whether it paid early.</td></tr>

@@ -39,7 +39,7 @@ export default function Page() {
         <ClosureNextStep />
 
         <h2>What happens when a bank closes your account?</h2>
-        <div className="overflow-x-auto"><table className="min-w-[560px] text-sm [&_caption]:text-left [&_td]:![overflow-wrap:normal] [&_td]:![word-break:normal] [&_th]:![overflow-wrap:normal] [&_th]:![word-break:normal]"><caption>What happens to each kind of payment</caption><thead><tr><th scope="col">Item</th><th scope="col">What usually happens</th><th scope="col">What you should do</th></tr></thead><tbody>
+        <div className="overflow-x-auto"><table className="min-w-[400px] text-sm [&_caption]:text-left [&_td]:![overflow-wrap:normal] [&_td]:![word-break:normal] [&_th]:![overflow-wrap:normal] [&_th]:![word-break:normal]"><caption>What happens to each kind of payment</caption><thead><tr><th scope="col">Item</th><th scope="col">What usually happens</th><th scope="col">What you should do</th></tr></thead><tbody>
 <tr><th scope="row">Your balance</th><td>Returned by check or transfer, minus what you owe</td><td>Confirm the amount, date and mailing address</td></tr>
 <tr><th scope="row">Paycheck</th><td>Sent back to your employer</td><td>Give payroll new details and ask when it will reissue</td></tr>
 <tr><th scope="row">Tax refund</th><td>Sent back, then the IRS mails a CP53E notice</td><td>Add new bank details in your IRS account within 30 days</td></tr>

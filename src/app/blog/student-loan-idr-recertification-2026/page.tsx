@@ -69,7 +69,7 @@ export default function Page() {
       <p>Ask your servicer for the reason in writing, then compare your other choices. On Income-Based Repayment (IBR), your payment is never more than the 10-year Standard amount. The Repayment Assistance Plan (RAP) has no such cap. Our <Link href="/blog/student-loan-rap-vs-tiered-standard-2026">RAP comparison</Link> shows how that plan sets a payment.</p>
 
       <h2>Which IDR plans can I still use?</h2>
-      <div className="overflow-x-auto"><table className="min-w-[560px] text-sm [&_caption]:text-left [&_td]:![overflow-wrap:normal] [&_td]:![word-break:normal] [&_th]:![overflow-wrap:normal] [&_th]:![word-break:normal]"><caption>Income-driven plans and what changes next</caption><thead><tr><th scope="col">Plan</th><th scope="col">Payment is based on</th><th scope="col">What to know</th></tr></thead><tbody>
+      <div className="overflow-x-auto"><table className="min-w-[400px] text-sm [&_caption]:text-left [&_td]:![overflow-wrap:normal] [&_td]:![word-break:normal] [&_th]:![overflow-wrap:normal] [&_th]:![word-break:normal]"><caption>Income-driven plans and what changes next</caption><thead><tr><th scope="col">Plan</th><th scope="col">Payment is based on</th><th scope="col">What to know</th></tr></thead><tbody>
 <tr><th scope="row">IBR</th><td>15% of discretionary income, or 10% for new borrowers</td><td>Never above the 10-year Standard payment</td></tr>
 <tr><th scope="row">RAP</th><td>1% to 10% of adjusted gross income</td><td>At least $10 a month, minus $50 for each dependent</td></tr>
 <tr><th scope="row">PAYE</th><td>10% of discretionary income</td><td>Ends no later than July 1, 2028</td></tr>

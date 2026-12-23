@@ -43,7 +43,7 @@ export default function Page() {
 
       <h2>How much does PMI cost a month?</h2>
       <p>The Urban Institute puts typical premiums at 0.46% to 1.50% of the original loan each year, as <a href="https://www.bankrate.com/mortgages/basics-of-private-mortgage-insurance-pmi/">reported by Bankrate</a>. A higher credit score and a larger down payment push you toward the low end.</p>
-      <div className="overflow-x-auto"><table className="min-w-[560px] text-sm [&_caption]:text-left [&_td]:![overflow-wrap:normal] [&_td]:![word-break:normal] [&_th]:![overflow-wrap:normal] [&_th]:![word-break:normal]"><caption>Monthly PMI by loan size at the low and high end of the range</caption><thead><tr><th scope="col">Loan amount</th><th scope="col">At 0.46% a year</th><th scope="col">At 1.50% a year</th></tr></thead><tbody>
+      <div className="overflow-x-auto"><table className="min-w-[400px] text-sm [&_caption]:text-left [&_td]:![overflow-wrap:normal] [&_td]:![word-break:normal] [&_th]:![overflow-wrap:normal] [&_th]:![word-break:normal]"><caption>Monthly PMI by loan size at the low and high end of the range</caption><thead><tr><th scope="col">Loan amount</th><th scope="col">At 0.46% a year</th><th scope="col">At 1.50% a year</th></tr></thead><tbody>
 <tr><th scope="row">$200,000</th><td>$77</td><td>$250</td></tr>
 <tr><th scope="row">$300,000</th><td>$115</td><td>$375</td></tr>
 <tr><th scope="row">$400,000</th><td>$153</td><td>$500</td></tr>
@@ -53,7 +53,7 @@ export default function Page() {
 
       <h2>When does PMI go away?</h2>
       <p>There are four ways it can end. The first three come from federal law and apply to most single-family main homes with loans that closed on or after July 29, 1999, according to the <a href="https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/">Consumer Financial Protection Bureau</a>.</p>
-      <div className="overflow-x-auto"><table className="min-w-[560px] text-sm [&_caption]:text-left [&_td]:![overflow-wrap:normal] [&_td]:![word-break:normal] [&_th]:![overflow-wrap:normal] [&_th]:![word-break:normal]"><caption>Four ways PMI can end on a conventional loan</caption><thead><tr><th scope="col">When</th><th scope="col">What you do</th><th scope="col">Main conditions</th></tr></thead><tbody>
+      <div className="overflow-x-auto"><table className="min-w-[400px] text-sm [&_caption]:text-left [&_td]:![overflow-wrap:normal] [&_td]:![word-break:normal] [&_th]:![overflow-wrap:normal] [&_th]:![word-break:normal]"><caption>Four ways PMI can end on a conventional loan</caption><thead><tr><th scope="col">When</th><th scope="col">What you do</th><th scope="col">Main conditions</th></tr></thead><tbody>
 <tr><th scope="row">Balance reaches 80% of original value</th><td>Ask the servicer in writing</td><td>Good payment history, no second mortgage, value has not dropped</td></tr>
 <tr><th scope="row">Balance is scheduled to reach 78%</th><td>Nothing</td><td>Payments are current</td></tr>
 <tr><th scope="row">Halfway through the loan term</th><td>Nothing</td><td>Payments are current; year 15 of a 30-year loan</td></tr>
@@ -88,7 +88,7 @@ export default function Page() {
       </ol>
 
       <h2>PMI myths that cost people money</h2>
-      <div className="overflow-x-auto"><table className="min-w-[560px] text-sm [&_caption]:text-left [&_td]:![overflow-wrap:normal] [&_td]:![word-break:normal] [&_th]:![overflow-wrap:normal] [&_th]:![word-break:normal]"><caption>Common beliefs about PMI and what the rules say</caption><thead><tr><th scope="col">What people believe</th><th scope="col">What the rules say</th></tr></thead><tbody>
+      <div className="overflow-x-auto"><table className="w-full text-sm [&_caption]:text-left [&_td]:![overflow-wrap:normal] [&_td]:![word-break:normal] [&_th]:![overflow-wrap:normal] [&_th]:![word-break:normal]"><caption>Common beliefs about PMI and what the rules say</caption><thead><tr><th scope="col">What people believe</th><th scope="col">What the rules say</th></tr></thead><tbody>
 <tr><th scope="row">PMI drops off after five years</th><td>No. Time alone does not end it before the halfway point of the loan.</td></tr>
 <tr><th scope="row">PMI stops when my home gains value</th><td>No. A higher value helps only if you ask and meet the limits.</td></tr>
 <tr><th scope="row">PMI ends by itself at 80%</th><td>No. At 80% you must ask. The automatic point is 78%, on the original payment schedule.</td></tr>
