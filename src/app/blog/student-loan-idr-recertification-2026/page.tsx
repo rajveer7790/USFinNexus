@@ -85,7 +85,7 @@ export default function Page() {
       <p>Start with a written message to the servicer that lists your submission date, confirmation number and the correct payment. If that fails, file a complaint through StudentAid.gov feedback or the <a href="https://www.consumerfinance.gov/complaint/">Consumer Financial Protection Bureau</a>. Help with federal loans is free, so never pay a company to recertify for you.</p>
 
       <h2>Sources</h2>
-      <p>Plan rules, processing times and recertification steps: <a href="https://studentaid.gov/articles/faqs-idr-plan/">Federal Student Aid IDR FAQs</a>, checked December 23, 2026. SAVE status: <a href="https://studentaid.gov/articles/save/">Federal Student Aid SAVE page</a>. We read public borrower forums to learn which questions people ask, not as a source of rules.</p>
+      <p>Plan rules, processing times and recertification steps: <a href="https://studentaid.gov/articles/faqs-idr-plan/">Federal Student Aid IDR FAQs</a>, checked December 23, 2026. SAVE status: <a href="https://studentaid.gov/articles/save/">Federal Student Aid SAVE page</a>. We chose some of the questions from titles and previews of public forum posts shown in search results. They are not a source for any rule on this page.</p>
     </ReviewedGuide>
   );
 }

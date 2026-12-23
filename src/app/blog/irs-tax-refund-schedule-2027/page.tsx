@@ -114,7 +114,7 @@ export default function Page() {
 
       <h2>How long does each filing method take?</h2>
       <WaitChart />
-      <ul>
+      <ul className="list-disc pl-5">
         <li><strong>E-file with direct deposit:</strong> the fastest option. The IRS says most refunds are issued in fewer than 21 days, but some take longer.</li>
         <li><strong>EITC or ACTC claims:</strong> held until mid-February by law, even if you file on the first day.</li>
         <li><strong>Paper return:</strong> 6 weeks or more from the day the IRS receives it, and Where&apos;s My Refund only shows it after about 4 weeks.</li>
@@ -125,7 +125,7 @@ export default function Page() {
       <p>Some do, but do not plan around it. Many refund charts online add about 10 days to each filing week. The IRS itself only says that e-filed returns typically take about 3 weeks. If you have rent or a bill due, use the 21-day date and treat anything sooner as a bonus.</p>
       <h2>Why did my friend get a refund before me?</h2>
       <p>Two people can file on the same day and be paid weeks apart. The usual reasons are simple:</p>
-      <ul>
+      <ul className="list-disc pl-5">
         <li>One return was accepted later. A rejected e-file has to be fixed and sent again.</li>
         <li>One return claims the EITC or Additional Child Tax Credit. The regular Child Tax Credit alone does not cause the mid-February hold.</li>
         <li>One refund was reduced for a past-due debt, or the return needed a correction or a second look.</li>
@@ -138,7 +138,7 @@ export default function Page() {
       <p>Use <a href="https://www.irs.gov/refunds">Where&apos;s My Refund on IRS.gov</a>, the official <Link href="/blog/irs-mobile-app-guide-2026">IRS app</Link> or your IRS Individual Online Account. You need your Social Security number or ITIN, filing status and exact refund amount. Status is available about 24 hours after you e-file and about 4 weeks after you mail a paper return. The tool updates once a day, usually overnight, so checking more often will not show anything new.</p>
 
       <h2>Why is my refund late, and what can I do?</h2>
-      <ul>
+      <ul className="list-disc pl-5">
         <li><strong>Errors or missing forms:</strong> a wrong Social Security number, a math error or a missing W-2 sends the return for review.</li>
         <li><strong>Identity checks:</strong> the IRS may send a letter asking you to verify your identity. An <Link href="/blog/irs-ip-pin-2027">IRS Identity Protection PIN</Link> helps prevent fraudulent returns in your name.</li>
         <li><strong>Offsets:</strong> past-due child support, federal debts or state tax debts can reduce a refund.</li>

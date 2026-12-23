@@ -26,6 +26,7 @@ const faqs: [string, string][] = [
   ['Does PMI go away after 5 years?', 'Not by itself. Five years matters only if you use a higher home value. On a Fannie Mae loan older than five years, you can ask to remove PMI when the balance is 80% or less of the current value.'],
   ['Can I remove PMI if my home value went up?', 'Often, but only if you ask. For a one-unit home with a Fannie Mae loan, the balance must be 75% or less of today\'s value when the loan is two to five years old, or 80% or less after five years. The servicer orders the valuation.'],
   ['Why did my servicer refuse to remove PMI?', 'Common reasons are a loan that is too new, a recent late payment, a second mortgage, or a valuation that came in low. Ask for the reason and the value used in writing, then fix that one item.'],
+  ['Do I have to wait two years to remove PMI if I pay extra?', 'Not if you ask based on the original value. On a Fannie Mae loan, the two-year wait applies when you use a higher current value. If extra payments bring the balance to 80% of the original value, you can ask then.'],
   ['Is PMI tax deductible in 2026?', 'It can be again, starting with 2026 premiums, if you itemize. The deduction shrinks by 10% for each $1,000 of adjusted gross income over $100,000, so it is gone at just over $109,000.'],
 ];
 
@@ -62,12 +63,19 @@ export default function Page() {
 
       <h2>Can I remove PMI because my home went up in value?</h2>
       <p>Yes, in many cases, but this path depends on who owns your loan. For a one-unit main home or second home, <a href="https://servicing-guide.fanniemae.com/svc/b-8.1-04/termination-conventional-mortgage-insurance">Fannie Mae&apos;s servicing rules</a> say:</p>
-      <ul>
+      <ul className="list-disc pl-5">
         <li><strong>Loan is two to five years old:</strong> the balance must be 75% or less of the current value.</li>
         <li><strong>Loan is more than five years old:</strong> the balance must be 80% or less of the current value.</li>
         <li><strong>Loan is under two years old:</strong> a rising market is not enough. Major improvements, such as a remodeled kitchen or added space, can qualify at 80%.</li>
       </ul>
       <p>Do not order your own appraisal first. The servicer has to get the valuation through its own process, so a report you bought may not count. See <Link href="/blog/pmi-removal-appraisal-value">what appraisal value you need</Link> before you pay for one.</p>
+
+      <h3>I paid a lump sum. Do I still have to wait two years?</h3>
+      <p>Not for that path. The two-year rule applies when you rely on a <strong>higher market value</strong>. If extra payments bring your balance down to 80% of the <strong>original</strong> value, Fannie Mae lets you ask based on that, with no minimum loan age. Tell the servicer, in writing, that you are asking for removal based on original value. People are often sent down the wrong path at this step.</p>
+
+      <h3>The servicer&apos;s automated value is far too low. Now what?</h3>
+      <p>For a request based on original value, Fannie Mae&apos;s system first checks an automated estimate. If that estimate is missing or comes in below your original value, you can still choose to have the home valued through the servicer. Ask what type of valuation it will order, what it costs and whether someone will see the inside. For a request based on current value, Fannie Mae requires an inspection of the interior and exterior.</p>
+      <p>Before the visit, give the servicer a list of upgrades with dates and a few recent nearby sales. If the value still looks wrong, ask for the report and point out specific errors, such as the wrong square footage.</p>
 
       <h2>My servicer refused to remove PMI. What can I do?</h2>
       <p>Homeowners often report being turned down even with a lot of equity. Usually one rule is not met yet. Work through these in order:</p>
@@ -79,6 +87,15 @@ export default function Page() {
         <li><strong>Escalate.</strong> Send a written notice of error, then file a complaint with the <a href="https://www.consumerfinance.gov/complaint/">CFPB</a> if the servicer ignores a legal deadline. Our <Link href="/blog/mortgage-servicer-error-letter">servicer error letter guide</Link> explains what to write.</li>
       </ol>
 
+      <h2>PMI myths that cost people money</h2>
+      <div className="overflow-x-auto"><table className="min-w-[560px] text-sm [&_caption]:text-left [&_td]:![overflow-wrap:normal] [&_td]:![word-break:normal] [&_th]:![overflow-wrap:normal] [&_th]:![word-break:normal]"><caption>Common beliefs about PMI and what the rules say</caption><thead><tr><th scope="col">What people believe</th><th scope="col">What the rules say</th></tr></thead><tbody>
+<tr><th scope="row">PMI drops off after five years</th><td>No. Time alone does not end it before the halfway point of the loan.</td></tr>
+<tr><th scope="row">PMI stops when my home gains value</th><td>No. A higher value helps only if you ask and meet the limits.</td></tr>
+<tr><th scope="row">PMI ends by itself at 80%</th><td>No. At 80% you must ask. The automatic point is 78%, on the original payment schedule.</td></tr>
+<tr><th scope="row">Paying extra makes it end sooner by itself</th><td>Not always. The automatic date follows the original schedule, so ask once you reach 80%.</td></tr>
+<tr><th scope="row">I must refinance to remove it</th><td>No. A conventional loan can drop PMI without a refinance. Most newer FHA loans are different.</td></tr>
+</tbody></table></div>
+
       <h2>Is removing PMI worth it?</h2>
       <p>Compare the cost with the months it saves. Suppose a valuation costs $500 and your PMI is $150 a month. You break even in a little over three months. If your loan would drop PMI in two months anyway, wait. Refinancing only to remove PMI is harder to justify, because closing costs are much higher and your new rate could be worse.</p>
 
@@ -86,18 +103,30 @@ export default function Page() {
       <p>PMI is for conventional loans and can be cancelled. FHA loans have a mortgage insurance premium (MIP) instead. For most FHA loans since June 2013, annual MIP lasts 11 years if you put down 10% or more, and for the life of the loan if you put down less. Homeowners with enough equity often refinance into a conventional loan to end it. Compare both in the <Link href="/calculators/fha">FHA loan calculator</Link>.</p>
 
       <h2>Can I avoid PMI without 20% down?</h2>
-      <ul>
+      <ul className="list-disc pl-5">
         <li><strong>VA loan:</strong> no monthly mortgage insurance for eligible service members and veterans, though most pay a one-time funding fee.</li>
         <li><strong>Second mortgage (80-10-10):</strong> a second loan covers part of the down payment. Check its rate, and see how a <Link href="/blog/piggyback-mortgage-80-10-10-strategy">piggyback loan</Link> works.</li>
         <li><strong>Lender-paid PMI:</strong> you take a higher rate instead of a monthly premium. The higher rate stays until you refinance or sell. See <Link href="/blog/lender-paid-pmi-vs-borrower-paid">lender-paid vs. borrower-paid PMI</Link>.</li>
       </ul>
-      <p>Waiting to save 20% is not always better. If prices or rents rise while you save, paying PMI for a few years can cost less.</p>
+
+      <h2>Should I put 5% down now or wait until I have 20%?</h2>
+      <p>This is one of the most argued questions among first-time buyers, and both sides have a point. Compare the numbers for your own case.</p>
+      <p>Take a $400,000 home. With 5% down you need $20,000 and borrow $380,000. If PMI is $200 a month and lasts four years, it costs $9,600. With 20% down you need $80,000, so you must save $60,000 more. At $1,500 a month, that takes 40 months.</p>
+      <ul className="list-disc pl-5">
+        <li><strong>Buying sooner can make sense</strong> if you plan to stay, the full payment fits your budget and you keep cash for repairs.</li>
+        <li><strong>Waiting can make sense</strong> if the payment is already tight, your credit score is about to improve or you may move soon.</li>
+        <li><strong>Do not empty your savings to avoid PMI.</strong> PMI can end later. Money spent on the down payment is hard to get back in an emergency.</li>
+      </ul>
+      <p>A smaller down payment also means a larger loan, so you pay more interest as well as PMI. Test both cases in the <Link href="/calculators/down-payment">down payment calculator</Link>.</p>
+
+      <h3>I am buying below market value from family. Will I still pay PMI?</h3>
+      <p>Possibly. Lenders generally use the lower of the price and the appraisal, so a discount does not count as your down payment by itself. Ask the lender about a gift of equity, which a seller who is a relative can sometimes provide.</p>
 
       <h2>Can I deduct PMI on my taxes?</h2>
       <p>Starting with 2026, mortgage insurance premiums count as home mortgage interest again under <a href="https://www.law.cornell.edu/uscode/text/26/163">federal tax law</a>. You must itemize to benefit. The deduction drops by 10% for each $1,000, or part of $1,000, that your adjusted gross income is over $100,000. For a married person filing separately, the steps are $500 over $50,000. If you take the standard deduction, PMI does not change your tax.</p>
 
       <h2>Sources</h2>
-      <p><a href="https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/">CFPB: when you can remove PMI</a>, last reviewed August 28, 2026. <a href="https://servicing-guide.fanniemae.com/svc/b-8.1-04/termination-conventional-mortgage-insurance">Fannie Mae Servicing Guide B-8.1-04</a>. <a href="https://www.law.cornell.edu/uscode/text/26/163">26 U.S.C. 163(h)</a> for the tax rule. <a href="https://www.bankrate.com/mortgages/basics-of-private-mortgage-insurance-pmi/">Bankrate</a>, citing the Urban Institute, for the cost range. We read public homeowner forums to find common questions, not to source rules.</p>
+      <p><a href="https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/">CFPB: when you can remove PMI</a>, last reviewed August 28, 2026. <a href="https://servicing-guide.fanniemae.com/svc/b-8.1-04/termination-conventional-mortgage-insurance">Fannie Mae Servicing Guide B-8.1-04</a>. <a href="https://www.law.cornell.edu/uscode/text/26/163">26 U.S.C. 163(h)</a> for the tax rule. <a href="https://www.bankrate.com/mortgages/basics-of-private-mortgage-insurance-pmi/">Bankrate</a>, citing the Urban Institute, for the cost range. We chose some of the questions from titles and previews of public forum posts shown in search results. They are not a source for any rule on this page.</p>
     </ReviewedGuide>
   );
 }

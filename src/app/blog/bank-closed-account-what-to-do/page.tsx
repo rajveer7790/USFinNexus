@@ -50,7 +50,7 @@ export default function Page() {
 
         <h2>Can you reopen a closed bank account?</h2>
         <p>Sometimes. No federal rule gives you a right to have an account reopened, so the bank decides. Your chances depend on why it closed:</p>
-        <ul>
+        <ul className="list-disc pl-5">
           <li><strong>Inactivity:</strong> the best case. Ask soon, before the bank sends the balance to the state.</li>
           <li><strong>Unpaid fees or overdrafts:</strong> the bank will usually want the balance paid first. It may offer a new account instead.</li>
           <li><strong>Suspected fraud or a policy violation:</strong> it usually stays closed. Put your effort into getting the balance released and opening an account elsewhere.</li>
@@ -120,7 +120,7 @@ export default function Page() {
         <p>For an individual consumer, this is context—not proof that a particular closure was unlawful. Banks still make risk-based decisions and are not required to serve every customer. A strong complaint connects the facts of your case to inaccurate information, inconsistent treatment, the deposit agreement or an applicable law. Avoid claiming discrimination without documenting the basis.</p>
 
         <h2>Protect yourself from closure-themed scams</h2>
-        <ul>
+        <ul className="list-disc pl-5">
           <li>Never move money to a “safe account” because a caller claims your checking account will close.</li>
           <li>Do not provide a one-time passcode to someone who called you.</li>
           <li>Do not install remote-access software for a supposed bank investigator.</li>
@@ -135,7 +135,7 @@ export default function Page() {
 
         <h2>Sources</h2>
         <p>Primary sources: the CFPB&apos;s guidance on <a href="https://www.consumerfinance.gov/ask-cfpb/the-bankcredit-union-closed-my-checking-account-even-though-i-did-not-want-them-to-can-the-bankcredit-union-do-that-en-959/">involuntary checking-account closure</a>, <a href="https://www.consumerfinance.gov/about-us/newsroom/cfpb-announces-new-initiative-to-address-occ-uncovered-debanking-by-large-banks/">October 14 debanking initiative</a>, <a href="https://www.consumerfinance.gov/complaint/">consumer complaints</a> and <a href="https://www.consumerfinance.gov/consumer-tools/credit-reports-and-scores/consumer-reporting-companies/">consumer reporting companies</a>; the OCC&apos;s <a href="https://www.occ.treas.gov/news-issuances/news-releases/2026/nr-occ-2026-90.html">October 14 debanking report release</a> and <a href="https://www2.helpwithmybank.gov/help-topics/bank-accounts/opening-closing-inactive-bank-accounts/closing-a-bank-account/closing-closed-account.html">account-closure guidance</a>; and FDIC BankFind. Account agreements, state law and individual facts differ; verify deadlines and remedies with the institution and appropriate regulator.</p>
-        <p className="text-sm">Also used: <a href="https://busfin.osu.edu/faq/what-happens-if-i-closed-my-bank-account-didnt-cancel-my-direct-deposit-or-notify-payroll">Ohio State University payroll guidance on closed accounts</a> and the <a href="https://www.irs.gov/individuals/understanding-your-cp53e-notice">IRS CP53E notice page</a>. We also read recent public forum threads to see which questions people ask. We did not use them as a source of facts.</p>
+        <p className="text-sm">Also used: <a href="https://busfin.osu.edu/faq/what-happens-if-i-closed-my-bank-account-didnt-cancel-my-direct-deposit-or-notify-payroll">Ohio State University payroll guidance on closed accounts</a> and the <a href="https://www.irs.gov/individuals/understanding-your-cp53e-notice">IRS CP53E notice page</a>. We chose some of the questions from titles and previews of public forum posts shown in search results. They are not a source for any rule on this page.</p>
     </ReviewedGuide>
   );
 }
