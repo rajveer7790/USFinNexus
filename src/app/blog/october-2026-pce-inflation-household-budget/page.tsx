@@ -25,12 +25,19 @@ const story: Story = {
 ],
 };
 
-export const metadata = storyMetadata(story, '2026-11-26', '2026-12-04');
+export const metadata = storyMetadata(story, '2026-11-26', '2026-12-23');
 
 export default function Page() {
   return (
-    <StoryPage story={story} datePublished="2026-11-26" dateModified="2026-12-04">
+    <StoryPage story={story} datePublished="2026-11-26" dateModified="2026-12-23">
       <p><strong>Quick answer.</strong> The Bureau of Economic Analysis reported on November 25 that the PCE price index rose 3.8% from October 2025 and 0.3% from September 2026. The most direct budget check is to compare your latest take-home income and recurring bills with the amounts you paid before. The national price index provides context for that review.</p>
+      <h2>December 23 update: November prices and spending</h2>
+      <p>The Bureau of Economic Analysis reported that November PCE prices rose 0.1% from October and 3.8% from a year earlier. Prices excluding food and energy rose 0.2% for the month and 3.4% over the year. For a household budget, the slower monthly headline increase is a reason to check actual bills before changing the plan. It does not mean the overall price level returned to where it was a year ago. <a href="https://www.bea.gov/sites/default/files/2026-12/pi1126.pdf">Read the December 23 BEA release and its revision notes</a>.</p>
+      <div className="overflow-x-auto"><table><caption>Monthly changes in the December 23 BEA release, percent</caption><thead><tr><th scope="col">Measure</th><th scope="col">October</th><th scope="col">November</th></tr></thead><tbody><tr><th scope="row">PCE prices</th><td>0.3%</td><td>0.1%</td></tr><tr><th scope="row">PCE prices excluding food and energy</th><td>0.3%</td><td>0.2%</td></tr><tr><th scope="row">Consumer spending, after adjusting for prices</th><td>−0.1%</td><td>0.3%</td></tr></tbody></table></div>
+      <p>These are changes from the preceding month as shown in the new release. BEA revised estimates for July through October, so figures in the earlier release below can differ. The November personal saving rate was 4.2% of disposable personal income. That national figure is not a savings target for an individual household.</p>
+      <h3>What to change in your January plan</h3>
+      <p>Start with the bills that have a known January amount, including rent, insurance and any annual renewals. For groceries and transportation, compare recent receipts for similar quantities and trips. If your spending increased because you bought holiday gifts, keep those purchases separate from the recurring budget. Enter the resulting amounts in the <Link href="/calculators/budget">budget calculator</Link> and check the dates of automatic withdrawals against your paydays.</p>
+      <p>BEA also reported that inflation-adjusted spending rose in November. Your own spending may have changed for a different reason, such as a change in household size or work hours. If a higher bill is permanent, identify the first month it takes effect and test whether you can cover it from regular take-home pay. The examples below show how to calculate the cash left after a change in bills and pay.</p>
       <h2>What the November 25 report showed</h2>
       <p>The <a href="https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026">October Personal Income and Outlays release</a> measures October activity and was published the following month. Headline PCE prices rose 0.3% for the month, slower than September’s 0.5% increase shown in the same release. Core PCE prices, which exclude food and energy, rose 0.3% in both months. The year-over-year October readings were 3.8% for headline prices and 3.3% for core prices.</p>
       <p>Put the time periods next to the figures whenever you compare them. The monthly result compares October with September. The year-over-year result compares October with the same month one year earlier. Slower monthly price growth means prices rose more slowly during that interval. It can coexist with price declines in some categories and price increases in others. A shopper may encounter either outcome within the same week.</p>
