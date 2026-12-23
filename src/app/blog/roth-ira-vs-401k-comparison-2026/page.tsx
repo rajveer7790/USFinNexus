@@ -2,9 +2,10 @@ import { completeEditorialMetadata } from '@/lib/editorial-metadata';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import ReviewedGuide from '@/components/ReviewedGuide';
-const title = "Roth IRA vs 401(k) in 2026: Limits, Taxes and What to Fund First";
-const metadataTitle = "Roth IRA vs 401(k) 2026: Limits and Taxes";
-const description = "Compare 2026 Roth IRA and 401(k) limits, employer matches, taxes and withdrawal rules. Choose a savings order that fits your cash flow.";
+import NextDollar from './NextDollar';
+const title = "Roth IRA vs 401(k): Which Should You Fund First?";
+const metadataTitle = "Roth IRA vs 401(k): Which to Fund First in 2026 and 2027";
+const description = "Get the 401(k) match first, then compare a Roth IRA. See 2026 and 2027 limits, income rules, withdrawals, and what to do with no match or a high income.";
 const url = 'https://usfinnexus.com/blog/roth-ira-vs-401k-comparison-2026';
 const image = '/images/401k-contribution-limits-2026.webp';
 export const metadata: Metadata = completeEditorialMetadata({ title: metadataTitle, description, alternates: { canonical: url }, openGraph: { title: metadataTitle, description, url, type: 'article', images: [{ url: image, width: 1200, height: 630 }] }, twitter: { card: 'summary_large_image', title: metadataTitle, description, images: [image] } });
@@ -16,9 +17,34 @@ export default function Page() {
  ['Should I always choose Roth contributions?', 'No. Compare your current marginal tax rate, likely future tax situation, available match, fees and cash needs. Splitting savings between pre-tax and Roth accounts can be reasonable when future tax rates are uncertain.'],
  ['Do employer contributions count against my employee limit?', 'Employer contributions do not use your employee elective-deferral limit, but they generally count toward the separate overall defined-contribution plan limit. Your plan administrator can confirm available room.']
  ];
- return <ReviewedGuide title={title} description={description} path="/blog/roth-ira-vs-401k-comparison-2026" published="2026-05-15" image={image} alt="Retirement savings worksheet comparing workplace contributions and individual savings" faqs={faqs} answer={<>A Roth IRA and a 401(k) can work together. Start by checking the employer match, then compare taxes, fees and access. A traditional 401(k) generally offers a current tax break; a Roth IRA uses after-tax contributions and can provide tax-free qualified withdrawals. A Roth 401(k) adds a third option.</>}>
- <p>The choice often starts with a practical question: where should the next dollar of retirement savings go? Comparing an individual Roth IRA with a workplace 401(k) is useful, but account ownership and tax treatment are two different decisions. Your employer plan may offer traditional contributions, Roth contributions or both.</p>
- <p>This guide uses 2026 contribution rules. It does not assume that one account wins for every household, or that maximizing retirement savings should come before paying essential bills.</p>
+ return <ReviewedGuide title={title} description={description} path="/blog/roth-ira-vs-401k-comparison-2026" published="2026-05-15" modified="2026-12-23" image={image} alt="Retirement savings worksheet comparing workplace contributions and individual savings" faqs={faqs} answer={<><strong>For most people: get the full 401(k) match first, then fund a Roth IRA, then go back to the 401(k).</strong> The match is extra pay you cannot get in an IRA. A Roth IRA then gives you more investment choice and easier access to what you put in. If your income is too high for a Roth IRA, stay with the 401(k).</>}>
+ <div className="not-prose my-6 rounded-xl border border-amber-300 bg-amber-50 p-4 text-slate-900"><p className="font-bold">Key takeaways</p><ul className="mt-2 list-disc space-y-1 pl-5 text-sm"><li>No match, high fees or few funds? A Roth IRA often makes sense before the 401(k).</li><li>You can use both. The limits are separate.</li><li>For 2027, you can put $25,500 in a 401(k) and still put $7,500 in an IRA.</li><li>If your tax rate is the same now and later, traditional and Roth come out equal. Roth helps most when your rate is lower today.</li></ul></div>
+ <NextDollar />
+ <h2>Roth IRA vs 401(k): what is the difference?</h2>
+ <div className="overflow-x-auto"><table className="min-w-[560px] text-sm [&_caption]:text-left [&_td]:![overflow-wrap:normal] [&_td]:![word-break:normal] [&_th]:![overflow-wrap:normal] [&_th]:![word-break:normal]"><caption>Roth IRA, Roth 401(k) and traditional 401(k) compared</caption><thead><tr><th scope="col">Feature</th><th scope="col">Roth IRA</th><th scope="col">Roth 401(k)</th><th scope="col">Traditional 401(k)</th></tr></thead><tbody>
+<tr><th scope="row">Who opens it</th><td>You</td><td>Your employer</td><td>Your employer</td></tr>
+<tr><th scope="row">2026 limit under 50</th><td>$7,500</td><td>$24,500, shared</td><td>$24,500, shared</td></tr>
+<tr><th scope="row">2027 limit under 50</th><td>$7,500</td><td>$25,500, shared</td><td>$25,500, shared</td></tr>
+<tr><th scope="row">Employer match</th><td>No</td><td>Yes, if offered</td><td>Yes, if offered</td></tr>
+<tr><th scope="row">Income limit to contribute</th><td>Yes</td><td>No</td><td>No</td></tr>
+<tr><th scope="row">Tax on money going in</th><td>Taxed now</td><td>Taxed now</td><td>Not taxed now</td></tr>
+<tr><th scope="row">Tax on qualified withdrawals</th><td>None</td><td>None</td><td>Taxed as income</td></tr>
+<tr><th scope="row">Take out your own contributions early</th><td>Yes, tax free</td><td>Plan rules apply</td><td>Plan rules apply</td></tr>
+</tbody></table></div>
+ <p>&ldquo;Shared&rdquo; means your traditional and Roth 401(k) contributions count toward one limit. The 2027 figures come from <a href="https://www.irs.gov/pub/irs-drop/n-26-66.pdf">IRS Notice 2026-66</a>.</p>
+ <h2>Common questions people get stuck on</h2>
+ <h3>Why fund a Roth IRA before maxing out the 401(k)?</h3>
+ <p>It is mostly about choice and access, not a better tax deal. You pick any provider and any fund. The IRS also lets you take back your regular Roth IRA contributions without tax or penalty, though earnings follow stricter rules. If your 401(k) already has low-cost index funds, putting more there is just as reasonable.</p>
+ <h3>What if my employer does not match?</h3>
+ <p>Then the biggest reason to start with the 401(k) is gone. Many people fund a Roth IRA first and use the 401(k) after that. The 401(k) still helps if you want a tax break today or need to save more than the IRA limit.</p>
+ <h3>I have a Roth 401(k). Do I still need a Roth IRA?</h3>
+ <p>You do not need one, but the two work well together. The Roth 401(k) lets you save far more and has no income limit. The Roth IRA has more funds to choose from and simpler access to your contributions.</p>
+ <h3>Which is better if the tax rate stays the same?</h3>
+ <p>Neither. Say you have $1,000 of pay, a 22% tax rate now and later, and money that doubles. In a traditional account, $1,000 grows to $2,000 and you keep $1,560 after tax. In a Roth, $780 goes in and grows to $1,560. The result is the same. Roth wins if your future rate is higher, and traditional wins if it is lower.</p>
+ <h3>Am I too old to start a Roth IRA?</h3>
+ <p>No. There is no age limit for Roth IRA contributions if you have earned income and meet the income rules. For tax-free earnings you generally need to be 59½ or older and to have had a Roth IRA for five tax years, so starting the clock sooner helps.</p>
+ <h3>What if I earn too much for a Roth IRA?</h3>
+ <p>For 2027, direct contributions phase out between $158,000 and $173,000 of modified income for single filers, and between $250,000 and $260,000 for married couples filing jointly. Above that, use your 401(k). Check the <Link href="/blog/roth-ira-income-limits-2027">2027 Roth IRA income limits</Link> before you move money.</p>
  <h2>Start with the employer match and your monthly budget</h2>
  <p>Find the matching formula in your plan documents before choosing a contribution percentage. A match can make workplace saving valuable even when an IRA offers a wider investment menu. Ask when employer money vests, whether matching occurs each pay period and whether the plan makes a year-end true-up. These details matter if you contribute unevenly through the year or expect to change jobs.</p>
  <p>Consider an illustrative employer that matches dollar for dollar on the first 4% of eligible pay. On $75,000 of eligible annual pay, an employee contributing $3,000 would receive a $3,000 match under that assumed formula. That is an example, not a promise about your employer. Vesting, eligible compensation and payroll rules can change the result.</p>

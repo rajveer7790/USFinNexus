@@ -1,228 +1,103 @@
-import ContextualInternalLinks from '@/components/ContextualInternalLinks';
-import { completeEditorialMetadata } from '@/lib/editorial-metadata';
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { ShieldCheck, AlertTriangle, PenTool, Home, FileCheck, Scale, Calculator, DollarSign, Clock, ShieldAlert, Target } from 'lucide-react';
-import AuthorBio, { USFinNexusEditorialTeam } from '@/components/AuthorBio';
-import Breadcrumbs from '@/components/Breadcrumbs';
-import ArticleSchema from '@/components/ArticleSchema';
+import ReviewedGuide from '@/components/ReviewedGuide';
+import { completeEditorialMetadata } from '@/lib/editorial-metadata';
+import PmiRemovalCheck from './PmiRemovalCheck';
+
+const path = '/blog/pmi-explained-cost-removal-2026';
+const url = `https://usfinnexus.com${path}`;
+const title = 'How Much Is PMI and When Does It Go Away?';
+const description = 'PMI often costs 0.46% to 1.5% of your loan a year. See when it ends at 80% or 78%, how a higher home value can help, and what to do if you are refused.';
+const image = '/images/pmi-explained-cost-removal-2026.webp';
+const alt = 'PMI milestones: ask at 80 percent of original value, automatic end at 78 percent, or halfway through the loan';
 
 export const metadata: Metadata = completeEditorialMetadata({
-    title: "Private Mortgage Insurance (PMI): Cost and Removal",
-    description: 'Private Mortgage Insurance (PMI) explained for 2026. Learn exactly how much PMI costs, who it protects, and the strategies you can use to avoid paying it.',
-    alternates: { canonical: 'https://usfinnexus.com/blog/pmi-explained-cost-removal-2026' },
-    openGraph: {
-        type: 'article',
-        title: 'PMI Explained: How Much It Costs and How to Avoid It',
-        description: 'Private Mortgage Insurance protects the bank, not you. Here is exactly how much it costs and the strategies you can use to stop paying it in 2026.',
-        url: 'https://usfinnexus.com/blog/pmi-explained-cost-removal-2026',
-        siteName: 'USFinNexus',
-        images: [{ url: 'https://usfinnexus.com/images/home-hero-v2.png', width: 1200, height: 630, alt: 'PMI Explained' }]
-    },
-    twitter: {
-        card: 'summary_large_image',
-        title: 'PMI Explained: How Much It Costs and How to Avoid It',
-        description: 'Private Mortgage Insurance protects the bank, not you. Here is exactly how much it costs and the strategies you can use to stop paying it in 2026.',
-        images: ['https://usfinnexus.com/images/home-hero-v2.png']
-    }
+  title,
+  description,
+  authors: [{ name: 'USFinNexus Editorial Team', url: 'https://usfinnexus.com/about' }],
+  alternates: { canonical: url },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-05-26', modifiedTime: '2026-12-23', images: [{ url: `https://usfinnexus.com${image}`, width: 1200, height: 630, alt }] },
+  twitter: { card: 'summary_large_image', title, description, images: [`https://usfinnexus.com${image}`] },
 });
 
-export default function BlogPost() {
-    return (
-        <>
+const faqs: [string, string][] = [
+  ['How much is PMI on a $300,000 loan?', 'Using a typical range of 0.46% to 1.50% of the loan a year, PMI on a $300,000 loan is about $115 to $375 a month. Your credit score, down payment and lender decide where you land in that range.'],
+  ['Does PMI go away automatically at 78%?', 'Usually, yes. For most mortgages on a single-family main home that closed on or after July 29, 1999, the servicer must end PMI on the date the balance is scheduled to reach 78% of the original value, as long as you are current.'],
+  ['Does PMI go away after 5 years?', 'Not by itself. Five years matters only if you use a higher home value. On a Fannie Mae loan older than five years, you can ask to remove PMI when the balance is 80% or less of the current value.'],
+  ['Can I remove PMI if my home value went up?', 'Often, but only if you ask. For a one-unit home with a Fannie Mae loan, the balance must be 75% or less of today\'s value when the loan is two to five years old, or 80% or less after five years. The servicer orders the valuation.'],
+  ['Why did my servicer refuse to remove PMI?', 'Common reasons are a loan that is too new, a recent late payment, a second mortgage, or a valuation that came in low. Ask for the reason and the value used in writing, then fix that one item.'],
+  ['Is PMI tax deductible in 2026?', 'It can be again, starting with 2026 premiums, if you itemize. The deduction shrinks by 10% for each $1,000 of adjusted gross income over $100,000, so it is gone at just over $109,000.'],
+];
 
-            <ArticleSchema
-                title="PMI Explained: What It Is, How Much It Costs, and When It Ends"
-                description="Private Mortgage Insurance (PMI) explained for 2026. Learn exactly how much PMI costs, who it protects, and the strategies you can use to avoid paying it."
-                url="https://usfinnexus.com/blog/pmi-explained-cost-removal-2026"
-                datePublished="2026-05-26"
-                dateModified="2026-12-07"
-                authorName="USFinNexus Editorial Team"
-                keywords={['PMI', 'Mortgage Insurance', 'Avoid PMI', 'Home Buying', 'Real Estate', '2026']}
-            />
+export default function Page() {
+  return (
+    <ReviewedGuide title={title} description={description} path={path} published="2026-05-26" modified="2026-12-23" image={image} alt={alt} faqs={faqs}
+      answer={<>PMI usually costs about <strong>0.46% to 1.50% of your loan each year</strong>. That is roughly $153 to $500 a month on a $400,000 loan. You can ask to cancel it when your balance reaches <strong>80% of the home&apos;s original value</strong>. It should end on its own when the balance is scheduled to reach <strong>78%</strong>, if your payments are current.</>}
+    >
+      <div className="not-prose my-6 rounded-xl border border-amber-300 bg-amber-50 p-4 text-slate-900"><p className="font-bold">Key takeaways</p><ul className="mt-2 list-disc space-y-1 pl-5 text-sm"><li>PMI protects the lender, not you. It does not cover your payments if you lose your job.</li><li>You must ask at 80%. You do not have to ask at 78%, but check that it happened.</li><li>A higher home value can remove PMI sooner. The rules are stricter in the first five years.</li><li>FHA mortgage insurance follows different rules and often lasts for the life of the loan.</li></ul></div>
+      <PmiRemovalCheck />
 
-            <div className="max-w-4xl mx-auto px-4 py-7 sm:py-9">
-                <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: 'PMI Explained', item: '/blog/pmi-explained-cost-removal-2026' }]} />
-                <article className="prose prose-slate prose-lg max-w-none">
+      <h2>What is PMI?</h2>
+      <p>Private mortgage insurance (PMI) is insurance you pay for that protects your lender if you stop paying a conventional home loan. Lenders usually ask for it when you put down less than 20%. It lets you buy sooner with less cash, but it adds a monthly cost and builds no equity.</p>
 
-                    <header className="mb-12">
-                        <span className="inline-block px-3 py-1 rounded-full text-xs font-bold mb-4 bg-blue-100 text-blue-800">
-                            Mortgage Fundamentals
-                        </span>
-                        <h1 className="text-4xl md:text-5xl font-black mb-6 text-navy-900 leading-tight">
-                            PMI Explained: What It Is, How Much It Costs, and When It Ends
-                        </h1>
-                        <div className="flex items-center text-sm text-gray-600 gap-4">
-                            <span className="font-semibold text-blue-700">By {USFinNexusEditorialTeam.name}</span>
-                            <span>·</span>
-                            <span>Updated for 2026</span>
-                            <span>·</span>
-                            <span>15 min read</span>
-                        </div>
-                    </header>
+      <h2>How much does PMI cost a month?</h2>
+      <p>The Urban Institute puts typical premiums at 0.46% to 1.50% of the original loan each year, as <a href="https://www.bankrate.com/mortgages/basics-of-private-mortgage-insurance-pmi/">reported by Bankrate</a>. A higher credit score and a larger down payment push you toward the low end.</p>
+      <div className="overflow-x-auto"><table className="min-w-[560px] text-sm [&_caption]:text-left [&_td]:![overflow-wrap:normal] [&_td]:![word-break:normal] [&_th]:![overflow-wrap:normal] [&_th]:![word-break:normal]"><caption>Monthly PMI by loan size at the low and high end of the range</caption><thead><tr><th scope="col">Loan amount</th><th scope="col">At 0.46% a year</th><th scope="col">At 1.50% a year</th></tr></thead><tbody>
+<tr><th scope="row">$200,000</th><td>$77</td><td>$250</td></tr>
+<tr><th scope="row">$300,000</th><td>$115</td><td>$375</td></tr>
+<tr><th scope="row">$400,000</th><td>$153</td><td>$500</td></tr>
+<tr><th scope="row">$500,000</th><td>$192</td><td>$625</td></tr>
+</tbody></table></div>
+      <p>Your real number is on page 1 of the Loan Estimate, on the mortgage insurance line. Compare it between lenders, since PMI prices differ. The <Link href="/calculators/mortgage-calculator">mortgage calculator</Link> shows the full payment with PMI included.</p>
 
-                    <p className="lead text-2xl text-gray-700 mb-10 font-light leading-relaxed">
-                        A conventional loan with less than 20% down may require private mortgage insurance (PMI). Some products price coverage or risk differently. Check how your Loan Estimate shows the premium.
-                    </p>
+      <h2>When does PMI go away?</h2>
+      <p>There are four ways it can end. The first three come from federal law and apply to most single-family main homes with loans that closed on or after July 29, 1999, according to the <a href="https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/">Consumer Financial Protection Bureau</a>.</p>
+      <div className="overflow-x-auto"><table className="min-w-[560px] text-sm [&_caption]:text-left [&_td]:![overflow-wrap:normal] [&_td]:![word-break:normal] [&_th]:![overflow-wrap:normal] [&_th]:![word-break:normal]"><caption>Four ways PMI can end on a conventional loan</caption><thead><tr><th scope="col">When</th><th scope="col">What you do</th><th scope="col">Main conditions</th></tr></thead><tbody>
+<tr><th scope="row">Balance reaches 80% of original value</th><td>Ask the servicer in writing</td><td>Good payment history, no second mortgage, value has not dropped</td></tr>
+<tr><th scope="row">Balance is scheduled to reach 78%</th><td>Nothing</td><td>Payments are current</td></tr>
+<tr><th scope="row">Halfway through the loan term</th><td>Nothing</td><td>Payments are current; year 15 of a 30-year loan</td></tr>
+<tr><th scope="row">Your home value rose</th><td>Ask the servicer</td><td>Investor rules on loan age, value and late payments</td></tr>
+</tbody></table></div>
+      <p>&ldquo;Original value&rdquo; means the lower of the price you paid and the appraisal when you bought. If you refinanced, it is the appraisal from the refinance.</p>
 
-                    <p>
-                        The most important thing you need to know about PMI is that <strong>it does not protect you.</strong> If you lose your job and cannot pay your mortgage, PMI will not step in and make your payments. You will still face foreclosure, and your credit will still be ruined.
-                    </p>
-                    <p>
-                        PMI is an insurance policy designed exclusively to protect the <em>bank</em>, but the bank forces <em>you</em> to pay the premiums. If you default and the bank sells your home at a loss in a foreclosure auction, the PMI company cuts the bank a check to cover their losses.
-                    </p>
+      <h2>Can I remove PMI because my home went up in value?</h2>
+      <p>Yes, in many cases, but this path depends on who owns your loan. For a one-unit main home or second home, <a href="https://servicing-guide.fanniemae.com/svc/b-8.1-04/termination-conventional-mortgage-insurance">Fannie Mae&apos;s servicing rules</a> say:</p>
+      <ul>
+        <li><strong>Loan is two to five years old:</strong> the balance must be 75% or less of the current value.</li>
+        <li><strong>Loan is more than five years old:</strong> the balance must be 80% or less of the current value.</li>
+        <li><strong>Loan is under two years old:</strong> a rising market is not enough. Major improvements, such as a remodeled kitchen or added space, can qualify at 80%.</li>
+      </ul>
+      <p>Do not order your own appraisal first. The servicer has to get the valuation through its own process, so a report you bought may not count. See <Link href="/blog/pmi-removal-appraisal-value">what appraisal value you need</Link> before you pay for one.</p>
 
-                    <hr className="my-10" />
+      <h2>My servicer refused to remove PMI. What can I do?</h2>
+      <p>Homeowners often report being turned down even with a lot of equity. Usually one rule is not met yet. Work through these in order:</p>
+      <ol className="list-decimal pl-5">
+        <li><strong>Ask which path they reviewed.</strong> Original value and current value have different limits. A request can be judged under the wrong one.</li>
+        <li><strong>Ask for the denial in writing.</strong> On a Fannie Mae loan, the servicer must give the reason and the value it used.</li>
+        <li><strong>Check your payment record.</strong> Fannie Mae looks for no payment 30 days late in the past 12 months and none 60 days late in the past 24.</li>
+        <li><strong>Fix the gap.</strong> A small extra principal payment may be cheaper than waiting. The tool above shows the amount.</li>
+        <li><strong>Escalate.</strong> Send a written notice of error, then file a complaint with the <a href="https://www.consumerfinance.gov/complaint/">CFPB</a> if the servicer ignores a legal deadline. Our <Link href="/blog/mortgage-servicer-error-letter">servicer error letter guide</Link> explains what to write.</li>
+      </ol>
 
-                    <h2 className="text-3xl font-bold mt-12 mb-6 text-navy-900 flex items-center gap-3">
-                        <DollarSign className="w-8 h-8 text-emerald-600" />
-                        How Much Does PMI Actually Cost?
-                    </h2>
+      <h2>Is removing PMI worth it?</h2>
+      <p>Compare the cost with the months it saves. Suppose a valuation costs $500 and your PMI is $150 a month. You break even in a little over three months. If your loan would drop PMI in two months anyway, wait. Refinancing only to remove PMI is harder to justify, because closing costs are much higher and your new rate could be worse.</p>
 
-                    <p>
-                        PMI is not a flat fee. The cost varies wildly depending on how "risky" the bank perceives you to be. On average, you can expect to pay between <strong>0.3% and 1.5%</strong> of your total loan amount every single year.
-                    </p>
+      <h2>PMI vs. FHA mortgage insurance: what is the difference?</h2>
+      <p>PMI is for conventional loans and can be cancelled. FHA loans have a mortgage insurance premium (MIP) instead. For most FHA loans since June 2013, annual MIP lasts 11 years if you put down 10% or more, and for the life of the loan if you put down less. Homeowners with enough equity often refinance into a conventional loan to end it. Compare both in the <Link href="/calculators/fha">FHA loan calculator</Link>.</p>
 
-                    <div className="bg-slate-50 p-8 rounded-2xl border border-slate-200 my-8 shadow-sm">
-                        <strong className="block text-navy-900 mb-2 text-xl border-b pb-2">The Real-World Math</strong>
-                        <p className="text-slate-700 m-0">
-                            Let's say you take out a <strong>$400,000 mortgage</strong>.
-                            <br/><br/>
-                            If you have an excellent credit score, your PMI rate might be 0.5%.
-                            <br/>$400,000 × 0.005 = $2,000 per year.
-                            <br/><strong>That is $166 added to your monthly payment.</strong>
-                            <br/><br/>
-                            If your credit is poor and you only put 3% down, your rate might be 1.5%.
-                            <br/>$400,000 × 0.015 = $6,000 per year.
-                            <br/><strong>That is a staggering $500 added to your monthly payment.</strong>
-                        </p>
-                    </div>
+      <h2>Can I avoid PMI without 20% down?</h2>
+      <ul>
+        <li><strong>VA loan:</strong> no monthly mortgage insurance for eligible service members and veterans, though most pay a one-time funding fee.</li>
+        <li><strong>Second mortgage (80-10-10):</strong> a second loan covers part of the down payment. Check its rate, and see how a <Link href="/blog/piggyback-mortgage-80-10-10-strategy">piggyback loan</Link> works.</li>
+        <li><strong>Lender-paid PMI:</strong> you take a higher rate instead of a monthly premium. The higher rate stays until you refinance or sell. See <Link href="/blog/lender-paid-pmi-vs-borrower-paid">lender-paid vs. borrower-paid PMI</Link>.</li>
+      </ul>
+      <p>Waiting to save 20% is not always better. If prices or rents rise while you save, paying PMI for a few years can cost less.</p>
 
-                    <h3 className="text-2xl font-bold mt-8 mb-4">The 3 Factors That Determine Your PMI Rate</h3>
-                    <ul className="list-disc pl-6 space-y-3 mb-8 text-lg">
-                        <li><strong>Your Credit Score:</strong> This is the biggest factor. Borrowers with a 760+ FICO score pay drastically less for PMI than borrowers hovering in the 620 range.</li>
-                        <li><strong>Your Down Payment:</strong> A 15% down payment requires much cheaper PMI than a 3% down payment, because the bank is taking on far less risk.</li>
-                        <li><strong>Your Debt-to-Income (DTI) Ratio:</strong> If your monthly debts eat up a huge percentage of your income, PMI companies view you as a higher foreclosure risk and will charge you more.</li>
-                    </ul>
+      <h2>Can I deduct PMI on my taxes?</h2>
+      <p>Starting with 2026, mortgage insurance premiums count as home mortgage interest again under <a href="https://www.law.cornell.edu/uscode/text/26/163">federal tax law</a>. You must itemize to benefit. The deduction drops by 10% for each $1,000, or part of $1,000, that your adjusted gross income is over $100,000. For a married person filing separately, the steps are $500 over $50,000. If you take the standard deduction, PMI does not change your tax.</p>
 
-                    <h2 className="text-3xl font-bold mt-16 mb-6 text-navy-900 flex items-center gap-3">
-                        <ShieldAlert className="w-8 h-8 text-amber-600" />
-                        What Is the Difference Between Conventional PMI and FHA MIP?
-                    </h2>
-
-                    <p>
-                        It is critical to distinguish between conventional Private Mortgage Insurance (PMI) and FHA Mortgage Insurance Premiums (MIP). They sound identical, but they behave very differently.
-                    </p>
-
-                    <div className="grid md:grid-cols-2 gap-6 my-8">
-                        <div className="bg-blue-50 p-6 rounded-xl border border-blue-200">
-                            <h3 className="font-bold text-xl mb-3 text-blue-900">Conventional PMI</h3>
-                            <p className="text-blue-800 text-sm m-0">
-                                PMI applies to conventional loans backed by Fannie Mae or Freddie Mac. The biggest advantage of PMI is that it is <strong>temporary</strong>. For covered borrower-paid PMI, reaching 80% of original value can qualify for borrower-requested cancellation, subject to conditions. Automatic termination generally uses the scheduled 78% date if you are current.
-                            </p>
-                        </div>
-                        <div className="bg-amber-50 p-6 rounded-xl border border-amber-200">
-                            <h4 className="font-bold text-xl mb-3 text-amber-900">FHA MIP</h4>
-                            <p className="text-amber-800 text-sm m-0">
-                                MIP applies to government-backed FHA loans. For most FHA loans with case numbers assigned on or after June 3, 2013, annual MIP generally lasts for the mortgage term if original loan-to-value exceeds 90%, or for 11 years if it is 90% or less. Verify duration under the <a href="https://www.hud.gov/hudclips/handbooks/housing">HUD FHA handbook</a> and your loan documents.
-                            </p>
-                        </div>
-                    </div>
-
-                    <h2 className="text-3xl font-bold mt-16 mb-6 text-navy-900 flex items-center gap-3">
-                        <Target className="w-8 h-8 text-purple-600" />
-                        How Do You Avoid Paying PMI Without a 20% Down Payment?
-                    </h2>
-
-                    <p>
-                        If the thought of burning $200 a month on insurance that doesn't protect you makes you angry, there are a few legal strategies you can use to bypass PMI without putting 20% down.
-                    </p>
-
-                    <h3 className="text-2xl font-bold mt-8 mb-4">1. The 80-10-10 Piggyback Loan</h3>
-                    <p>
-                        Instead of taking out one massive mortgage, you split it into two. You take out a first mortgage for 80% of the home's value (avoiding PMI), a second mortgage (usually a Home Equity Line of Credit) for 10%, and you bring the final 10% in cash as a down payment. The interest rate on the second mortgage will be higher, but it is often cheaper than paying a monthly PMI premium.
-                    </p>
-
-                    <h3 className="text-2xl font-bold mt-8 mb-4">2. Lender-Paid PMI (LPMI)</h3>
-                    <p>
-                        With LPMI, the lender pays the PMI company on your behalf. In exchange, the lender charges you a slightly higher interest rate on your mortgage (e.g., 7.25% instead of 7.00%). The advantage is that your monthly payment might be lower. Any tax treatment depends on qualified mortgage-interest and itemization rules. The disadvantage is that the higher rate is permanent for the life of the loan, whereas standard PMI eventually drops off.
-                    </p>
-
-                    <h3 className="text-2xl font-bold mt-8 mb-4">3. VA Loans (Military Only)</h3>
-                    <p>
-                        If you are an active-duty service member, veteran, or eligible surviving spouse, you can use a VA loan. VA loans allow for 0% down payments and completely eliminate PMI. However, a one-time VA funding fee generally applies unless you qualify for an exemption.
-                    </p>
-
-                    <h3 className="text-2xl font-bold mt-8 mb-4">4. Specialized Physician & Professional Loans</h3>
-                    <p>
-                        Doctors, dentists, and sometimes lawyers have access to specialized "Physician Loans." Because medical professionals have statistically incredibly low default rates, banks will frequently write them 0% down mortgages with absolutely zero PMI.
-                    </p>
-
-                    <h2 className="text-3xl font-bold mt-16 mb-6 text-navy-900 flex items-center gap-3">
-                        <Clock className="w-8 h-8 text-slate-600" />
-                        When Does PMI Finally End?
-                    </h2>
-
-                    <p>
-                        If you have a conventional loan and you are stuck paying PMI, you are not trapped forever. The Homeowners Protection Act (HPA) gives you legal avenues to remove it.
-                    </p>
-
-                    <ul className="space-y-4 m-0 text-lg">
-                        <li className="flex items-start gap-3">
-                            <ShieldCheck className="w-6 h-6 text-emerald-500 shrink-0 mt-1" />
-                            <div>
-                                <strong>Request Cancellation (80% LTV):</strong> You can write to your lender and request PMI cancellation the day your loan balance drops to 80% of the home’s original value (generally the lower of the purchase price or original appraisal for a purchase loan).
-                            </div>
-                        </li>
-                        <li className="flex items-start gap-3">
-                            <ShieldCheck className="w-6 h-6 text-emerald-500 shrink-0 mt-1" />
-                            <div>
-                                <strong>Automatic termination (scheduled 78%):</strong> For covered borrower-paid PMI, termination generally occurs on the scheduled 78%-of-original-value date if you are current. This is not the same as a rise in home value or a buyer-requested cancellation. Review <a href="https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/">CFPB’s eligibility and termination rules</a>.
-                            </div>
-                        </li>
-                        <li className="flex items-start gap-3">
-                            <ShieldCheck className="w-6 h-6 text-emerald-500 shrink-0 mt-1" />
-                            <div>
-                                <strong>The Market Appreciation Hack:</strong> If your home skyrockets in value, you can usually pay for a new appraisal to prove you now have 20% equity and demand the lender drop the PMI early.
-                            </div>
-                        </li>
-                    </ul>
-
-                    <hr className="my-10 border-gray-200" />
-
-                    <div className="card p-8 sm:p-12 text-center bg-gradient-to-br from-navy-900 to-indigo-900 text-white rounded-3xl shadow-xl mt-12">
-                        <Calculator className="w-16 h-16 mx-auto text-indigo-300 mb-6" />
-                        <h3 className="text-3xl font-bold mb-4 text-white">Calculate Your Total PMI Costs</h3>
-                        <p className="text-indigo-100 mb-8 max-w-2xl mx-auto text-lg">
-                            Stop guessing. Use our advanced Mortgage Calculator to see exactly how much PMI will cost you every month, and what month and year it will finally fall off your loan.
-                        </p>
-                        <Link href="/calculators/mortgage-calculator" className="inline-block bg-white text-navy-900 font-bold py-4 px-10 rounded-full hover:bg-gray-100 transition-transform hover:scale-105 shadow-lg">
-                            Calculate My PMI
-                        </Link>
-                    </div>
-
-                <ContextualInternalLinks currentSlug="pmi-explained-cost-removal-2026" />
-
-
-                <section className="mt-10 border-t border-gray-200 pt-6 not-prose">
-                    <h2 className="text-xl font-bold mb-3">Sources and further reading</h2>
-                    <ul className="list-disc pl-6 space-y-2 text-sm">
-                    <li><a href="https://www.consumerfinance.gov/owning-a-home/" target="_blank" rel="noopener noreferrer">Consumer Financial Protection Bureau, owning a home</a></li>
-                    <li><a href="https://www.hud.gov/buying" target="_blank" rel="noopener noreferrer">HUD, buying a home</a></li>
-                    </ul>
-                </section>
-</article>
-
-                <div className="mt-16">
-
-
-
-
-
-
-                    <AuthorBio author={USFinNexusEditorialTeam} />
-                </div>
-            </div>
-        </>
-    );
+      <h2>Sources</h2>
+      <p><a href="https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/">CFPB: when you can remove PMI</a>, last reviewed August 28, 2026. <a href="https://servicing-guide.fanniemae.com/svc/b-8.1-04/termination-conventional-mortgage-insurance">Fannie Mae Servicing Guide B-8.1-04</a>. <a href="https://www.law.cornell.edu/uscode/text/26/163">26 U.S.C. 163(h)</a> for the tax rule. <a href="https://www.bankrate.com/mortgages/basics-of-private-mortgage-insurance-pmi/">Bankrate</a>, citing the Urban Institute, for the cost range. We read public homeowner forums to find common questions, not to source rules.</p>
+    </ReviewedGuide>
+  );
 }
