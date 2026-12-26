@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import EditorialImage from '@/components/EditorialImage';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'Is a Higher Homeowners Insurance Deductible Worth It?';
 const description = 'Compare homeowners insurance renewal quotes, calculate deductible break-even, and see how much cash you would need if a claim came early.';
@@ -61,5 +62,5 @@ export default function Page() {
       <h2>Frequently asked questions</h2>
       {faqs.map(({ question, answer }) => <section key={question}><h3>{question}</h3><p>{answer}</p></section>)}
     </article>
-  </main>;
+  <ContextualInternalLinks currentSlug="higher-homeowners-insurance-deductible" showBlogs showCalculators /></main>;
 }

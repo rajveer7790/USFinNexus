@@ -7,6 +7,7 @@ import RelatedCalculators from '@/components/RelatedCalculators';
 import RelatedArticles from '@/components/RelatedArticles';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 export const metadata: Metadata = {
     title: "How Much House Can You Afford in 2026?",
@@ -344,6 +345,6 @@ export default function HowMuchHouseBlog() {
                 <RelatedArticles currentSlug="how-much-house-can-afford-2026" category="Mortgage" />
             </div>
         </div>
-        </>
+        <ContextualInternalLinks currentSlug="how-much-house-can-afford-2026" showBlogs showCalculators /></>
     );
 }

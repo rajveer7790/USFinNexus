@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'New PBM Transparency Rule: What Workers Should Know';
 const description = 'The 2026 PBM transparency rule explained: covered plans, fee disclosures, audit rights, 2027 timing and what it may mean for prescription costs.';
@@ -104,5 +105,5 @@ export default function Page() {
         <p>Primary sources reviewed October 31, 2026: the U.S. Department of Labor&apos;s <a href="https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/fact-sheets/pharmacy-benefit-manager-fee-disclosure-final-rule">final-rule fact sheet</a>, its <a href="https://www.dol.gov/agencies/ebsa/laws-and-regulations/laws/erisa/improving-transparency-pharmacy-benefit-manager-fee-disclosure">PBM transparency resource center</a> and the October 29, 2026 <a href="https://www.dol.gov/newsroom/releases/ebsa/ebsa20261029">news release</a>. This article is general education, not legal, medical, tax, insurance or benefits advice. Plan documents and individual circumstances control; confirm coverage, costs and deadlines with the plan administrator and qualified advisers.</p>
       </article>
     </main>
-  </>;
+  <ContextualInternalLinks currentSlug="pbm-transparency-rule-2026" showBlogs showCalculators /></>;
 }

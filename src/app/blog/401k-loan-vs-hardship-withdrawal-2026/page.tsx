@@ -3,6 +3,7 @@ import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import EditorialImage from '@/components/EditorialImage';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = '401(k) Loan vs. Hardship Withdrawal: Compare the Real Cost';
 const description = 'Compare a 401(k) loan with a hardship withdrawal: repayment, taxes, job-change risk and lost retirement savings. See examples and questions for your plan.';
@@ -88,5 +89,5 @@ export default function Page() {
         <p>IRS loan, hardship, offset and early-distribution resources linked above were checked October 20, 2026. Dollar examples are original arithmetic with explicit assumptions, not personal tax estimates. The article concerns ordinary 401(k) loans and hardship distributions; special disaster and other distribution categories may follow different rules. This is general financial and tax education, not individualized tax, investment or legal advice. Your plan documents and applicable law govern; confirm terms with the administrator and tax consequences with a qualified professional.</p>
       </article>
     </main>
-  </>;
+  <ContextualInternalLinks currentSlug="401k-loan-vs-hardship-withdrawal-2026" showBlogs showCalculators /></>;
 }

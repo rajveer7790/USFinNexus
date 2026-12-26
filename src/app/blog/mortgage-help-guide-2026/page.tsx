@@ -6,6 +6,7 @@ import RelatedCalculators from '@/components/RelatedCalculators';
 import RelatedArticles from '@/components/RelatedArticles';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 export const metadata: Metadata = {
     title: "Mortgage Help Guide 2026: What To Do If You Can\'t Pay",
@@ -253,6 +254,6 @@ export default function MortgageHelpBlog() {
             </div>
             <RelatedCalculators exclude={[]} limit={4} title="Financial Planning Tools" />
             <RelatedArticles currentSlug="mortgage-help-guide-2026" category="Guides" />
-        </>
+        <ContextualInternalLinks currentSlug="mortgage-help-guide-2026" showBlogs showCalculators /></>
     );
 }

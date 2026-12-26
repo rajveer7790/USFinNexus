@@ -3,6 +3,7 @@ import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import EditorialImage from '@/components/EditorialImage';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'Social Security Earnings Test 2027: New Work Limits';
 const description = 'Working while collecting Social Security in 2027? See the $25,560 and $67,920 earnings limits, withholding examples and full-retirement-age rules.';
@@ -110,5 +111,5 @@ export default function Page() {
         <p><a href="https://www.ssa.gov/news/en/cola/factsheets/2027.html">SSA 2027 COLA Fact Sheet</a>, <a href="https://www.ssa.gov/oact/cola/rtea.html">SSA retirement earnings-test exempt amounts</a>, and <a href="https://www.ssa.gov/benefits/retirement/planner/whileworking.html">SSA guidance on working while receiving benefits</a> were reviewed October 23, 2026. This article is general education, not individualized Social Security, tax, legal or investment advice. SSA makes benefit determinations. Confirm your full retirement age, counted earnings and reporting obligations directly with SSA before changing work or claiming decisions.</p>
       </article>
     </main>
-  </>;
+  <ContextualInternalLinks currentSlug="social-security-earnings-test-2027" showBlogs showCalculators /></>;
 }

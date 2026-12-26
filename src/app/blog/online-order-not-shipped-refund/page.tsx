@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import EditorialImage from '@/components/EditorialImage';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'Online Order Not Shipped? How to Cancel and Get a Refund';
 const description = 'Find out what to do when an online order misses its ship date, how to request a refund, and when to dispute a credit card charge.';
@@ -67,5 +68,5 @@ export default function Page() {
       {faqs.map(({ question, answer }) => <div key={question}><h3>{question}</h3><p>{answer}</p></div>)}
       <p>This article provides general U.S. consumer finance information. It is not legal or financial advice. Your purchase terms, payment method and facts can affect which protections apply.</p>
     </article>
-  </main>;
+  <ContextualInternalLinks currentSlug="online-order-not-shipped-refund" showBlogs showCalculators /></main>;
 }

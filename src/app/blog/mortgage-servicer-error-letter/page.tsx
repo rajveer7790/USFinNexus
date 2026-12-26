@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'Mortgage Servicer Error Letter: Deadlines and Evidence';
 const description = 'Learn how to send a mortgage notice of error or request for information, use the correct address and track Regulation X response deadlines.';
@@ -110,5 +111,5 @@ export default function Page() {
         <p>Primary guidance reviewed October 26, 2026: CFPB Regulation X sections 1024.35 and 1024.36, official interpretations and the CFPB mortgage-servicing consumer guidance, all linked above. Deadlines can vary by request type, timing and rule exception. This article provides general education, not a legal opinion or a representation letter. State law and individual loan or court facts may provide different rights. Seek qualified assistance promptly when a foreclosure date or other urgent deadline exists.</p>
       </article>
     </main>
-  </>;
+  <ContextualInternalLinks currentSlug="mortgage-servicer-error-letter" showBlogs showCalculators /></>;
 }

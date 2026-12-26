@@ -3,6 +3,7 @@ import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import EditorialImage from '@/components/EditorialImage';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'Medicare Advantage Plan Not Renewing for 2027? Your Next Steps';
 const description = 'Got a Medicare plan non-renewal notice? Check your 2027 options, enrollment deadlines, drug coverage and Medigap questions before your current plan ends.';
@@ -86,5 +87,5 @@ export default function Page() {
         <p>Medicare.gov notice, enrollment, coverage-options, Medigap and counseling resources linked above were checked October 19, 2026. Dates are tied to the stated election situation; the budget illustration is original arithmetic. This independent article is general insurance and financial education, not medical, legal or individualized insurance advice, and is not affiliated with Medicare or an insurer. Your official notices, eligibility, state protections and plan documents govern. Verify benefits, acceptance and effective dates before making a change.</p>
       </article>
     </main>
-  </>;
+  <ContextualInternalLinks currentSlug="medicare-advantage-plan-not-renewing-2027" showBlogs showCalculators /></>;
 }

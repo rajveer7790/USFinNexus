@@ -4,6 +4,7 @@ import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import CalculatorFAQ from '@/components/CalculatorFAQ';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 const url='https://usfinnexus.com/blog/2-1-buydown-vs-price-cut-2026';
 const faqs=[{question:'Does the Fed set mortgage rates?',answer:'No. The Fed sets the federal funds target, while 30-year mortgage rates are priced in bond and mortgage-backed-securities markets.'},{question:'Should I wait for the Fed meeting to lock?',answer:'A lock decision depends on your closing timeline, risk tolerance and lender terms. The meeting can create volatility in either direction.'},{question:'What calculator should I use?',answer:'Use the Mortgage Calculator for principal, interest, taxes, insurance and HOA assumptions, then compare the lender Loan Estimate.'}];
 export const metadata:Metadata={title:'Compare a 2-1 Buydown, Price Cut and Points in 2026',description:'Compare temporary buydowns, seller price cuts and discount points using payment, qualification and break-even logic.',alternates:{canonical:url},openGraph:{type:'article',title:'2-1 Buydown vs Price Cut vs Points: Fall 2026 Comparison',description:'Compare temporary buydowns, seller price cuts and discount points using payment, qualification and break-even logic.',url,siteName:'USFinNexus',images: [DEFAULT_SOCIAL_IMAGE],},twitter:{card:'summary_large_image',title:'2-1 Buydown vs Price Cut vs Points: Fall 2026 Comparison',description:'Compare temporary buydowns, seller price cuts and discount points using payment, qualification and break-even logic.'}};
@@ -15,4 +16,4 @@ export default function Page(){return <><ArticleSchema title="2-1 Buydown vs Pri
                     <li><a href="https://www.hud.gov/buying" target="_blank" rel="noopener noreferrer">HUD, buying a home</a></li>
                     </ul>
                 </section>
-</article></main></>}
+</article></main><ContextualInternalLinks currentSlug="2-1-buydown-vs-price-cut-2026" showBlogs showCalculators /></>}

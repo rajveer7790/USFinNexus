@@ -4,6 +4,7 @@ import Link from 'next/link';
 import AuthorBio, { USFinNexusEditorialTeam } from '@/components/AuthorBio';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 export const metadata: Metadata = completeEditorialMetadata({
     title: '60 vs. 72 vs. 84-Month Auto Loans: Cost Comparison',
@@ -100,6 +101,6 @@ export default function BlogPost() {
         </div>
 
 
-        </>
+        <ContextualInternalLinks currentSlug="auto-loan-terms-60-72-84-month" showBlogs showCalculators /></>
     );
 }

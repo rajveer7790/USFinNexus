@@ -6,6 +6,7 @@ import RelatedCalculators from '@/components/RelatedCalculators';
 import RelatedArticles from '@/components/RelatedArticles';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 export const metadata: Metadata = {
     title: "Buy a House with Bad Credit: FHA & Manual Underwriting",
@@ -191,6 +192,6 @@ export default function BlogPost() {
                 <RelatedArticles currentSlug="how-to-buy-a-house-with-bad-credit" category="Credit & Financing" />
             </div>
         </div>
-        </>
+        <ContextualInternalLinks currentSlug="how-to-buy-a-house-with-bad-credit" showBlogs showCalculators /></>
     );
 }

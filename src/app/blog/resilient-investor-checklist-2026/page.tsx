@@ -4,6 +4,7 @@ import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import CalculatorFAQ from '@/components/CalculatorFAQ';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const url = 'https://usfinnexus.com/blog/resilient-investor-checklist-2026';
 const description = 'A practical 2026 checklist for building an investing plan that can withstand market volatility without relying on forecasts.';
@@ -61,5 +62,5 @@ export default function Page() {
                 </section>
 </article>
     </main>
-  </>;
+  <ContextualInternalLinks currentSlug="resilient-investor-checklist-2026" showBlogs showCalculators /></>;
 }

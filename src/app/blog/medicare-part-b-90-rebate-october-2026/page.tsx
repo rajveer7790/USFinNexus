@@ -3,6 +3,7 @@ import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import CalculatorFAQ from '@/components/CalculatorFAQ';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const url = 'https://usfinnexus.com/blog/medicare-part-b-90-rebate-october-2026';
 const image = 'https://usfinnexus.com/images/medicare-part-b-90-rebate-october-2026.webp';
@@ -89,5 +90,5 @@ export default function Page() {
         <p>This article is general educational information, not legal, tax, medical or benefits advice. Medicare rules and individual records control eligibility. Verify all personal decisions with Medicare or a qualified counselor.</p>
       </article>
     </main>
-  </>;
+  <ContextualInternalLinks currentSlug="medicare-part-b-90-rebate-october-2026" showBlogs showCalculators /></>;
 }

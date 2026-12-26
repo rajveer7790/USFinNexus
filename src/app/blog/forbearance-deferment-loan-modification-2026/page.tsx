@@ -6,6 +6,7 @@ import RelatedCalculators from '@/components/RelatedCalculators';
 import RelatedArticles from '@/components/RelatedArticles';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 export const metadata: Metadata = {
     title: "Mortgage Forbearance vs. Deferment vs. Modification 2026",
@@ -212,6 +213,6 @@ export default function BlogPost() {
         </div>
         <RelatedCalculators exclude={['/calculators/mortgage-calculator']} limit={4} title="Related Calculators" />
         <RelatedArticles currentSlug="forbearance-deferment-loan-modification-2026" category="Debt Management" />
-        </>
+        <ContextualInternalLinks currentSlug="forbearance-deferment-loan-modification-2026" showBlogs showCalculators /></>
     );
 }

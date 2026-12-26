@@ -6,6 +6,7 @@ import RelatedCalculators from '@/components/RelatedCalculators';
 import RelatedArticles from '@/components/RelatedArticles';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 export const metadata: Metadata = {
     title: 'High-Yield Checking Accounts: Rates, Rules and Trade-Offs',
@@ -158,6 +159,6 @@ export default function CheckingBlog() {
         </div>
         <RelatedCalculators exclude={[]} limit={4} title="Banking & Budgeting Tools" />
         <RelatedArticles currentSlug="high-yield-checking-accounts-2026" category="Banking" />
-        </>
+        <ContextualInternalLinks currentSlug="high-yield-checking-accounts-2026" showBlogs showCalculators /></>
     );
 }

@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import EditorialImage from '@/components/EditorialImage';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'Mutual Fund Capital Gains Distributions in 2026';
 const description = 'Estimate your December mutual fund capital gains distribution, check reinvestment cost basis, and reconcile Form 1099-DIV with three worked examples.';
@@ -70,5 +71,5 @@ export default function Page() {
       {faqs.map(({ question, answer }) => <section key={question}><h3>{question}</h3><p>{answer}</p></section>)}
       <p>This article provides general U.S. investment tax education. Consult a qualified tax professional about your account, cost basis records and filing obligations.</p>
     </article>
-  </main>;
+  <ContextualInternalLinks currentSlug="mutual-fund-capital-gains-distributions-2026" showBlogs showCalculators /></main>;
 }

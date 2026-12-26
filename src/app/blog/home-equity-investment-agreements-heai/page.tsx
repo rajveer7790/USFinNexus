@@ -6,6 +6,7 @@ import RelatedCalculators from '@/components/RelatedCalculators';
 import RelatedArticles from '@/components/RelatedArticles';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 export const metadata: Metadata = {
     title: "Home Equity Investment Agreements (HEAI) Explained: 2026",
@@ -192,6 +193,6 @@ export default function BlogPost() {
         </div>
         <RelatedCalculators exclude={[]} limit={4} title="Related Calculators" />
         <RelatedArticles currentSlug="home-equity-investment-agreements-heai" category="Home Equity" />
-        </>
+        <ContextualInternalLinks currentSlug="home-equity-investment-agreements-heai" showBlogs showCalculators /></>
     );
 }

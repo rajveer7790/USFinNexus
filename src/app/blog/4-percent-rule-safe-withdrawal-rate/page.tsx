@@ -6,6 +6,7 @@ import RelatedCalculators from '@/components/RelatedCalculators';
 import RelatedArticles from '@/components/RelatedArticles';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 export const metadata: Metadata = {
     title: "The 4% Retirement Rule: How Withdrawals Work",
@@ -217,6 +218,6 @@ export default function BlogPost() {
         </div>
         <RelatedCalculators exclude={['/calculators/fire-planner']} limit={4} title="Related Retirement Tools" />
         <RelatedArticles currentSlug="4-percent-rule-safe-withdrawal-rate" category="Retirement" />
-        </>
+        <ContextualInternalLinks currentSlug="4-percent-rule-safe-withdrawal-rate" showBlogs showCalculators /></>
     );
 }

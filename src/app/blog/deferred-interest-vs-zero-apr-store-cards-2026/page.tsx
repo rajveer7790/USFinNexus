@@ -3,6 +3,7 @@ import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import EditorialImage from '@/components/EditorialImage';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'Deferred Interest vs. 0% APR: Check Before You Finance a Purchase';
 const description = 'A store card’s deferred interest can cost more than a true 0% APR offer. Compare the rules, check payment allocation and build a payoff plan before shopping.';
@@ -95,5 +96,5 @@ export default function Page() {
         <p>Primary CFPB guidance and the current payment-allocation regulation linked above support the regulatory and consumer guidance in this article. Tables and dollar examples are original arithmetic with stated assumptions. This article is general financial education, not individualized credit, legal or financial advice. The account agreement, transaction details and applicable law control. Confirm a payoff amount and deadline with the actual issuer.</p>
       </article>
     </main>
-  </>;
+  <ContextualInternalLinks currentSlug="deferred-interest-vs-zero-apr-store-cards-2026" showBlogs showCalculators /></>;
 }

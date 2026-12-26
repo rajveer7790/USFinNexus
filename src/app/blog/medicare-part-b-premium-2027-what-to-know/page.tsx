@@ -3,6 +3,7 @@ import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import CalculatorFAQ from '@/components/CalculatorFAQ';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const url='https://usfinnexus.com/blog/medicare-part-b-premium-2027-what-to-know';
 const image='https://usfinnexus.com/images/medicare-part-b-premium-2027-what-to-know.svg';
@@ -38,5 +39,5 @@ export default function Page(){
  <h2>Official source</h2><p><a href="https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/what-does-medicare-cost" target="_blank" rel="noopener noreferrer">Medicare.gov Medicare costs guidance</a>. Always check the latest publication, plan document or notice because rules and costs can change.</p>
 <CalculatorFAQ faqs={faqs} title="2027 Medicare Part B Premium and Deductible FAQs"/>
  <h2>Disclaimer</h2><p>Figures and rules are presented for general education and were checked on December 6, 2026. Your eligibility, filing status, plan, lender, state and account documents control. Do not make a financial decision solely from this article.</p>
- </article></main></>;
+ </article></main><ContextualInternalLinks currentSlug="medicare-part-b-premium-2027-what-to-know" showBlogs showCalculators /></>;
 }

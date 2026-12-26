@@ -3,6 +3,7 @@ import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import { completeEditorialMetadata } from '@/lib/editorial-metadata';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const path = '/blog/missing-w2-or-1099-r-2027';
 const url = `https://usfinnexus.com${path}`;
@@ -54,5 +55,5 @@ export default function Page() {
       <p>If the final form arrives before you submit, reconcile it first. If it arrives after you file and differs from your estimates, the IRS instructs you to file <a href="https://www.irs.gov/forms-pubs/about-form-1040x">Form 1040-X</a>. Keep the substitute, the corrected form and the evidence you used together, and check separately whether you need to amend a state return. If you need in-person help, see the <Link href="/blog/free-tax-preparation-vita-tce-2027">VITA and TCE tax preparation guide</Link> for eligibility and services.</p>
       <p><strong>Scope:</strong> This guide covers 2026 U.S. federal individual returns generally filed in 2027. It is educational information, not individualized tax advice.</p>
     </article>
-  </div>;
+  <ContextualInternalLinks currentSlug="missing-w2-or-1099-r-2027" showBlogs showCalculators /></div>;
 }

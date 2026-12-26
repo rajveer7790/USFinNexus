@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'Commercial Real Estate in 2026: Refinancing Risks and Checks';
 const description = 'Use the Federal Reserve’s November 2026 snapshot and property-level cash-flow tests to understand commercial real estate refinancing risk.';
@@ -32,5 +33,5 @@ export default function Page() {
       <h2>Stress-test the refinance at the actual property</h2><p>Assume a property has $360,000 in annual net operating income and its proposed refinance requires $300,000 in annual debt service. The debt-service coverage ratio is 1.20. If operating income falls by $60,000 after a lease expires or expenses rise, coverage falls to 1.00 before the owner pays for large repairs. Alternatively, if net operating income holds but annual debt service rises to $330,000, coverage drops to about 1.09. These cases isolate two sources of risk; actual underwriting may adjust net operating income and apply its own thresholds.</p><p>Ask which leases expire before the loan closes, whether any large tenant can cancel early and when capital expenditures are due. Verify current rent collections and operating expenses rather than copying a listing’s pro forma. Then compare lender quotes for amortization, reserves, guarantees and fees. A loan that works in the owner’s base case can still fail the lender’s test, and a lower interest rate does not necessarily produce a larger loan.</p>
 </article>
     </main>
-  </>;
+  <ContextualInternalLinks currentSlug="commercial-real-estate-reset-2026" showBlogs showCalculators /></>;
 }

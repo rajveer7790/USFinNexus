@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'IRS Mobile App: What You Can Safely Do in 2026';
 const description = 'The IRS app replaced IRS2Go in 2026. Learn how to verify the official download, check refunds, make payments, get transcripts and avoid fake apps.';
@@ -98,5 +99,5 @@ export default function Page() {
         <p>Primary guidance reviewed October 26, 2026: the IRS app page, September 25 launch announcement, current IRS app FAQ, refund page and Individual Online Account page, all linked above. Product capabilities can change, so the official IRS page controls. This article is educational and does not provide individualized tax, legal, cybersecurity or financial advice. Never share account credentials or an IP PIN with USFinNexus.</p>
       </article>
     </main>
-  </>;
+  <ContextualInternalLinks currentSlug="irs-mobile-app-guide-2026" showBlogs showCalculators /></>;
 }

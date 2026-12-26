@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'October 2026 Fed Meeting: Mortgage Rate Lock Guide';
 const description = 'The Fed meets October 27–28, 2026. See what can move mortgage rates, whether to lock, and how to compare lender quotes without betting on a headline.';
@@ -93,5 +94,5 @@ export default function Page() {
         <p>Primary sources reviewed October 27, 2026: the <a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm">Federal Reserve FOMC calendar</a>, the <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm">September 16 FOMC statement</a> and <a href="https://www.freddiemac.com/pmms">Freddie Mac PMMS</a>. This article is educational, not a rate prediction, lending commitment or individualized financial advice. Mortgage pricing can change without notice; only a lender&apos;s written lock agreement controls your transaction.</p>
       </article>
     </main>
-  </>;
+  <ContextualInternalLinks currentSlug="fomc-october-2026-mortgage-rates" showBlogs showCalculators /></>;
 }

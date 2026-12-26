@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import EditorialImage from '@/components/EditorialImage';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'Do You Need GAP Insurance on a Used Car Loan?';
 const description = 'Compare your used car’s value with your loan payoff, estimate a total-loss shortfall, and check what GAP coverage would actually pay before buying.';
@@ -77,5 +78,5 @@ export default function Page() {
       {faqs.map(({ question, answer }) => <section key={question}><h3>{question}</h3><p>{answer}</p></section>)}
       <p>This guide is for general education. Your financing agreement, insurance policy, GAP terms and applicable state rules determine your obligations and any payment. Confirm them with the lender, insurer or waiver provider.</p>
     </article>
-  </main>;
+  <ContextualInternalLinks currentSlug="gap-insurance-used-car-loan" showBlogs showCalculators /></main>;
 }

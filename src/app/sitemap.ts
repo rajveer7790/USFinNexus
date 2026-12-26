@@ -133,7 +133,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         { url: `${baseUrl}/blog`, lastModified: new Date('2026-12-06'), changeFrequency: 'weekly', priority: 0.80 },
         { url: `${baseUrl}/guides`, changeFrequency: 'monthly', priority: 0.75 },
         { url: `${baseUrl}/articles`, lastModified: new Date('2026-11-29'), changeFrequency: 'monthly', priority: 0.75 },
-        { url: `${baseUrl}/mortgage-rates`, lastModified: new Date(PMMS.date > '2026-12-15' ? PMMS.date : '2026-12-15'), changeFrequency: 'weekly', priority: 0.85 },
+        { url: `${baseUrl}/mortgage-rates`, lastModified: new Date(PMMS.date > '2026-12-26' ? PMMS.date : '2026-12-26'), changeFrequency: 'weekly', priority: 0.85 },
         { url: `${baseUrl}/about`, lastModified: new Date('2026-08-07'), changeFrequency: 'monthly', priority: 0.65 },
         { url: `${baseUrl}/methodology`, changeFrequency: 'monthly', priority: 0.65 },
         { url: `${baseUrl}/contact`, changeFrequency: 'yearly', priority: 0.50 },
@@ -152,7 +152,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
             ? { lastModified: new Date('2026-12-19') }
             : route === '/calculators/new-york'
             ? { lastModified: new Date('2026-12-18') }
-            : ['/calculators/mortgage-calculator', '/calculators/fha'].includes(route)
+            : route === '/calculators/mortgage-calculator'
+            ? { lastModified: new Date('2026-12-26') }
+            : route === '/calculators/fha'
             ? { lastModified: new Date('2026-12-11') }
             : route === '/calculators/auto-loan'
             ? { lastModified: new Date('2026-12-15') }

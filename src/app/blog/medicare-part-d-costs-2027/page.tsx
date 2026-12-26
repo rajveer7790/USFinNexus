@@ -4,6 +4,7 @@ import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import CalculatorFAQ from '@/components/CalculatorFAQ';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const url='https://usfinnexus.com/blog/medicare-part-d-costs-2027';
 const faqs=[
@@ -26,4 +27,4 @@ export default function Page(){return <><ArticleSchema title="Medicare Part D Co
                     <li><a href="https://www.medicare.gov/drug-coverage-part-d" target="_blank" rel="noopener noreferrer">Medicare.gov, Part D prescription drug coverage</a></li>
                     </ul>
                 </section>
-</article></main></>}
+</article></main><ContextualInternalLinks currentSlug="medicare-part-d-costs-2027" showBlogs showCalculators /></>}

@@ -4,6 +4,7 @@ import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import CalculatorFAQ from '@/components/CalculatorFAQ';
 import { calendars, displayDate, socialDates, ssiDates } from '@/lib/social-security-2027-calendar';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const url='https://usfinnexus.com/blog/social-security-payment-schedule-2027';
 const title='Social Security Payment Schedule 2027: SSI & SSDI Dates';
@@ -77,5 +78,5 @@ export default function Page(){
  <h2>Official source</h2><p><a href="https://www.ssa.gov/pubs/EN-05-10031-2027.pdf" target="_blank" rel="noopener noreferrer">SSA Schedule of Social Security Benefit Payments for 2027</a>. Always check the latest publication, plan document or notice because rules and costs can change.</p>
  <CalculatorFAQ faqs={faqs} title="Frequently asked questions"/>
  <h2>Disclaimer</h2><p>This guide is educational. Use the official calendar and your SSA notice to confirm your own payment date and amount.</p>
- </article></main></>;
+ </article></main><ContextualInternalLinks currentSlug="social-security-payment-schedule-2027" showBlogs showCalculators /></>;
 }

@@ -3,6 +3,7 @@ import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import EditorialImage from '@/components/EditorialImage';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = '2027 Capital Gains Tax Brackets: 0%, 15% and 20% Rates';
 const description = 'See the 2027 long-term capital gains tax brackets for every filing status, how income stacking works, and when the 3.8% NIIT may apply.';
@@ -106,6 +107,6 @@ export default function CapitalGainsTaxBrackets2027Page() {
           <aside aria-label="Financial and tax disclaimer"><p><strong>Educational disclaimer:</strong> Official guidance checked November 15, 2026, including IRS Revenue Procedure 2026-35 and Topics 409 and 559. This article provides general education, not individualized tax, legal or investment advice. Basis, loss netting, state taxes, NIIT, asset type and final 2027 forms can materially change a result.</p></aside>
         </article>
       </div>
-    </>
+    <ContextualInternalLinks currentSlug="capital-gains-tax-brackets-2027" showBlogs showCalculators /></>
   );
 }

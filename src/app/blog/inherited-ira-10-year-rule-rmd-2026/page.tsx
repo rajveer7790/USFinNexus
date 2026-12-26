@@ -3,6 +3,7 @@ import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import EditorialImage from '@/components/EditorialImage';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'Inherited IRA 10-Year Rule: Do You Need an RMD in 2026?';
 const description = 'Use this inherited IRA decision guide to understand the 10-year rule, annual RMDs, spouse options, deadlines and tax traps for 2026.';
@@ -92,5 +93,5 @@ export default function Page() {
         <p>IRS Publication 590-B, beneficiary RMD tables, Form 5329 instructions and the 2024 final-regulation bulletin linked above were reviewed October 21, 2026. Rules can differ for deaths before 2020, eligible designated beneficiaries, trusts, estates, successor beneficiaries and employer plans. This article is general federal tax education, not tax, legal or investment advice. Confirm the owner’s facts, account agreement, state tax treatment and your deadline with the custodian and a qualified professional.</p>
       </article>
     </main>
-  </>;
+  <ContextualInternalLinks currentSlug="inherited-ira-10-year-rule-rmd-2026" showBlogs showCalculators /></>;
 }

@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'Mortgage Closing Wire Fraud: A 2026 Safety Checklist';
 const description = 'Protect your down payment with verified wire instructions and a closing-day checklist. Learn what to do immediately after a suspected mortgage closing scam.';
@@ -87,5 +88,5 @@ export default function Page() {
         <p>This article provides general financial and fraud-prevention education, not legal, banking or individualized financial advice. Transfer procedures and remedies vary by institution and transaction. Confirm instructions with the actual settlement office and bank; no checklist guarantees that fraud will be prevented or that funds will be recovered.</p>
       </article>
     </main>
-  </>;
+  <ContextualInternalLinks currentSlug="mortgage-closing-wire-fraud-checklist-2026" showBlogs showCalculators /></>;
 }

@@ -6,6 +6,7 @@ import RelatedCalculators from '@/components/RelatedCalculators';
 import RelatedArticles from '@/components/RelatedArticles';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 export const metadata: Metadata = {
     title: 'How Does Mortgage Amortization Work? 2026 Guide',
@@ -186,6 +187,6 @@ export default function BlogPost() {
         </div>
         <RelatedCalculators exclude={['/calculators/mortgage-calculator']} limit={4} title="Related Calculators" />
         <RelatedArticles currentSlug="mortgage-amortization-schedule-guide" category="Education" />
-        </>
+        <ContextualInternalLinks currentSlug="mortgage-amortization-schedule-guide" showBlogs showCalculators /></>
     );
 }

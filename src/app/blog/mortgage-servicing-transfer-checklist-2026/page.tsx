@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'Mortgage Servicing Transfer: What to Check Before You Pay';
 const description = 'Mortgage moving to a new servicer? Check payment instructions, autopay, escrow and your 60-day protection with this practical borrower checklist.';
@@ -72,5 +73,5 @@ export default function Page() {
       <h2>Sources and financial disclaimer</h2>
       <p>Reviewed October 17, 2026 against the CFPB transfer rule, consumer transfer guidance, escrow rule and servicing-rights guidance linked above. Dollar examples and the recordkeeping workflow are original illustrations, not estimates of typical losses or payments. This is general financial education, not individualized legal or financial advice. Loan coverage, contractual provisions and remedies depend on the circumstances. Contact your actual servicer and a qualified adviser for a disputed account.</p>
     </article></main>
-  </>;
+  <ContextualInternalLinks currentSlug="mortgage-servicing-transfer-checklist-2026" showBlogs showCalculators /></>;
 }

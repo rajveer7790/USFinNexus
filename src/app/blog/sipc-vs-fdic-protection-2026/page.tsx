@@ -3,6 +3,7 @@ import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import CalculatorFAQ from '@/components/CalculatorFAQ';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const url = 'https://usfinnexus.com/blog/sipc-vs-fdic-protection-2026';
 const image = 'https://usfinnexus.com/images/sipc-vs-fdic-protection-2026.webp';
@@ -97,4 +98,4 @@ export default function Page() { return <>
       <h2>Disclaimer</h2><p>This article is general educational information, not legal, investment or insurance advice. Coverage depends on current law, account records, ownership, institution membership and product terms. Confirm your situation directly with the FDIC, SIPC and the regulated institution.</p>
     </article>
   </main>
-</>; }
+<ContextualInternalLinks currentSlug="sipc-vs-fdic-protection-2026" showBlogs showCalculators /></>; }

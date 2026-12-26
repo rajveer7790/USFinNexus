@@ -3,6 +3,7 @@ import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import EditorialImage from '@/components/EditorialImage';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'How to Dispute Credit Report Errors: Step-by-Step Guide';
 const description = 'Learn how to dispute a credit report error with the credit bureau and furnisher, document the problem, track the 30-day investigation and escalate safely.';
@@ -191,6 +192,6 @@ export default function Page() {
           </aside>
         </article>
       </div>
-    </>
+    <ContextualInternalLinks currentSlug="dispute-credit-report-errors" showBlogs showCalculators /></>
   );
 }

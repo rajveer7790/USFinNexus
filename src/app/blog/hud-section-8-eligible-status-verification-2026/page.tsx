@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import EditorialImage from '@/components/EditorialImage';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'HUD Section 8 Verification Rule: December 2026 Deadlines';
 const description = 'See which rental assistance programs are affected by HUD’s December 14 verification rule, when households must submit documents, and how to respond to a notice.';
@@ -67,5 +68,5 @@ export default function Page() {
       {faqs.map(({ question, answer }) => <div key={question}><h3>{question}</h3><p>{answer}</p></div>)}
       <p>This article is general U.S. housing and consumer finance information. It is not individualized legal or financial advice. Confirm your program, deadlines and accepted evidence with the office responsible for your case.</p>
     </article>
-  </main>;
+  <ContextualInternalLinks currentSlug="hud-section-8-eligible-status-verification-2026" showBlogs showCalculators /></main>;
 }

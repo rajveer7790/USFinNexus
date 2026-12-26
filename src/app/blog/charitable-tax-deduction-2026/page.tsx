@@ -3,6 +3,7 @@ import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import CalculatorFAQ from '@/components/CalculatorFAQ';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const url='https://usfinnexus.com/blog/charitable-tax-deduction-2026';
 const image='https://usfinnexus.com/images/charitable-tax-deduction-2026.webp';
@@ -71,4 +72,4 @@ export default function Page(){return <><ArticleSchema title="2026 Charitable De
 <h2>Official source</h2><p><a href="https://www.irs.gov/charities-non-profits/charitable-organizations/charitable-contribution-deductions" target="_blank" rel="noopener noreferrer">Read the primary guidance</a>. Check the latest version before taking action because dates and eligibility rules can change.</p>
 <CalculatorFAQ faqs={faqs} title="2026 Charitable Deduction: Cash Gifts and the Standard Deduction FAQs"/>
 <h2>Disclaimer</h2><p>Rules and examples were checked on December 1, 2026 for general education. Your documents, plan, filing status and applicable law control. Do not make a financial decision solely from this article.</p>
-</article></main></>;}
+</article></main><ContextualInternalLinks currentSlug="charitable-tax-deduction-2026" showBlogs showCalculators /></>;}

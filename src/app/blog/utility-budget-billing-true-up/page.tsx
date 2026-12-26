@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import EditorialImage from '@/components/EditorialImage';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'Utility Budget Billing: How to Plan for a True-Up';
 const description = 'See how utility budget billing smooths winter payments, calculate a possible true-up, and compare an equal payment plan with saving on your own.';
@@ -73,5 +74,5 @@ export default function Page() {
       {faqs.map(({ question, answer }) => <section key={question}><h3>{question}</h3><p>{answer}</p></section>)}
       <p><em>This article is for general financial education. The examples are hypothetical. Consult your utility’s current terms and your state regulator for rules affecting your account.</em></p>
     </article>
-  </main>;
+  <ContextualInternalLinks currentSlug="utility-budget-billing-true-up" showBlogs showCalculators /></main>;
 }

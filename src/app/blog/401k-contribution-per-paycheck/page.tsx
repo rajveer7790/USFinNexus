@@ -3,6 +3,7 @@ import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import { completeEditorialMetadata } from '@/lib/editorial-metadata';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'How Much to Contribute to a 401(k) per Paycheck in 2027';
 const description = 'Turn your 2027 401(k) savings target into a payroll election. Compare three scenarios and adjust for bonuses, job changes and employer matching.';
@@ -74,5 +75,5 @@ export default function Page() {
         <p><small>This guide is educational and does not provide personalized financial or tax advice. Confirm elections, eligible compensation and matching rules with your employer or plan administrator.</small></p>
       </article>
     </div>
-  </>;
+  <ContextualInternalLinks currentSlug="401k-contribution-per-paycheck" showBlogs showCalculators /></>;
 }

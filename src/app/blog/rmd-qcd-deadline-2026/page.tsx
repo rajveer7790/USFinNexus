@@ -3,6 +3,7 @@ import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import CalculatorFAQ from '@/components/CalculatorFAQ';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const url='https://usfinnexus.com/blog/rmd-qcd-deadline-2026';
 const image='https://usfinnexus.com/images/rmd-qcd-deadline-2026.svg';
@@ -40,5 +41,5 @@ export default function Page(){
  <h2>Official source</h2><p><a href="https://www.irs.gov/publications/p590b" target="_blank" rel="noopener noreferrer">IRS Publication 590-B, Distributions from Individual Retirement Arrangements</a>. Always check the latest publication, plan document or notice because rules and costs can change.</p>
 <CalculatorFAQ faqs={faqs} title="RMD and QCD Deadline 2026: Year-End IRA Checklist FAQs"/>
  <h2>Disclaimer</h2><p>Figures and rules are presented for general education and were checked on December 13, 2026. Your eligibility, filing status, plan, lender, state and account documents control. Do not make a financial decision solely from this article.</p>
- </article></main></>;
+ </article></main><ContextualInternalLinks currentSlug="rmd-qcd-deadline-2026" showBlogs showCalculators /></>;
 }

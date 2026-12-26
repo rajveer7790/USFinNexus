@@ -7,6 +7,7 @@ import RelatedCalculators from '@/components/RelatedCalculators';
 import RelatedArticles from '@/components/RelatedArticles';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 export const metadata: Metadata = {
     title: "First-Time Home Buyer Guide 2026: Loans, Grants & Steps",
@@ -182,6 +183,6 @@ export default function BlogPost() {
         </div>
         <RelatedCalculators exclude={['/calculators/mortgage-calculator']} limit={4} title="Related Calculators" />
         <RelatedArticles currentSlug="first-time-home-buyer-programs-2026" category="Home Buying" />
-        </>
+        <ContextualInternalLinks currentSlug="first-time-home-buyer-programs-2026" showBlogs showCalculators /></>
     );
 }

@@ -7,6 +7,7 @@ import RelatedCalculators from '@/components/RelatedCalculators';
 import RelatedArticles from '@/components/RelatedArticles';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 export const metadata: Metadata = {
     title: "How to Negotiate Closing Costs in 2026",
@@ -297,6 +298,6 @@ export default function BlogPost() {
                     <AuthorBio author={USFinNexusEditorialTeam} />
                 </div>
             </div>
-        </>
+        <ContextualInternalLinks currentSlug="negotiate-closing-costs-strategies" showBlogs showCalculators /></>
     );
 }

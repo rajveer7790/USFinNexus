@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'CD Maturing Soon? Check the Grace Period Before It Renews';
 const description = 'Before a CD renews, check its maturity date, grace period, new APY and withdrawal rules. Compare your options with clear examples and a practical checklist.';
@@ -72,5 +73,5 @@ export default function Page() {
       <p>Holding a CD through a brokerage instead? Read our <Link href="/blog/brokered-cd-vs-bank-cd">brokered CD versus bank CD guide</Link> for secondary-market sale losses, call provisions and issuer-level deposit-insurance checks.</p>
       <p>Primary guidance checked October 17, 2026: CFPB CD renewal guidance and Regulation DD sections 1030.4 and 1030.5, the FDIC CD shopping guide and the OCC matured-CD explainer linked above. The rate comparison and planning workflow are original educational illustrations. This guide covers ordinary consumer bank CDs; brokered, callable, structured and retirement-account CDs can require additional analysis. It is not personalized banking, investment, tax or legal advice. Confirm the current agreement and deadlines with your institution.</p>
     </article></main>
-  </>;
+  <ContextualInternalLinks currentSlug="cd-maturity-grace-period-auto-renewal-2026" showBlogs showCalculators /></>;
 }

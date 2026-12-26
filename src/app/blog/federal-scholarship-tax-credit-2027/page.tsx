@@ -3,6 +3,7 @@ import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import CalculatorFAQ from '@/components/CalculatorFAQ';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const url = 'https://usfinnexus.com/blog/federal-scholarship-tax-credit-2027';
 const image = 'https://usfinnexus.com/images/federal-scholarship-tax-credit-2027.webp';
@@ -102,5 +103,5 @@ export default function Page() {
         <p>This article is for general education and is not individualized tax, legal or education advice. The December 1 temporary regulations cover certain state and organization procedures. Check current guidance for donor filing and documentation requirements. Consult current IRS guidance and a qualified professional before claiming a credit.</p>
       </article>
     </main>
-  </>;
+  <ContextualInternalLinks currentSlug="federal-scholarship-tax-credit-2027" showBlogs showCalculators /></>;
 }

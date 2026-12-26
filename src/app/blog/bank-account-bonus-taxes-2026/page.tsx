@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'Bank Account Bonus Taxes: What You Keep After the Offer';
 const description = 'A checking or savings bonus may be taxable even without a 1099. Compare after-tax value, fees and lost interest, and organize your bank tax records.';
@@ -78,5 +79,5 @@ export default function Page() {
         <p>Primary guidance checked October 24, 2026: IRS Topic 403, the currently available Publication 550 and Form 1099-INT instructions, plus the bank’s own offer and tax-statement disclosures linked above. Older publication revision dates are not presented as newly issued 2026 tax forms. Examples are original illustrations, not current bank quotes or a completed tax return. This guide is educational, not personalized tax, banking, investment or legal advice. State rules, nonresident reporting, business incentives and unusual rewards need separate analysis. Confirm your actual reporting with the bank and a qualified tax professional.</p>
       </article>
     </main>
-  </>;
+  <ContextualInternalLinks currentSlug="bank-account-bonus-taxes-2026" showBlogs showCalculators /></>;
 }

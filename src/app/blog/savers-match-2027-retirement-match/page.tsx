@@ -3,6 +3,7 @@ import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import EditorialImage from '@/components/EditorialImage';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = "Saver's Match 2027: Who Qualifies for the $1,000 Match?";
 const description = "Estimate your 2027 Saver's Match with a phaseout chart and worked examples. Check income limits, eligible accounts and what to prepare before filing in 2028.";
@@ -139,5 +140,5 @@ export default function Page() {
         <p>The <a href="https://www.irs.gov/credits-deductions/savers-match">IRS Saver&apos;s Match overview</a>, <a href="https://www.irs.gov/pub/irs-drop/n-26-48.pdf">Notice 2026-48</a>, and the <a href="https://www.irs.gov/pub/irs-news/9-28-2026-report-to-congress.pdf">September 28, 2026 Treasury and IRS report to Congress</a> were reviewed for this guide. Additional regulations, forms and provider procedures can change implementation before claims begin. This article is general federal tax and retirement education, not tax, legal or investment advice. Confirm eligibility, MAGI, contribution coding and the receiving account with the final IRS instructions and qualified professionals.</p>
       </article>
     </main>
-  </>;
+  <ContextualInternalLinks currentSlug="savers-match-2027-retirement-match" showBlogs showCalculators /></>;
 }

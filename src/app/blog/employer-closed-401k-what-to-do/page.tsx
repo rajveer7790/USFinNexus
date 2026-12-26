@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'Employer Closed? What Happens to Your 401(k)';
 const description = 'If your employer closed, use this step-by-step guide to find an abandoned 401(k), verify your balance, contact EBSA and choose a tax-safe rollover.';
@@ -109,5 +110,5 @@ export default function Page() {
         <p>Primary sources reviewed October 30, 2026: the Department of Labor&apos;s <a href="https://www.dol.gov/newsroom/releases/ebsa/ebsa20261026">October 26 enforcement release</a>, <a href="https://www.dol.gov/agencies/ebsa/employers-and-advisers/plan-administration-and-compliance/abandoned-plan-program">Abandoned Plan Program</a> and <a href="https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/publications/what-you-should-know-about-your-retirement-plan">retirement-plan guide</a>; and IRS guidance on <a href="https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-termination-of-plan">plan termination</a> and <a href="https://www.irs.gov/retirement-plans/plan-participant-employee/rollovers-of-retirement-plan-and-ira-distributions">rollovers</a>. This article provides general education, not individualized legal, tax, investment or fiduciary advice. Plan documents and personal facts control; consult EBSA, the plan administrator and qualified professionals before acting.</p>
       </article>
     </main>
-  </>;
+  <ContextualInternalLinks currentSlug="employer-closed-401k-what-to-do" showBlogs showCalculators /></>;
 }

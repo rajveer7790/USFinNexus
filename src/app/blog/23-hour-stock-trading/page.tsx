@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import EditorialImage from '@/components/EditorialImage';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = '23-Hour Stock Trading: Hours, Orders and Risks';
 const description = 'Nasdaq and NYSE Arca expanded overnight stock trading in December 2026. Check Eastern hours, broker access, limit orders, and how wider spreads affect costs.';
@@ -84,5 +85,5 @@ export default function Page() {
       {faqs.map(({ question, answer }) => <section key={question}><h3>{question}</h3><p>{answer}</p></section>)}
       <p>This article is for general education. The examples do not represent live quotes or investment recommendations. Confirm trading permissions, fees, session rules and order instructions with your broker.</p>
     </article>
-  </main>;
+  <ContextualInternalLinks currentSlug="23-hour-stock-trading" showBlogs showCalculators /></main>;
 }

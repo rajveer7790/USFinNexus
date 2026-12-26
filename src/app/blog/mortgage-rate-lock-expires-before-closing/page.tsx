@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import EditorialImage from '@/components/EditorialImage';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'Mortgage Rate Lock Expired Before Closing? What to Do';
 const description = 'Compare a mortgage rate lock extension with a new quote, check your closing deadline, and see how a rate change affects your monthly payment.';
@@ -83,5 +84,5 @@ export default function Page() {
       {faqs.map(({ question, answer }) => <div key={question}><h3>{question}</h3><p>{answer}</p></div>)}
       <p>This article is for general U.S. educational purposes. Confirm current pricing, eligibility, deadlines, and disclosures with your lender. Consult your own real estate attorney about contract questions.</p>
     </article>
-  </main>;
+  <ContextualInternalLinks currentSlug="mortgage-rate-lock-expires-before-closing" showBlogs showCalculators /></main>;
 }

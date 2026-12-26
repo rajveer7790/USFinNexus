@@ -3,6 +3,7 @@ import Link from 'next/link';
 import AuthorBio, { USFinNexusEditorialTeam } from '@/components/AuthorBio';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'High-Yield Savings vs. CDs: When Is a Fixed APY Worth It?';
 const description = 'Compare variable savings APY with a fixed-rate CD using a $20,000 example, withdrawal costs, and a simple cash-access checklist.';
@@ -46,5 +47,5 @@ export default function BlogPost() {
         <AuthorBio author={USFinNexusEditorialTeam} updatedDate="December 6, 2026" />
       </article>
     </div>
-  </>;
+  <ContextualInternalLinks currentSlug="high-yield-savings-vs-cd-2026" showBlogs showCalculators /></>;
 }

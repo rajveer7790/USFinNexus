@@ -3,6 +3,7 @@ import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import CalculatorFAQ from '@/components/CalculatorFAQ';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const url='https://usfinnexus.com/blog/tax-loss-harvesting-wash-sale-2026';
 const image='https://usfinnexus.com/images/tax-loss-harvesting-wash-sale-2026.svg';
@@ -31,5 +32,5 @@ export default function Page(){
  <h2>Official source</h2><p><a href="https://www.irs.gov/publications/p550" target="_blank" rel="noopener noreferrer">IRS Publication 550, Investment Income and Expenses</a>. Always check the latest publication, plan document or notice because rules and costs can change.</p>
 <CalculatorFAQ faqs={faqs} title="Tax-Loss Harvesting 2026: Dec. 31 Deadline and Wash Sales FAQs"/>
  <h2>Disclaimer</h2><p>Figures and rules are presented for general education and were checked on October 6, 2026. Your eligibility, filing status, plan, lender, state and account documents control. Do not make a financial decision solely from this article.</p>
- </article></main></>;
+ </article></main><ContextualInternalLinks currentSlug="tax-loss-harvesting-wash-sale-2026" showBlogs showCalculators /></>;
 }

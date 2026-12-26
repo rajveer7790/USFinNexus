@@ -6,6 +6,7 @@ import RelatedCalculators from '@/components/RelatedCalculators';
 import RelatedArticles from '@/components/RelatedArticles';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 export const metadata: Metadata = {
     title: "Biweekly Mortgage Payments: Do They Actually Save You Money?",
@@ -156,6 +157,6 @@ export default function BlogPost() {
         </div>
         <RelatedCalculators exclude={['/calculators/mortgage-calculator']} limit={4} title="Related Calculators" />
         <RelatedArticles currentSlug="biweekly-mortgage-payments-savings" category="Mortgage" />
-        </>
+        <ContextualInternalLinks currentSlug="biweekly-mortgage-payments-savings" showBlogs showCalculators /></>
     );
 }

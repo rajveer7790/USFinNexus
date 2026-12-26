@@ -3,6 +3,7 @@ import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import CalculatorFAQ from '@/components/CalculatorFAQ';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const url = 'https://usfinnexus.com/blog/heloc-interest-tax-deductible-2026';
 const image = 'https://usfinnexus.com/images/heloc-interest-tax-deductible-2026.webp';
@@ -115,4 +116,4 @@ export default function Page() { return <>
       <h2>Disclaimer</h2><p>This article is general federal tax education, not tax, legal or borrowing advice. Tax treatment depends on the use of proceeds, secured property, debt dates, balances, filing status and records. Consult a qualified tax professional for the 2026 return.</p>
     </article>
   </main>
-</>; }
+<ContextualInternalLinks currentSlug="heloc-interest-tax-deductible-2026" showBlogs showCalculators /></>; }

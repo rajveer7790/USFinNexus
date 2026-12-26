@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'Mortgage Recast vs. Refinance: Which Lowers Your Payment?';
 const description = 'Compare mortgage recasting, refinancing and extra principal. See a $50,000 lump-sum example, payment math, liquidity tradeoffs and questions for your servicer.';
@@ -96,5 +97,5 @@ export default function Page() {
         <p>General education only, not personalized mortgage, tax, investment or legal advice. Eligibility and loan terms vary by investor and servicer. Obtain a written recast quote and compare alternatives before committing cash. The final payment and implementation date must come from your servicer.</p>
       </article>
     </main>
-  </>;
+  <ContextualInternalLinks currentSlug="mortgage-recast-vs-refinance" showBlogs showCalculators /></>;
 }

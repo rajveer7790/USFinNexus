@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'Payment App Scam Refunds: What to Do in the First Hour';
 const description = 'Sent money to a scammer or found an unauthorized payment? Learn the crucial difference, Regulation E timelines and the evidence to save now.';
@@ -98,5 +99,5 @@ export default function Page() {
         <p>Primary guidance reviewed October 25, 2026: CFPB Regulation E sections 1005.2, 1005.6 and 1005.11; CFPB Electronic Fund Transfers FAQs and complaint process; FTC payment-app scam and reporting guidance; and IdentityTheft.gov, all linked above. This article gives general U.S. consumer information, not a conclusion that any specific transfer is legally unauthorized or guaranteed to be refunded. Account agreements, state law, funding method and transaction facts can change the result. For a large loss or disputed legal classification, consider qualified legal advice.</p>
       </article>
     </main>
-  </>;
+  <ContextualInternalLinks currentSlug="payment-app-scam-refund-rights" showBlogs showCalculators /></>;
 }

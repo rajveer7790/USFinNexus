@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import EditorialImage from '@/components/EditorialImage';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'IRS Underpayment Interest Rate for Q1 2027';
 const description = 'IRS underpayment interest rises to 8% in Q1 2027. Compare 30-day costs, check how partial payments affect interest, and distinguish penalties.';
@@ -65,5 +66,5 @@ export default function Page() {
       <h2>Frequently asked questions</h2>
       {faqs.map(({ question, answer }) => <section key={question}><h3>{question}</h3><p>{answer}</p></section>)}
     </article>
-  </main>;
+  <ContextualInternalLinks currentSlug="irs-underpayment-interest-rate-q1-2027" showBlogs showCalculators /></main>;
 }

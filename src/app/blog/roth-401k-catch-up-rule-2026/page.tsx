@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'Roth 401(k) Catch-Up Rule 2026: Who Must Use Roth?';
 const description = 'The 2026 Roth catch-up rule uses prior-year wages over $150,000. See who is affected, which dollars must be Roth and what to ask payroll.';
@@ -96,5 +97,5 @@ export default function Page() {
         <p>Primary guidance reviewed October 25, 2026: IRS Retirement Topics—Catch-Up Contributions; the IRS 2026 limit announcement; Notice 2025-67; and Treasury/IRS final regulations in T.D. 10033, all linked above. Dollar examples are original calculations with stated assumptions. This article covers a common calendar-year employee scenario and is educational, not individualized tax, investment, legal, payroll or employee-benefits advice. Plan documents and your facts control. Confirm elections and wage treatment with the plan administrator and consult a qualified professional for corrections or complex employer relationships.</p>
       </article>
     </main>
-  </>;
+  <ContextualInternalLinks currentSlug="roth-401k-catch-up-rule-2026" showBlogs showCalculators /></>;
 }

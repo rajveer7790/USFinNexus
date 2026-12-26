@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'April 2026 Fed Decision: Why the Target Rate Held';
 const description = 'The April 29 FOMC decision held the target rate at 3.50%–3.75%. Review what the Fed actually said and how it differs from household rates.';
@@ -32,5 +33,5 @@ export default function Page() {
       <h2>Compare two quotes without treating the announcement as a forecast</h2><p>Imagine one lender offers a higher note rate with no discount points and another offers a lower rate for $4,000 in extra upfront costs. If the lower rate saves $100 monthly in principal and interest, the simple payback is 40 months. That ignores changes in the remaining balance, taxes and the opportunity cost of cash. If you expect to move sooner, the lower advertised rate need not be the cheaper offer. Compare both written Loan Estimates from the same day and confirm whether rates are locked.</p><p>If you are not borrowing, use a different check. Compare the APY, access rules and any early withdrawal penalty on the actual savings product. A bank’s deposit rate can change even though the FOMC target did not move at this meeting. Likewise, an existing fixed mortgage payment does not change just because a newly advertised mortgage quote changes. Keep the historical meeting statement and your dated offers separate when reviewing what actually changed.</p>
 </article>
     </main>
-  </>;
+  <ContextualInternalLinks currentSlug="fed-rates-unchanged-april-2026" showBlogs showCalculators /></>;
 }

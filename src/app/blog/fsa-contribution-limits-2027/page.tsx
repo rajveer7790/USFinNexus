@@ -3,6 +3,7 @@ import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import EditorialImage from '@/components/EditorialImage';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = '2027 FSA Contribution Limit: $3,500 and $700 Carryover';
 const description = 'The 2027 Health FSA contribution limit is $3,500 and maximum permitted carryover is $700. Plan your election, deadlines and HSA coordination.';
@@ -125,6 +126,6 @@ export default function FsaContributionLimits2027Page() {
           <aside aria-label="Financial, tax and benefits disclaimer"><p><strong>Educational disclaimer:</strong> Official guidance checked November 15, 2026, including IRS Revenue Procedure 2026-35 and Publication 969. This guide is general tax and benefits education, not individualized tax, legal, medical or employment advice. Your employer’s plan document and administrator control eligibility, elections, reimbursements and deadlines.</p></aside>
         </article>
       </div>
-    </>
+    <ContextualInternalLinks currentSlug="fsa-contribution-limits-2027" showBlogs showCalculators /></>
   );
 }

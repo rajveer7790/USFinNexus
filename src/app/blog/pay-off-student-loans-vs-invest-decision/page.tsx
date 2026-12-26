@@ -5,6 +5,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import CalculatorFAQ from '@/components/CalculatorFAQ';
 import StudentDebtDecision from '@/components/StudentDebtDecision';
 import EditorialImage from '@/components/EditorialImage';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 const title='Pay Off Student Loans or Invest? 6.52% Rate Math for 2027';
 const description='Compare 2026-27 federal loan rates (6.52% to 9.07%) with an employer match, the 2027 $25,500 401(k) limit and SECURE 2.0 student loan matching.';
 const url='https://usfinnexus.com/blog/pay-off-student-loans-vs-invest-decision';
@@ -72,4 +73,4 @@ export default function Page(){return <div className="mx-auto max-w-4xl px-4 py-
 <h2>Your practical next step</h2>
 <p>Make a one-page decision record: emergency cash target, loan-by-loan rates, employer match, federal benefits, extra monthly capacity and three investment-return scenarios. State what would make you change course. That written framework is more useful than a universal rule that everyone should invest or everyone should eliminate every loan first.</p>
 <p>Sources reviewed December 10, 2026: <a href="https://www.irs.gov/taxtopics/tc456">IRS student loan interest deduction</a>, <a href="https://studentaid.gov/articles/repayment-calculator/">Federal Student Aid repayment calculator</a>, <a href="https://www.investor.gov/build-wealth-over-time-through-saving-and-investing">SEC Investor.gov saving and investing guidance</a>. Educational information only, not individualized tax, legal, investment or student-loan advice. Investment returns are uncertain, federal eligibility is case-specific, and tax deductions require current-year verification.</p>
-</article><CalculatorFAQ faqs={faqs} title="Student loan payoff versus investing FAQs" /></div>;}
+</article><CalculatorFAQ faqs={faqs} title="Student loan payoff versus investing FAQs" /><ContextualInternalLinks currentSlug="pay-off-student-loans-vs-invest-decision" showBlogs showCalculators /></div>;}

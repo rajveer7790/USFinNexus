@@ -3,6 +3,7 @@ import Link from 'next/link';
 import LoanLimitCheck from '@/app/calculators/mortgage-calculator/LoanLimitCheck';
 import ArticleSchema from '@/components/ArticleSchema';
 import EditorialImage from '@/components/EditorialImage';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = '2027 FHA Loan Limits Calculator: County Limit Check';
 const description = 'Compare your FHA base loan with a verified 2027 county limit. See the $556,010 floor, high-cost ceiling, and case-number timing.';
@@ -83,5 +84,5 @@ export default function Page() {
       {faqs.map(({ question, answer }) => <div key={question}><h3>{question}</h3><p>{answer}</p></div>)}
       <p>This article provides general U.S. mortgage education. Confirm current FHA limits, case-number timing, underwriting, and loan terms with your lender before relying on an estimate.</p>
     </article>
-  </main>;
+  <ContextualInternalLinks currentSlug="fha-loan-limits-2027" showBlogs showCalculators /></main>;
 }

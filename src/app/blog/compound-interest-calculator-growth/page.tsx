@@ -6,6 +6,7 @@ import RelatedCalculators from '@/components/RelatedCalculators';
 import RelatedArticles from '@/components/RelatedArticles';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 export const metadata: Metadata = {
     title: 'Compound Interest: How $10,000 Can Grow Over 30 Years',
@@ -232,6 +233,6 @@ export default function BlogPost() {
         </div>
         <RelatedCalculators exclude={[]} limit={4} title="Related Calculators" />
         <RelatedArticles currentSlug="compound-interest-calculator-growth" category="Investing" />
-        </>
+        <ContextualInternalLinks currentSlug="compound-interest-calculator-growth" showBlogs showCalculators /></>
     );
 }

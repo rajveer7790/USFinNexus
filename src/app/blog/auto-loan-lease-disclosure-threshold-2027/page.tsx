@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import EditorialImage from '@/components/EditorialImage';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = '2027 Auto Loan and Lease Disclosure Threshold';
 const description = 'The federal auto loan and lease disclosure threshold rises to $76,300 in 2027. See what counts, who is affected, and what to compare before signing.';
@@ -74,5 +75,5 @@ export default function Page() {
       {faqs.map(({ question, answer }) => <section key={question}><h3>{question}</h3><p>{answer}</p></section>)}
       <p><em>This article is for general education. It is not legal or financial advice. The examples are hypothetical. Review your actual agreement and seek qualified advice about coverage or a contract dispute.</em></p>
     </article>
-  </main>;
+  <ContextualInternalLinks currentSlug="auto-loan-lease-disclosure-threshold-2027" showBlogs showCalculators /></main>;
 }

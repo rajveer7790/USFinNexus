@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const url='https://usfinnexus.com/blog/emergency-fund-how-much-2026';
 const image='https://usfinnexus.com/images/emergency-fund-how-much-2026.webp';
@@ -34,4 +35,4 @@ export default function Page(){return <>
 <h2>Emergency fund checklist for 2026</h2><ol><li>Calculate essential monthly spending from real statements.</li><li>Set a starter-buffer goal tied to your biggest likely small shock.</li><li>Automate a transfer on payday.</li><li>Create separate sinking funds for known annual bills.</li><li>Review insurance deductibles, job risk and dependents twice a year.</li><li>Keep the core reserve safe, liquid and separately labelled.</li><li>Rebuild after using it before increasing optional risk.</li></ol>
 <h2>Frequently asked questions</h2>{faqs.map(f=><section key={f.question}><h3>{f.question}</h3><p>{f.answer}</p></section>)}
 <h2>Sources and disclaimer</h2><p>Source: <a href="https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/">Consumer Financial Protection Bureau emergency-fund guide</a> and <a href="https://www.fdic.gov/consumer-resource-center/2024-01/starting-small-can-lead-big-savings">FDIC savings guidance</a>. This article is general education, not individualized financial, tax, banking or investment advice. Account insurance, tax treatment and product terms can change; verify details with the institution and a qualified professional.</p>
-</article></main></>}
+</article></main><ContextualInternalLinks currentSlug="emergency-fund-how-much-2026" showBlogs showCalculators /></>}

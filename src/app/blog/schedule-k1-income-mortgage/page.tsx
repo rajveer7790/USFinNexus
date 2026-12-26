@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import EditorialImage from '@/components/EditorialImage';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'Schedule K-1 Income for a Mortgage: Fannie Mae Rules';
 const description = 'Using Schedule K-1 income for a mortgage? See Fannie Mae’s December 2 verification change, what to document, and how qualifying income affects DTI.';
@@ -70,5 +71,5 @@ export default function Page() {
       {faqs.map(({ question, answer }) => <section key={question}><h3>{question}</h3><p>{answer}</p></section>)}
       <p><em>This article is for general education. It does not provide individual mortgage, tax or financial advice. Confirm which program, documentation and underwriting requirements apply to your application with your lender.</em></p>
     </article>
-  </main>;
+  <ContextualInternalLinks currentSlug="schedule-k1-income-mortgage" showBlogs showCalculators /></main>;
 }

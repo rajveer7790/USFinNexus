@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'FHA Alternative Credit Scores in 2027: Buyer Guide';
 const description = 'FHA will accept Classic FICO, FICO 10T and VantageScore 4.0 for eligible 2027 cases. Learn the new score-selection method and what buyers should ask.';
@@ -129,5 +130,5 @@ export default function Page() {
         <p>Primary sources reviewed October 28, 2026: HUD&apos;s <a href="https://www.hud.gov/sites/default/files/hudclips/documents/2026-11hsgml.pdf">Mortgagee Letter 2026-11</a>, the <a href="https://www.hud.gov/hud-partners/single-family-fha-info">October 8 FHA INFO announcement</a>, the <a href="https://www.hud.gov/stat/sfh/FHA-Total">FHA TOTAL Scorecard page</a> and HUD&apos;s alternative-score preparedness materials. This article is general education, not a lending commitment, credit-repair service or individualized mortgage advice. A lender&apos;s verified file, current FHA policy and written disclosures control the transaction.</p>
       </article>
     </main>
-  </>;
+  <ContextualInternalLinks currentSlug="fha-alternative-credit-scores-2027" showBlogs showCalculators /></>;
 }

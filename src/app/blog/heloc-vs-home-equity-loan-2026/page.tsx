@@ -6,6 +6,7 @@ import RelatedArticles from '@/components/RelatedArticles';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 import EditorialImage from '@/components/EditorialImage';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = "HELOC vs. Home Equity Loan: Which Is Better in 2026?";
 const description = "Compare a flexible HELOC with a lump-sum home equity loan. See how rates, fees and repayment can change the cost.";
@@ -76,6 +77,6 @@ export default function BlogPost() {
             </div>
             <RelatedCalculators limit={4} />
             <RelatedArticles currentSlug="heloc-vs-home-equity-loan-2026" />
-        </>
+        <ContextualInternalLinks currentSlug="heloc-vs-home-equity-loan-2026" showBlogs showCalculators /></>
     );
 }

@@ -4,6 +4,7 @@ import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import CalculatorFAQ from '@/components/CalculatorFAQ';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const url = 'https://usfinnexus.com/blog/medicare-advantage-star-ratings-2027';
 const description = 'How to read 2027 Medicare Advantage and Part D star ratings, what they measure, and how to compare plans during Open Enrollment.';
@@ -53,5 +54,5 @@ export default function Page() {
         <p>For broader retirement budgeting, see our <Link href="/calculators/retirement">retirement calculator</Link>.</p>
       </article>
     </main>
-  </>;
+  <ContextualInternalLinks currentSlug="medicare-advantage-star-ratings-2027" showBlogs showCalculators /></>;
 }

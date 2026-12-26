@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'COBRA vs. ACA After Job Loss: 2027 Decision Guide';
 const description = 'Compare COBRA and ACA Marketplace coverage after job loss: 60-day deadlines, premiums, subsidies, networks, deductibles and a practical 2027 checklist.';
@@ -130,5 +131,5 @@ export default function Page() {
         <p>Primary sources reviewed October 31, 2026: the U.S. Department of Labor&apos;s <a href="https://www.dol.gov/agencies/ebsa/laws-and-regulations/laws/cobra">COBRA overview</a> and <a href="https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/faqs/cobra-continuation-health-coverage-workers">worker FAQs</a>; and HealthCare.gov guidance for <a href="https://www.healthcare.gov/have-job-based-coverage/if-you-lose-job-based-coverage/">losing job-based insurance</a>, <a href="https://www.healthcare.gov/coverage-outside-open-enrollment/special-enrollment-period/">Special Enrollment Periods</a> and <a href="https://www.healthcare.gov/quick-guide/dates-and-deadlines/">2027 enrollment dates</a>. This article is general education, not legal, tax, medical, insurance or financial advice. Plan terms, state continuation laws, eligibility and deadlines vary. Confirm the decision with official notices, the plan administrator, Marketplace and qualified advisers.</p>
       </article>
     </main>
-  </>;
+  <ContextualInternalLinks currentSlug="cobra-vs-aca-after-job-loss-2027" showBlogs showCalculators /></>;
 }

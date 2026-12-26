@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = '401(k) True-Up Match: Check Before You Max Out Early';
 const description = 'Maxing out a 401(k) early can reduce a per-paycheck match. See true-up examples, 2026 limits and the questions to ask payroll before year-end.';
@@ -81,5 +82,5 @@ export default function Page() {
         <p>Primary guidance checked October 24, 2026: IRS contribution limits, matching-contribution guidance and participant plan overview; Fidelity’s matching explanation; ADP’s employer matching guide, all linked above. Tables and payroll examples are original calculations with explicit assumptions. This article addresses ordinary U.S. 401(k) planning, not a determination of rights under your individual plan. It is educational, not personalized investment, tax, legal or employment advice. Confirm terms with the administrator and use a qualified adviser for complex contribution or correction questions.</p>
       </article>
     </main>
-  </>;
+  <ContextualInternalLinks currentSlug="401k-true-up-match-2026" showBlogs showCalculators /></>;
 }

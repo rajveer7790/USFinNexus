@@ -4,6 +4,7 @@ import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import CalculatorFAQ from '@/components/CalculatorFAQ';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const url='https://usfinnexus.com/blog/hsa-contribution-limits-2027';
 const faqs=[
@@ -26,4 +27,4 @@ export default function Page(){return <><ArticleSchema title="HSA Contribution L
                     <li><a href="https://www.irs.gov/pub/irs-drop/rp-26-24.pdf" target="_blank" rel="noopener noreferrer">IRS Revenue Procedure 2026-24, 2027 HSA limits</a></li>
                     </ul>
                 </section>
-</article></main></>}
+</article></main><ContextualInternalLinks currentSlug="hsa-contribution-limits-2027" showBlogs showCalculators /></>}

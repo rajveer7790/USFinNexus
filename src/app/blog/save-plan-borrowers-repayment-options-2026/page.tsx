@@ -4,6 +4,7 @@ import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import CalculatorFAQ from '@/components/CalculatorFAQ';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const url = 'https://usfinnexus.com/blog/save-plan-borrowers-repayment-options-2026';
 const description = 'What federal student loan borrowers affected by the SAVE Plan change should check in 2026, how to compare available repayment paths, and where to verify account-specific instructions.';
@@ -59,5 +60,5 @@ export default function Page() {
         <p>Reviewed against <a href="https://studentaid.gov/articles/save/">Federal Student Aid’s SAVE Plan borrower guidance</a>, the <a href="https://studentaid.gov/announcements-events/idr-court-actions">IDR court-actions update</a>, and the Department of Education’s 2026 repayment-plan information on October 15, 2026. Federal rules and individual loan records control. This article is educational, not legal, tax or individualized student-loan advice.</p>
       </article>
     </main>
-  </>;
+  <ContextualInternalLinks currentSlug="save-plan-borrowers-repayment-options-2026" showBlogs showCalculators /></>;
 }

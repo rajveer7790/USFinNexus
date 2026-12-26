@@ -3,6 +3,7 @@ import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import EditorialImage from '@/components/EditorialImage';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'IRS IP PIN for 2027: How to Get One and Fix Filing Rejections';
 const description = 'Learn how to get your 2027 IRS IP PIN, what to do during annual maintenance, and how to handle duplicate-dependent and missing-PIN e-file rejections.';
@@ -123,5 +124,5 @@ export default function Page() {
         <p><a href="https://www.irs.gov/newsroom/irs-reminder-take-steps-now-to-protect-tax-information">IRS news release IR-2026-127</a>, the <a href="https://www.irs.gov/identity-theft-fraud-scams/get-an-identity-protection-pin">IRS IP PIN enrollment page</a>, and <a href="https://www.irs.gov/identity-theft-fraud-scams/frequently-asked-questions-about-the-identity-protection-personal-identification-number-ip-pin">IRS IP PIN FAQs</a> provide enrollment and filing guidance. The duplicate-dependent guidance was verified December 1, 2026. This article is general tax-security education, not tax, legal or cybersecurity advice. Service availability and identity-verification requirements can change. Use IRS.gov directly and consult the IRS or a qualified tax professional for your case.</p>
       </article>
     </main>
-  </>;
+  <ContextualInternalLinks currentSlug="irs-ip-pin-2027" showBlogs showCalculators /></>;
 }

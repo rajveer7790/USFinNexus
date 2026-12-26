@@ -3,6 +3,7 @@ import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import EditorialImage from '@/components/EditorialImage';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'Mortgage Payoff Statement and Escrow Refund: What Happens Next?';
 const description = 'Request a mortgage payoff statement, verify the good-through date and track your escrow refund, lien release, taxes and insurance after payoff.';
@@ -94,5 +95,5 @@ export default function Page() {
         <p>CFPB servicing guidance and current Regulations X and Z linked above were reviewed October 21, 2026. Federal rules do not replace the mortgage contract, state lien-release law, county tax procedures or insurer requirements. This is general educational information, not legal or financial advice. Confirm payoff instructions directly with the servicer or settlement professional and obtain qualified help for errors, title problems or disputed fees.</p>
       </article>
     </main>
-  </>;
+  <ContextualInternalLinks currentSlug="mortgage-payoff-statement-escrow-refund-2026" showBlogs showCalculators /></>;
 }

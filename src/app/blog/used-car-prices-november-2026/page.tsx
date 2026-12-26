@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import EditorialImage from '@/components/EditorialImage';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'Used Car Prices in November 2026: What Buyers Can Use';
 const description = 'November’s Manheim index rose 0.1% from October. See what the wholesale data means for used-car shoppers and compare three loan offers before buying.';
@@ -70,5 +71,5 @@ export default function Page() {
       {faqs.map(({ question, answer }) => <section key={question}><h3>{question}</h3><p>{answer}</p></section>)}
       <p>This article is for general education. Verify prices, fees, vehicle condition and financing terms for your own purchase. The examples are estimates and do not represent lender offers.</p>
     </article>
-  </main>;
+  <ContextualInternalLinks currentSlug="used-car-prices-november-2026" showBlogs showCalculators /></main>;
 }

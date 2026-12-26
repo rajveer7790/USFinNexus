@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import EditorialImage from '@/components/EditorialImage';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'How Much to Save per Paycheck for Annual Bills';
 const description = 'Calculate how much to set aside from each paycheck for annual bills. Use three examples to handle partial savings, tight deadlines and variable pay.';
@@ -60,5 +61,5 @@ export default function Page() {
       <h2>Frequently asked questions</h2>
       {faqs.map(({ question, answer }) => <section key={question}><h3>{question}</h3><p>{answer}</p></section>)}
     </article>
-  </main>;
+  <ContextualInternalLinks currentSlug="save-per-paycheck-for-annual-bills" showBlogs showCalculators /></main>;
 }

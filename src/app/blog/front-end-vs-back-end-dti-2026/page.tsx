@@ -6,6 +6,7 @@ import RelatedCalculators from '@/components/RelatedCalculators';
 import RelatedArticles from '@/components/RelatedArticles';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 export const metadata: Metadata = {
     title: "Front-End vs Back-End DTI: Mortgage Ratios Explained",
@@ -177,6 +178,6 @@ export default function BlogPost() {
         </div>
         <RelatedCalculators exclude={['/calculators/dti']} limit={4} title="Related Calculators" />
         <RelatedArticles currentSlug="front-end-vs-back-end-dti-2026" category="Mortgage Qualification" />
-        </>
+        <ContextualInternalLinks currentSlug="front-end-vs-back-end-dti-2026" showBlogs showCalculators /></>
     );
 }

@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import EditorialImage from '@/components/EditorialImage';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = '2026 Education Tax Credits: New SSN Rules';
 const description = 'Check whose Social Security number is required for 2026 education tax credits, what to gather for Form 8863, and how the two credits compare.';
@@ -67,5 +68,5 @@ export default function Page() {
       {faqs.map(({ question, answer }) => <section key={question}><h3>{question}</h3><p>{answer}</p></section>)}
       <p>This guide is general educational information. Verify the current Form 8863 instructions, your filing status, and eligibility before filing. Consult a qualified tax professional for questions about identification, dependency or coordinating multiple benefits.</p>
     </article>
-  </main>;
+  <ContextualInternalLinks currentSlug="education-tax-credit-ssn-rules-2026" showBlogs showCalculators /></main>;
 }

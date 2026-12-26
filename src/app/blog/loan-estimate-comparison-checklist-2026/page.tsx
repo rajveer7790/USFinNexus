@@ -3,6 +3,7 @@ import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import LoanEstimateCompare from '@/components/tools/LoanEstimateCompare';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const url='https://usfinnexus.com/blog/loan-estimate-comparison-checklist-2026';
 const image='https://usfinnexus.com/images/loan-estimate-comparison-checklist-2026.webp';
@@ -54,5 +55,5 @@ export default function Page(){return <><ArticleSchema title={title} description
 <h2>Questions to send before choosing</h2><ol><li>Are both offers based on the same rate-lock period and closing date?</li><li>Which fees are lender charges, and which are third-party or prepaid items?</li><li>What would the payment be if taxes, insurance or HOA estimates change?</li><li>What is the break-even period for points or a lender credit?</li><li>What cash reserve will remain after closing?</li></ol><p>Save the answers with the estimates. A clear paper trail helps if the terms change later.</p>
 <h2>Frequently asked questions</h2>{faqs.map(f=><section key={f.question}><h3>{f.question}</h3><p dangerouslySetInnerHTML={{__html:f.answer}}/></section>)}
 <h2>Sources and disclaimer</h2><p>Sources: <a href="https://www.consumerfinance.gov/owning-a-home/loan-estimate/">CFPB Loan Estimate explainer</a>, <a href="https://www.consumerfinance.gov/owning-a-home/compare/compare-loan-estimates/">CFPB comparison guide</a> and <a href="https://www.consumerfinance.gov/owning-a-home/compare/review-loan-estimates/">CFPB review guide</a>. This is general education, not a mortgage offer, legal advice or individualized financial advice. Lender pricing, eligibility and state fees vary; verify every number on your official disclosure.</p>
-</article></main></>}
+</article></main><ContextualInternalLinks currentSlug="loan-estimate-comparison-checklist-2026" showBlogs showCalculators /></>}
 

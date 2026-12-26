@@ -3,6 +3,7 @@ import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import CalculatorFAQ from '@/components/CalculatorFAQ';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const url='https://usfinnexus.com/blog/homeowners-insurance-mortgage-payment-2026';
 const image='https://usfinnexus.com/images/homeowners-insurance-mortgage-payment-2026.svg';
@@ -38,5 +39,5 @@ export default function Page(){
  <h2>Official source</h2><p><a href="https://www.consumerfinance.gov/ask-cfpb/what-is-an-escrow-account-en-208/" target="_blank" rel="noopener noreferrer">CFPB escrow-account guidance</a>. Always check the latest publication, plan document or notice because rules and costs can change.</p>
 <CalculatorFAQ faqs={faqs} title="Home Insurance Increase and Your Mortgage Payment FAQs"/>
  <h2>Disclaimer</h2><p>Figures and rules are presented for general education and were checked on October 6, 2026. Your eligibility, filing status, plan, lender, state and account documents control. Do not make a financial decision solely from this article.</p>
- </article></main></>;
+ </article></main><ContextualInternalLinks currentSlug="homeowners-insurance-mortgage-payment-2026" showBlogs showCalculators /></>;
 }

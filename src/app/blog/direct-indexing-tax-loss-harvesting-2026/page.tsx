@@ -6,6 +6,7 @@ import RelatedCalculators from '@/components/RelatedCalculators';
 import RelatedArticles from '@/components/RelatedArticles';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 export const metadata: Metadata = {
     title: "Direct Indexing & Tax-Loss Harvesting: The 2026 Guide",
@@ -214,6 +215,6 @@ export default function BlogPost() {
         </div>
         <RelatedCalculators exclude={[]} limit={4} title="Related Calculators" />
         <RelatedArticles currentSlug="direct-indexing-tax-loss-harvesting-2026" category="Advanced Investing" />
-        </>
+        <ContextualInternalLinks currentSlug="direct-indexing-tax-loss-harvesting-2026" showBlogs showCalculators /></>
     );
 }

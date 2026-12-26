@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import EditorialImage from '@/components/EditorialImage';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'Taxes on CD Interest: Every Year or at Maturity?';
 const description = 'Find out when CD interest is taxable, how to read Forms 1099-INT and 1099-OID, and how to estimate your after-tax return.';
@@ -65,5 +66,5 @@ export default function Page() {
       {faqs.map(({ question, answer }) => <div key={question}><h3>{question}</h3><p>{answer}</p></div>)}
       <p>This article is for general education about taxable U.S. deposit accounts. Retirement-account CDs and state returns can follow different rules. Consult a qualified tax professional about your own return, especially if ownership changed or you received inconsistent tax documents.</p>
     </article>
-  </main>;
+  <ContextualInternalLinks currentSlug="taxes-on-cd-interest" showBlogs showCalculators /></main>;
 }

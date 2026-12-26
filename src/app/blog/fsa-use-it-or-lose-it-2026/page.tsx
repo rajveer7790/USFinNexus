@@ -3,6 +3,7 @@ import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import EditorialImage from '@/components/EditorialImage';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'FSA Use-It-or-Lose-It 2026: Carryover and Deadline Guide';
 const description = 'Avoid losing 2026 health FSA money. Learn the $680 carryover cap, grace-period rule, run-out deadlines, eligible expenses and year-end checklist.';
@@ -118,5 +119,5 @@ export default function Page() {
         <p><a href="https://www.irs.gov/pub/irs-drop/rp-25-32.pdf">IRS Revenue Procedure 2025-32</a>, <a href="https://www.irs.gov/publications/p969">Publication 969</a>, <a href="https://www.irs.gov/publications/p502">Publication 502</a>, and <a href="https://www.irs.gov/pub/irs-drop/n-13-71.pdf">Notice 2013-71</a> were reviewed November 30, 2026. Employer plan terms can be more restrictive than federal maximums and deadlines. This article is general benefits and tax education, not medical, tax or legal advice. Confirm dates, eligible expenses, substantiation, carryover and appeals with your plan administrator before acting.</p>
       </article>
     </main>
-  </>;
+  <ContextualInternalLinks currentSlug="fsa-use-it-or-lose-it-2026" showBlogs showCalculators /></>;
 }

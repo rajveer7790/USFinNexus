@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'Year-End Tax Planning Checklist for 2026';
 const description = 'Use this 2026 year-end tax checklist to review withholding, estimated payments, retirement contributions, investments, donations and filing records.';
@@ -108,5 +109,5 @@ export default function Page() {
         <p>Primary sources reviewed October 28, 2026: the IRS&apos;s <a href="https://www.irs.gov/newsroom/irs-reminder-year-round-tax-planning-can-make-filing-easier">October 23 year-round planning reminder</a>, <a href="https://www.irs.gov/publications/p505">2026 Publication 505</a>, <a href="https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-contributions">retirement contribution guidance</a>, <a href="https://www.irs.gov/publications/p550">Publication 550</a> and <a href="https://www.irs.gov/charities-non-profits/charitable-organizations/charitable-organizations-substantiation-and-disclosure-requirements">charitable substantiation rules</a>. This article provides general federal tax education, not individualized tax, legal, investment or accounting advice. State rules and personal facts can differ; verify decisions with current forms and a qualified professional.</p>
       </article>
     </main>
-  </>;
+  <ContextualInternalLinks currentSlug="year-end-tax-planning-checklist-2026" showBlogs showCalculators /></>;
 }

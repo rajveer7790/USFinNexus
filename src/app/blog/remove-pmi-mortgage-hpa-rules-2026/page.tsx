@@ -7,6 +7,7 @@ import RelatedCalculators from '@/components/RelatedCalculators';
 import RelatedArticles from '@/components/RelatedArticles';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 export const metadata: Metadata = {
     title: "How to Remove PMI in 2026: HPA Rules",
@@ -258,6 +259,6 @@ export default function BlogPost() {
                     <AuthorBio author={USFinNexusEditorialTeam} />
                 </div>
             </div>
-        </>
+        <ContextualInternalLinks currentSlug="remove-pmi-mortgage-hpa-rules-2026" showBlogs showCalculators /></>
     );
 }

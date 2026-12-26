@@ -6,6 +6,7 @@ import RelatedArticles from '@/components/RelatedArticles';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
 import EditorialImage from '@/components/EditorialImage';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = "Rent vs. Buy in 2026: How to Compare the Real Costs";
 const description = "Compare the full costs of renting and owning, test your expected move date, and see which assumptions drive the break-even point.";
@@ -78,6 +79,6 @@ export default function BlogPost() {
             </div>
             <RelatedCalculators limit={4} />
             <RelatedArticles currentSlug="rent-vs-buy-calculator-2026-housing-market" />
-        </>
+        <ContextualInternalLinks currentSlug="rent-vs-buy-calculator-2026-housing-market" showBlogs showCalculators /></>
     );
 }

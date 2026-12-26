@@ -3,6 +3,7 @@ import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import EditorialImage from '@/components/EditorialImage';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = '2027 Roth IRA Income Limits: MAGI Phase-Out Guide';
 const description = 'Check the 2027 Roth IRA income limits, $7,500 contribution cap, $1,100 catch-up, MAGI phase-outs, spousal IRA rules and excess-contribution risks.';
@@ -194,6 +195,6 @@ export default function Page() {
           </aside>
         </article>
       </div>
-    </>
+    <ContextualInternalLinks currentSlug="roth-ira-income-limits-2027" showBlogs showCalculators /></>
   );
 }

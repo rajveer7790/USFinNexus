@@ -7,6 +7,7 @@ import RelatedCalculators from '@/components/RelatedCalculators';
 import RelatedArticles from '@/components/RelatedArticles';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 export const metadata: Metadata = {
     title: 'Mortgage Amortization: Where Payments Go',
@@ -204,6 +205,6 @@ export default function PostComponent() {
                     <AuthorBio author={USFinNexusEditorialTeam} />
                 </div>
             </div>
-        </>
+        <ContextualInternalLinks currentSlug="mortgage-amortization-schedule" showBlogs showCalculators /></>
     );
 }

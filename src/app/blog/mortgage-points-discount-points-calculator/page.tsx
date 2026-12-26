@@ -7,6 +7,7 @@ import RelatedCalculators from '@/components/RelatedCalculators';
 import RelatedArticles from '@/components/RelatedArticles';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 export const metadata: Metadata = {
     title: "Mortgage Points: Should You Buy Down Your Rate?",
@@ -171,6 +172,6 @@ export default function BlogPost() {
         </div>
         <RelatedCalculators exclude={['/calculators/mortgage-calculator']} limit={4} title="Related Calculators" />
         <RelatedArticles currentSlug="mortgage-points-discount-points-calculator" category="Financing" />
-        </>
+        <ContextualInternalLinks currentSlug="mortgage-points-discount-points-calculator" showBlogs showCalculators /></>
     );
 }

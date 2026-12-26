@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'How Global Shocks Can Affect U.S. Housing Costs';
 const description = 'Separate construction inputs, fixed mortgage quotes and local supply when assessing how global events could affect a U.S. home purchase.';
@@ -31,5 +32,5 @@ export default function Page() {
       <h2>Compare purchase risks across three timelines</h2><p>An existing home with a firm price, a new build with an allowance and a property needing a major renovation can respond differently to the same disruption. For the existing home, verify rate-lock expiry, required repairs and insurance availability. For a new build, identify which allowances can change and who pays for delays. For a renovation, ask for itemized materials, availability and substitution terms. Those are three separate price checks, not one forecast about the direction of the whole housing market.</p><p>For a concrete budget test, imagine a $3,000 material allowance goes to $3,600. If you pay the difference directly, the first-order cost is $600 before markup and tax; there is no change to the mortgage payment. If a delayed closing causes the rate lock to expire, request a new estimate with the same loan amount and term. An insurance renewal is another distinct scenario: use a written premium rather than assuming that higher global energy prices changed every quote.</p><p>Do the checks with documents dated close together. A builder quote from April and a lender quote from December do not establish what changed on the same project. Save the written assumptions and run two comparisons: one changing material costs and another changing the mortgage rate. That helps you see what would matter even if the eventual contract differs from either scenario.</p>
 </article>
     </main>
-  </>;
+  <ContextualInternalLinks currentSlug="global-conflict-real-estate-impact-2026" showBlogs showCalculators /></>;
 }

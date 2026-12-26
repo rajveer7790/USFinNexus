@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'Credit Card Refund Pending? What to Pay by the Due Date';
 const description = 'Know what to pay while a credit card refund is pending. See three examples for minimum payments, autopay, statement balances and missing merchant credits.';
@@ -78,5 +79,5 @@ export default function Page() {
         <p><small>This article provides general U.S. consumer-finance education. Your card agreement, payment status and issuer’s instructions determine what you owe and when.</small></p>
       </article>
     </div>
-  </>;
+  <ContextualInternalLinks currentSlug="credit-card-refund-pending-payment-due" showBlogs showCalculators /></>;
 }

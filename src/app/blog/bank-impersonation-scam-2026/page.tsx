@@ -3,6 +3,7 @@ import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import CalculatorFAQ from '@/components/CalculatorFAQ';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const url = 'https://usfinnexus.com/blog/bank-impersonation-scam-2026';
 const image = 'https://usfinnexus.com/images/bank-impersonation-scam-2026.webp';
@@ -117,4 +118,4 @@ export default function Page() { return <>
       <h2>Disclaimer</h2><p>This article is general fraud-prevention education, not legal advice or a guarantee of recovery. Policies and legal rights depend on the transaction and institution. Contact the involved financial institution and appropriate authorities promptly.</p>
     </article>
   </main>
-</>; }
+<ContextualInternalLinks currentSlug="bank-impersonation-scam-2026" showBlogs showCalculators /></>; }

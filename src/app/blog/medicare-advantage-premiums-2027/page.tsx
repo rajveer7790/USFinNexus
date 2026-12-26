@@ -3,6 +3,7 @@ import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import CalculatorFAQ from '@/components/CalculatorFAQ';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const url='https://usfinnexus.com/blog/medicare-advantage-premiums-2027';
 const image='https://usfinnexus.com/images/medicare-advantage-premiums-2027.svg';
@@ -33,5 +34,5 @@ export default function Page(){
  <h2>Official source</h2><p><a href="https://www.cms.gov/newsroom/press-releases/medicare-advantage-medicare-prescription-drug-programs-expected-remain-stable-2027" target="_blank" rel="noopener noreferrer">CMS 2027 Medicare Advantage and Part D announcement</a>. Always check the latest publication, plan document or notice because rules and costs can change.</p>
 <CalculatorFAQ faqs={faqs} title="Medicare Advantage Premiums 2027: CMS Projects a 16.5% Drop FAQs"/>
  <h2>Disclaimer</h2><p>Figures and rules are presented for general education and were checked on October 6, 2026. Your eligibility, filing status, plan, lender, state and account documents control. Do not make a financial decision solely from this article.</p>
- </article></main></>;
+ </article></main><ContextualInternalLinks currentSlug="medicare-advantage-premiums-2027" showBlogs showCalculators /></>;
 }

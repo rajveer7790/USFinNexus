@@ -3,6 +3,7 @@ import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import CalculatorFAQ from '@/components/CalculatorFAQ';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const url = 'https://usfinnexus.com/blog/personal-loan-apr-origination-fees-2026';
 const image = 'https://usfinnexus.com/images/personal-loan-apr-origination-fees-2026.webp';
@@ -106,4 +107,4 @@ export default function Page() { return <>
       <h2>Disclaimer</h2><p>This article provides general educational information, not individualized financial or legal advice. Loan availability, fees and consumer rights vary by lender and state. Review the actual disclosures before borrowing.</p>
     </article>
   </main>
-</>; }
+<ContextualInternalLinks currentSlug="personal-loan-apr-origination-fees-2026" showBlogs showCalculators /></>; }

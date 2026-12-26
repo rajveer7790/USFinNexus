@@ -3,6 +3,7 @@ import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import CalculatorFAQ from '@/components/CalculatorFAQ';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const url = 'https://usfinnexus.com/blog/credit-card-dispute-chargeback-2026';
 const image = 'https://usfinnexus.com/images/credit-card-dispute-chargeback-2026.webp';
@@ -113,5 +114,5 @@ export default function Page() {
         <p>This article provides general education. It does not create an attorney-client relationship or guarantee a refund or chargeback. Your facts, deadlines, card agreement and applicable law control.</p>
       </article>
     </main>
-  </>;
+  <ContextualInternalLinks currentSlug="credit-card-dispute-chargeback-2026" showBlogs showCalculators /></>;
 }

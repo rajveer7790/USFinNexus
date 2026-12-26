@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'New IRS IRA Correction Program: ICRS Guide';
 const description = 'The IRS created ICRS for certain IRA errors. Learn which failures may qualify, the May 1, 2027 effective date, and what IRA owners should document now.';
@@ -93,5 +94,5 @@ export default function Page() {
         <p>Primary sources reviewed October 27, 2026: the <a href="https://www.irs.gov/newsroom/treasury-irs-update-retirement-plan-correction-program-and-establish-correction-program-for-individual-retirement-accounts">October 22 IRS announcement</a>, <a href="https://www.irs.gov/pub/irs-drop/rp-26-33.pdf">Revenue Procedure 2026-33</a> and the IRS retirement-plan correction pages. This article is general education, not individualized tax, legal, fiduciary or investment advice. The revenue procedure and your records control; obtain qualified advice before changing an IRA or filing a correction request.</p>
       </article>
     </main>
-  </>;
+  <ContextualInternalLinks currentSlug="ira-correction-program-icrs" showBlogs showCalculators /></>;
 }

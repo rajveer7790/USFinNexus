@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import EditorialImage from '@/components/EditorialImage';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'Iowa Medicaid Work Requirements: Which Months Count?';
 const description = 'Learn when Iowa Medicaid work requirements apply, which months applicants and renewing members use, and what records Iowa HHS accepts.';
@@ -68,5 +69,5 @@ export default function Page() {
       {faqs.map(({ question, answer }) => <div key={question}><h3>{question}</h3><p>{answer}</p></div>)}
       <p>This article provides general U.S. consumer information. It is not individualized legal, health or financial advice. Iowa HHS determines eligibility and the evidence required for each case.</p>
     </article>
-  </main>;
+  <ContextualInternalLinks currentSlug="iowa-medicaid-work-requirements" showBlogs showCalculators /></main>;
 }

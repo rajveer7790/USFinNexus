@@ -7,6 +7,7 @@ import RelatedCalculators from '@/components/RelatedCalculators';
 import RelatedArticles from '@/components/RelatedArticles';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 export const metadata: Metadata = {
     title: "Jumbo Loan 2026: Rules, Limits and Requirements",
@@ -155,6 +156,6 @@ export default function BlogPost() {
         </div>
         <RelatedCalculators exclude={['/calculators/mortgage-calculator']} limit={4} title="Related Calculators" />
         <RelatedArticles currentSlug="what-is-a-jumbo-loan-2026" category="Luxury Real Estate" />
-        </>
+        <ContextualInternalLinks currentSlug="what-is-a-jumbo-loan-2026" showBlogs showCalculators /></>
     );
 }

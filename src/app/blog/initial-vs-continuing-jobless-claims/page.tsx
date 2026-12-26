@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import EditorialImage from '@/components/EditorialImage';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'Initial vs. Continuing Jobless Claims: What They Mean';
 const description = 'See why initial jobless claims fell while continuing claims rose in the December 3 report, and how to budget if your income stops.';
@@ -79,5 +80,5 @@ export default function Page() {
       {faqs.map(({ question, answer }) => <div key={question}><h3>{question}</h3><p>{answer}</p></div>)}
       <p>This article provides general U.S. financial education. Confirm benefit eligibility, reporting requirements, and payment timing directly with the appropriate state unemployment agency.</p>
     </article>
-  </main>;
+  <ContextualInternalLinks currentSlug="initial-vs-continuing-jobless-claims" showBlogs showCalculators /></main>;
 }

@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import EditorialImage from '@/components/EditorialImage';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'Social Security Claiming Age Clarity Act: What Changes?';
 const description = 'Learn how the Claiming Age Clarity Act renames Social Security’s claiming ages, when SSA must update its materials, and how to compare your estimates.';
@@ -77,5 +78,5 @@ export default function Page() {
       {faqs.map(({ question, answer }) => <div key={question}><h3>{question}</h3><p>{answer}</p></div>)}
       <p>This guide provides general education. It is not individualized financial, legal or tax advice. Use a current SSA estimate and consider qualified advice if your claiming decision involves multiple benefits, taxes or an unusual work history.</p>
     </article>
-  </main>;
+  <ContextualInternalLinks currentSlug="social-security-claiming-age-clarity-act" showBlogs showCalculators /></main>;
 }

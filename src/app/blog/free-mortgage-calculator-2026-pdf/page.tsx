@@ -7,6 +7,7 @@ import RelatedCalculators from '@/components/RelatedCalculators';
 import RelatedArticles from '@/components/RelatedArticles';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleSchema from '@/components/ArticleSchema';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 export const metadata: Metadata = {
     title: "Free Mortgage Calculator 2026: Amortization PDF",
@@ -190,6 +191,6 @@ export default function BlogPost() {
         </div>
         <RelatedCalculators exclude={['/calculators/mortgage-calculator']} limit={4} title="Related Calculators" />
         <RelatedArticles currentSlug="free-mortgage-calculator-2026-pdf" category="Tools" />
-        </>
+        <ContextualInternalLinks currentSlug="free-mortgage-calculator-2026-pdf" showBlogs showCalculators /></>
     );
 }

@@ -3,6 +3,7 @@ import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import CalculatorFAQ from '@/components/CalculatorFAQ';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const url='https://usfinnexus.com/blog/home-equity-line-vs-loan-2026';
 const image='https://usfinnexus.com/images/home-equity-line-vs-loan-2026.svg';
@@ -29,4 +30,4 @@ export default function Page(){return <><ArticleSchema title="HELOC Quote Checkl
 <tr><th scope="row">Repayment at maximum rate for the same balance, and any balloon</th><td>_____</td><td>_____</td></tr>
 </tbody></table></div>
 <p>Use the <a href="https://files.consumerfinance.gov/f/documents/cfpb_heloc-booklet-web.pdf_202610.pdf#page=7">CFPB&apos;s HELOC comparison worksheet</a> to record more offers, then test payment changes with the <Link href="/blog/heloc-draw-period-repayment-2026">draw-to-repayment examples</Link>.</p>
-<h2>Official source</h2><p><a href="https://www.consumerfinance.gov/ask-cfpb/what-is-a-home-equity-line-of-credit-heloc-en-107/" target="_blank" rel="noopener noreferrer">CFPB home-equity line guidance</a> explains the basic structure and risks. Confirm your offer in the lender’s disclosure.</p><CalculatorFAQ faqs={faqs} title="HELOC versus home equity loan FAQs"/><h2>Disclaimer</h2><p>Rules, rates and tax treatment can change. This article is general education and is not a loan offer or individualized advice.</p></article></main></>}
+<h2>Official source</h2><p><a href="https://www.consumerfinance.gov/ask-cfpb/what-is-a-home-equity-line-of-credit-heloc-en-107/" target="_blank" rel="noopener noreferrer">CFPB home-equity line guidance</a> explains the basic structure and risks. Confirm your offer in the lender’s disclosure.</p><CalculatorFAQ faqs={faqs} title="HELOC versus home equity loan FAQs"/><h2>Disclaimer</h2><p>Rules, rates and tax treatment can change. This article is general education and is not a loan offer or individualized advice.</p></article></main><ContextualInternalLinks currentSlug="home-equity-line-vs-loan-2026" showBlogs showCalculators /></>}

@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import EditorialImage from '@/components/EditorialImage';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'Do Gift Cards Expire? U.S. Rules, Fees and Balance Tips';
 const description = 'Check U.S. gift card expiration and fee rules, learn what to do when a card expires, and see how to use a balance without overspending.';
@@ -78,5 +79,5 @@ export default function Page() {
       {faqs.map(({ question, answer }) => <section key={question}><h3>{question}</h3><p>{answer}</p></section>)}
       <p><em>This guide provides general financial education. The examples are hypothetical. Check issuer terms and current state guidance for a particular gift card.</em></p>
     </article>
-  </main>;
+  <ContextualInternalLinks currentSlug="do-gift-cards-expire" showBlogs showCalculators /></main>;
 }

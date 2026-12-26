@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import EditorialImage from '@/components/EditorialImage';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'LIHEAP Crisis Assistance for a Utility Shutoff';
 const description = 'Facing a heating shutoff or low fuel? Learn how to contact your utility, find the right LIHEAP office, document an energy crisis, and track confirmed assistance.';
@@ -79,5 +80,5 @@ export default function Page() {
       {faqs.map(({ question, answer }) => <section key={question}><h3>{question}</h3><p>{answer}</p></section>)}
       <p>This guide provides general educational information. Local program rules, funding and provider policies determine what help is available. Verify your deadline, eligibility and service arrangements directly with the responsible office and provider.</p>
     </article>
-  </main>;
+  <ContextualInternalLinks currentSlug="liheap-crisis-assistance" showBlogs showCalculators /></main>;
 }

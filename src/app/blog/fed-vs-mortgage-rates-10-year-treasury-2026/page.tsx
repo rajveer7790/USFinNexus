@@ -4,6 +4,7 @@ import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import CalculatorFAQ from '@/components/CalculatorFAQ';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 const url='https://usfinnexus.com/blog/fed-vs-mortgage-rates-10-year-treasury-2026';
 const faqs=[{question:'Does the Fed set mortgage rates?',answer:'No. The Fed sets the federal funds target, while 30-year mortgage rates are priced in bond and mortgage-backed-securities markets.'},{question:'Should I wait for the Fed meeting to lock?',answer:'A lock decision depends on your closing timeline, risk tolerance and lender terms. The meeting can create volatility in either direction.'},{question:'What calculator should I use?',answer:'Use the Mortgage Calculator for principal, interest, taxes, insurance and HOA assumptions, then compare the lender Loan Estimate.'}];
 export const metadata:Metadata={title:'Fed vs. Mortgage Rates: Treasury and MBS Guide for 2026',description:'Understand the September 2026 FOMC, Treasury yields, mortgage-backed securities and why mortgage rates can move differently from the Fed.',alternates:{canonical:url},openGraph:{type:'article',title:'Why the Fed Does Not Set Your 30-Year Mortgage Rate (2026)',description:'Understand the September 2026 FOMC, Treasury yields, mortgage-backed securities and why mortgage rates can move differently from the Fed.',url,siteName:'USFinNexus',images: [DEFAULT_SOCIAL_IMAGE],},twitter:{card:'summary_large_image',title:'Why the Fed Does Not Set Your 30-Year Mortgage Rate (2026)',description:'Understand the September 2026 FOMC, Treasury yields, mortgage-backed securities and why mortgage rates can move differently from the Fed.'}};
@@ -16,4 +17,4 @@ export default function Page(){return <><ArticleSchema title="Why the Fed Does N
                     <li><a href="https://www.hud.gov/buying" target="_blank" rel="noopener noreferrer">HUD, buying a home</a></li>
                     </ul>
                 </section>
-</article></main></>}
+</article></main><ContextualInternalLinks currentSlug="fed-vs-mortgage-rates-10-year-treasury-2026" showBlogs showCalculators /></>}

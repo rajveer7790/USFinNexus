@@ -3,6 +3,7 @@ import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import EditorialImage from '@/components/EditorialImage';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'Closing Disclosure 3-Day Rule: Which Days Count to Close?';
 const description = 'Count the Closing Disclosure 3-day wait: see example dates, whether Saturday counts, and which corrections restart the clock before you close.';
@@ -85,5 +86,5 @@ export default function Page() {
         <p>CFPB consumer guidance, current Regulation Z and the TRID FAQs linked above were checked October 20, 2026. Weekday examples are original illustrations with stated assumptions, not approval of a particular closing date. This is general mortgage education, not legal, lending or individualized financial advice. Transaction coverage, state-law consummation, delivery evidence, contractual deadlines and lender conditions can matter. Confirm your actual timeline with the lender and settlement professional.</p>
       </article>
     </main>
-  </>;
+  <ContextualInternalLinks currentSlug="closing-disclosure-three-day-rule-2026" showBlogs showCalculators /></>;
 }

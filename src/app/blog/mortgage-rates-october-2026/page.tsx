@@ -4,6 +4,7 @@ import Link from 'next/link';
 import ArticleSchema from '@/components/ArticleSchema';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import CalculatorFAQ from '@/components/CalculatorFAQ';
+import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const url = 'https://usfinnexus.com/blog/mortgage-rates-october-2026';
 const description = 'Freddie Mac’s latest published October 2026 mortgage averages, what they mean, and how to compare a personalized lender quote.';
@@ -44,5 +45,5 @@ export default function Page() {
         <p>Rate figures are from Freddie Mac’s <a href="https://www.freddiemac.com/pmms">Primary Mortgage Market Survey</a>, published October 8, 2026. This is general education, not a lender offer or financial advice. Mortgage rates and fees change; verify the latest data and your personalized Loan Estimate.</p>
       </article>
     </main>
-  </>;
+  <ContextualInternalLinks currentSlug="mortgage-rates-october-2026" showBlogs showCalculators /></>;
 }
