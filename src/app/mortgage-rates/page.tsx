@@ -4,7 +4,7 @@ import Link from 'next/link';
 import Breadcrumbs from '@/components/Breadcrumbs';
 
 import { PMMS } from '@/lib/market-data';
-import { calcMonthlyPI } from '@/lib/formulas';
+import { calcMonthlyPI, calcFixedLoanInterestThrough } from '@/lib/formulas';
 import CalculatorFAQ from '@/components/CalculatorFAQ';
 import RateImpactExplorer from './RateImpactExplorer';
 import RateHistory from './RateHistory';
@@ -47,11 +47,11 @@ const RATE_FAQS = [
     },
     {
         question: 'Does this national average apply to FHA, VA or jumbo loans?',
-        answer: 'No. This benchmark is for conventional, conforming purchase loans. Request quotes for your actual program, loan size and property; it may price differently from the national benchmark. The table on this page shows a separate daily lock-data snapshot for FHA, VA, USDA and jumbo loans.',
+        answer: 'No. This benchmark is for conventional, conforming purchase loans. Request quotes for your actual program, loan size and property; it may price differently from the national benchmark. The table on this page shows a separate dated daily-rate snapshot for FHA, VA, USDA and jumbo loans.',
     },
     {
         question: 'What is the average mortgage rate today?',
-        answer: `The most-cited benchmark is Freddie Mac's weekly average: ${PMMS.thirtyYear.toFixed(2)}% for a 30-year fixed loan and ${PMMS.fifteenYear.toFixed(2)}% for a 15-year fixed loan for the week of ${PMMS.label}. Daily surveys such as Optimal Blue's use lock data from a different set of loans and are published on a different schedule, so the two numbers rarely match exactly.`,
+        answer: `One national benchmark is Freddie Mac's weekly average: ${PMMS.thirtyYear.toFixed(2)}% for a 30-year fixed loan and ${PMMS.fifteenYear.toFixed(2)}% for a 15-year fixed loan for the week of ${PMMS.label}. Other daily rate sources use different samples and schedules, so the figures can differ.`,
     },
     {
         question: 'Why do daily mortgage rates differ from Freddie Mac’s weekly rate?',
@@ -59,7 +59,7 @@ const RATE_FAQS = [
     },
     {
         question: 'What are FHA, VA and jumbo mortgage rates today?',
-        answer: 'On December 24, 2026, Optimal Blue lock data, as reported by Fortune, showed average rates of 6.674% for FHA, 6.774% for VA, 7.085% for USDA and 7.208% for jumbo loans, against 7.258% for a 30-year conventional loan. These are daily lock averages, not Freddie Mac figures and not offers. FHA and VA pricing also depends on mortgage insurance or funding-fee rules.',
+        answer: 'Fortune’s December 24, 2026 report used Mortgage Research Center data available December 23: average rates of 6.674% for FHA, 6.774% for VA, 7.085% for USDA and 7.208% for jumbo loans, compared with 7.258% for a 30-year conventional loan. These are dated reported averages, not Freddie Mac figures or lender offers. FHA and VA pricing also depends on mortgage insurance or funding-fee rules.',
     },
     {
         question: 'How does my credit score change my mortgage rate?',
@@ -67,7 +67,7 @@ const RATE_FAQS = [
     },
     {
         question: 'Are 20-year, 10-year and 5-year fixed mortgage rates published?',
-        answer: 'Freddie Mac publishes only 30-year and 15-year fixed averages. A 20-year or 10-year fixed loan is usually priced by individual lenders, often near or below the 15-year rate. A five-year product is normally a 5/1 adjustable-rate mortgage, which is fixed for five years and then adjusts, not a loan that is fixed for the whole term.',
+        answer: 'Freddie Mac publishes only 30-year and 15-year fixed averages. A 20-year or 10-year fixed loan is usually priced by individual lenders, often near or below the 15-year rate. Many advertised five-year initial-rate products are adjustable-rate mortgages (such as a 5/1 or 5/6 ARM). Confirm whether the rate adjusts after five years or stays fixed for the entire stated loan term.',
     },
     {
         question: 'Are mortgage rates different for a second home, condo or investment property?',
@@ -80,7 +80,8 @@ const RATE_FAQS = [
 ];
 
 const DAILY_SNAPSHOT = {
-    date: 'December 24, 2026',
+    date: 'December 23, 2026',
+    published: 'December 24, 2026',
     url: 'https://fortune.com/article/current-mortgage-rates-12-24-2026/',
     rows: [
         { type: '30-year conventional', rate: '7.258%', note: 'Up from 7.095% the prior week' },
@@ -146,8 +147,8 @@ export default function MortgageRatesPage() {
                 <section id="by-loan-type" className={styles.panel} aria-labelledby="by-loan-type-heading">
                     <p className={styles.kicker}>02 · Other loan types</p>
                     <h2 id="by-loan-type-heading">FHA, VA, USDA and jumbo mortgage rates today</h2>
-                    <p>Freddie Mac&apos;s average covers conventional, conforming loans only. For other programs, this daily lock-data snapshot shows where the market stood on {DAILY_SNAPSHOT.date}. It comes from Optimal Blue data reported by <a href={DAILY_SNAPSHOT.url} rel="noopener noreferrer">Fortune</a>, so it is a different source with a different date from the weekly Freddie Mac figures above.</p>
-                    <div className="overflow-x-auto"><table><caption>Average rates from daily lock data, {DAILY_SNAPSHOT.date}</caption><thead><tr><th scope="col">Loan type</th><th scope="col">Average rate</th><th scope="col">Notes</th></tr></thead><tbody>
+                    <p>Freddie Mac&apos;s average covers conventional, conforming loans only. For other programs, the table below uses Mortgage Research Center data available {DAILY_SNAPSHOT.date}, as reported by <a href={DAILY_SNAPSHOT.url} rel="noopener noreferrer">Fortune</a> on {DAILY_SNAPSHOT.published}. It is a separate dated snapshot, not directly comparable to the weekly Freddie Mac figures above.</p>
+                    <div className="overflow-x-auto"><table><caption>Average rates reported using data available {DAILY_SNAPSHOT.date}</caption><thead><tr><th scope="col">Loan type</th><th scope="col">Average rate</th><th scope="col">Notes</th></tr></thead><tbody>
                         {DAILY_SNAPSHOT.rows.map(r => <tr key={r.type}><th scope="row">{r.type}</th><td>{r.rate}</td><td>{r.note}</td></tr>)}
                     </tbody></table></div>
                     <p>A lower FHA or VA rate does not always mean a lower cost. FHA adds an upfront and annual mortgage insurance premium; VA can add a funding fee. Compare the full monthly payment with the <Link href="/calculators/fha">FHA calculator with MIP</Link> or the <Link href="/calculators/va">VA loan calculator</Link>, and check the <Link href="/blog/fha-loan-limits-2027">2027 FHA loan limits</Link> and <Link href="/blog/2027-conforming-loan-limits">conforming loan limits</Link> to see which program your loan size fits. Jumbo loans exceed the conforming limit and are priced by each lender.</p>
@@ -155,13 +156,14 @@ export default function MortgageRatesPage() {
                 <section id="credit-score" className={styles.panel} aria-labelledby="credit-score-heading">
                     <p className={styles.kicker}>03 · Credit score</p>
                     <h2 id="credit-score-heading">How much does your credit score change your mortgage rate?</h2>
-                    <p>Lenders do not publish one rate per credit score, and no national survey does either. Pricing depends on your score, down payment, loan program, property and lock period, so a borrower with a 780 score and 20% down usually sees a better offer than one with a 640 score and 3% down. The table below shows what a higher quote does to the payment, so you can judge whether a lender&apos;s offer is worth shopping around. The rate premiums are illustrative, not lender quotes.</p>
+                    <p>There is no single rate that applies to everyone with a given credit score. Pricing depends on your score, down payment, loan program, property and lock period, so a borrower with a 780 score and 20% down usually sees a better offer than one with a 640 score and 3% down. The table below shows what a higher quote does to the payment, so you can judge whether a lender&apos;s offer is worth shopping around. The rate premiums are illustrative, not lender quotes. Extra interest is the difference in interest charged during the first 60 scheduled payments, not the difference in total payments, because more or less principal may be repaid.</p>
                     <div className="overflow-x-auto"><table><caption>Monthly principal and interest on a $400,000, 30-year fixed loan</caption><thead><tr><th scope="col">Rate</th><th scope="col">Monthly P&amp;I</th><th scope="col">Extra vs. benchmark</th><th scope="col">Extra interest over 5 years</th></tr></thead><tbody>
                         {SCORE_PREMIUMS.map(add => {
                             const r = PMMS.thirtyYear + add;
                             const m = calcMonthlyPI(400000, r, 30);
                             const base = calcMonthlyPI(400000, PMMS.thirtyYear, 30);
-                            return <tr key={add}><th scope="row">{r.toFixed(2)}%{add === 0 ? ' (Freddie Mac benchmark)' : ` (+${add.toFixed(2)})`}</th><td>${Math.round(m).toLocaleString('en-US')}</td><td>{add === 0 ? '—' : `$${Math.round(m - base).toLocaleString('en-US')} a month`}</td><td>{add === 0 ? '—' : `about $${Math.round((m - base) * 60).toLocaleString('en-US')}`}</td></tr>;
+                            const extraInterest = calcFixedLoanInterestThrough(400000, r, 30, 60) - calcFixedLoanInterestThrough(400000, PMMS.thirtyYear, 30, 60);
+                            return <tr key={add}><th scope="row">{r.toFixed(2)}%{add === 0 ? ' (Freddie Mac benchmark)' : ` (+${add.toFixed(2)})`}</th><td>${Math.round(m).toLocaleString('en-US')}</td><td>{add === 0 ? '—' : `$${Math.round(m - base).toLocaleString('en-US')} a month`}</td><td>{add === 0 ? '—' : `about $${Math.round(extraInterest).toLocaleString('en-US')}`}</td></tr>;
                         })}
                     </tbody></table></div>
                     <p>To improve your pricing, check your credit reports for errors, pay down revolving balances before applying, avoid new credit before closing and compare same-day Loan Estimates. Use the <Link href="/calculators/mortgage-calculator">mortgage calculator</Link> to add taxes, insurance and PMI, and the <Link href="/calculators/dti">DTI calculator</Link> to see how your debts affect approval.</p>
@@ -172,7 +174,7 @@ export default function MortgageRatesPage() {
                     <p>Freddie Mac publishes only the 30-year and 15-year fixed averages shown on this page. Other terms are priced by individual lenders:</p>
                     <ul>
                         <li><strong>20-year and 10-year fixed:</strong> Usually priced near or below the 15-year rate, with a higher monthly payment than a 30-year loan. Get a quote and run it through the <Link href="/calculators/amortization">amortization calculator</Link>.</li>
-                        <li><strong>5-year &quot;fixed&quot;:</strong> This normally means a 5/1 adjustable-rate mortgage. The rate is fixed for five years and then adjusts, so check the caps and the highest possible payment in the <Link href="/calculators/arm">ARM calculator</Link>.</li>
+                        <li><strong>5-year &quot;fixed&quot;:</strong> This may mean a five-year initial fixed period on a 5/1 or 5/6 adjustable-rate mortgage, not a fully fixed loan. Confirm the term and adjustment schedule, then check the caps and highest possible payment in the <Link href="/calculators/arm">ARM calculator</Link>. See the <a href="https://www.consumerfinance.gov/documents/8890/cfpb_charm_booklet_print.pdf#page=4">CFPB adjustable-rate mortgage handbook</a>.</li>
                         <li><strong>Second home, condo or investment property:</strong> Pricing is often higher than for a primary residence and depends on the property type and occupancy. Ask for a quote on the exact property.</li>
                         <li><strong>Refinance:</strong> Refinance rates can differ from purchase rates. Compare costs with the <Link href="/calculators/refinance">refinance calculator</Link>.</li>
                     </ul>

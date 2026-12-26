@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { calcMortgageSummary, calcPMIRate, calcAmortization, calcMonthlyPI, calcRefinance } from '../src/lib/formulas.ts';
+import { calcMortgageSummary, calcPMIRate, calcAmortization, calcMonthlyPI, calcFixedLoanInterestThrough, calcRefinance } from '../src/lib/formulas.ts';
 import { readMortgageShare } from '../src/app/calculators/mortgage-calculator/mortgageShare.ts';
 
 test('default and high-cost payment estimates are unchanged and do not classify eligibility', () => {
@@ -60,4 +60,25 @@ test('refinance payment payback must fall within both remaining terms', () => {
     assert.equal(result.breakEvenMonths, Infinity);
     assert.ok(result.netSavings < 0);
     assert.ok(Number.isFinite(calcRefinance({...inputs, newRate: 5.5}).breakEvenMonths));
+});
+
+test('mortgage rate comparison uses cumulative interest, not payment difference times 60', () => {
+    const amounts = [
+        [7.15, 7.40, '5041.73'],
+        [7.21, 7.46, '5042.99'],
+        [7.21, 7.71, '10090.91'],
+        [7.21, 7.96, '15143.27'],
+        [7.21, 8.21, '20199.63'],
+    ];
+    for (const [base, comparison, expected] of amounts) {
+        const extra = calcFixedLoanInterestThrough(400000, comparison, 30, 60)
+            - calcFixedLoanInterestThrough(400000, base, 30, 60);
+        assert.equal(extra.toFixed(2), expected);
+        assert.ok(extra > (calcMonthlyPI(400000, comparison, 30) - calcMonthlyPI(400000, base, 30)) * 60);
+    }
+    assert.equal(calcFixedLoanInterestThrough(400000, 0, 30, 60), 0);
+    assert.equal(calcFixedLoanInterestThrough(400000, 7.21, 30, 0), 0);
+    assert.equal(calcFixedLoanInterestThrough(400000, 7.21, 30, 360).toFixed(2),
+        (calcMonthlyPI(400000, 7.21, 30) * 360 - 400000).toFixed(2));
+    assert.throws(() => calcFixedLoanInterestThrough(400000, 7.21, 30, 361), RangeError);
 });

@@ -257,6 +257,37 @@ export function calcMonthlyPI(
 }
 
 /**
+ * Cumulative interest for a fully amortizing fixed-rate loan through the
+ * specified number of scheduled monthly payments (no fees or extra principal).
+ * Unlike the difference in total payments, this excludes principal repaid.
+ */
+export function calcFixedLoanInterestThrough(
+    loanAmount: number,
+    annualRatePercent: number,
+    termYears: number,
+    payments: number
+): number {
+    const totalMonths = termYears * 12;
+    if (!Number.isFinite(loanAmount) || loanAmount < 0 ||
+        !Number.isFinite(annualRatePercent) || annualRatePercent < 0 ||
+        !Number.isSafeInteger(totalMonths) || totalMonths <= 0 ||
+        !Number.isSafeInteger(payments) || payments < 0 || payments > totalMonths) {
+        throw new RangeError('Invalid fixed-loan assumptions or payment count');
+    }
+    if (annualRatePercent === 0 || loanAmount === 0 || payments === 0) return 0;
+    const rate = annualRatePercent / 1200;
+    const payment = calcMonthlyPI(loanAmount, annualRatePercent, termYears);
+    let balance = loanAmount;
+    let interest = 0;
+    for (let month = 0; month < payments; month++) {
+        const charge = balance * rate;
+        interest += charge;
+        balance = Math.max(0, balance - (payment - charge));
+    }
+    return interest;
+}
+
+/**
  * Auto-calculate PMI rate based on LTV and credit score.
  * Based on industry standard PMI tables.
  */
