@@ -19,7 +19,7 @@ export const metadata: Metadata = {
         description: 'Official IRS 2026 EITC limits, maximum credits, eligibility tests, qualifying-child rules and filing steps for working households.',
         url: URL,
         publishedTime: '2026-08-09',
-        modifiedTime: '2026-12-06',
+        modifiedTime: '2026-12-26',
         images: [{ url: IMAGE, width: 1200, height: 630, alt: 'Working American parent reviewing 2026 Earned Income Tax Credit records at a kitchen table' }],
     },
     twitter: {
@@ -32,6 +32,7 @@ export const metadata: Metadata = {
 
 const faqs = [
     { question: 'What is the maximum Earned Income Tax Credit for 2026?', answer: 'The maximum 2026 EITC is $664 with no qualifying child, $4,427 with one, $7,316 with two and $8,231 with three or more qualifying children. The actual credit depends on earned income, AGI, filing status and eligibility.' },
+    { question: 'What did the IRS correct in 2026 Publication 596 on December 23?', answer: 'The IRS corrected examples 6 and 7 under the EITC qualifying-child tiebreaker rules and reposted Publication 596. The correction clarifies those examples; it does not replace the other 2026 EITC limits. Check the current IRS publication rather than a copy downloaded before December 23.' },
     { question: 'What is the 2026 EITC investment-income limit?', answer: 'The EITC is not allowed for tax year 2026 if disqualifying investment income exceeds $12,200. Taxpayers near the limit should use the final IRS instructions to identify which interest, dividends, capital gains, rents or royalties count.' },
     { question: 'Can I claim the EITC without a child in 2026?', answer: 'Potentially. A taxpayer without a qualifying child must satisfy income, age, residency, dependency, identification and other rules. For 2026 the credit is fully phased out at $19,540 for most non-joint filers and $26,820 for married filing jointly.' },
     { question: 'Is the EITC refundable?', answer: 'Yes. The Earned Income Tax Credit is refundable, so an eligible taxpayer may receive it even when the credit exceeds federal income tax otherwise owed. Filing a valid federal return is required to claim it.' },
@@ -42,13 +43,13 @@ const faqs = [
 export default function EarnedIncomeTaxCredit2026Page() {
     return (
         <main id="main-content" className="mx-auto max-w-5xl px-4 py-8 sm:px-6">
-            <ArticleSchema title="Earned Income Tax Credit 2026: Income Limits, Amounts and Eligibility" description="An official IRS-source guide to 2026 EITC maximum credits, phaseouts, investment-income limits, qualifying-child rules and filing steps." url={URL} datePublished="2026-08-09" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['earned income tax credit 2026', 'EITC income limits 2026', 'earned income credit table 2026', '2026 EIC maximum credit', 'EITC investment income limit 2026', 'EITC qualifying child rules']} />
+            <ArticleSchema title="Earned Income Tax Credit 2026: Income Limits, Amounts and Eligibility" description="An official IRS-source guide to 2026 EITC maximum credits, phaseouts, investment-income limits, qualifying-child rules and filing steps." url={URL} datePublished="2026-08-09" dateModified="2026-12-26" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['earned income tax credit 2026', 'EITC income limits 2026', 'earned income credit table 2026', '2026 EIC maximum credit', 'EITC investment income limit 2026', 'EITC qualifying child rules']} />
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((faq) => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) }) }} />
 
             <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: 'Earned Income Tax Credit 2026', item: '/blog/earned-income-tax-credit-2026' }]} />
             <article>
                 <header className="mx-auto mb-8 max-w-4xl">
-                    <p className="text-sm font-black uppercase tracking-[0.2em] text-blue-700">Tax Credits • Updated August 9, 2026</p>
+                    <p className="text-sm font-black uppercase tracking-[0.2em] text-blue-700">Tax Credits • Updated December 26, 2026</p>
                     <h1 className="mt-3 text-4xl font-black tracking-tight text-slate-950 sm:text-5xl">Earned Income Tax Credit 2026: Income Limits and Amounts</h1>
                     <p className="mt-5 text-xl leading-relaxed text-slate-600">A practical guide to the refundable federal credit for workers, with official 2026 phaseouts and the tests families most often miss.</p>
                 </header>
@@ -99,6 +100,7 @@ export default function EarnedIncomeTaxCredit2026Page() {
                     <h3>Residency and joint-return tests</h3>
                     <p>The child generally must live with the taxpayer in the United States for more than half the year. Temporary absences for school, medical care, military service and certain other reasons can count as time lived together. A child generally cannot file a joint return except only to claim a refund when neither spouse had a filing requirement.</p>
                     <p>EITC does not use the same support test as every other dependent provision. A working older teenager may still be an EITC qualifying child if the specific tests are satisfied. However, tiebreaker rules decide who may claim a child when more than one person otherwise qualifies. Families should coordinate rather than duplicate the child on separate returns.</p>
+                    <p><strong>IRS correction on December 23, 2026:</strong> The IRS reposted Publication 596 after correcting examples 6 and 7 under its qualifying-child tiebreaker rules. One corrected example addresses a grandparent whose earned income is too high to claim the EIC, leaving the eligible parent able to claim the child if the other listed tax benefits are not claimed by someone else. The other explains a case where the parent’s earned income is too high but the parent’s AGI is $52,500, so the grandparent cannot claim the child because the grandparent’s AGI is not higher. These are corrected examples illustrating the existing rules, not a new credit limit. If you printed or saved Publication 596 before December 23, compare it with the <a href="https://www.irs.gov/forms-pubs/correction-to-the-2026-publication-596-for-examples-6-and-7-under-tiebreaker-rules">IRS correction notice</a> and current publication.</p>
 
                     <h2>Rules for claiming EITC without a qualifying child</h2>
                     <p>A claimant without a qualifying child generally must meet the IRS age range for the tax year, live in the United States for more than half the year and not be another person&apos;s qualifying child. The claimant also generally cannot be claimed as a dependent on someone else&apos;s return.</p>
@@ -144,7 +146,7 @@ export default function EarnedIncomeTaxCredit2026Page() {
                     <h2>Frequently asked questions</h2>
                     {faqs.map((faq) => <section key={faq.question}><h3>{faq.question}</h3><p>{faq.answer}</p></section>)}
                 </div>
-                <div className="mx-auto mt-12 max-w-3xl"><AuthorBio updatedDate="August 9, 2026" /></div>
+                <div className="mx-auto mt-12 max-w-3xl"><AuthorBio updatedDate="December 26, 2026" /></div>
             <ContextualInternalLinks currentSlug="earned-income-tax-credit-2026" showBlogs showCalculators />
             </article>
         </main>
