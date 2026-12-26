@@ -2,23 +2,23 @@ import Link from 'next/link';
 
 export default function RetirementSeoContent() {
     return (
-        <article className="prose prose-slate max-w-4xl mx-auto px-4 py-8">
+        <article className="prose prose-slate max-w-3xl mx-auto px-4 py-10 text-slate-700 prose-p:my-5 prose-p:leading-7 prose-headings:tracking-tight prose-h2:mt-12 prose-h2:mb-4 prose-h3:mt-8 prose-h3:mb-3 prose-li:my-2 prose-li:leading-7">
             <h2>How to use this retirement savings calculator</h2>
-            <p><strong>Quick answer:</strong> Enter your current age, retirement age, current savings, monthly contribution, expected nominal return and inflation. The calculator projects an account balance in today’s dollars. Compare that balance with a separate spending-based target, then rerun the estimate with less favorable assumptions. The result is an educational scenario, not a promise of investment performance or retirement income.</p>
+            <div className="my-6 rounded-2xl border border-sky-100 bg-sky-50 px-5 py-4 md:px-6"><p className="m-0"><strong className="text-sky-950">Quick answer</strong><br />Enter your age, retirement age, savings, monthly contribution, expected return and inflation. The calculator estimates a future balance in today’s dollars. Compare it with a separate spending-based target and test more cautious assumptions. It is a planning estimate, not a promise of investment performance or retirement income.</p></div>
 
             <h3>Start with a spending gap, not a salary multiple</h3>
             <p>There is no single retirement number that fits every household. A practical first pass is to estimate annual spending in retirement, then subtract income you expect from Social Security, a pension or other dependable sources. Keep the amounts on a consistent basis: do not subtract a future-dollar benefit from a today-dollar budget without adjusting one of them.</p>
             <p>For a rough 4% starting-withdrawal illustration, divide the annual amount that must come from savings by 0.04, or multiply it by 25. This is a rule-of-thumb comparison, not a safe-income guarantee. Someone retiring at 55 may need a plan to last longer than the 30-year period commonly associated with the rule. A different withdrawal assumption changes the rough target.</p>
-            <div className="overflow-x-auto">
-                <table>
-                    <caption>Illustrative portfolio targets for annual withdrawals, before taxes and fees</caption>
+            <div className="my-8 overflow-x-auto rounded-2xl border border-slate-200 bg-white shadow-sm">
+                <table className="min-w-[42rem] w-full border-collapse text-left text-sm leading-6 text-slate-700">
+                    <caption className="bg-slate-50 px-4 py-3 text-left text-sm font-semibold leading-6 text-slate-800">Illustrative portfolio targets for annual withdrawals, before taxes and fees</caption>
                     <thead>
-                        <tr><th scope="col">Annual amount from savings</th><th scope="col">At 4% (25 times)</th><th scope="col">At 3.5% (about 28.6 times)</th></tr>
+                        <tr><th scope="col" className="border-b border-slate-200 bg-slate-50 px-4 py-3 align-top font-semibold text-slate-900">Annual amount from savings</th><th scope="col" className="border-b border-slate-200 bg-slate-50 px-4 py-3 align-top font-semibold text-slate-900">At 4% (25 times)</th><th scope="col" className="border-b border-slate-200 bg-slate-50 px-4 py-3 align-top font-semibold text-slate-900">At 3.5% (about 28.6 times)</th></tr>
                     </thead>
                     <tbody>
-                        <tr><th scope="row">$36,000</th><td>$900,000</td><td>About $1,028,600</td></tr>
-                        <tr><th scope="row">$60,000</th><td>$1,500,000</td><td>About $1,714,300</td></tr>
-                        <tr><th scope="row">$100,000</th><td>$2,500,000</td><td>About $2,857,100</td></tr>
+                        <tr><th scope="row" className="border-b border-slate-100 px-4 py-3 align-top font-semibold text-slate-800">$36,000</th><td className="border-b border-slate-100 px-4 py-3 align-top">$900,000</td><td className="border-b border-slate-100 px-4 py-3 align-top">About $1,028,600</td></tr>
+                        <tr><th scope="row" className="border-b border-slate-100 px-4 py-3 align-top font-semibold text-slate-800">$60,000</th><td className="border-b border-slate-100 px-4 py-3 align-top">$1,500,000</td><td className="border-b border-slate-100 px-4 py-3 align-top">About $1,714,300</td></tr>
+                        <tr><th scope="row" className="border-b border-slate-100 px-4 py-3 align-top font-semibold text-slate-800">$100,000</th><td className="border-b border-slate-100 px-4 py-3 align-top">$2,500,000</td><td className="border-b border-slate-100 px-4 py-3 align-top">About $2,857,100</td></tr>
                     </tbody>
                 </table>
             </div>
@@ -46,34 +46,34 @@ export default function RetirementSeoContent() {
 
             <h2>2026 and 2027 retirement contribution limits</h2>
             <p>Annual limits are tax-year rules, not a recommended savings amount. The IRS announced the 2027 limits on November 12, 2026. Confirm that your employer plan permits catch-up contributions and ask payroll how many deductions remain in the calendar year before changing a deferral.</p>
-            <div className="overflow-x-auto">
-                <table>
-                    <caption>IRS employee contribution limits for selected retirement accounts</caption>
+            <div className="my-8 overflow-x-auto rounded-2xl border border-slate-200 bg-white shadow-sm">
+                <table className="min-w-[42rem] w-full border-collapse text-left text-sm leading-6 text-slate-700">
+                    <caption className="bg-slate-50 px-4 py-3 text-left text-sm font-semibold leading-6 text-slate-800">IRS employee contribution limits for selected retirement accounts</caption>
                     <thead>
-                        <tr><th scope="col">Account and age</th><th scope="col">2026</th><th scope="col">2027</th></tr>
+                        <tr><th scope="col" className="border-b border-slate-200 bg-slate-50 px-4 py-3 align-top font-semibold text-slate-900">Account and age</th><th scope="col" className="border-b border-slate-200 bg-slate-50 px-4 py-3 align-top font-semibold text-slate-900">2026</th><th scope="col" className="border-b border-slate-200 bg-slate-50 px-4 py-3 align-top font-semibold text-slate-900">2027</th></tr>
                     </thead>
                     <tbody>
-                        <tr><th scope="row">401(k), 403(b), governmental 457 or TSP, under 50</th><td>$24,500</td><td>$25,500</td></tr>
-                        <tr><th scope="row">Most workplace plans, age 50+ with general catch-up</th><td>$32,500</td><td>$34,000</td></tr>
-                        <tr><th scope="row">Most workplace plans, ages 60–63 with higher catch-up</th><td>$35,750</td><td>$37,250</td></tr>
-                        <tr><th scope="row">Traditional or Roth IRA, under 50</th><td>$7,500</td><td>$7,500</td></tr>
-                        <tr><th scope="row">Traditional or Roth IRA, age 50+</th><td>$8,600</td><td>$8,600</td></tr>
+                        <tr><th scope="row" className="border-b border-slate-100 px-4 py-3 align-top font-semibold text-slate-800">401(k), 403(b), governmental 457 or TSP, under 50</th><td className="border-b border-slate-100 px-4 py-3 align-top">$24,500</td><td className="border-b border-slate-100 px-4 py-3 align-top">$25,500</td></tr>
+                        <tr><th scope="row" className="border-b border-slate-100 px-4 py-3 align-top font-semibold text-slate-800">Most workplace plans, age 50+ with general catch-up</th><td className="border-b border-slate-100 px-4 py-3 align-top">$32,500</td><td className="border-b border-slate-100 px-4 py-3 align-top">$34,000</td></tr>
+                        <tr><th scope="row" className="border-b border-slate-100 px-4 py-3 align-top font-semibold text-slate-800">Most workplace plans, ages 60–63 with higher catch-up</th><td className="border-b border-slate-100 px-4 py-3 align-top">$35,750</td><td className="border-b border-slate-100 px-4 py-3 align-top">$37,250</td></tr>
+                        <tr><th scope="row" className="border-b border-slate-100 px-4 py-3 align-top font-semibold text-slate-800">Traditional or Roth IRA, under 50</th><td className="border-b border-slate-100 px-4 py-3 align-top">$7,500</td><td className="border-b border-slate-100 px-4 py-3 align-top">$7,500</td></tr>
+                        <tr><th scope="row" className="border-b border-slate-100 px-4 py-3 align-top font-semibold text-slate-800">Traditional or Roth IRA, age 50+</th><td className="border-b border-slate-100 px-4 py-3 align-top">$8,600</td><td className="border-b border-slate-100 px-4 py-3 align-top">$8,600</td></tr>
                     </tbody>
                 </table>
             </div>
             <p>The age-60–63 workplace catch-up replaces the general catch-up for that age group. Employer contributions are subject to separate plan limits and are not part of the employee deferral figures shown above. Some catch-up contributions may have Roth treatment requirements, so check current IRS guidance and your plan administrator before relying on a payroll setting. Read the <a href="https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500">IRS 2027 announcement</a> and the <a href="https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-catch-up-contributions">IRS catch-up contribution rules</a>.</p>
             <h3>Translate the annual 2027 limit into a paycheck amount</h3>
             <p>Divide the employee deferral limit by the number of payroll deductions you actually expect during 2027. These rounded amounts do not include employer contributions and are a planning reference, not required withholding. A biweekly payroll can have 26 or 27 checks in a calendar year, so confirm the schedule with payroll.</p>
-            <div className="overflow-x-auto">
-                <table>
-                    <caption>Approximate 2027 employee 401(k) deferral per paycheck</caption>
+            <div className="my-8 overflow-x-auto rounded-2xl border border-slate-200 bg-white shadow-sm">
+                <table className="min-w-[42rem] w-full border-collapse text-left text-sm leading-6 text-slate-700">
+                    <caption className="bg-slate-50 px-4 py-3 text-left text-sm font-semibold leading-6 text-slate-800">Approximate 2027 employee 401(k) deferral per paycheck</caption>
                     <thead>
-                        <tr><th scope="col">Age in 2027</th><th scope="col">Annual limit</th><th scope="col">52 weekly</th><th scope="col">26 biweekly</th><th scope="col">27 biweekly</th><th scope="col">24 semimonthly</th><th scope="col">12 monthly</th></tr>
+                        <tr><th scope="col" className="border-b border-slate-200 bg-slate-50 px-4 py-3 align-top font-semibold text-slate-900">Age in 2027</th><th scope="col" className="border-b border-slate-200 bg-slate-50 px-4 py-3 align-top font-semibold text-slate-900">Annual limit</th><th scope="col" className="border-b border-slate-200 bg-slate-50 px-4 py-3 align-top font-semibold text-slate-900">52 weekly</th><th scope="col" className="border-b border-slate-200 bg-slate-50 px-4 py-3 align-top font-semibold text-slate-900">26 biweekly</th><th scope="col" className="border-b border-slate-200 bg-slate-50 px-4 py-3 align-top font-semibold text-slate-900">27 biweekly</th><th scope="col" className="border-b border-slate-200 bg-slate-50 px-4 py-3 align-top font-semibold text-slate-900">24 semimonthly</th><th scope="col" className="border-b border-slate-200 bg-slate-50 px-4 py-3 align-top font-semibold text-slate-900">12 monthly</th></tr>
                     </thead>
                     <tbody>
-                        <tr><th scope="row">Under 50</th><td>$25,500</td><td>$490.38</td><td>$980.77</td><td>$944.44</td><td>$1,062.50</td><td>$2,125.00</td></tr>
-                        <tr><th scope="row">50–59 or 64+</th><td>$34,000</td><td>$653.85</td><td>$1,307.69</td><td>$1,259.26</td><td>$1,416.67</td><td>$2,833.33</td></tr>
-                        <tr><th scope="row">60–63</th><td>$37,250</td><td>$716.35</td><td>$1,432.69</td><td>$1,379.63</td><td>$1,552.08</td><td>$3,104.17</td></tr>
+                        <tr><th scope="row" className="border-b border-slate-100 px-4 py-3 align-top font-semibold text-slate-800">Under 50</th><td className="border-b border-slate-100 px-4 py-3 align-top">$25,500</td><td className="border-b border-slate-100 px-4 py-3 align-top">$490.38</td><td className="border-b border-slate-100 px-4 py-3 align-top">$980.77</td><td className="border-b border-slate-100 px-4 py-3 align-top">$944.44</td><td className="border-b border-slate-100 px-4 py-3 align-top">$1,062.50</td><td className="border-b border-slate-100 px-4 py-3 align-top">$2,125.00</td></tr>
+                        <tr><th scope="row" className="border-b border-slate-100 px-4 py-3 align-top font-semibold text-slate-800">50–59 or 64+</th><td className="border-b border-slate-100 px-4 py-3 align-top">$34,000</td><td className="border-b border-slate-100 px-4 py-3 align-top">$653.85</td><td className="border-b border-slate-100 px-4 py-3 align-top">$1,307.69</td><td className="border-b border-slate-100 px-4 py-3 align-top">$1,259.26</td><td className="border-b border-slate-100 px-4 py-3 align-top">$1,416.67</td><td className="border-b border-slate-100 px-4 py-3 align-top">$2,833.33</td></tr>
+                        <tr><th scope="row" className="border-b border-slate-100 px-4 py-3 align-top font-semibold text-slate-800">60–63</th><td className="border-b border-slate-100 px-4 py-3 align-top">$37,250</td><td className="border-b border-slate-100 px-4 py-3 align-top">$716.35</td><td className="border-b border-slate-100 px-4 py-3 align-top">$1,432.69</td><td className="border-b border-slate-100 px-4 py-3 align-top">$1,379.63</td><td className="border-b border-slate-100 px-4 py-3 align-top">$1,552.08</td><td className="border-b border-slate-100 px-4 py-3 align-top">$3,104.17</td></tr>
                     </tbody>
                 </table>
             </div>
