@@ -1,8 +1,6 @@
 import CalculatorBenchmarks from '@/components/CalculatorBenchmarks';
 import type { Metadata } from 'next';
 import ContextualInternalLinks from '@/components/ContextualInternalLinks';
-import nextDynamic from 'next/dynamic';
-import CalculatorSkeleton from '@/components/ui/CalculatorSkeleton';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import WebApplicationSchema from '@/components/WebApplicationSchema';
 import RetirementSeoContent from './RetirementSeoContent';
@@ -13,37 +11,57 @@ import RetirementClient from './RetirementClient';
 export const dynamic = 'force-static';
 export const revalidate = 86400;
 
+const pageTitle = 'Retirement Calculator 2027: Savings & Inflation';
+const pageDescription = 'Project retirement savings in today’s dollars. Test monthly contributions, age, returns and inflation with clear assumptions and 2027 401(k) limits.';
+
 export const metadata: Metadata = {
-    title: 'Retirement Calculator 2027: Savings, Growth & Inflation',
-    description: 'Project retirement savings in today’s dollars, test inflation and returns, and see 2027 401(k) contribution amounts by age and paycheck frequency.',
+    title: pageTitle,
+    description: pageDescription,
     alternates: { canonical: 'https://usfinnexus.com/calculators/retirement' },
     openGraph: {
         type: 'website',
-        title: 'Retirement Calculator 2027: Savings, Growth & Inflation',
-        description: 'How much do you need to retire? See if your savings are on track with free compound growth projections.',
+        title: pageTitle,
+        description: pageDescription,
         url: 'https://usfinnexus.com/calculators/retirement',
-        images: [{ url: 'https://usfinnexus.com/icon-512.png', width: 512, height: 512, alt: 'Retirement Calculator — USFinNexus' }],
+        images: [{
+            url: 'https://usfinnexus.com/images/retirement-savings-lost-and-found.webp',
+            width: 1200,
+            height: 630,
+            alt: 'Person reviewing a retirement savings projection beside a laptop',
+        }],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Retirement Calculator 2027: Savings, Growth & Inflation',
-        description: 'Are your retirement savings on track? See how much you need and when you can retire.',
-        images: ['https://usfinnexus.com/icon-512.png'],
+        title: pageTitle,
+        description: pageDescription,
+        images: ['https://usfinnexus.com/images/retirement-savings-lost-and-found.webp'],
     },
 };
 
 const RETIREMENT_FAQS = [
     {
-        question: 'What is the 4% Rule?',
-        answer: 'The 4% rule is a historical planning reference: withdraw 4% of the starting portfolio in year one, then adjust the dollar amount for inflation. It does not guarantee 30 years of income. Returns, their timing, expenses and retirement length matter.',
+        question: 'How much do I need to retire?',
+        answer: 'Start with annual retirement spending, subtract reliable income you expect from Social Security or a pension on the same tax and dollar basis, and estimate how much savings must cover. As a rough 4% starting-withdrawal illustration, multiply that portfolio-funded amount by 25. The result is a planning reference, not a guarantee, and a longer retirement may need a more cautious assumption.',
     },
     {
-        question: 'How do I calculate my FIRE number?',
-        answer: 'As a rough 4% starting-withdrawal illustration, multiply the annual amount you expect to draw from savings by 25. For example, $60,000 of spending minus $24,000 of other income leaves $36,000 to draw, or $900,000 before tax and other adjustments. This is not a guarantee.',
+        question: 'How much savings could support $100,000 a year in retirement at age 55?',
+        answer: 'If $100,000 is the annual amount you need to withdraw from savings, a rough 4% benchmark is $2.5 million because $100,000 divided by 0.04 equals $2.5 million. If $100,000 is total spending and other income covers part of it, estimate the remaining portfolio-funded gap instead. Retiring at 55 can mean a longer withdrawal period, and health coverage, taxes, account access, returns and spending changes also matter.',
     },
     {
-        question: 'Why should I use an inflation-adjusted return rate?',
-        answer: 'Convert nominal return to real return with (1 + nominal return) / (1 + inflation) − 1. A hypothetical 10% nominal return and 3% inflation produce about 6.80% real return. Check whether the calculator expects nominal or real inputs so you do not adjust twice.',
+        question: 'Does this calculator tell me whether I have enough?',
+        answer: 'It projects an account balance from your age, current savings, monthly contribution, return and inflation assumptions. It does not calculate a personal spending target or a required savings rate. Compare the projected balance with a separate target built from your expected spending, Social Security, pension, taxes and health costs.',
+    },
+    {
+        question: 'Are the projected balances shown in today’s dollars?',
+        answer: 'Yes. The calculator converts the nominal annual return and inflation inputs to a real return, then expresses balances in today’s purchasing power. Monthly contributions stay constant in real dollars, which means their future nominal amount would rise with inflation. Enter a nominal return and inflation assumption rather than subtracting inflation yourself.',
+    },
+    {
+        question: 'What are the 2027 401(k) contribution limits?',
+        answer: 'For 2027, the IRS employee deferral limit is $25,500 for most participants. The general age-50 catch-up is $8,500, for a total of $34,000 when the plan permits it. Eligible participants ages 60 through 63 may have an $11,750 higher catch-up, for a total of $37,250. Plan terms and IRS rules determine what an individual can contribute.',
+    },
+    {
+        question: 'Is the 4% rule a guarantee that savings will last 30 years?',
+        answer: 'No. The 4% rule is a historical planning reference, not a guaranteed safe withdrawal rate. Actual results depend on market returns and their timing, fees, taxes, investment mix, spending flexibility and retirement length. Use it as one comparison and test other assumptions before making a decision.',
     },
 ];
 
@@ -51,20 +69,21 @@ export default function RetirementPage() {
     return (
         <div className="max-w-7xl mx-auto px-4 py-8">
             <WebApplicationSchema
-                name="Free Retirement Calculator"
-                description="Calculate how much you need to retire and see if your savings are on track with projected nest egg growth."
+                name="Free Retirement Savings Calculator"
+                description="Project retirement savings in today’s dollars from current savings, monthly contributions, age, return and inflation assumptions."
                 url="https://usfinnexus.com/calculators/retirement"
                 dateModified="2026-12-26"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/#tools' }, { name: 'Retirement Planner', item: '/calculators/retirement' }]} />
             <RetirementClient />
             <section className="prose prose-slate mx-auto my-8 max-w-4xl px-4">
-                <h2>Compare projected savings with the income you need</h2>
-                <p>Start with your expected retirement spending, then subtract income you expect from Social Security or a pension using the same dollar basis. On a $60,000 annual budget with $24,000 of other income, the portfolio needs to supply roughly $36,000 a year before individual tax adjustments. Compare that figure with your results, and rerun the projection with lower returns. See the <a href="https://www.investor.gov/financial-tools-calculators/financial-tools/ballpark-etimate">Investor.gov retirement savings worksheet</a>.</p>
+                <h2>Compare your projected savings with a retirement target</h2>
+                <p>This retirement calculator estimates how your current balance and monthly savings could grow by a retirement age you choose. It displays balances in today’s purchasing power after applying your inflation assumption. It does not decide whether you have enough: first estimate spending and other income, then compare your portfolio-funded gap with the projection. Use the <a href="https://www.investor.gov/financial-tools-calculators/financial-tools/ballpark-etimate">Investor.gov Ballpark E$timate worksheet</a> to organize a starting target.</p>
             </section>
             <RetirementSeoContent />
             <CalculatorFAQ faqs={RETIREMENT_FAQS} title="Retirement Planning — Frequently Asked Questions" />
-        <ContextualInternalLinks currentSlug="retirement" showBlogs showCalculators />
-        <CalculatorBenchmarks slug="retirement" /></div>
+            <ContextualInternalLinks currentSlug="retirement" showBlogs showCalculators />
+            <CalculatorBenchmarks slug="retirement" />
+        </div>
     );
 }
