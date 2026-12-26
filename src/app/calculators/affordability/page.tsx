@@ -77,7 +77,7 @@ export default function AffordabilityPage() {
                 dateModified="2026-12-26"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/calculators' }, { name: 'Home Affordability Calculator', item: '/calculators/affordability' }]} />
-            <p className="text-xs text-gray-500 mt-1 mb-4">Reviewed December 11, 2026 &middot; 28% and 43% are planning scenarios, not universal approval limits</p>
+            <p className="text-xs text-gray-500 mt-1 mb-4">Reviewed December 26, 2026 &middot; 28% and 43% are planning scenarios, not universal approval limits</p>
             <AffordabilityClient />
             {(() => {
                 const r = PMMS.thirtyYear / 1200, n = 360, ti = 500;
