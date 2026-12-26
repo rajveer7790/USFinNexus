@@ -62,6 +62,22 @@ export default function RetirementSeoContent() {
                 </table>
             </div>
             <p>The age-60–63 workplace catch-up replaces the general catch-up for that age group. Employer contributions are subject to separate plan limits and are not part of the employee deferral figures shown above. Some catch-up contributions may have Roth treatment requirements, so check current IRS guidance and your plan administrator before relying on a payroll setting. Read the <a href="https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500">IRS 2027 announcement</a> and the <a href="https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-catch-up-contributions">IRS catch-up contribution rules</a>.</p>
+            <h3>Translate the annual 2027 limit into a paycheck amount</h3>
+            <p>Divide the employee deferral limit by the number of payroll deductions you actually expect during 2027. These rounded amounts do not include employer contributions and are a planning reference, not required withholding. A biweekly payroll can have 26 or 27 checks in a calendar year, so confirm the schedule with payroll.</p>
+            <div className="overflow-x-auto">
+                <table>
+                    <caption>Approximate 2027 employee 401(k) deferral per paycheck</caption>
+                    <thead>
+                        <tr><th scope="col">Age in 2027</th><th scope="col">Annual limit</th><th scope="col">52 weekly</th><th scope="col">26 biweekly</th><th scope="col">27 biweekly</th><th scope="col">24 semimonthly</th><th scope="col">12 monthly</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><th scope="row">Under 50</th><td>$25,500</td><td>$490.38</td><td>$980.77</td><td>$944.44</td><td>$1,062.50</td><td>$2,125.00</td></tr>
+                        <tr><th scope="row">50–59 or 64+</th><td>$34,000</td><td>$653.85</td><td>$1,307.69</td><td>$1,259.26</td><td>$1,416.67</td><td>$2,833.33</td></tr>
+                        <tr><th scope="row">60–63</th><td>$37,250</td><td>$716.35</td><td>$1,432.69</td><td>$1,379.63</td><td>$1,552.08</td><td>$3,104.17</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p>These estimates assume the full annual limit can be spread evenly across all listed checks. Your plan may have its own payroll timing, compensation limits and enrollment deadlines. Ask whether it offers a year-end match true-up before front-loading deferrals, because matching can be calculated each pay period.</p>
             <p>For 2027, the monthly presets divide the annual employee deferral amount by 12. They are not per-paycheck instructions. If payroll is weekly, biweekly or semimonthly, divide by the actual number of deductions you expect during 2027. A biweekly calendar year can have 26 or 27 paydays. Check whether the plan has a match true-up before front-loading contributions, because some plans calculate matching contributions each pay period.</p>
             <p>See the <Link href="/blog/401k-contribution-limits-2027">2027 401(k) limit and paycheck guide</Link> for additional plan details. The 2027 federal Saver’s Match is a separate account incentive with eligibility rules; it is not the same as an employer match. Review the <Link href="/blog/savers-match-2027-retirement-match">Saver’s Match eligibility guide</Link> before including a possible match in a household projection.</p>
 
