@@ -14,19 +14,19 @@ export const dynamic = 'force-static';
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-    title: 'Retirement Calculator: Savings, Growth & Inflation',
-    description: 'Project your retirement savings in today’s dollars. Adjust your age, monthly contributions, returns and inflation. Includes 2027 401(k) presets.',
+    title: 'Retirement Calculator 2027: Savings, Growth & Inflation',
+    description: 'Project retirement savings in today’s dollars, test inflation and returns, and see 2027 401(k) contribution amounts by age and paycheck frequency.',
     alternates: { canonical: 'https://usfinnexus.com/calculators/retirement' },
     openGraph: {
         type: 'website',
-        title: 'Retirement Calculator: Savings, Growth & Inflation',
+        title: 'Retirement Calculator 2027: Savings, Growth & Inflation',
         description: 'How much do you need to retire? See if your savings are on track with free compound growth projections.',
         url: 'https://usfinnexus.com/calculators/retirement',
         images: [{ url: 'https://usfinnexus.com/icon-512.png', width: 512, height: 512, alt: 'Retirement Calculator — USFinNexus' }],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Retirement Calculator: Savings, Growth & Inflation',
+        title: 'Retirement Calculator 2027: Savings, Growth & Inflation',
         description: 'Are your retirement savings on track? See how much you need and when you can retire.',
         images: ['https://usfinnexus.com/icon-512.png'],
     },
@@ -54,7 +54,7 @@ export default function RetirementPage() {
                 name="Free Retirement Calculator"
                 description="Calculate how much you need to retire and see if your savings are on track with projected nest egg growth."
                 url="https://usfinnexus.com/calculators/retirement"
-                dateModified="2026-12-13"
+                dateModified="2026-12-26"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/#tools' }, { name: 'Retirement Planner', item: '/calculators/retirement' }]} />
             <RetirementClient />

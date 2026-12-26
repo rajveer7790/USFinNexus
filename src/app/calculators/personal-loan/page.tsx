@@ -75,7 +75,7 @@ export default function PersonalLoanPage() {
                 name="Personal Loan Calculator"
                 description="Calculate your monthly personal loan payment, total interest, origination fee and estimated APR."
                 url="https://usfinnexus.com/calculators/personal-loan"
-                dateModified="2026-12-19"
+                dateModified="2026-12-26"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/calculators' }, { name: 'Personal Loan Calculator', item: '/calculators/personal-loan' }]} />
             <PersonalLoanClient />

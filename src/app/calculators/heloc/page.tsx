@@ -44,7 +44,7 @@ const HELOC_FAQS = [
     },
     {
         question: 'What is the prime rate for HELOCs now?',
-        answer: 'Most variable HELOCs are priced at the prime rate plus or minus a lender margin. The prime rate rose to 7.25% effective December 9, 2026, after the Federal Reserve raised its target range to 4.00%–4.25%. A HELOC priced at prime plus 1 would then carry about 8.25% until the next change.',
+        answer: 'Most variable HELOCs are priced at the prime rate plus or minus a lender margin. The prime rate rose from 7.00% to 7.25% effective December 10, 2026, after the Federal Reserve’s December 9 decision took effect. A HELOC priced at prime plus 1 percentage point would then have an 8.25% index-plus-margin rate before any contract-specific caps or other adjustments. See the Federal Reserve’s <a href="https://www.federalreserve.gov/datadownload/Preview.aspx?pi=400&amp;preview=H15%2FH15%2FRIFSPBLP_N.D&amp;rel=H15">H.15 bank prime-rate series</a> and check the index, margin, reset frequency and caps in your HELOC agreement.',
     },
     {
         question: 'What is the payment on a $100,000 home equity loan?',
@@ -83,7 +83,7 @@ export default function HELOCPage() {
                 name="HELOC & Home Equity Loan Calculator"
                 description="Calculate HELOC and home equity loan payments, available equity, and total interest across draw and repayment periods."
                 url="https://usfinnexus.com/calculators/heloc"
-                dateModified="2026-12-16"
+                dateModified="2026-12-26"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/calculators' }, { name: 'HELOC & Home Equity Loan Calculator', item: '/calculators/heloc' }]} />
             <HELOCClient />

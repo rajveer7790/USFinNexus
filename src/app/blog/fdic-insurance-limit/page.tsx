@@ -11,7 +11,7 @@ const description = 'The FDIC limit is $250,000 per depositor, per bank, per own
 const image = '/images/fdic-deposit-insurance-2026.webp';
 const alt = 'Family reviewing savings and checking accounts protected by FDIC insurance';
 const published = '2026-09-10';
-const modified = '2026-12-18';
+const modified = '2026-12-26';
 
 const glance = 'https://www.fdic.gov/resources/deposit-insurance/brochures/deposits-at-a-glance';
 const products = 'https://www.fdic.gov/resources/deposit-insurance/financial-products-insured';
@@ -26,7 +26,7 @@ export const metadata: Metadata = completeEditorialMetadata({
 
 const faqs: [string, string][] = [
     ['Is the FDIC limit $250,000 per account or per person?', 'Neither exactly. It is $250,000 per depositor, per FDIC-insured bank, per ownership category. Two savings accounts and a CD in your name alone at the same bank are added together and share one $250,000 limit, while a joint account or an IRA at that bank is a separate category with its own limit.'],
-    ['Is the FDIC insurance limit changing in 2027?', 'Not as of December 17, 2026. The FDIC’s coverage pages still list $250,000 as the standard maximum. Lawmakers introduced bills in March 2026, including one that would raise coverage for noninterest-bearing business transaction accounts at certain banks to $5 million, but a bill changes nothing until it becomes law.'],
+    ['Is the FDIC insurance limit changing in 2027?', 'As of December 26, 2026, the FDIC’s published standard maximum remains $250,000 per depositor, per insured bank, per ownership category. A bill or proposal does not change insured coverage unless it becomes law and takes effect. Check the FDIC’s current Deposit Insurance at a Glance guide before moving deposits.'],
     ['Are joint accounts insured up to $500,000?', 'A joint account with two co-owners is generally insured up to $500,000, because each co-owner’s share of all joint accounts at the same bank is insured up to $250,000. Each owner must have equal withdrawal rights and the bank’s records must show both owners.'],
     ['How much FDIC coverage can a married couple get at one bank?', 'Using common categories, $1.5 million: $250,000 for each spouse’s single accounts, $500,000 for a joint account and $250,000 for each spouse’s IRA deposits. Adding a trust account owned by both spouses with two children as beneficiaries adds up to $1 million more.'],
     ['Can I be FDIC insured with $1,000,000?', 'Yes, even at one bank, if the money sits in different ownership categories. One person could have $250,000 in single accounts, a $250,000 share of a joint account with a spouse, $250,000 in IRA deposits and $250,000 in a trust account naming one beneficiary. Or keep $250,000 at each of four separately chartered FDIC-insured banks.'],
@@ -120,6 +120,7 @@ export default function Page() {
             <p>Source: <a href={glance}>FDIC Deposit Insurance at a Glance</a> and <a href={products}>Financial Products That Are Insured by the FDIC</a>. For each trust owner, count distinct eligible beneficiaries across that owner’s trust deposits at the bank. The limit is $250,000 per eligible beneficiary, up to $1,250,000 for that owner. Multiplying by the number of owners is only a shortcut when each owner has the same eligible beneficiary count; pooled deposits can still overstate coverage when owners have unequal balances. The rule took effect April 1, 2024.</p>
 
             <h2 id="calculator">FDIC coverage calculator</h2>
+            <p>The estimator withholds an insured-total result until you confirm that the simplified joint-account and trust-account assumptions fit. It cannot safely aggregate unlike co-owner groups or trust arrangements from a single combined balance. If your ownership, trust beneficiaries or account records are mixed or uncertain, leave the estimate unconfirmed and use the FDIC’s <a href="https://edie.fdic.gov/">Electronic Deposit Insurance Estimator (EDIE)</a> or ask the bank to identify the charter and ownership records it reports.</p>
             <p>Enter your balances at one bank to see how much is insured and how much sits above the limit. Run it again for each bank you use.</p>
             <FdicCoverageCalculator />
             <h3>Why three co-owners do not always mean $750,000 is insured</h3>

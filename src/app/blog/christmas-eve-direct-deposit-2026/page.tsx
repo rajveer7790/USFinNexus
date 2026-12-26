@@ -5,8 +5,8 @@ import { completeEditorialMetadata } from '@/lib/editorial-metadata';
 
 const path = '/blog/christmas-eve-direct-deposit-2026';
 const url = 'https://usfinnexus.com' + path;
-const title = 'Will I Get Paid on Christmas Eve 2026? Direct Deposit Dates';
-const description = 'Yes. A Dec. 24, 2026 payday is a normal deposit day. See when you get paid if payday is Dec. 23, 24, 25, 28 or Jan. 1, and what to do if pay is missing.';
+const title = 'Christmas Eve Direct Deposit 2026: Holiday Pay Dates Explained';
+const description = 'Review the December 24, 2026 direct-deposit schedule, Christmas and New Year payroll shifts, and what to check if a payment missed settlement. These dates are now historical.';
 const image = '/images/christmas-eve-direct-deposit-2026.webp';
 const alt = 'Hands checking a banking app beside a circled desk calendar and pay stub on a winter morning';
 const date = '2026-12-19';
@@ -23,7 +23,7 @@ export const metadata: Metadata = completeEditorialMetadata({
   authors: [{ name: 'USFinNexus Editorial Team', url: 'https://usfinnexus.com/about' }],
   alternates: { canonical: url },
   openGraph: {
-    type: 'article', title, description, url, publishedTime: date, modifiedTime: '2026-12-23',
+    type: 'article', title, description, url, publishedTime: date, modifiedTime: '2026-12-26',
     images: [{ url: 'https://usfinnexus.com' + image, width: 1200, height: 630, alt }],
   },
   twitter: { card: 'summary_large_image', title, description, images: [{ url: 'https://usfinnexus.com' + image, alt }] },
@@ -41,11 +41,12 @@ const faqs: [string, string][] = [
 
 export default function Page() {
   return (
-    <ReviewedGuide title={title} description={description} path={path} published="2026-12-19" modified="2026-12-23"
+    <ReviewedGuide title={title} description={description} path={path} published="2026-12-19" modified="2026-12-26"
       image={image} alt={alt} faqs={faqs}
-      answer={<><strong>Yes. If your payday is Thursday, December 24, 2026, you should get paid that day.</strong> Christmas Eve is a normal direct deposit day for banks. If your payday is Friday, December 25, most employers pay on Thursday, December 24, because deposits do not settle on Christmas Day. A payment that misses Thursday can arrive Monday, December 28.</>}
+      answer={<><strong>This is a historical schedule. Thursday, December 24, 2026 was a regular Federal Reserve payment-services day, while Christmas Day, December 25, was a holiday.</strong> Employers and banks still set payroll submission and availability timing, so a scheduled pay date did not guarantee that every worker saw funds at the same hour. The dates below are now past and are not a forecast for the next holiday season.</>}
     >
-      <h2>When will I get paid Christmas week?</h2>
+      <div className="not-prose my-4 rounded-xl border border-slate-300 bg-slate-50 p-4 text-sm text-slate-800"><strong>Archive note, updated December 26, 2026.</strong> Christmas Eve, Christmas Day and New Year’s Day 2026–27 have passed. This page preserves the published settlement schedule and payroll guidance for that period.</div>
+      <h2>When were Christmas-week 2026 paydays scheduled?</h2>
       <p>Find your normal payday in the first column. Your employer&apos;s payroll notice always wins if it shows a different date.</p>
       <div className="overflow-x-auto"><table className="min-w-[400px] text-sm [&_caption]:text-left [&_td]:![overflow-wrap:normal] [&_td]:![word-break:normal] [&_th]:![overflow-wrap:normal] [&_th]:![word-break:normal]"><caption>Christmas and New Year direct deposit dates, 2026 to 2027</caption><thead><tr><th scope="col">Your normal payday</th><th scope="col">Expect the deposit</th><th scope="col">Why</th></tr></thead><tbody>
 <tr><th scope="row">Wednesday, Dec. 23</th><td>Wednesday, Dec. 23</td><td>Regular settlement day. The holiday does not move it earlier.</td></tr>

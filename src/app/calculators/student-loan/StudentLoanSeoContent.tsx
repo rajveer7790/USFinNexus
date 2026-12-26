@@ -22,6 +22,10 @@ export default function StudentLoanSeoContent() {
                     </table>
                 </div>
                 <p>Source: <a href="https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-06-04/interest-rates-federal-direct-loans-first-disbursed-between-july-1-2026-and-june-30-2027">Federal Student Aid’s 2026–27 rate announcement</a>. The rates do not determine whether you qualify for each loan type or repayment plan.</p>
+                <h3>What those 2026–27 rates mean for a $10,000 balance</h3>
+                <p>The table below isolates the effect of each new-loan rate on the same $10,000 balance over 120 equal monthly payments. It assumes a standard fully amortizing fixed-rate loan, monthly rate conversion, no fees and no missed payments. Federal income-driven and other eligible repayment plans do not necessarily use this payment formula.</p>
+                <div className="overflow-x-auto"><table><caption>Illustrative $10,000 federal loan payment at 2026–27 rates over 10 years</caption><thead><tr><th scope="col">Loan category and rate</th><th scope="col">Estimated monthly payment</th><th scope="col">Estimated interest over 120 payments</th></tr></thead><tbody><tr><th scope="row">Undergraduate, 6.52%</th><td>$113.65</td><td>$3,637.97</td></tr><tr><th scope="row">Graduate or professional, 8.07%</th><td>$121.70</td><td>$4,603.73</td></tr><tr><th scope="row">Direct PLUS, 9.07%</th><td>$127.05</td><td>$5,246.59</td></tr></tbody></table></div>
+                <p>These are examples for loans first disbursed in the July 1, 2026–June 30, 2027 period. For an existing loan, use the rate on your loan record or statement. The <a href="https://studentaid.gov/repayment-calculator">Federal Student Aid Repayment Calculator</a> is the better place to compare federal plan eligibility, income-driven payment estimates and forgiveness-related options.</p>
                 <h3>Before you send extra money</h3>
                 <ul>
                 <li>Check how the servicer allocates payments. Accrued interest generally gets paid before principal; an advanced due date does not tell you where all the payment went.</li>
