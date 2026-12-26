@@ -19,7 +19,7 @@ export const metadata: Metadata = {
         description: 'Check the 2026 RMD deadlines for IRAs and workplace plans, calculate the withdrawal, and learn what to do if you took less than required.',
         url: URL,
         publishedTime: '2026-08-10',
-        modifiedTime: "2026-12-13",
+        modifiedTime: "2026-12-26",
         images: [{ url: IMAGE, width: 1200, height: 630, alt: 'Retired American couple reviewing their 2026 required minimum distribution calculation' }],
     },
     twitter: {
@@ -42,13 +42,13 @@ const faqs = [
 export default function RequiredMinimumDistributions2026Page() {
     return (
         <main id="main-content" className="mx-auto max-w-5xl px-4 py-8 sm:px-6">
-            <ArticleSchema title="Required Minimum Distributions 2026: Ages, Deadlines and Rules" description="Check the 2026 RMD deadlines for IRAs and workplace plans, calculate the withdrawal, and learn what to do if you took less than required." url={URL} datePublished="2026-08-10" dateModified="2026-12-13" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['required minimum distributions 2026', 'RMD rules 2026', '2026 RMD calculation', 'RMD age 73', 'IRA RMD deadline 2026', 'RMD penalty']} />
+            <ArticleSchema title="Required Minimum Distributions 2026: Ages, Deadlines and Rules" description="Check the 2026 RMD deadlines for IRAs and workplace plans, calculate the withdrawal, and learn what to do if you took less than required." url={URL} datePublished="2026-08-10" dateModified="2026-12-26" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['required minimum distributions 2026', 'RMD rules 2026', '2026 RMD calculation', 'RMD age 73', 'IRA RMD deadline 2026', 'RMD penalty']} />
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((faq) => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) }) }} />
 
             <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: 'Required Minimum Distributions 2026', item: '/blog/required-minimum-distributions-2026' }]} />
             <article>
                 <header className="mx-auto mb-8 max-w-4xl">
-                    <p className="text-sm font-black uppercase tracking-[0.2em] text-blue-700">Retirement • Updated December 13, 2026</p>
+                    <p className="text-sm font-black uppercase tracking-[0.2em] text-blue-700">Retirement • Updated December 26, 2026</p>
                     <h1 className="mt-3 text-4xl font-black tracking-tight text-slate-950 sm:text-5xl">Required Minimum Distributions 2026: Ages, Deadlines and Rules</h1>
                     <p className="mt-5 text-xl leading-relaxed text-slate-600">Know which accounts require a withdrawal, how to calculate it and why delaying a first RMD can create a two-distribution tax year.</p>
                 </header>
@@ -93,9 +93,29 @@ export default function RequiredMinimumDistributions2026Page() {
                     <p>Custodians often provide an estimated IRA RMD, but the taxpayer remains responsible for the total. A custodian may not know about a spouse-beneficiary change, an outstanding rollover or other accounts.</p>
 
                     <h2>Can multiple account RMDs be combined?</h2>
-                    <p>Calculate each traditional, SEP and SIMPLE IRA RMD separately. An owner can generally total those IRA amounts and withdraw the combined total from one or more of the IRAs. A similar aggregation rule may be available among multiple 403(b) contracts.</p>
-                    <p>RMDs from 401(k) and other employer plans generally must be satisfied separately from each plan. An IRA withdrawal does not normally satisfy a 401(k) RMD, and a distribution from the wrong account can leave a shortfall even when total cash withdrawn seems sufficient.</p>
-                    <p>Inherited IRAs should not be casually aggregated with owned IRAs. Aggregation among inherited accounts depends on whether they came from the same decedent and have compatible beneficiary treatment.</p>
+                    <p><strong>Yes, within the account groups the IRS permits.</strong> Calculate the 2026 RMD for each owned traditional, SEP or SIMPLE IRA separately, then take the combined IRA total from one or more of those owned IRAs. Calculate each 403(b) contract separately, then use one or more 403(b) contracts for that group. Each 401(k), 457(b) and other qualified employer plan generally must satisfy its own RMD from that plan. An IRA withdrawal cannot satisfy a 401(k) RMD, even when the cash totals match. See <a href="https://www.irs.gov/retirement-plans/retirement-plan-and-ira-required-minimum-distributions-faqs" target="_blank" rel="noopener noreferrer">IRS RMD FAQ Q5</a> for the account-group rule.</p>
+                    <div className="not-prose my-6 overflow-x-auto rounded-2xl border border-slate-200">
+                        <table className="w-full text-left text-sm">
+                            <caption className="sr-only">Examples of permitted and prohibited RMD aggregation using a 26.5 life-expectancy factor</caption>
+                            <thead className="bg-slate-950 text-white"><tr><th scope="col" className="p-4">Account group and calculation</th><th scope="col" className="p-4">Each account RMD</th><th scope="col" className="p-4">Required action</th></tr></thead>
+                            <tbody className="divide-y divide-slate-200">
+                                <tr><th scope="row" className="p-4 align-top font-semibold">Two owned traditional IRAs<br /><span className="font-normal">$180,200 ÷ 26.5 and $119,250 ÷ 26.5</span></th><td className="p-4 align-top">$6,800<br />$4,500<br /><strong>Total $11,300</strong></td><td className="p-4 align-top">The owner may withdraw $11,300 from either IRA or split it between both.</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-semibold">Two 401(k) plans<br /><span className="font-normal">$238,500 ÷ 26.5 and $159,000 ÷ 26.5</span></th><td className="p-4 align-top">$9,000<br />$6,000<br /><strong>Total $15,000</strong></td><td className="p-4 align-top">Take $9,000 from the first plan and $6,000 from the second plan. One plan cannot cover both.</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-semibold">Two 403(b) contracts<br /><span className="font-normal">$90,100 ÷ 26.5 and $58,300 ÷ 26.5</span></th><td className="p-4 align-top">$3,400<br />$2,200<br /><strong>Total $5,600</strong></td><td className="p-4 align-top">The contract owner may take $5,600 from either 403(b) contract or split it between both.</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p>These illustrations model owners satisfying a 2026 RMD by December 31 and use balances chosen to produce exact whole-dollar RMDs. Your applicable denominator can differ, and a custodian or plan administrator may use whole-dollar processing. Recalculate each account from its applicable December 31, 2025 balance before combining amounts. A first RMD may have an April 1, 2027 deferral, but that does not change the account-group rule. A second 401(k) remains separate even if its RMD equals an amount already withdrawn from the first plan.</p>
+                    <p>For example, withdrawing the full $15,000 combined 401(k) total from plan A and nothing from plan B leaves plan B&apos;s $6,000 RMD unsatisfied, even though total cash withdrawn equals both plans&apos; combined calculation.</p>
+                    <h3>Reconcile the payment before a December 31 deadline</h3>
+                    <ol>
+                        <li>List each account, its separately calculated RMD and the group total. Keep owned traditional IRAs, 403(b) contracts and each 401(k) in separate subtotals.</li>
+                        <li>Compare the <strong>gross distribution</strong> shown on the custodian confirmation with the required amount. A completed, eligible distribution from the applicable account group generally counts at its gross amount before federal or state withholding. A pending request, transfer or distribution from the wrong account does not satisfy that group&apos;s RMD.</li>
+                        <li>Do not use the bank deposit as the RMD amount. For example, an $11,300 eligible gross IRA distribution with 20% federal withholding deposits $9,040, while the full $11,300 generally counts toward the IRA RMD.</li>
+                        <li>Submit requests early enough for the custodian&apos;s year-end cutoff, and confirm the distribution is processed by December 31, 2026. A request or check dated December 31 can require different treatment if the custodian does not complete processing until January.</li>
+                        <li>Save the confirmation, gross amount, withholding and completion date. For a rough view of how a taxable gross distribution could affect federal income tax, use the <Link href="/calculators/income-tax">federal income tax calculator</Link> alongside your other income and deductions.</li>
+                    </ol>
+                    <p>Inherited IRAs should not be casually aggregated with owned IRAs. Inherited accounts can generally be combined only when the IRS rules allow it, such as compatible inherited IRAs from the same decedent. Confirm the beneficiary classification and distribution schedule before using one inherited account to satisfy another.</p>
 
                     <h2>The still-working exception</h2>
                     <p>An employer plan may allow a participant who is still employed by that plan&apos;s sponsor to delay RMDs until retirement. The exception does not generally apply to a more-than-5% owner, and it does not delay RMDs from the worker&apos;s traditional IRAs or plans maintained by former employers.</p>
@@ -151,7 +171,7 @@ export default function RequiredMinimumDistributions2026Page() {
                     <h2>Frequently asked questions</h2>
                     {faqs.map((faq) => <section key={faq.question}><h3>{faq.question}</h3><p>{faq.answer}</p></section>)}
                 </div>
-                <div className="mx-auto mt-12 max-w-3xl"><AuthorBio updatedDate="December 13, 2026" /></div>
+                <div className="mx-auto mt-12 max-w-3xl"><AuthorBio updatedDate="December 26, 2026" /></div>
             <ContextualInternalLinks currentSlug="required-minimum-distributions-2026" showBlogs showCalculators />
             </article>
         </main>
