@@ -77,33 +77,13 @@ export default function RetirementSeoContent() {
                     </tbody>
                 </table>
             </div>
-            <p>These estimates assume the full annual limit can be spread evenly across all listed checks. Your plan may have its own payroll timing, compensation limits and enrollment deadlines. Ask whether it offers a year-end match true-up before front-loading deferrals, because matching can be calculated each pay period.</p>
-            <p>For 2027, the monthly presets divide the annual employee deferral amount by 12. They are not per-paycheck instructions. If payroll is weekly, biweekly or semimonthly, divide by the actual number of deductions you expect during 2027. A biweekly calendar year can have 26 or 27 paydays. Check whether the plan has a match true-up before front-loading contributions, because some plans calculate matching contributions each pay period.</p>
+            <p>These estimates assume the full annual limit can be spread evenly across the listed checks. Your plan may have different timing, compensation limits and enrollment deadlines, so confirm details with payroll. The calculator presets divide by 12 and are monthly amounts, not per-paycheck instructions. Ask whether your plan has a year-end match true-up before front-loading contributions.</p>
             <p>See the <Link href="/blog/401k-contribution-limits-2027">2027 401(k) limit and paycheck guide</Link> for additional plan details. The 2027 federal Saver’s Match is a separate account incentive with eligibility rules; it is not the same as an employer match. Review the <Link href="/blog/savers-match-2027-retirement-match">Saver’s Match eligibility guide</Link> before including a possible match in a household projection.</p>
 
             <h2>Why a single projection can mislead</h2>
             <p>Investment returns do not arrive as a smooth annual percentage. A constant-return projection can make a path look more certain than it is, especially near retirement when a market decline and withdrawals can occur together. Run a range of assumptions and treat the lowest case as a stress test, not a forecast. Do not use a high-return case to justify a savings decision you cannot afford to revisit.</p>
             <p>Inflation also affects the result’s meaning. A nominal balance is stated in future dollars; a real balance is stated in today’s purchasing power. This calculator shows real-dollar balances, so a projected $500,000 is intended to represent roughly the purchasing power of $500,000 today under your inflation assumption. It does not mean the account’s future statement will display that same nominal amount.</p>
             <p>Finally, retirement-account access and taxes vary by account type and circumstances. An estimated balance is not identical to spendable income. For a personalized Social Security estimate, use the <a href="https://www.ssa.gov/benefits/calculators/">Social Security Administration’s benefit calculators</a>. For the employee deferral limits, use the IRS primary-source announcement above. Explore the <Link href="/calculators/fire-planner">FIRE planner</Link> if your target retirement age is earlier and you want to test a different savings timeline.</p>
-
-            <h2>Illustrative savings scenarios</h2>
-            <p>The table below isolates how a return assumption changes one accumulation example. It assumes $10,000 already saved plus $500 deposited at the end of each month for 20 years. Contributions total $130,000. The rates are nominal annual assumptions compounded monthly; inflation, taxes and fees are excluded. These are calculations, not expected returns or investment advice.</p>
-            <div className="overflow-x-auto">
-                <table>
-                    <caption>Example ending balance from a $10,000 start and $500 monthly deposits for 20 years</caption>
-                    <thead>
-                        <tr><th scope="col">Nominal annual return assumption</th><th scope="col">Total deposits, including starting savings</th><th scope="col">Illustrative ending balance</th></tr>
-                    </thead>
-                    <tbody>
-                        <tr><th scope="row">0%</th><td>$130,000</td><td>$130,000</td></tr>
-                        <tr><th scope="row">3%</th><td>$130,000</td><td>$182,359</td></tr>
-                        <tr><th scope="row">5%</th><td>$130,000</td><td>$232,643</td></tr>
-                        <tr><th scope="row">7%</th><td>$130,000</td><td>$300,851</td></tr>
-                        <tr><th scope="row">9%</th><td>$130,000</td><td>$394,035</td></tr>
-                    </tbody>
-                </table>
-            </div>
-            <p>The ending values use monthly compounding and end-of-month contributions. The calculator above converts its annual return and inflation inputs into a real-dollar projection, so its output will differ when you enter inflation or different ages and contributions. Investment returns vary and cannot be guaranteed.</p>
 
             <p>For related planning, compare <Link href="/blog/4-percent-rule-safe-withdrawal-rate">withdrawal-rate assumptions</Link>, review the <Link href="/blog/401k-contribution-limits-2027">2027 contribution guide</Link> and use the <Link href="/calculators/investment">investment growth calculator</Link> for a separate accumulation scenario.</p>
             <p><strong>Educational note:</strong> This tool and its examples are estimates for learning and planning. They do not account for every tax, investment, healthcare or account-access rule and are not individualized financial, investment, tax or legal advice.</p>
