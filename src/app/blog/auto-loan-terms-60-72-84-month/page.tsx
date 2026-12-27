@@ -28,7 +28,7 @@ export default function BlogPost() {
             description="Compare payments, interest and payoff trade-offs on 60-, 72- and 84-month auto loans with a worked $35,000 example."
             url="https://usfinnexus.com/blog/auto-loan-terms-60-72-84-month"
             datePublished="2026-05-26"
-            dateModified="2026-12-15"
+            dateModified="2026-12-27"
             authorName="USFinNexus Editorial Team"
             keywords={['Auto Loan', 'Car Buying', 'Interest Rates', '2026']}
         />
@@ -72,6 +72,7 @@ export default function BlogPost() {
                 <p>Interest and balance are calculated before rounding the displayed payments. Full-term interest is not the cost of owning the car; insurance, maintenance and other expenses are separate.</p>
                 <h2>What if you trade in after four years?</h2>
                 <p>Assume you get a $14,000 trade-in offer right after payment 48. Against the estimated balances, you would have <strong>$5,916.22 in equity</strong> with 60 months and <strong>$552.01 in equity</strong> with 72 months. With 84 months, you would still owe <strong>$3,258.27 more than the car is worth</strong>. That gap is negative equity. It does not disappear on trade-in: you may need to pay it or, if approved, finance it again.</p>
+                <p className="rounded-xl border border-slate-200 bg-slate-50 p-4 text-slate-900"><strong>Classroom or family activity:</strong> Use the <Link href="/classroom/auto-loan-term-worksheet">free printable auto loan term worksheet</Link> to work through the 60- and 84-month examples, including the four-year trade-in. It is designed for grades 9–12, takes about 12–15 minutes and includes a separate teacher answer key.</p>
                 <p>Vehicle value depends on mileage, condition and the market. Use an actual trade-in offer and a written payoff quote before deciding. The payoff can differ from the balance shown here because of accrued interest or other charges. See the <Link href="/blog/negative-equity-upside-down-car-loan">negative equity guide</Link> for ways to handle the gap.</p>
                 <h2>How to compare real offers</h2>
                 <ol>
