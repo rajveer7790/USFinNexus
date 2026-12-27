@@ -14,7 +14,8 @@ const irs2027 = 'https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustm
 const i709 = 'https://www.irs.gov/instructions/i709';
 const irs529 = 'https://www.irs.gov/newsroom/529-plans-questions-and-answers';
 const p970 = 'https://www.irs.gov/publications/p970';
-const statute = 'https://uscode.house.gov/us/usc/119-118/t26/s529/';
+const statute = 'https://uscode.house.gov/us/usc/t26/s529/';
+const proposedEstateRule = 'https://www.irs.gov/pub/irs-regs/10617797.pdf#page=59';
 const investor = 'https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/introduction-529-plans-investor-bulletin';
 const trumpProc = 'https://www.irs.gov/pub/irs-drop/rp-26-25.pdf';
 
@@ -31,7 +32,7 @@ export const metadata: Metadata = completeEditorialMetadata({
 });
 
 const faqs: [string, string][] = [
-  ['What is the 529 gift tax limit for 2026?', 'For 2026 the federal annual gift tax exclusion is $19,000 per recipient. A donor can give that amount to each beneficiary without filing Form 709 if the gifts are present interests. With the five-year election, one 529 contribution of up to $95,000 per beneficiary can be treated as five yearly gifts.'],
+  ['What is the 529 gift tax limit for 2026?', 'For 2026 the federal annual gift tax exclusion is $19,000 per recipient. A donor can generally give that amount in total present-interest gifts to each beneficiary without filing Form 709, assuming no other filing requirement. With the five-year election, one 529 contribution of up to $95,000 per beneficiary can be treated as five yearly gifts.'],
   ['Do I have to file Form 709 to superfund a 529 plan?', 'Yes, if you give more than the annual exclusion and want the five-year election. Check the 529 box on Schedule A, attach the beneficiary and election statement, and file by April 15 of the following year. In later years of the election you generally need not file unless you make other reportable gifts.'],
   ['What happens if I die within five years of superfunding a 529?', 'Generally, the part of the contribution allocated to calendar years after your death returns to your gross estate. Earlier years stay excluded. If you contributed $95,000 in 2026 and died in 2028, the 2029 and 2030 portions, $38,000, would be included. Estate tax may still not apply, depending on the estate size.'],
   ['Can married couples superfund a 529 together?', 'Yes. If both spouses are eligible and consent to gift splitting, each is treated as giving half. For 2026 that can support $190,000 per beneficiary, from two $95,000 elections. Each spouse files a separate Form 709, and the IRS instructions say each spouse decides individually whether to make the election.'],
@@ -63,7 +64,7 @@ export default function Page() {
 
     <h2>What is 529 superfunding and the five-year election?</h2>
     <p>A contribution to a 529 plan is a gift to the beneficiary. Gifts above the annual exclusion usually need a gift tax return and can use part of the donor&apos;s lifetime exemption. Section 529 lets a donor elect to treat a contribution above the annual exclusion as if it were made in equal parts over five years. The <a href={i709}>Form 709 instructions</a> say you may elect to treat up to $95,000 of a 2026 contribution for one person as made ratably over five years, and that you must report any 2026 contribution above $95,000 for one person.</p>
-    <p>The election covers the 529 contribution only. It does not erase other gifts you make to the same child in the same years. Those still count against the same $19,000 yearly room.</p>
+    <p>The election covers the 529 contribution only. It does not erase other gifts you make to the same child in the same years. Those count against the annual exclusion for the year of each deemed gift. A $95,000 election from 2026 uses $19,000 in each of five years, leaving $1,000 of additional present-interest gift room in 2027 when the exclusion rises to $20,000, assuming no other gifts.</p>
 
     <h2>How much can you put in under the 2026 and 2027 rules?</h2>
     <p>The table below multiplies each annual exclusion by five. These are federal gift tax thresholds, not 529 account caps. Each plan sets its own maximum balance, and the IRS says in its <a href={irs529}>529 questions and answers</a> that contributions cannot exceed what is needed for the beneficiary&apos;s qualified education expenses.</p>
@@ -88,10 +89,10 @@ export default function Page() {
 
     <h2>Worked example: what a $95,000 contribution looks like</h2>
     <p>Dana contributes $95,000 to a 529 account for her niece in 2026 and elects five-year treatment. The deemed gifts are $95,000 ÷ 5 = $19,000 each in 2026, 2027, 2028, 2029 and 2030. Each deemed gift fits the 2026 exclusion of $19,000, so no gift tax is due and no exemption is used.</p>
-    <p>Now add two complications. First, if Dana also gives the niece $4,000 in 2026, only $19,000 − $4,000 = $15,000 of yearly room remains, so the maximum election falls to $15,000 × 5 = $75,000. Second, if Dana contributes $100,000 instead, only $95,000 can be elected and the extra $5,000 is a taxable gift reported on Form 709 (it would use $5,000 of lifetime exemption, not cost cash). All three results were checked by running the arithmetic in a script on December 27, 2026.</p>
+    <p>If Dana also gives her niece $4,000 in cash in 2026, the election cap is still $95,000. The first deemed gift of $19,000 plus $4,000 cash equals $23,000, leaving a $4,000 taxable gift after the annual exclusion. If Dana instead wants no taxable gift for 2026, she could contribute and elect $75,000, giving a $15,000 deemed gift plus $4,000 cash. In a separate example, if Dana contributes $100,000 with no other gifts and elects $95,000, she reports $5,000 plus the $19,000 deemed gift, totaling $24,000 before the $19,000 exclusion. The $5,000 taxable gift may be covered by remaining lifetime credit; actual gift tax depends on prior gifts and available credit.</p>
 
     <h2>What happens if the donor dies within five years?</h2>
-    <p>The election assumes you live through the five-year period. Under <a href={statute}>section 529(c)(4)(C)</a>, if the donor dies before the end of the period, the part of the contribution allocated to calendar years after the year of death is generally included in the donor&apos;s gross estate. Years already passed stay excluded, and the account&apos;s growth is not pulled back.</p>
+    <p>The election assumes you live through the five-year period. Under <a href={statute}>section 529(c)(4)(C)</a>, if the donor dies before the end of the period, the part of the contribution attributable to periods after death is included in the donor&apos;s gross estate. The <a href={proposedEstateRule}>1998 proposed regulation</a> illustrates this using the contribution allocated to calendar years beginning after death, rather than the entire account balance. Confirm the estate treatment with a tax professional.</p>
     <p>Using the example above: if Dana dies in 2028, the deemed gifts for 2029 and 2030 are $19,000 × 2 = $38,000, which would be included in her estate. Because the 2026 estate exclusion amount is $15,000,000 (and the IRS lists $15,480,000 for 2027 decedents), inclusion often changes reporting rather than creating tax, but larger estates should consider it. A professional can model your case.</p>
 
     <h2>Can married couples split gifts to superfund a 529?</h2>
