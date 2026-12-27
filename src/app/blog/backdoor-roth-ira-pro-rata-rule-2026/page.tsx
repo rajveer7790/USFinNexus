@@ -8,7 +8,7 @@ const url = 'https://usfinnexus.com' + path;
 const title = 'Backdoor Roth IRA and the Pro-Rata Rule (2026)';
 const description = 'See how a backdoor Roth IRA works in 2026, how the pro-rata rule taxes your conversion, and how to avoid a surprise bill with a worked Form 8606 example.';
 const image = '/images/backdoor-roth-ira-pro-rata-rule-2026.webp';
-const alt = 'Retirement planning papers, a calculator and a pen on a desk representing a Roth IRA conversion';
+const alt = 'Two retirement account statements beside a calculator on a dark desk';
 const limitsNews = 'https://irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500';
 const pub590a = 'https://www.irs.gov/publications/p590a';
 const pub590b = 'https://www.irs.gov/publications/p590b';
@@ -29,8 +29,8 @@ export const metadata: Metadata = completeEditorialMetadata({
 
 const faqs: [string, string][] = [
   ['What is the pro-rata rule for a backdoor Roth IRA?', 'When you convert, the IRS treats all your traditional, SEP and SIMPLE IRAs as one pool. The share of that pool that is after-tax basis is the share of any conversion that is tax-free. The rest is taxable income, even if you converted only the money you just contributed.'],
-  ['Can I do a backdoor Roth if I already have a traditional IRA?', 'Yes, but pre-tax IRA money makes most of the conversion taxable under the pro-rata rule. The conversion is still allowed. The question is the tax bill. Check your December 31 balances across every traditional, SEP and SIMPLE IRA before you convert, then run the Form 8606 math.'],
-  ['Does the pro-rata rule use my balance when I convert or on December 31?', 'Form 8606 uses the total value of your traditional IRAs as of December 31 of the conversion year, plus any rollover still outstanding. A balance you moved out earlier in the year does not count. A balance still sitting in an IRA on December 31 does.'],
+  ['Can I do a backdoor Roth if I already have a traditional IRA?', 'Yes. Pre-tax IRA money can make part of the conversion taxable under the pro-rata rule. The conversion is still allowed. The question is the tax bill. Check your December 31 balances across every traditional, SEP and SIMPLE IRA before you convert, then run the Form 8606 math.'],
+  ['Does the pro-rata rule use my balance when I convert or on December 31?', 'Form 8606 starts with the December 31 value of your traditional, SEP and SIMPLE IRAs and any outstanding rollovers. The formula adds Roth conversions and other distributions included under the form instructions for that year.'],
   ['Does a 401(k) count in the pro-rata calculation?', 'No. The Form 8606 calculation covers traditional, SEP and SIMPLE IRAs. Pre-tax money in an employer 401(k) is left out. That is why some savers roll pre-tax IRA money into a 401(k) first. The plan must accept the rollover, because qualified plans are not required to.'],
   ['Do I need Form 8606 for a backdoor Roth IRA?', 'Yes. File Form 8606 for any year you make a nondeductible traditional IRA contribution or convert with basis. It tracks your after-tax basis and computes the taxable part of the conversion. The 2026 instructions list a $50 penalty for failing to file and $100 for overstating nondeductible contributions, absent reasonable cause.'],
   ['What is the 2026 income limit for a backdoor Roth IRA?', 'The Roth IRA contribution phase-out for 2026 is $153,000 to $168,000 for single filers and $242,000 to $252,000 for married couples filing jointly. Those limits apply to direct Roth contributions, which is why higher earners look at the conversion route. Compare your numbers in our income limits guide.'],
@@ -76,7 +76,7 @@ export default function Page() {
     <p>When you have after-tax basis in a traditional IRA, each conversion is partly basis and partly pre-tax money. The split is set by a ratio. The IRS Form 8606 instructions explain that "traditional IRA" generally includes traditional SEP and SIMPLE IRAs, and the <a href={pub590bDraft}>Pub. 590-B worksheet</a> treats all of them as one IRA. The calculation goes like this:</p>
     <ol>
       <li>Add your total basis (after-tax contributions) to date.</li>
-      <li>Add the December 31 value of all traditional, SEP and SIMPLE IRAs, plus any rollover still outstanding, to the amount you converted and any distributions you took in the year.</li>
+      <li>Add the December 31 value of all traditional, SEP and SIMPLE IRAs, plus any rollover still outstanding, to your Roth conversions and other distributions included under Form 8606 line 7. Check the line instructions for exclusions.</li>
       <li>Divide basis by that total. The result is the nontaxable fraction.</li>
       <li>Multiply the fraction by the amount converted or withdrawn. That is the tax-free part. The rest is taxable.</li>
     </ol>
