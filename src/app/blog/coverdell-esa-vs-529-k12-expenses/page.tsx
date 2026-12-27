@@ -13,7 +13,8 @@ const notice = 'https://www.irs.gov/pub/irs-drop/n-27-03.pdf';
 const publication = 'https://www.irs.gov/publications/p970';
 const coverdell = 'https://www.irs.gov/taxtopics/tc310';
 const tuitionProgram = 'https://www.irs.gov/taxtopics/tc313';
-const section529 = 'https://uscode.house.gov/us/usc/119-118/t26/s529/';
+const section529 = 'https://uscode.house.gov/us/usc/t26/s529/';
+const californiaRules = 'https://www.ftb.ca.gov/about-ftb/data-reports-plans/summary-of-federal-income-tax-changes/index.html';
 
 export const metadata: Metadata = completeEditorialMetadata({
   title,
@@ -22,7 +23,7 @@ export const metadata: Metadata = completeEditorialMetadata({
   authors: [{ name: 'USFinNexus Editorial Team', url: 'https://usfinnexus.com/about' }],
   openGraph: {
     type: 'article', title, description, url,
-    publishedTime: '2026-12-26', modifiedTime: '2026-12-26',
+    publishedTime: '2026-12-26', modifiedTime: '2026-12-27',
     images: [{ url: 'https://usfinnexus.com' + image, width: 1200, height: 630, alt }],
   },
 });
@@ -44,7 +45,7 @@ const examples = [
 const dollars = (amount: number) => '$' + amount.toLocaleString('en-US');
 
 export default function Page() {
-  return <ReviewedGuide title={title} description={description} path={path} published="2026-12-26" modified="2026-12-26"
+  return <ReviewedGuide title={title} description={description} path={path} published="2026-12-26" modified="2026-12-27"
     image={image} alt={alt} faqs={faqs}
     answer={<>Start with the school bill after aid, then match each charge to the account that can cover it. Tuition can qualify for either a Coverdell ESA or a 529. Certain uniforms, transportation and computer expenses can qualify under Coverdell rules. The federal 529 K–12 rules have their own expense list and a $20,000 annual limit per student.</>}>
     <h2>What the December IRS notice means for your next withdrawal</h2>
@@ -99,8 +100,8 @@ export default function Page() {
     </figure>
     <h2>Reconcile the receipts before you take money out</h2>
     <p>Keep a running list for each beneficiary. Record the payment date, the type of expense, the original amount, any refund or aid, and which account covered the remainder. Keep account statements and the distribution date with the same record. Reconcile as you go, especially near year-end, when a payment date can fall in a different tax year from the withdrawal. Use the <Link href="/calculators/budget">household budget calculator</Link> to plan for the share you will pay in cash and when you will need it.</p>
-    <p>If the school later refunds a deposit, update the ledger and verify whether the withdrawal still matches the year's adjusted eligible costs. Pay particular attention to separate 529s for the same beneficiary and to reimbursements that arrive after you've paid the school. Call the plan administrator promptly if you already withdrew money against a refunded bill. Keep the plan's written response with the original invoice.</p>
-    <p>Check state rules separately before taking a 529 withdrawal. State tax treatment and the handling of past state deductions can differ from federal treatment. If the federal withdrawal is larger than adjusted qualified expenses, <a href={publication}>IRS Publication 970</a> explains how to work out the taxable earnings and whether additional tax or an exception applies. Keep a Form 1099-Q from each distributing account. The form alone cannot show which bills you paid.</p>
+    <p>If an eligible school refunds a qualified expense paid with a 529 withdrawal, update your ledger and contact the plan promptly. Under <a href={section529}>section 529(c)(3)(D)</a>, you can generally return the eligible refund to a 529 for the same student within <strong>60 days of receiving the refund</strong>. The amount cannot exceed the refund or the related withdrawal. For example, if $600 of $2,500 in qualified tuition paid from a 529 is refunded, up to $600 may be recontributed under that rule. Keep the school's refund notice and the plan's confirmation; ask how it records the recontribution. This is a federal 529 rule, not a Coverdell rule.</p>
+    <p>Check state rules separately before taking a 529 withdrawal. State tax treatment and the handling of past state deductions can differ from federal treatment. For example, the <a href={californiaRules}>California Franchise Tax Board</a> explains that California does not treat 529 withdrawals for elementary or secondary education as qualified for state tax purposes. If the federal withdrawal is larger than adjusted qualified expenses, <a href={publication}>IRS Publication 970</a> explains how to work out the taxable earnings and whether additional tax or an exception applies. Keep a Form 1099-Q from each distributing account. The form alone cannot show which bills you paid.</p>
     <p>Opening or adding to a Coverdell is a separate decision. <a href={coverdell}>IRS Tax Topic 310</a> explains contributor income requirements and the $2,000 annual contribution limit across all Coverdell accounts for one beneficiary. The <a href={tuitionProgram}>IRS 529 overview</a> explains the separate $20,000 annual federal K–12 limit across the beneficiary's 529 plans. If you expect tuition to use the full 529 amount, budget for any remaining charges and ask the custodian how long a distribution takes before committing to a payment date.</p>
   </ReviewedGuide>;
 }

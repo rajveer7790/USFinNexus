@@ -5,7 +5,7 @@ import { completeEditorialMetadata } from '@/lib/editorial-metadata';
 
 const path = '/blog/christmas-eve-direct-deposit-2026';
 const url = 'https://usfinnexus.com' + path;
-const title = 'Christmas Eve Direct Deposit 2026: Holiday Pay Dates Explained';
+const title = 'Christmas Eve Direct Deposit 2026: Holiday Pay Dates';
 const description = 'Review the December 24, 2026 direct-deposit schedule, Christmas and New Year payroll shifts, and what to check if a payment missed settlement. These dates are now historical.';
 const image = '/images/christmas-eve-direct-deposit-2026.webp';
 const alt = 'Hands checking a banking app beside a circled desk calendar and pay stub on a winter morning';
