@@ -8,9 +8,10 @@ const url = 'https://usfinnexus.com' + path;
 const title = 'Form 1098 Doesn’t Match What I Paid: How to Reconcile';
 const description = 'Your Form 1098 interest is lower than your payments? Learn what Box 1 includes, why escrow, points and a closing differ, and how to file with the right number.';
 const image = '/images/form-1098-mortgage-interest-statement-mismatch-2026.webp';
-const alt = 'Mortgage interest statement, pen and calculator beside a stack of year-end mortgage statements';
+const alt = 'Two mortgage statement worksheets beside a magnifying glass';
 const i1098 = 'https://www.irs.gov/instructions/i1098';
 const pub936 = 'https://www.irs.gov/publications/p936';
+const pub523 = 'https://www.irs.gov/pub/irs-pdf/p523.pdf';
 const tc505 = 'https://www.irs.gov/taxtopics/tc505';
 const schedA = 'https://www.irs.gov/instructions/i1040sca';
 const tc503 = 'https://www.irs.gov/taxtopics/tc503';
@@ -38,10 +39,10 @@ const principal = payments - escrowPart - interest;
 
 const boxes: [string, string, string][] = [
   ['Box 1', 'Mortgage interest received from you during the year', 'Interest only. Not principal, escrow, or points.'],
-  ['Box 2', 'Outstanding principal on January 1', 'Context only. Not a deduction.'],
+  ['Box 2', 'Outstanding mortgage principal', 'Generally the January 1 balance, or the balance at origination or acquisition if it occurred during the year.'],
   ['Box 3', 'Mortgage origination date', 'Helps decide which debt-limit rule applies.'],
-  ['Box 4', 'Refund of overpaid interest', 'May reduce interest you deduct if you deducted it before.'],
-  ['Box 5', 'Mortgage insurance premiums', 'Reported only if the lender receives it. Check current deduction rules.'],
+  ['Box 4', 'Refund or credit of interest overpaid in a prior year', 'Some of the refund may be taxable if the earlier deduction reduced your tax. Check Publication 936.'],
+  ['Box 5', 'Qualified mortgage insurance premiums', 'Check the 2026 Schedule A instructions for whether, and how much, you can deduct.'],
   ['Box 6', 'Points paid on a purchase', 'Points on your home purchase may be deductible in the year paid. Check Publication 936.'],
   ['Box 10', 'Other, such as real estate taxes paid from escrow', 'Lenders may report it here, but verify with your own tax bill.'],
 ];
@@ -49,16 +50,17 @@ const boxes: [string, string, string][] = [
 const faqs: [string, string][] = [
   ['Why is the interest on my Form 1098 lower than what I paid?', 'Your payment is not all interest. It is split among interest, principal, escrow for taxes and insurance, and sometimes fees. Form 1098 Box 1 reports only the interest the lender received during the calendar year. Multiply your monthly payment by twelve and you will overshoot the box.'],
   ['Which number do I use if my Form 1098 is wrong?', 'Use the correct amount, and keep proof. If your own statements show different interest, ask the servicer for a corrected Form 1098 first. If it cannot be fixed before you file, report the correct figure on Schedule A and keep the paperwork that explains the difference.'],
-  ['Where are my points and closing costs on Form 1098?', 'Points paid on a home purchase are reported in Box 6 when the lender receives them. Points can be on the closing document but not on Form 1098, for example when the seller paid them or when a different lender collected them. Compare to your Closing Disclosure.'],
+  ['Where are my points and closing costs on Form 1098?', 'Box 6 reports certain points on a purchase of a principal residence, including qualifying seller-paid points. Compare it with your Closing Disclosure. Check whether each charge is deductible under Publication 936 before claiming it.'],
+  ['Can Box 1 include interest I cannot deduct for 2026?', 'Yes. It can include prepaid interest attributable to January 2027. Subtract that portion when working out the 2026 deduction. Keep the payment and allocation records for your 2027 return.'],
   ['Does Form 1098 include property taxes?', 'Not in Box 1. Some servicers report real estate taxes paid from escrow in Box 10, but your deduction depends on taxes actually assessed and paid, not the escrow deposits. Use the tax bill and your servicer’s annual escrow statement, then check the state and local tax cap.'],
-  ['When should I receive my 2026 Form 1098?', 'Lenders generally must furnish it by January 31, or the next business day when that date falls on a weekend. In 2027, January 31 is a Sunday, so expect it by Monday, February 1, 2027. Many servicers post it earlier in your online account.'],
+  ['When should I receive my 2026 Form 1098?', 'The general deadline for lenders to furnish the form is Monday, February 1, 2027, because January 31 falls on a Sunday. Delivery can take longer if the lender mails it. Check your servicer’s online tax documents for a copy.'],
   ['What if I paid interest on a loan that did not send a Form 1098?', 'A lender must file the form only when it receives $600 or more of interest during the year. Interest below that threshold may still be deductible if you itemize and the loan qualifies, so use your own statements and keep them with your records.'],
 ];
 
 export default function Page() {
   return <ReviewedGuide title={title} description={description} path={path} published="2026-12-28" modified="2026-12-28"
     image={image} alt={alt} faqs={faqs}
-    answer={<>Form 1098 Box 1 reports only the mortgage interest your lender received in the calendar year. It leaves out principal, escrow for taxes and insurance, and usually points, so it rarely equals twelve payments. To reconcile, add up your monthly statements’ interest line, compare it with Box 1, and ask the servicer to correct any gap before you file.</>}>
+    answer={<>Start with the interest lines on your mortgage statements. Box 1 excludes principal and escrow and can include certain prepaid interest. Compare it with your payment history and the dates each interest charge covers. Ask the servicer to explain a gap before deciding whether you need a corrected form.</>}>
     <aside className="my-6 rounded-xl border border-slate-200 bg-slate-50 px-4 py-4 text-slate-900 sm:px-5" aria-label="Key takeaways">
       <p className="!my-0"><strong>Key takeaways</strong></p>
       <ul className="!mb-0">
@@ -77,6 +79,7 @@ export default function Page() {
         <tbody>{boxes.map(([b, w, n]) => <tr key={b}><th scope="row" className="px-3 py-2">{b}</th><td className="px-3 py-2">{w}</td><td className="px-3 py-2">{n}</td></tr>)}</tbody>
       </table>
     </div>
+    <p>For tax year 2026, the IRS says in <a href={pub523}>Publication 523</a> that the itemized deduction for qualified mortgage insurance premiums is back. Check Box 5 and your own records separately from Box 1. Use the 2026 Schedule A instructions to see whether you qualify and how much to claim on line 8d.</p>
     <p>Whatever the form says, the deduction itself follows <a href={pub936}>Publication 936</a> and the <a href={schedA}>Schedule A instructions</a>. The form is evidence, not the rule. See our <Link href="/blog/mortgage-interest-tax-deduction-2026">mortgage interest deduction guide</Link> for who qualifies to itemize it.</p>
     <h2>Why is Box 1 lower than 12 monthly payments?</h2>
     <p>Because your payment is a bundle. A typical payment pays principal and interest, then adds an escrow deposit for property taxes and homeowners insurance. Only the interest piece goes in Box 1. Here is a hypothetical year with a payment of $2,410.55 a month, including $585 of escrow:</p>
@@ -88,13 +91,15 @@ export default function Page() {
     </ul>
     <p>The borrower in this example sees a Box 1 of {usd(interest)}, about half of the payments, and that is correct. The principal is not deductible. Escrow deposits are not deductible either. The <a href={cfpbEscrow}>CFPB’s home-buying guides</a> shows where those deposits go. If you want to check the split yourself, the <Link href="/calculators/amortization">amortization calculator</Link> lists interest month by month, and our <Link href="/blog/mortgage-amortization-schedule-guide">amortization schedule guide</Link> explains how to read it.</p>
     <h2>What if you bought or refinanced in 2026?</h2>
-    <p>A purchase or refinance year is where mismatches multiply. You may receive more than one Form 1098, one from the old servicer and one from the new one. Each reports only the interest it received. Add them up. The first month’s interest on a purchase is often collected at closing as “prepaid interest.” It appears on your <a href={cfpbCd}>Closing Disclosure</a>, and whether the lender includes it in Box 1 depends on how it is booked. If prepaid interest is not on the form, you can generally still deduct it on your return when it is interest paid for the year, with the closing statement as your proof.</p>
+    <p>A purchase or refinance year is where mismatches multiply. You may receive more than one Form 1098, one from the old servicer and one from the new one. Each reports only the interest it received. Check that the amounts cover separate payments before adding them. The <a href={cfpbCd}>Closing Disclosure</a> may list interest paid at closing for a specific period. Compare that line with Box 1 and the payment history to avoid counting it twice. If the closing interest is missing from Box 1, use Publication 936 and the Schedule A instructions to determine what qualifies and how to report it.</p>
     <p>Points deserve a separate check. Points paid on your purchase can be reported in Box 6, but if the seller paid them or the form leaves them out, look at the closing statement and the rules in Publication 936 before deducting. Refinance points are usually spread over the life of the new loan. Our <Link href="/blog/mortgage-payoff-statement-escrow-refund-2026">payoff statement and escrow refund guide</Link> explains the final-month interest on a loan you paid off.</p>
+    <h3>What if Box 1 includes interest for January 2027?</h3>
+    <p>Suppose your 2026 Form 1098 shows $8,400 in Box 1. The servicer confirms that $240 was paid in December for interest that accrued in January 2027. Start with $8,160 for 2026, then apply the usual deduction limits. Keep a record of the $240 for 2027 and check the next form before adding it so you claim it only once. If the $240 instead covered December 2026, the January due date alone would give you no reason to subtract it.</p>
     <h2>How do you reconcile your records, step by step?</h2>
     <ol>
       <li><strong>Gather the December statement.</strong> It normally shows year-to-date interest paid. Compare it with Box 1.</li>
-      <li><strong>Sum the monthly interest lines</strong> if your servicer does not give a total. A spreadsheet works. Include only payments received in 2026, not the January 1, 2027 payment.</li>
-      <li><strong>Check timing.</strong> A payment received December 30 may be posted on January 2. A payment due January 1 and sent early can land in a different year than you expect. See our guide on <Link href="/blog/pay-january-mortgage-payment-in-december-tax-deduction-2026">paying the January mortgage payment in December</Link>.</li>
+      <li><strong>Sum the interest recorded as paid.</strong> If you sent the January 1 installment early, identify the interest it paid and the dates that interest covers. Keep principal and escrow out of the total.</li>
+      <li><strong>Separate the reporting year from the deduction year.</strong> A lender may include December payments of interest that accrues in full by January 15 in the prior year’s Box 1. Under <a href={pub936}>Publication 936</a>, subtract any part attributable to January 2027 when working out your 2026 deduction. See our guide on <Link href="/blog/pay-january-mortgage-payment-in-december-tax-deduction-2026">paying the January mortgage payment in December</Link>.</li>
       <li><strong>Separate points, mortgage insurance and taxes.</strong> Match each to Box 6, Box 5 and your tax bill, not to Box 1.</li>
       <li><strong>Ask for a corrected form if the gap is a servicer error.</strong> Use a written request and keep a copy. If the servicer made a mistake, our <Link href="/blog/mortgage-servicer-error-letter">mortgage servicer error letter guide</Link> shows how to write the notice.</li>
       <li><strong>File with the correct figure.</strong> Keep a short note that explains the difference between the form and your return.</li>
