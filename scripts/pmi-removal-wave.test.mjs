@@ -33,3 +33,23 @@ test('PMI threshold and gap distinguish adjacent cent balances', () => {
   assert.equal(estimatePmiRemoval('400000.01', '320000', 0).threshold, 'below');
   assert.equal(estimatePmiRemoval('400000', '320000.001', 0), null);
 });
+
+import { borrower, lender, premium, requestMonth, automaticMonth, comparison } from '../src/app/blog/lender-paid-pmi-vs-borrower-paid/comparison.ts';
+const nearCent = (actual, expected) => assert.ok(Math.abs(actual - expected) < 0.0051, `${actual} != ${expected}`);
+test('PMI comparison respects amortization thresholds and payment amounts', () => {
+  assert.equal(requestMonth, 124);
+  assert.equal(automaticMonth, 135);
+  assert.ok(borrower.balance(123) > 320000 && borrower.balance(124) <= 320000);
+  assert.ok(borrower.balance(134) > 312000 && borrower.balance(135) <= 312000);
+  nearCent(borrower.payment + premium, 2559.86);
+  nearCent(lender.payment, 2464.67);
+  nearCent(borrower.payment + premium - lender.payment, 95.19);
+});
+test('PMI holding-period comparison includes outstanding principal at payoff', () => {
+  nearCent(comparison(60).difference, 4705.16);
+  nearCent(comparison(180).difference, 7225.58);
+  nearCent(comparison(360).difference, -1283.14);
+  assert.ok(comparison(300).difference > 0 && comparison(301).difference < 0);
+  assert.ok(comparison(263, 124).difference > 0 && comparison(264, 124).difference < 0);
+  nearCent(comparison(360, 124).difference, -3021.14);
+});
