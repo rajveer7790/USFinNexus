@@ -172,6 +172,7 @@ M = P*r/(1-(1+r)^(-n)); at zero interest M=P/n. DTI=monthly debt/gross monthly i
 - https://usfinnexus.com/blog/down-payment-strategies-comparison-2026
 - https://usfinnexus.com/blog/earned-income-tax-credit-2026
 - https://usfinnexus.com/blog/earned-income-tax-credit-2027-income-limits
+- https://usfinnexus.com/blog/earnest-money-deposit-how-much-refundable-2026
 - https://usfinnexus.com/blog/education-tax-credit-ssn-rules-2026
 - https://usfinnexus.com/blog/emergency-fund-how-much-2026
 - https://usfinnexus.com/blog/employer-closed-401k-what-to-do
@@ -205,6 +206,7 @@ M = P*r/(1-(1+r)^(-n)); at zero interest M=P/n. DTI=monthly debt/gross monthly i
 - https://usfinnexus.com/blog/flood-insurance-waiting-period-mortgage-closing
 - https://usfinnexus.com/blog/fomc-october-2026-mortgage-rates
 - https://usfinnexus.com/blog/forbearance-deferment-loan-modification-2026
+- https://usfinnexus.com/blog/form-1098-mortgage-interest-statement-mismatch-2026
 - https://usfinnexus.com/blog/fractional-real-estate-investing-2026
 - https://usfinnexus.com/blog/free-tax-preparation-vita-tce-2027
 - https://usfinnexus.com/blog/front-end-vs-back-end-dti-2026
@@ -295,6 +297,7 @@ M = P*r/(1-(1+r)^(-n)); at zero interest M=P/n. DTI=monthly debt/gross monthly i
 - https://usfinnexus.com/blog/mortgage-interest-tax-deduction-2026
 - https://usfinnexus.com/blog/mortgage-payment-at-676-september-2026
 - https://usfinnexus.com/blog/mortgage-payment-at-718-november-2026
+- https://usfinnexus.com/blog/mortgage-payment-on-400000-home-2026
 - https://usfinnexus.com/blog/mortgage-payoff-statement-escrow-refund-2026
 - https://usfinnexus.com/blog/mortgage-points-buydown-calculator
 - https://usfinnexus.com/blog/mortgage-preapproval-prequalification
@@ -322,6 +325,7 @@ M = P*r/(1-(1+r)^(-n)); at zero interest M=P/n. DTI=monthly debt/gross monthly i
 - https://usfinnexus.com/blog/october-2026-pce-inflation-household-budget
 - https://usfinnexus.com/blog/online-order-not-shipped-refund
 - https://usfinnexus.com/blog/opportunity-zones-real-estate-investing
+- https://usfinnexus.com/blog/pay-january-mortgage-payment-in-december-tax-deduction-2026
 - https://usfinnexus.com/blog/pay-mortgage-with-credit-card
 - https://usfinnexus.com/blog/pay-off-car-loan-early-vs-invest
 - https://usfinnexus.com/blog/pay-off-mortgage-early-strategy

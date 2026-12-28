@@ -13,23 +13,25 @@ const faqs = [
   { question: 'Should I wait for a pending credit card refund before paying?', answer: 'If the due date is near, make at least the minimum payment your issuer confirms is due unless it confirms you owe nothing for that cycle. A merchant email or a pending credit is not enough to assume the payment requirement changed.' },
   { question: 'Does a posted refund count as my minimum payment?', answer: 'Check your issuer’s minimum payment remaining. A merchant credit can lower the balance while the minimum payment remains due. Ask your issuer to confirm the exact payment required for your account.' },
   { question: 'Will a refund automatically change autopay?', answer: 'It depends on the issuer, your autopay setting and the timing. Check the actual scheduled debit and ask your issuer whether a manual payment or posted credit will change it before the cutoff.' },
+  { question: 'How long does a credit card refund take to show up?', answer: 'It varies. After a merchant accepts a return, Regulation Z generally gives it seven business days to send the credit and the card issuer three business days after receiving it to post the credit. Shipping time for the return is separate, so a refund can take two weeks or longer to appear. Check the order record, then your statement.' },
+  { question: 'Can I be charged interest on a purchase that is waiting for a refund?', answer: 'Yes, if you carry a balance or lose your grace period. A pending credit does not reduce the balance until it posts. If you normally pay in full, ask the issuer what amount keeps your grace period after the credit posts, and pay the minimum on time so you avoid a late fee.' },
   { question: 'What if I pay and the refund creates a negative balance?', answer: 'A negative balance generally means the issuer owes you a credit. If the credit balance exceeds $1, Regulation Z generally requires a refund of the remaining credit within seven business days after a written request.' },
 ];
 
 export const metadata: Metadata = {
   title, description, alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-12-01', modifiedTime: '2026-12-06', siteName: 'USFinNexus', images: [{ url: image, width: 1200, height: 630, alt }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-12-01', modifiedTime: '2026-12-28', siteName: 'USFinNexus', images: [{ url: image, width: 1200, height: 630, alt }] },
   twitter: { card: 'summary_large_image', title, description, images: [{ url: image, alt }] },
 };
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-12-01" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" keywords={['credit card refund pending payment due', 'merchant refund minimum payment', 'credit card refund autopay']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-12-01" dateModified="2026-12-28" authorName="USFinNexus Editorial Team" keywords={['credit card refund pending payment due', 'merchant refund minimum payment', 'credit card refund autopay']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <div className="mx-auto max-w-4xl px-4 py-8">
       <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/credit-card-refund-pending-payment-due' }]} />
       <article className="prose prose-slate max-w-none">
-        <p className="text-sm font-semibold text-blue-700">Credit cards · Updated December 6, 2026 · USFinNexus Editorial Team</p>
+        <p className="text-sm font-semibold text-blue-700">Credit cards · Updated December 28, 2026 · USFinNexus Editorial Team</p>
         <h1>{title}</h1>
         <p>If your credit card refund is pending near the due date, pay at least the minimum your issuer confirms is still due. A refund can reduce your balance without satisfying a payment requirement. Ask separately how much preserves your purchase grace period and whether any scheduled automatic debit will change.</p>
         <img src="/images/credit-card-refund-pending-payment-due.webp" width="1200" height="630" alt={alt} className="h-auto w-full rounded-2xl" />
@@ -72,6 +74,8 @@ export default function Page() {
         <p><a href="https://www.consumerfinance.gov/rules-policy/regulations/1026/12/#e">Regulation Z’s refund-credit provision</a> sets separate clocks in covered circumstances. A merchant accepting a return for credit generally has seven business days to transmit the credit statement, and the card issuer generally has three business days after receiving that statement to credit the account. These clocks start at different events. They do not set a general retailer return window or start when you print a return label.</p>
         <h3>Escalate a missing credit before dispute deadlines</h3>
         <p>If the merchant says it sent a card credit but the issuer cannot find it, ask for written proof and the transaction reference if available. Compare the merchant’s refund amount with your statement and record the date it should have appeared. For a possible billing error involving a missing credit, the <a href="https://www.consumerfinance.gov/rules-policy/regulations/1026/13/">CFPB’s billing-error rule</a> generally requires the issuer to receive written notice within 60 days after it sends the first statement that should have reflected the credit. Follow the card statement’s billing-inquiries instructions and keep delivery evidence. The <Link href="/blog/credit-card-dispute-chargeback-2026">credit card dispute guide</Link> explains how to document a dispute and handle the undisputed amount due.</p>
+        <h3>Holiday returns and buy now, pay later orders</h3>
+        <p>January is the peak month for returns, and the same checks apply: keep the merchant’s acceptance notice, watch the posting date and confirm the payment you owe. If the order was never delivered, start with the merchant and see our <Link href="/blog/online-order-not-shipped-refund">guide to online orders that never shipped</Link>. If you split the purchase into installments, a card refund may not cancel the installment schedule, so read the <Link href="/blog/buy-now-pay-later-holiday-budget">buy now, pay later holiday budget guide</Link> before the next payment date. Our <Link href="/blog/payment-app-scam-refund-rights">payment app scam refund guide</Link> covers purchases paid through an app instead of a card.</p>
         <h2>What to do if the card balance goes below zero</h2>
         <p>A negative card balance is a credit on the card account. If you need the money back in your bank account, ask the issuer where to send a written request and what information it requires. Under <a href="https://www.consumerfinance.gov/rules-policy/regulations/1026/11/">Regulation Z’s credit balance rule</a>, for a credit balance greater than $1, an issuer generally must refund any remaining credit within seven business days after receiving a written request. Check whether new purchases used part of the credit and verify how the refund will be delivered.</p>
         <h2>Frequently asked questions</h2>

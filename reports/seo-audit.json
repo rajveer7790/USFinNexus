@@ -1,10 +1,10 @@
 {
   "counts": {
-    "pages": 437,
+    "pages": 441,
     "missingTitle": 0,
     "emptyHtml": 0,
     "longTitles": 0,
-    "titleLikelyClipped": 1,
+    "titleLikelyClipped": 0,
     "missingDescription": 0,
     "missingOpenGraphImage": 0,
     "brokenOpenGraphImages": 0,
@@ -12,8 +12,8 @@
     "missingCanonical": 0,
     "canonicalMismatch": 0,
     "duplicateH1Title": 0,
-    "matchingTitleAndH1": 181,
-    "lowTextHtmlRatio": 192,
+    "matchingTitleAndH1": 185,
+    "lowTextHtmlRatio": 194,
     "thinBody": 0,
     "missingSourceLink": 0,
     "brokenInternalLinks": 0,
@@ -33,17 +33,11 @@
     "missingHstsRule": 0
   },
   "findings": {
-    "pages": 437,
+    "pages": 441,
     "missingTitle": [],
     "emptyHtml": [],
     "longTitles": [],
-    "titleLikelyClipped": [
-      {
-        "route": "/blog/christmas-eve-direct-deposit-2026",
-        "length": 62,
-        "title": "Christmas Eve Direct Deposit 2026: Holiday Pay Dates Explained"
-      }
-    ],
+    "titleLikelyClipped": [],
     "missingDescription": [],
     "missingOpenGraphImage": [],
     "brokenOpenGraphImages": [],
@@ -239,8 +233,8 @@
       },
       {
         "route": "/blog/christmas-eve-direct-deposit-2026",
-        "title": "Christmas Eve Direct Deposit 2026: Holiday Pay Dates Explained",
-        "h1": "Christmas Eve Direct Deposit 2026: Holiday Pay Dates Explained"
+        "title": "Direct Deposit Dates: Christmas Eve and New Year 2026-27",
+        "h1": "Direct Deposit Dates: Christmas Eve and New Year 2026-27"
       },
       {
         "route": "/blog/closing-costs-itemized-breakdown-2026",
@@ -333,6 +327,11 @@
         "h1": "Down Payment Assistance 2027: $18K Average, 2,110 Programs"
       },
       {
+        "route": "/blog/earnest-money-deposit-how-much-refundable-2026",
+        "title": "Earnest Money Deposit: How Much and Is It Refundable?",
+        "h1": "Earnest Money Deposit: How Much and Is It Refundable?"
+      },
+      {
         "route": "/blog/education-tax-credit-ssn-rules-2026",
         "title": "2026 Education Tax Credits: New SSN Rules",
         "h1": "2026 Education Tax Credits: New SSN Rules"
@@ -401,6 +400,11 @@
         "route": "/blog/fomc-october-2026-mortgage-rates",
         "title": "October 2026 Fed Meeting: Mortgage Rate Lock Guide",
         "h1": "October 2026 Fed Meeting: Mortgage Rate Lock Guide"
+      },
+      {
+        "route": "/blog/form-1098-mortgage-interest-statement-mismatch-2026",
+        "title": "Form 1098 Doesn’t Match What I Paid: How to Reconcile",
+        "h1": "Form 1098 Doesn’t Match What I Paid: How to Reconcile"
       },
       {
         "route": "/blog/fractional-real-estate-investing-2026",
@@ -593,6 +597,11 @@
         "h1": "How Much Does a Mortgage Broker Cost?"
       },
       {
+        "route": "/blog/mortgage-payment-on-400000-home-2026",
+        "title": "Mortgage Payment on a $400,000 Home: 2026 Examples",
+        "h1": "Mortgage Payment on a $400,000 Home: 2026 Examples"
+      },
+      {
         "route": "/blog/mortgage-rate-lock-expires-before-closing",
         "title": "Mortgage Rate Lock Expired Before Closing? What to Do",
         "h1": "Mortgage Rate Lock Expired Before Closing? What to Do"
@@ -656,6 +665,11 @@
         "route": "/blog/opportunity-zones-real-estate-investing",
         "title": "Opportunity Zones: 2026 Deadline and 2027 Tax Rules",
         "h1": "Opportunity Zones: 2026 Deadline and 2027 Tax Rules"
+      },
+      {
+        "route": "/blog/pay-january-mortgage-payment-in-december-tax-deduction-2026",
+        "title": "Pay January Mortgage Payment in December: Tax Deduction?",
+        "h1": "Pay January Mortgage Payment in December: Tax Deduction?"
       },
       {
         "route": "/blog/pay-mortgage-with-credit-card",
@@ -974,8 +988,8 @@
       {
         "route": "/articles/2026-tax-changes-20-percent-qbi-deduction-permanent",
         "ratio": 9.91,
-        "textChars": 7251,
-        "htmlBytes": 73161
+        "textChars": 7255,
+        "htmlBytes": 73219
       },
       {
         "route": "/articles/california-new-york-texas-state-boi-rules-2026",
@@ -997,741 +1011,753 @@
       },
       {
         "route": "/blog/0-percent-apr-auto-loan-dealer-vs-bank",
-        "ratio": 9.24,
-        "textChars": 9336,
-        "htmlBytes": 101038
+        "ratio": 9.23,
+        "textChars": 9334,
+        "htmlBytes": 101126
       },
       {
         "route": "/blog/28-36-rule-explained-lender-standards",
-        "ratio": 9.29,
-        "textChars": 9300,
-        "htmlBytes": 100085
+        "ratio": 9.3,
+        "textChars": 9323,
+        "htmlBytes": 100216
       },
       {
         "route": "/blog/4-percent-rule-safe-withdrawal-rate",
         "ratio": 9.61,
-        "textChars": 11406,
-        "htmlBytes": 118737
+        "textChars": 11423,
+        "htmlBytes": 118894
       },
       {
         "route": "/blog/adjustable-rate-mortgage-trends-2026",
         "ratio": 8.87,
-        "textChars": 10102,
-        "htmlBytes": 113944
+        "textChars": 10112,
+        "htmlBytes": 114043
       },
       {
         "route": "/blog/ai-personal-finance-investing-2026",
         "ratio": 9.61,
-        "textChars": 8428,
-        "htmlBytes": 87695
+        "textChars": 8441,
+        "htmlBytes": 87795
       },
       {
         "route": "/blog/assumable-mortgages-2026-strategy",
-        "ratio": 9.79,
-        "textChars": 10198,
-        "htmlBytes": 104196
+        "ratio": 9.8,
+        "textChars": 10217,
+        "htmlBytes": 104267
       },
       {
         "route": "/blog/auto-loan-calculator-car-affordability",
-        "ratio": 9.21,
-        "textChars": 10819,
-        "htmlBytes": 117448
+        "ratio": 9.2,
+        "textChars": 10817,
+        "htmlBytes": 117561
       },
       {
         "route": "/blog/auto-loan-terms-60-72-84-month",
         "ratio": 7.08,
-        "textChars": 5973,
-        "htmlBytes": 84377
+        "textChars": 5974,
+        "htmlBytes": 84437
       },
       {
         "route": "/blog/balance-transfer-credit-cards-strategy",
-        "ratio": 8.57,
-        "textChars": 9818,
-        "htmlBytes": 114499
+        "ratio": 8.56,
+        "textChars": 9808,
+        "htmlBytes": 114590
       },
       {
         "route": "/blog/beige-book-november-2026-inflation-fed",
-        "ratio": 7.26,
-        "textChars": 7209,
-        "htmlBytes": 99346
+        "ratio": 7.27,
+        "textChars": 7227,
+        "htmlBytes": 99456
       },
       {
         "route": "/blog/biweekly-mortgage-payments-savings",
-        "ratio": 6.58,
-        "textChars": 7009,
-        "htmlBytes": 106570
+        "ratio": 6.57,
+        "textChars": 6997,
+        "htmlBytes": 106553
       },
       {
         "route": "/blog/car-trade-in-value-auto-loan",
-        "ratio": 9.36,
-        "textChars": 10693,
-        "htmlBytes": 114261
+        "ratio": 9.34,
+        "textChars": 10689,
+        "htmlBytes": 114395
       },
       {
         "route": "/blog/chattel-mortgages-mobile-homes-financing",
-        "ratio": 9.79,
-        "textChars": 9965,
-        "htmlBytes": 101785
+        "ratio": 9.78,
+        "textChars": 9961,
+        "htmlBytes": 101861
       },
       {
         "route": "/blog/closing-costs-itemized-breakdown-2026",
-        "ratio": 8.51,
-        "textChars": 7628,
-        "htmlBytes": 89608
+        "ratio": 8.49,
+        "textChars": 7611,
+        "htmlBytes": 89669
       },
       {
         "route": "/blog/coast-fire-vs-barista-fire-2026",
-        "ratio": 6.5,
+        "ratio": 6.49,
         "textChars": 4851,
-        "htmlBytes": 74633
+        "htmlBytes": 74722
       },
       {
         "route": "/blog/commercial-real-estate-reset-2026",
-        "ratio": 7.9,
-        "textChars": 5822,
-        "htmlBytes": 73692
+        "ratio": 7.91,
+        "textChars": 5881,
+        "htmlBytes": 74323
       },
       {
         "route": "/blog/compound-interest-calculator-growth",
-        "ratio": 9.45,
-        "textChars": 11156,
-        "htmlBytes": 118004
+        "ratio": 9.43,
+        "textChars": 11158,
+        "htmlBytes": 118274
       },
       {
         "route": "/blog/consumer-credit-october-2026-fed-g19",
-        "ratio": 9.6,
-        "textChars": 10454,
-        "htmlBytes": 108911
+        "ratio": 9.57,
+        "textChars": 10427,
+        "htmlBytes": 108981
       },
       {
         "route": "/blog/conventional-fha-va-mortgages-guide",
-        "ratio": 8.83,
-        "textChars": 10647,
-        "htmlBytes": 120564
+        "ratio": 8.81,
+        "textChars": 10630,
+        "htmlBytes": 120625
       },
       {
         "route": "/blog/credit-card-delinquency-rate-q3-2026-fed",
         "ratio": 8.98,
-        "textChars": 11595,
-        "htmlBytes": 129115
+        "textChars": 11606,
+        "htmlBytes": 129220
       },
       {
         "route": "/blog/credit-card-payoff-calculator-strategies",
-        "ratio": 9.01,
-        "textChars": 10231,
-        "htmlBytes": 113605
+        "ratio": 9,
+        "textChars": 10244,
+        "htmlBytes": 113769
       },
       {
         "route": "/blog/debt-consolidation-loan-when-worthwhile",
-        "ratio": 8.81,
-        "textChars": 10111,
-        "htmlBytes": 114825
+        "ratio": 8.82,
+        "textChars": 10136,
+        "htmlBytes": 114938
       },
       {
         "route": "/blog/debt-payoff-avalanche-vs-snowball-method",
-        "ratio": 9.51,
-        "textChars": 9540,
-        "htmlBytes": 100340
+        "ratio": 9.52,
+        "textChars": 9558,
+        "htmlBytes": 100406
       },
       {
         "route": "/blog/debt-to-income-ratio-dti-calculator-2026",
-        "ratio": 9.33,
-        "textChars": 9007,
-        "htmlBytes": 96503
+        "ratio": 9.31,
+        "textChars": 8994,
+        "htmlBytes": 96586
       },
       {
         "route": "/blog/defense-cybersecurity-stocks-2026",
-        "ratio": 7.7,
-        "textChars": 6213,
-        "htmlBytes": 80700
+        "ratio": 7.72,
+        "textChars": 6236,
+        "htmlBytes": 80807
       },
       {
         "route": "/blog/direct-indexing-tax-loss-harvesting-2026",
         "ratio": 8.82,
-        "textChars": 10077,
-        "htmlBytes": 114277
+        "textChars": 10103,
+        "htmlBytes": 114558
       },
       {
         "route": "/blog/dividend-vs-growth-investing-2026",
-        "ratio": 6.32,
-        "textChars": 4682,
-        "htmlBytes": 74075
+        "ratio": 6.34,
+        "textChars": 4704,
+        "htmlBytes": 74172
       },
       {
         "route": "/blog/down-payment-assistance-dpa-programs",
-        "ratio": 9.42,
-        "textChars": 12315,
-        "htmlBytes": 130790
+        "ratio": 9.41,
+        "textChars": 12312,
+        "htmlBytes": 130895
       },
       {
         "route": "/blog/down-payment-strategies-comparison-2026",
         "ratio": 9.67,
-        "textChars": 12303,
-        "htmlBytes": 127211
+        "textChars": 12314,
+        "htmlBytes": 127285
       },
       {
         "route": "/blog/energy-market-investing-crisis-2026",
-        "ratio": 6.43,
-        "textChars": 4766,
-        "htmlBytes": 74097
+        "ratio": 6.42,
+        "textChars": 4764,
+        "htmlBytes": 74166
       },
       {
         "route": "/blog/fed-dot-plot-december-2026-rate-projections",
-        "ratio": 9.09,
-        "textChars": 10459,
-        "htmlBytes": 115117
+        "ratio": 9.08,
+        "textChars": 10466,
+        "htmlBytes": 115262
       },
       {
         "route": "/blog/fed-rates-unchanged-april-2026",
-        "ratio": 7.49,
-        "textChars": 5445,
-        "htmlBytes": 72722
+        "ratio": 7.46,
+        "textChars": 5431,
+        "htmlBytes": 72795
       },
       {
         "route": "/blog/fed-survey-consumer-finances-2025-late-payments",
-        "ratio": 8.48,
-        "textChars": 8839,
-        "htmlBytes": 104278
+        "ratio": 8.47,
+        "textChars": 8842,
+        "htmlBytes": 104367
       },
       {
         "route": "/blog/fed-vs-mortgage-rates-10-year-treasury-2026",
-        "ratio": 7.87,
-        "textChars": 6391,
-        "htmlBytes": 81181
+        "ratio": 7.85,
+        "textChars": 6382,
+        "htmlBytes": 81266
       },
       {
         "route": "/blog/fha-loans-first-time-homebuyers-2026",
-        "ratio": 8.28,
-        "textChars": 9178,
-        "htmlBytes": 110847
+        "ratio": 8.29,
+        "textChars": 9217,
+        "htmlBytes": 111171
       },
       {
         "route": "/blog/fha-mortgage-calculator-pmi-mip-2026",
-        "ratio": 7.7,
-        "textChars": 6362,
-        "htmlBytes": 82676
+        "ratio": 7.67,
+        "textChars": 6345,
+        "htmlBytes": 82720
       },
       {
         "route": "/blog/fire-calculator-retirement-goal",
-        "ratio": 6.29,
-        "textChars": 4669,
-        "htmlBytes": 74243
+        "ratio": 6.27,
+        "textChars": 4663,
+        "htmlBytes": 74347
       },
       {
         "route": "/blog/first-time-homebuyer-mortgage-guide-2026",
-        "ratio": 8.39,
-        "textChars": 9236,
-        "htmlBytes": 110136
+        "ratio": 8.44,
+        "textChars": 9335,
+        "htmlBytes": 110632
       },
       {
         "route": "/blog/first-time-homebuyer-programs-grants-2026",
-        "ratio": 9.47,
-        "textChars": 10892,
-        "htmlBytes": 114979
+        "ratio": 9.46,
+        "textChars": 10905,
+        "htmlBytes": 115289
       },
       {
         "route": "/blog/fractional-real-estate-investing-2026",
         "ratio": 6.35,
-        "textChars": 4721,
-        "htmlBytes": 74299
+        "textChars": 4723,
+        "htmlBytes": 74356
       },
       {
         "route": "/blog/front-end-vs-back-end-dti-2026",
-        "ratio": 8.66,
-        "textChars": 9486,
-        "htmlBytes": 109537
+        "ratio": 8.63,
+        "textChars": 9455,
+        "htmlBytes": 109594
+      },
+      {
+        "route": "/blog/gifted-down-payment-rules-documentation",
+        "ratio": 9.98,
+        "textChars": 13766,
+        "htmlBytes": 137899
       },
       {
         "route": "/blog/global-conflict-real-estate-impact-2026",
-        "ratio": 7.58,
+        "ratio": 7.57,
         "textChars": 5575,
-        "htmlBytes": 73513
+        "htmlBytes": 73646
       },
       {
         "route": "/blog/health-savings-account-hsa-investment-guide",
-        "ratio": 7.25,
+        "ratio": 7.24,
         "textChars": 5541,
-        "htmlBytes": 76476
+        "htmlBytes": 76567
       },
       {
         "route": "/blog/heloc-vs-home-equity-loan-2026",
-        "ratio": 7.62,
-        "textChars": 7582,
-        "htmlBytes": 99442
+        "ratio": 7.63,
+        "textChars": 7597,
+        "htmlBytes": 99524
       },
       {
         "route": "/blog/high-yield-checking-accounts-2026",
-        "ratio": 7.62,
-        "textChars": 7935,
-        "htmlBytes": 104168
+        "ratio": 7.61,
+        "textChars": 7934,
+        "htmlBytes": 104258
       },
       {
         "route": "/blog/high-yield-savings-vs-cd-2026",
-        "ratio": 7.57,
-        "textChars": 5951,
-        "htmlBytes": 78625
+        "ratio": 7.56,
+        "textChars": 5953,
+        "htmlBytes": 78714
       },
       {
         "route": "/blog/high-yield-savings-vs-index-funds-2026",
-        "ratio": 6.31,
-        "textChars": 4675,
-        "htmlBytes": 74038
+        "ratio": 6.3,
+        "textChars": 4669,
+        "htmlBytes": 74144
       },
       {
         "route": "/blog/home-equity-investment-agreements-heai",
-        "ratio": 9.48,
-        "textChars": 10938,
-        "htmlBytes": 115434
+        "ratio": 9.47,
+        "textChars": 10943,
+        "htmlBytes": 115531
       },
       {
         "route": "/blog/home-equity-line-vs-loan-2026",
-        "ratio": 9.65,
-        "textChars": 8922,
-        "htmlBytes": 92475
+        "ratio": 9.62,
+        "textChars": 8905,
+        "htmlBytes": 92560
       },
       {
         "route": "/blog/homeowners-insurance-mortgage-payment-2026",
-        "ratio": 9.64,
-        "textChars": 9001,
-        "htmlBytes": 93349
+        "ratio": 9.65,
+        "textChars": 8929,
+        "htmlBytes": 92499
       },
       {
         "route": "/blog/house-hacking-guide-2026",
-        "ratio": 9.72,
-        "textChars": 11181,
-        "htmlBytes": 115055
+        "ratio": 9.7,
+        "textChars": 11186,
+        "htmlBytes": 115283
       },
       {
         "route": "/blog/household-debt-q3-2026-new-york-fed",
-        "ratio": 9.23,
-        "textChars": 11581,
-        "htmlBytes": 125492
+        "ratio": 9.21,
+        "textChars": 11560,
+        "htmlBytes": 125555
       },
       {
         "route": "/blog/how-to-buy-a-house-with-bad-credit",
-        "ratio": 9.45,
-        "textChars": 10755,
-        "htmlBytes": 113861
+        "ratio": 9.44,
+        "textChars": 10773,
+        "htmlBytes": 114108
       },
       {
         "route": "/blog/hsa-contribution-limits-2027",
         "ratio": 9.36,
-        "textChars": 8409,
-        "htmlBytes": 89822
+        "textChars": 8414,
+        "htmlBytes": 89922
       },
       {
         "route": "/blog/inflation-reduction-act-home-upgrades-2026",
-        "ratio": 9.45,
-        "textChars": 8091,
-        "htmlBytes": 85592
+        "ratio": 9.46,
+        "textChars": 8020,
+        "htmlBytes": 84753
       },
       {
         "route": "/blog/interest-only-mortgage-pros-cons",
-        "ratio": 7.59,
-        "textChars": 6702,
-        "htmlBytes": 88275
+        "ratio": 7.56,
+        "textChars": 6678,
+        "htmlBytes": 88328
       },
       {
         "route": "/blog/investing-during-geopolitical-conflict-2026",
         "ratio": 7.58,
-        "textChars": 6149,
-        "htmlBytes": 81118
+        "textChars": 6153,
+        "htmlBytes": 81211
       },
       {
         "route": "/blog/investment-property-mortgage-rates-2026",
-        "ratio": 7.25,
-        "textChars": 6388,
-        "htmlBytes": 88156
+        "ratio": 7.24,
+        "textChars": 6390,
+        "htmlBytes": 88213
       },
       {
         "route": "/blog/jolts-report-october-2026-job-openings",
-        "ratio": 9,
-        "textChars": 11438,
-        "htmlBytes": 127020
+        "ratio": 8.99,
+        "textChars": 11420,
+        "htmlBytes": 127035
       },
       {
         "route": "/blog/jumbo-mortgages-over-loan-limit",
-        "ratio": 6.43,
-        "textChars": 6209,
-        "htmlBytes": 96583
+        "ratio": 6.44,
+        "textChars": 6220,
+        "htmlBytes": 96657
       },
       {
         "route": "/blog/lender-paid-pmi-vs-borrower-paid",
-        "ratio": 8.54,
-        "textChars": 8855,
-        "htmlBytes": 103733
+        "ratio": 8.55,
+        "textChars": 8878,
+        "htmlBytes": 103843
       },
       {
         "route": "/blog/lender-quote-vs-online-calculator",
-        "ratio": 6.52,
-        "textChars": 6552,
-        "htmlBytes": 100415
+        "ratio": 6.51,
+        "textChars": 6550,
+        "htmlBytes": 100572
       },
       {
         "route": "/blog/medicare-advantage-star-ratings-2027",
         "ratio": 8.24,
-        "textChars": 6890,
-        "htmlBytes": 83576
+        "textChars": 6892,
+        "htmlBytes": 83633
       },
       {
         "route": "/blog/medicare-part-b-premium-2027-what-to-know",
-        "ratio": 7.99,
-        "textChars": 6854,
-        "htmlBytes": 85775
+        "ratio": 7.98,
+        "textChars": 6848,
+        "htmlBytes": 85854
       },
       {
         "route": "/blog/medicare-part-d-costs-2027",
-        "ratio": 8.4,
-        "textChars": 7191,
-        "htmlBytes": 85610
+        "ratio": 8.38,
+        "textChars": 7179,
+        "htmlBytes": 85673
       },
       {
         "route": "/blog/mega-backdoor-roth-ira-guide-2026",
-        "ratio": 9.88,
-        "textChars": 8549,
-        "htmlBytes": 86506
+        "ratio": 9.87,
+        "textChars": 8548,
+        "htmlBytes": 86605
       },
       {
         "route": "/blog/missing-w2-or-1099-r-2027",
-        "ratio": 8.57,
-        "textChars": 6803,
-        "htmlBytes": 79352
+        "ratio": 8.56,
+        "textChars": 6799,
+        "htmlBytes": 79464
       },
       {
         "route": "/blog/mortgage-amortization-schedule-guide",
-        "ratio": 5.94,
-        "textChars": 6590,
-        "htmlBytes": 110922
+        "ratio": 5.93,
+        "textChars": 6575,
+        "htmlBytes": 110946
       },
       {
         "route": "/blog/mortgage-broker-fees",
-        "ratio": 7.64,
-        "textChars": 5459,
-        "htmlBytes": 71409
+        "ratio": 7.63,
+        "textChars": 5452,
+        "htmlBytes": 71495
       },
       {
         "route": "/blog/mortgage-calculator-comparison-2026",
-        "ratio": 8.06,
-        "textChars": 8062,
-        "htmlBytes": 100046
+        "ratio": 8.07,
+        "textChars": 8086,
+        "htmlBytes": 100214
       },
       {
         "route": "/blog/mortgage-interest-tax-deduction-2026",
         "ratio": 7.47,
-        "textChars": 6706,
-        "htmlBytes": 89759
+        "textChars": 6684,
+        "htmlBytes": 89448
+      },
+      {
+        "route": "/blog/mortgage-payment-on-400000-home-2026",
+        "ratio": 9.38,
+        "textChars": 9652,
+        "htmlBytes": 102852
       },
       {
         "route": "/blog/mortgage-points-buydown-calculator",
-        "ratio": 8.04,
-        "textChars": 7606,
-        "htmlBytes": 94574
+        "ratio": 8.03,
+        "textChars": 7561,
+        "htmlBytes": 94118
       },
       {
         "route": "/blog/mortgage-preapproval-prequalification",
         "ratio": 7.68,
-        "textChars": 7890,
-        "htmlBytes": 102771
+        "textChars": 7902,
+        "htmlBytes": 102874
       },
       {
         "route": "/blog/mortgage-rate-lock-before-fed-meeting-2026",
-        "ratio": 8.62,
-        "textChars": 7607,
-        "htmlBytes": 88240
+        "ratio": 8.6,
+        "textChars": 7591,
+        "htmlBytes": 88280
       },
       {
         "route": "/blog/mortgage-rates-october-2026",
-        "ratio": 6.65,
-        "textChars": 5365,
-        "htmlBytes": 80696
+        "ratio": 6.59,
+        "textChars": 5318,
+        "htmlBytes": 80721
       },
       {
         "route": "/blog/mortgage-refinance-break-even-2026",
         "ratio": 7.77,
-        "textChars": 6511,
-        "htmlBytes": 83817
+        "textChars": 6521,
+        "htmlBytes": 83931
       },
       {
         "route": "/blog/multifamily-real-estate-investing-2026",
-        "ratio": 6.1,
-        "textChars": 4774,
-        "htmlBytes": 78208
+        "ratio": 6.08,
+        "textChars": 4756,
+        "htmlBytes": 78286
       },
       {
         "route": "/blog/negative-equity-upside-down-car-loan",
         "ratio": 7.43,
-        "textChars": 6695,
-        "htmlBytes": 90121
+        "textChars": 6705,
+        "htmlBytes": 90236
       },
       {
         "route": "/blog/new-vs-used-car-total-cost-ownership",
         "ratio": 7.54,
-        "textChars": 6743,
-        "htmlBytes": 89427
+        "textChars": 6747,
+        "htmlBytes": 89528
       },
       {
         "route": "/blog/no-down-payment-mortgages-va-usda-fha",
-        "ratio": 9.61,
-        "textChars": 10514,
-        "htmlBytes": 109440
+        "ratio": 9.62,
+        "textChars": 10537,
+        "htmlBytes": 109547
       },
       {
         "route": "/blog/no-pmi-mortgages-down-payment",
-        "ratio": 7.7,
-        "textChars": 7629,
-        "htmlBytes": 99056
+        "ratio": 7.69,
+        "textChars": 7619,
+        "htmlBytes": 99139
       },
       {
         "route": "/blog/november-2026-jobs-report-fed-december",
-        "ratio": 9.38,
-        "textChars": 11200,
-        "htmlBytes": 119383
+        "ratio": 9.37,
+        "textChars": 11193,
+        "htmlBytes": 119455
       },
       {
         "route": "/blog/ny-fed-consumer-expectations-november-2026",
         "ratio": 9.31,
-        "textChars": 10511,
-        "htmlBytes": 112858
+        "textChars": 10510,
+        "htmlBytes": 112948
       },
       {
         "route": "/blog/opportunity-zones-real-estate-investing",
-        "ratio": 6.09,
-        "textChars": 5842,
-        "htmlBytes": 95921
+        "ratio": 6.11,
+        "textChars": 5865,
+        "htmlBytes": 96028
       },
       {
         "route": "/blog/pay-mortgage-with-credit-card",
-        "ratio": 7.33,
-        "textChars": 5136,
-        "htmlBytes": 70090
+        "ratio": 7.32,
+        "textChars": 5141,
+        "htmlBytes": 70198
       },
       {
         "route": "/blog/pay-off-car-loan-early-vs-invest",
-        "ratio": 7.12,
-        "textChars": 6231,
-        "htmlBytes": 87527
+        "ratio": 7.13,
+        "textChars": 6250,
+        "htmlBytes": 87637
       },
       {
         "route": "/blog/pay-off-mortgage-early-strategy",
-        "ratio": 7.91,
-        "textChars": 7268,
-        "htmlBytes": 91939
+        "ratio": 7.89,
+        "textChars": 7262,
+        "htmlBytes": 92039
       },
       {
         "route": "/blog/personal-saving-rate-november-2026",
         "ratio": 9.14,
-        "textChars": 11568,
-        "htmlBytes": 126597
+        "textChars": 11581,
+        "htmlBytes": 126713
       },
       {
         "route": "/blog/piggyback-mortgage-80-10-10-strategy",
-        "ratio": 7.83,
-        "textChars": 8383,
-        "htmlBytes": 107009
+        "ratio": 7.81,
+        "textChars": 8365,
+        "htmlBytes": 107087
       },
       {
         "route": "/blog/portfolio-loans-non-qm-mortgages-2026",
-        "ratio": 7.17,
-        "textChars": 6237,
-        "htmlBytes": 86981
+        "ratio": 7.18,
+        "textChars": 6249,
+        "htmlBytes": 87084
       },
       {
         "route": "/blog/rate-and-term-vs-cashout-refinance",
         "ratio": 7.85,
-        "textChars": 8093,
-        "htmlBytes": 103079
+        "textChars": 8103,
+        "htmlBytes": 103174
       },
       {
         "route": "/blog/refinancing-costs-2026-breakdown",
-        "ratio": 7.87,
-        "textChars": 8173,
-        "htmlBytes": 103802
+        "ratio": 7.84,
+        "textChars": 8149,
+        "htmlBytes": 103904
       },
       {
         "route": "/blog/rent-vs-buy-calculator-2026-housing-market",
         "ratio": 7.7,
-        "textChars": 7823,
-        "htmlBytes": 101625
+        "textChars": 7833,
+        "htmlBytes": 101724
       },
       {
         "route": "/blog/rental-property-cap-rate-cash-on-cash-return",
-        "ratio": 7.42,
-        "textChars": 7243,
-        "htmlBytes": 97580
+        "ratio": 7.43,
+        "textChars": 7253,
+        "htmlBytes": 97679
       },
       {
         "route": "/blog/resilient-investor-checklist-2026",
         "ratio": 7.4,
-        "textChars": 6053,
-        "htmlBytes": 81802
+        "textChars": 6060,
+        "htmlBytes": 81897
       },
       {
         "route": "/blog/reverse-mortgage-hecm-pros-cons-2026",
-        "ratio": 8.81,
-        "textChars": 8250,
-        "htmlBytes": 93662
+        "ratio": 8.8,
+        "textChars": 8251,
+        "htmlBytes": 93718
       },
       {
         "route": "/blog/roth-conversion-tax-planning-2026",
-        "ratio": 8.53,
-        "textChars": 7407,
-        "htmlBytes": 86817
+        "ratio": 8.52,
+        "textChars": 7403,
+        "htmlBytes": 86899
       },
       {
         "route": "/blog/safe-yields-bonds-treasuries-2026",
-        "ratio": 8.03,
-        "textChars": 6552,
-        "htmlBytes": 81580
+        "ratio": 7.99,
+        "textChars": 6529,
+        "htmlBytes": 81671
       },
       {
         "route": "/blog/save-for-down-payment-faster-strategies",
-        "ratio": 8.19,
-        "textChars": 9878,
-        "htmlBytes": 120675
+        "ratio": 8.18,
+        "textChars": 9882,
+        "htmlBytes": 120768
       },
       {
         "route": "/blog/save-plan-borrowers-repayment-options-2026",
-        "ratio": 9.65,
-        "textChars": 8733,
-        "htmlBytes": 90455
+        "ratio": 9.62,
+        "textChars": 8714,
+        "htmlBytes": 90554
       },
       {
         "route": "/blog/second-mortgage-guide",
-        "ratio": 7.25,
-        "textChars": 5037,
-        "htmlBytes": 69469
+        "ratio": 7.21,
+        "textChars": 5017,
+        "htmlBytes": 69558
       },
       {
         "route": "/blog/selling-house-with-mortgage",
-        "ratio": 7.57,
+        "ratio": 7.56,
         "textChars": 5346,
-        "htmlBytes": 70576
+        "htmlBytes": 70705
       },
       {
         "route": "/blog/senior-loan-officer-survey-october-2026-credit-cards",
-        "ratio": 9.59,
-        "textChars": 11260,
-        "htmlBytes": 117372
+        "ratio": 9.6,
+        "textChars": 11280,
+        "htmlBytes": 117472
       },
       {
         "route": "/blog/short-term-rental-regulations-2026",
         "ratio": 6.83,
-        "textChars": 5414,
-        "htmlBytes": 79284
+        "textChars": 5421,
+        "htmlBytes": 79422
       },
       {
         "route": "/blog/should-i-refinance-2026",
-        "ratio": 8.45,
-        "textChars": 7005,
-        "htmlBytes": 82887
+        "ratio": 8.44,
+        "textChars": 7003,
+        "htmlBytes": 82980
       },
       {
         "route": "/blog/silver-tsunami-housing-shift-2026",
-        "ratio": 6.19,
-        "textChars": 4789,
-        "htmlBytes": 77323
+        "ratio": 6.2,
+        "textChars": 4798,
+        "htmlBytes": 77414
       },
       {
         "route": "/blog/snap-cola-increase-2027-chart",
-        "ratio": 8.49,
-        "textChars": 8883,
-        "htmlBytes": 104672
+        "ratio": 8.48,
+        "textChars": 8881,
+        "htmlBytes": 104738
       },
       {
         "route": "/blog/social-security-cola-increase-2026",
-        "ratio": 8.38,
-        "textChars": 6939,
-        "htmlBytes": 82782
+        "ratio": 8.39,
+        "textChars": 6957,
+        "htmlBytes": 82889
       },
       {
         "route": "/blog/sp500-vs-real-estate-investing-2026",
-        "ratio": 5.85,
-        "textChars": 4581,
-        "htmlBytes": 78251
+        "ratio": 5.83,
+        "textChars": 4563,
+        "htmlBytes": 78333
       },
       {
         "route": "/blog/spring-2026-housing-market-forecast",
-        "ratio": 9.33,
-        "textChars": 11693,
-        "htmlBytes": 125294
+        "ratio": 9.34,
+        "textChars": 11711,
+        "htmlBytes": 125413
       },
       {
         "route": "/blog/ssi-two-payments-december-2026",
-        "ratio": 7.47,
-        "textChars": 6218,
-        "htmlBytes": 83228
+        "ratio": 7.46,
+        "textChars": 6214,
+        "htmlBytes": 83327
       },
       {
         "route": "/blog/streamline-refinance-fha-va-usda",
-        "ratio": 9.79,
-        "textChars": 9989,
-        "htmlBytes": 102045
+        "ratio": 9.8,
+        "textChars": 10012,
+        "htmlBytes": 102119
       },
       {
         "route": "/blog/student-loan-auto-pay-deadline-december-31",
-        "ratio": 9.57,
-        "textChars": 8948,
-        "htmlBytes": 93535
+        "ratio": 9.55,
+        "textChars": 8938,
+        "htmlBytes": 93626
       },
       {
         "route": "/blog/student-loan-repayment-plans-2026-income-driven",
-        "ratio": 7.45,
-        "textChars": 6684,
-        "htmlBytes": 89742
+        "ratio": 7.42,
+        "textChars": 6664,
+        "htmlBytes": 89804
       },
       {
         "route": "/blog/tariffs-housing-market-impact-2026",
-        "ratio": 6.53,
-        "textChars": 5084,
-        "htmlBytes": 77861
+        "ratio": 6.51,
+        "textChars": 5074,
+        "htmlBytes": 77959
       },
       {
         "route": "/blog/tax-loss-harvesting-calculator-strategy",
-        "ratio": 7.59,
-        "textChars": 6649,
-        "htmlBytes": 87628
+        "ratio": 7.56,
+        "textChars": 6602,
+        "htmlBytes": 87304
       },
       {
         "route": "/blog/tax-loss-harvesting-wash-sale-2026",
         "ratio": 9.83,
-        "textChars": 9123,
-        "htmlBytes": 92827
+        "textChars": 9138,
+        "htmlBytes": 92957
       },
       {
         "route": "/blog/top-1-percent-wealth-share-q3-2026-fed",
         "ratio": 9.21,
-        "textChars": 13257,
-        "htmlBytes": 143980
+        "textChars": 13266,
+        "htmlBytes": 144060
       },
       {
         "route": "/blog/top-sunbelt-real-estate-markets-2026",
-        "ratio": 8.19,
-        "textChars": 6789,
-        "htmlBytes": 82944
+        "ratio": 8.16,
+        "textChars": 6774,
+        "htmlBytes": 83015
       },
       {
         "route": "/blog/usa-people-search-finance",
         "ratio": 8.14,
-        "textChars": 9094,
-        "htmlBytes": 111715
+        "textChars": 9099,
+        "htmlBytes": 111815
       },
       {
         "route": "/blog/usda-loans-rural-suburban-financing",
-        "ratio": 7.75,
-        "textChars": 7818,
-        "htmlBytes": 100841
+        "ratio": 7.77,
+        "textChars": 7841,
+        "htmlBytes": 100948
       },
       {
         "route": "/blog/va-loan-benefits-2026-military-guide",
-        "ratio": 9.39,
-        "textChars": 9443,
-        "htmlBytes": 100542
+        "ratio": 9.4,
+        "textChars": 9456,
+        "htmlBytes": 100636
       },
       {
         "route": "/blog",
-        "ratio": 8.8,
-        "textChars": 23415,
-        "htmlBytes": 265939
+        "ratio": 8.79,
+        "textChars": 23586,
+        "htmlBytes": 268449
       },
       {
         "route": "/calculators/affordability/by-salary",
@@ -1778,32 +1804,32 @@
       {
         "route": "/calculators/arizona",
         "ratio": 7.71,
-        "textChars": 7114,
-        "htmlBytes": 92222
+        "textChars": 7118,
+        "htmlBytes": 92281
       },
       {
         "route": "/calculators/arm",
         "ratio": 9.13,
-        "textChars": 7932,
-        "htmlBytes": 86853
+        "textChars": 7936,
+        "htmlBytes": 86912
       },
       {
         "route": "/calculators/biweekly-mortgage",
-        "ratio": 6.52,
-        "textChars": 5746,
-        "htmlBytes": 88067
+        "ratio": 6.53,
+        "textChars": 5749,
+        "htmlBytes": 88061
       },
       {
         "route": "/calculators/budget",
         "ratio": 6.75,
-        "textChars": 6777,
-        "htmlBytes": 100394
+        "textChars": 6775,
+        "htmlBytes": 100426
       },
       {
         "route": "/calculators/california",
         "ratio": 8.62,
-        "textChars": 8102,
-        "htmlBytes": 94020
+        "textChars": 8106,
+        "htmlBytes": 94079
       },
       {
         "route": "/calculators/cd-ladder",
@@ -1814,14 +1840,14 @@
       {
         "route": "/calculators/colorado",
         "ratio": 7.69,
-        "textChars": 7073,
-        "htmlBytes": 91917
+        "textChars": 7077,
+        "htmlBytes": 91976
       },
       {
         "route": "/calculators/comparison",
         "ratio": 6.89,
-        "textChars": 5614,
-        "htmlBytes": 81429
+        "textChars": 5618,
+        "htmlBytes": 81488
       },
       {
         "route": "/calculators/credit-card",
@@ -1855,9 +1881,9 @@
       },
       {
         "route": "/calculators/escrow-shortage",
-        "ratio": 7.67,
-        "textChars": 5909,
-        "htmlBytes": 77084
+        "ratio": 7.66,
+        "textChars": 5913,
+        "htmlBytes": 77143
       },
       {
         "route": "/calculators/fha-va-usda",
@@ -1874,26 +1900,26 @@
       {
         "route": "/calculators/florida",
         "ratio": 7.72,
-        "textChars": 6695,
-        "htmlBytes": 86705
+        "textChars": 6699,
+        "htmlBytes": 86764
       },
       {
         "route": "/calculators/georgia",
         "ratio": 7.63,
-        "textChars": 6960,
-        "htmlBytes": 91213
+        "textChars": 6964,
+        "htmlBytes": 91272
       },
       {
         "route": "/calculators/illinois",
         "ratio": 7.64,
-        "textChars": 6979,
-        "htmlBytes": 91303
+        "textChars": 6983,
+        "htmlBytes": 91362
       },
       {
         "route": "/calculators/interest-only",
         "ratio": 8.65,
-        "textChars": 7320,
-        "htmlBytes": 84658
+        "textChars": 7323,
+        "htmlBytes": 84652
       },
       {
         "route": "/calculators/investment",
@@ -1903,39 +1929,39 @@
       },
       {
         "route": "/calculators/massachusetts",
-        "ratio": 7.64,
-        "textChars": 7000,
-        "htmlBytes": 91678
+        "ratio": 7.63,
+        "textChars": 7004,
+        "htmlBytes": 91737
       },
       {
         "route": "/calculators/mortgage-payoff",
-        "ratio": 9.83,
-        "textChars": 9068,
-        "htmlBytes": 92271
+        "ratio": 9.82,
+        "textChars": 9062,
+        "htmlBytes": 92241
       },
       {
         "route": "/calculators/new-jersey",
         "ratio": 7.64,
-        "textChars": 6982,
-        "htmlBytes": 91426
+        "textChars": 6986,
+        "htmlBytes": 91485
       },
       {
         "route": "/calculators/north-carolina",
         "ratio": 7.65,
-        "textChars": 7021,
-        "htmlBytes": 91772
+        "textChars": 7025,
+        "htmlBytes": 91831
       },
       {
         "route": "/calculators/ohio",
-        "ratio": 7.72,
-        "textChars": 7102,
-        "htmlBytes": 92052
+        "ratio": 7.71,
+        "textChars": 7106,
+        "htmlBytes": 92111
       },
       {
         "route": "/calculators/options-profit",
         "ratio": 8.16,
-        "textChars": 6653,
-        "htmlBytes": 81523
+        "textChars": 6651,
+        "htmlBytes": 81555
       },
       {
         "route": "/calculators/paycheck",
@@ -1946,8 +1972,8 @@
       {
         "route": "/calculators/pennsylvania",
         "ratio": 7.63,
-        "textChars": 6987,
-        "htmlBytes": 91541
+        "textChars": 6991,
+        "htmlBytes": 91600
       },
       {
         "route": "/calculators/points-buydown",
@@ -1957,9 +1983,9 @@
       },
       {
         "route": "/calculators/rental-property",
-        "ratio": 7.97,
-        "textChars": 7504,
-        "htmlBytes": 94186
+        "ratio": 7.96,
+        "textChars": 7502,
+        "htmlBytes": 94251
       },
       {
         "route": "/calculators/student-loan",
@@ -1970,32 +1996,32 @@
       {
         "route": "/calculators/temporary-buydown",
         "ratio": 6.23,
-        "textChars": 4687,
-        "htmlBytes": 75254
+        "textChars": 4688,
+        "htmlBytes": 75283
       },
       {
         "route": "/calculators/texas",
         "ratio": 7.22,
-        "textChars": 6166,
-        "htmlBytes": 85371
+        "textChars": 6170,
+        "htmlBytes": 85430
       },
       {
         "route": "/calculators/trump-account",
-        "ratio": 6.63,
-        "textChars": 5320,
-        "htmlBytes": 80259
+        "ratio": 6.62,
+        "textChars": 5318,
+        "htmlBytes": 80291
       },
       {
         "route": "/calculators/virginia",
         "ratio": 7.62,
-        "textChars": 6953,
-        "htmlBytes": 91251
+        "textChars": 6957,
+        "htmlBytes": 91310
       },
       {
         "route": "/calculators/washington",
         "ratio": 7.64,
-        "textChars": 6981,
-        "htmlBytes": 91426
+        "textChars": 6985,
+        "htmlBytes": 91485
       },
       {
         "route": "/calculators",
@@ -2078,8 +2104,8 @@
       {
         "route": "/",
         "ratio": 5.08,
-        "textChars": 5344,
-        "htmlBytes": 105290
+        "textChars": 5348,
+        "htmlBytes": 105325
       },
       {
         "route": "/methodology",
@@ -2133,13 +2159,6 @@
   "baseline": {
     "path": "reports/seo-audit-baseline.json",
     "newFindings": {
-      "titleLikelyClipped": [
-        {
-          "route": "/blog/christmas-eve-direct-deposit-2026",
-          "length": 62,
-          "title": "Christmas Eve Direct Deposit 2026: Holiday Pay Dates Explained"
-        }
-      ],
       "matchingTitleAndH1": [
         {
           "route": "/blog/0-percent-apr-auto-loan-dealer-vs-bank",
@@ -2243,8 +2262,8 @@
         },
         {
           "route": "/blog/christmas-eve-direct-deposit-2026",
-          "title": "Christmas Eve Direct Deposit 2026: Holiday Pay Dates Explained",
-          "h1": "Christmas Eve Direct Deposit 2026: Holiday Pay Dates Explained"
+          "title": "Direct Deposit Dates: Christmas Eve and New Year 2026-27",
+          "h1": "Direct Deposit Dates: Christmas Eve and New Year 2026-27"
         },
         {
           "route": "/blog/closing-disclosure-three-day-rule-2026",
@@ -2297,6 +2316,11 @@
           "h1": "Down Payment Assistance 2027: $18K Average, 2,110 Programs"
         },
         {
+          "route": "/blog/earnest-money-deposit-how-much-refundable-2026",
+          "title": "Earnest Money Deposit: How Much and Is It Refundable?",
+          "h1": "Earnest Money Deposit: How Much and Is It Refundable?"
+        },
+        {
           "route": "/blog/education-tax-credit-ssn-rules-2026",
           "title": "2026 Education Tax Credits: New SSN Rules",
           "h1": "2026 Education Tax Credits: New SSN Rules"
@@ -2335,6 +2359,11 @@
           "route": "/blog/flood-insurance-waiting-period-mortgage-closing",
           "title": "Flood Insurance Waiting Period at Mortgage Closing",
           "h1": "Flood Insurance Waiting Period at Mortgage Closing"
+        },
+        {
+          "route": "/blog/form-1098-mortgage-interest-statement-mismatch-2026",
+          "title": "Form 1098 Doesn’t Match What I Paid: How to Reconcile",
+          "h1": "Form 1098 Doesn’t Match What I Paid: How to Reconcile"
         },
         {
           "route": "/blog/fractional-real-estate-investing-2026",
@@ -2472,6 +2501,11 @@
           "h1": "Missing or Incorrect W-2 or 1099-R? A 2027 Filing Guide"
         },
         {
+          "route": "/blog/mortgage-payment-on-400000-home-2026",
+          "title": "Mortgage Payment on a $400,000 Home: 2026 Examples",
+          "h1": "Mortgage Payment on a $400,000 Home: 2026 Examples"
+        },
+        {
           "route": "/blog/mortgage-rate-lock-expires-before-closing",
           "title": "Mortgage Rate Lock Expired Before Closing? What to Do",
           "h1": "Mortgage Rate Lock Expired Before Closing? What to Do"
@@ -2515,6 +2549,11 @@
           "route": "/blog/opportunity-zones-real-estate-investing",
           "title": "Opportunity Zones: 2026 Deadline and 2027 Tax Rules",
           "h1": "Opportunity Zones: 2026 Deadline and 2027 Tax Rules"
+        },
+        {
+          "route": "/blog/pay-january-mortgage-payment-in-december-tax-deduction-2026",
+          "title": "Pay January Mortgage Payment in December: Tax Deduction?",
+          "h1": "Pay January Mortgage Payment in December: Tax Deduction?"
         },
         {
           "route": "/blog/pay-off-student-loans-vs-invest-decision",
@@ -2678,8 +2717,8 @@
         {
           "route": "/articles/2026-tax-changes-20-percent-qbi-deduction-permanent",
           "ratio": 9.91,
-          "textChars": 7251,
-          "htmlBytes": 73161
+          "textChars": 7255,
+          "htmlBytes": 73219
         },
         {
           "route": "/articles/california-new-york-texas-state-boi-rules-2026",
@@ -2701,741 +2740,753 @@
         },
         {
           "route": "/blog/0-percent-apr-auto-loan-dealer-vs-bank",
-          "ratio": 9.24,
-          "textChars": 9336,
-          "htmlBytes": 101038
+          "ratio": 9.23,
+          "textChars": 9334,
+          "htmlBytes": 101126
         },
         {
           "route": "/blog/28-36-rule-explained-lender-standards",
-          "ratio": 9.29,
-          "textChars": 9300,
-          "htmlBytes": 100085
+          "ratio": 9.3,
+          "textChars": 9323,
+          "htmlBytes": 100216
         },
         {
           "route": "/blog/4-percent-rule-safe-withdrawal-rate",
           "ratio": 9.61,
-          "textChars": 11406,
-          "htmlBytes": 118737
+          "textChars": 11423,
+          "htmlBytes": 118894
         },
         {
           "route": "/blog/adjustable-rate-mortgage-trends-2026",
           "ratio": 8.87,
-          "textChars": 10102,
-          "htmlBytes": 113944
+          "textChars": 10112,
+          "htmlBytes": 114043
         },
         {
           "route": "/blog/ai-personal-finance-investing-2026",
           "ratio": 9.61,
-          "textChars": 8428,
-          "htmlBytes": 87695
+          "textChars": 8441,
+          "htmlBytes": 87795
         },
         {
           "route": "/blog/assumable-mortgages-2026-strategy",
-          "ratio": 9.79,
-          "textChars": 10198,
-          "htmlBytes": 104196
+          "ratio": 9.8,
+          "textChars": 10217,
+          "htmlBytes": 104267
         },
         {
           "route": "/blog/auto-loan-calculator-car-affordability",
-          "ratio": 9.21,
-          "textChars": 10819,
-          "htmlBytes": 117448
+          "ratio": 9.2,
+          "textChars": 10817,
+          "htmlBytes": 117561
         },
         {
           "route": "/blog/auto-loan-terms-60-72-84-month",
           "ratio": 7.08,
-          "textChars": 5973,
-          "htmlBytes": 84377
+          "textChars": 5974,
+          "htmlBytes": 84437
         },
         {
           "route": "/blog/balance-transfer-credit-cards-strategy",
-          "ratio": 8.57,
-          "textChars": 9818,
-          "htmlBytes": 114499
+          "ratio": 8.56,
+          "textChars": 9808,
+          "htmlBytes": 114590
         },
         {
           "route": "/blog/beige-book-november-2026-inflation-fed",
-          "ratio": 7.26,
-          "textChars": 7209,
-          "htmlBytes": 99346
+          "ratio": 7.27,
+          "textChars": 7227,
+          "htmlBytes": 99456
         },
         {
           "route": "/blog/biweekly-mortgage-payments-savings",
-          "ratio": 6.58,
-          "textChars": 7009,
-          "htmlBytes": 106570
+          "ratio": 6.57,
+          "textChars": 6997,
+          "htmlBytes": 106553
         },
         {
           "route": "/blog/car-trade-in-value-auto-loan",
-          "ratio": 9.36,
-          "textChars": 10693,
-          "htmlBytes": 114261
+          "ratio": 9.34,
+          "textChars": 10689,
+          "htmlBytes": 114395
         },
         {
           "route": "/blog/chattel-mortgages-mobile-homes-financing",
-          "ratio": 9.79,
-          "textChars": 9965,
-          "htmlBytes": 101785
+          "ratio": 9.78,
+          "textChars": 9961,
+          "htmlBytes": 101861
         },
         {
           "route": "/blog/closing-costs-itemized-breakdown-2026",
-          "ratio": 8.51,
-          "textChars": 7628,
-          "htmlBytes": 89608
+          "ratio": 8.49,
+          "textChars": 7611,
+          "htmlBytes": 89669
         },
         {
           "route": "/blog/coast-fire-vs-barista-fire-2026",
-          "ratio": 6.5,
+          "ratio": 6.49,
           "textChars": 4851,
-          "htmlBytes": 74633
+          "htmlBytes": 74722
         },
         {
           "route": "/blog/commercial-real-estate-reset-2026",
-          "ratio": 7.9,
-          "textChars": 5822,
-          "htmlBytes": 73692
+          "ratio": 7.91,
+          "textChars": 5881,
+          "htmlBytes": 74323
         },
         {
           "route": "/blog/compound-interest-calculator-growth",
-          "ratio": 9.45,
-          "textChars": 11156,
-          "htmlBytes": 118004
+          "ratio": 9.43,
+          "textChars": 11158,
+          "htmlBytes": 118274
         },
         {
           "route": "/blog/consumer-credit-october-2026-fed-g19",
-          "ratio": 9.6,
-          "textChars": 10454,
-          "htmlBytes": 108911
+          "ratio": 9.57,
+          "textChars": 10427,
+          "htmlBytes": 108981
         },
         {
           "route": "/blog/conventional-fha-va-mortgages-guide",
-          "ratio": 8.83,
-          "textChars": 10647,
-          "htmlBytes": 120564
+          "ratio": 8.81,
+          "textChars": 10630,
+          "htmlBytes": 120625
         },
         {
           "route": "/blog/credit-card-delinquency-rate-q3-2026-fed",
           "ratio": 8.98,
-          "textChars": 11595,
-          "htmlBytes": 129115
+          "textChars": 11606,
+          "htmlBytes": 129220
         },
         {
           "route": "/blog/credit-card-payoff-calculator-strategies",
-          "ratio": 9.01,
-          "textChars": 10231,
-          "htmlBytes": 113605
+          "ratio": 9,
+          "textChars": 10244,
+          "htmlBytes": 113769
         },
         {
           "route": "/blog/debt-consolidation-loan-when-worthwhile",
-          "ratio": 8.81,
-          "textChars": 10111,
-          "htmlBytes": 114825
+          "ratio": 8.82,
+          "textChars": 10136,
+          "htmlBytes": 114938
         },
         {
           "route": "/blog/debt-payoff-avalanche-vs-snowball-method",
-          "ratio": 9.51,
-          "textChars": 9540,
-          "htmlBytes": 100340
+          "ratio": 9.52,
+          "textChars": 9558,
+          "htmlBytes": 100406
         },
         {
           "route": "/blog/debt-to-income-ratio-dti-calculator-2026",
-          "ratio": 9.33,
-          "textChars": 9007,
-          "htmlBytes": 96503
+          "ratio": 9.31,
+          "textChars": 8994,
+          "htmlBytes": 96586
         },
         {
           "route": "/blog/defense-cybersecurity-stocks-2026",
-          "ratio": 7.7,
-          "textChars": 6213,
-          "htmlBytes": 80700
+          "ratio": 7.72,
+          "textChars": 6236,
+          "htmlBytes": 80807
         },
         {
           "route": "/blog/direct-indexing-tax-loss-harvesting-2026",
           "ratio": 8.82,
-          "textChars": 10077,
-          "htmlBytes": 114277
+          "textChars": 10103,
+          "htmlBytes": 114558
         },
         {
           "route": "/blog/dividend-vs-growth-investing-2026",
-          "ratio": 6.32,
-          "textChars": 4682,
-          "htmlBytes": 74075
+          "ratio": 6.34,
+          "textChars": 4704,
+          "htmlBytes": 74172
         },
         {
           "route": "/blog/down-payment-assistance-dpa-programs",
-          "ratio": 9.42,
-          "textChars": 12315,
-          "htmlBytes": 130790
+          "ratio": 9.41,
+          "textChars": 12312,
+          "htmlBytes": 130895
         },
         {
           "route": "/blog/down-payment-strategies-comparison-2026",
           "ratio": 9.67,
-          "textChars": 12303,
-          "htmlBytes": 127211
+          "textChars": 12314,
+          "htmlBytes": 127285
         },
         {
           "route": "/blog/energy-market-investing-crisis-2026",
-          "ratio": 6.43,
-          "textChars": 4766,
-          "htmlBytes": 74097
+          "ratio": 6.42,
+          "textChars": 4764,
+          "htmlBytes": 74166
         },
         {
           "route": "/blog/fed-dot-plot-december-2026-rate-projections",
-          "ratio": 9.09,
-          "textChars": 10459,
-          "htmlBytes": 115117
+          "ratio": 9.08,
+          "textChars": 10466,
+          "htmlBytes": 115262
         },
         {
           "route": "/blog/fed-rates-unchanged-april-2026",
-          "ratio": 7.49,
-          "textChars": 5445,
-          "htmlBytes": 72722
+          "ratio": 7.46,
+          "textChars": 5431,
+          "htmlBytes": 72795
         },
         {
           "route": "/blog/fed-survey-consumer-finances-2025-late-payments",
-          "ratio": 8.48,
-          "textChars": 8839,
-          "htmlBytes": 104278
+          "ratio": 8.47,
+          "textChars": 8842,
+          "htmlBytes": 104367
         },
         {
           "route": "/blog/fed-vs-mortgage-rates-10-year-treasury-2026",
-          "ratio": 7.87,
-          "textChars": 6391,
-          "htmlBytes": 81181
+          "ratio": 7.85,
+          "textChars": 6382,
+          "htmlBytes": 81266
         },
         {
           "route": "/blog/fha-loans-first-time-homebuyers-2026",
-          "ratio": 8.28,
-          "textChars": 9178,
-          "htmlBytes": 110847
+          "ratio": 8.29,
+          "textChars": 9217,
+          "htmlBytes": 111171
         },
         {
           "route": "/blog/fha-mortgage-calculator-pmi-mip-2026",
-          "ratio": 7.7,
-          "textChars": 6362,
-          "htmlBytes": 82676
+          "ratio": 7.67,
+          "textChars": 6345,
+          "htmlBytes": 82720
         },
         {
           "route": "/blog/fire-calculator-retirement-goal",
-          "ratio": 6.29,
-          "textChars": 4669,
-          "htmlBytes": 74243
+          "ratio": 6.27,
+          "textChars": 4663,
+          "htmlBytes": 74347
         },
         {
           "route": "/blog/first-time-homebuyer-mortgage-guide-2026",
-          "ratio": 8.39,
-          "textChars": 9236,
-          "htmlBytes": 110136
+          "ratio": 8.44,
+          "textChars": 9335,
+          "htmlBytes": 110632
         },
         {
           "route": "/blog/first-time-homebuyer-programs-grants-2026",
-          "ratio": 9.47,
-          "textChars": 10892,
-          "htmlBytes": 114979
+          "ratio": 9.46,
+          "textChars": 10905,
+          "htmlBytes": 115289
         },
         {
           "route": "/blog/fractional-real-estate-investing-2026",
           "ratio": 6.35,
-          "textChars": 4721,
-          "htmlBytes": 74299
+          "textChars": 4723,
+          "htmlBytes": 74356
         },
         {
           "route": "/blog/front-end-vs-back-end-dti-2026",
-          "ratio": 8.66,
-          "textChars": 9486,
-          "htmlBytes": 109537
+          "ratio": 8.63,
+          "textChars": 9455,
+          "htmlBytes": 109594
+        },
+        {
+          "route": "/blog/gifted-down-payment-rules-documentation",
+          "ratio": 9.98,
+          "textChars": 13766,
+          "htmlBytes": 137899
         },
         {
           "route": "/blog/global-conflict-real-estate-impact-2026",
-          "ratio": 7.58,
+          "ratio": 7.57,
           "textChars": 5575,
-          "htmlBytes": 73513
+          "htmlBytes": 73646
         },
         {
           "route": "/blog/health-savings-account-hsa-investment-guide",
-          "ratio": 7.25,
+          "ratio": 7.24,
           "textChars": 5541,
-          "htmlBytes": 76476
+          "htmlBytes": 76567
         },
         {
           "route": "/blog/heloc-vs-home-equity-loan-2026",
-          "ratio": 7.62,
-          "textChars": 7582,
-          "htmlBytes": 99442
+          "ratio": 7.63,
+          "textChars": 7597,
+          "htmlBytes": 99524
         },
         {
           "route": "/blog/high-yield-checking-accounts-2026",
-          "ratio": 7.62,
-          "textChars": 7935,
-          "htmlBytes": 104168
+          "ratio": 7.61,
+          "textChars": 7934,
+          "htmlBytes": 104258
         },
         {
           "route": "/blog/high-yield-savings-vs-cd-2026",
-          "ratio": 7.57,
-          "textChars": 5951,
-          "htmlBytes": 78625
+          "ratio": 7.56,
+          "textChars": 5953,
+          "htmlBytes": 78714
         },
         {
           "route": "/blog/high-yield-savings-vs-index-funds-2026",
-          "ratio": 6.31,
-          "textChars": 4675,
-          "htmlBytes": 74038
+          "ratio": 6.3,
+          "textChars": 4669,
+          "htmlBytes": 74144
         },
         {
           "route": "/blog/home-equity-investment-agreements-heai",
-          "ratio": 9.48,
-          "textChars": 10938,
-          "htmlBytes": 115434
+          "ratio": 9.47,
+          "textChars": 10943,
+          "htmlBytes": 115531
         },
         {
           "route": "/blog/home-equity-line-vs-loan-2026",
-          "ratio": 9.65,
-          "textChars": 8922,
-          "htmlBytes": 92475
+          "ratio": 9.62,
+          "textChars": 8905,
+          "htmlBytes": 92560
         },
         {
           "route": "/blog/homeowners-insurance-mortgage-payment-2026",
-          "ratio": 9.64,
-          "textChars": 9001,
-          "htmlBytes": 93349
+          "ratio": 9.65,
+          "textChars": 8929,
+          "htmlBytes": 92499
         },
         {
           "route": "/blog/house-hacking-guide-2026",
-          "ratio": 9.72,
-          "textChars": 11181,
-          "htmlBytes": 115055
+          "ratio": 9.7,
+          "textChars": 11186,
+          "htmlBytes": 115283
         },
         {
           "route": "/blog/household-debt-q3-2026-new-york-fed",
-          "ratio": 9.23,
-          "textChars": 11581,
-          "htmlBytes": 125492
+          "ratio": 9.21,
+          "textChars": 11560,
+          "htmlBytes": 125555
         },
         {
           "route": "/blog/how-to-buy-a-house-with-bad-credit",
-          "ratio": 9.45,
-          "textChars": 10755,
-          "htmlBytes": 113861
+          "ratio": 9.44,
+          "textChars": 10773,
+          "htmlBytes": 114108
         },
         {
           "route": "/blog/hsa-contribution-limits-2027",
           "ratio": 9.36,
-          "textChars": 8409,
-          "htmlBytes": 89822
+          "textChars": 8414,
+          "htmlBytes": 89922
         },
         {
           "route": "/blog/inflation-reduction-act-home-upgrades-2026",
-          "ratio": 9.45,
-          "textChars": 8091,
-          "htmlBytes": 85592
+          "ratio": 9.46,
+          "textChars": 8020,
+          "htmlBytes": 84753
         },
         {
           "route": "/blog/interest-only-mortgage-pros-cons",
-          "ratio": 7.59,
-          "textChars": 6702,
-          "htmlBytes": 88275
+          "ratio": 7.56,
+          "textChars": 6678,
+          "htmlBytes": 88328
         },
         {
           "route": "/blog/investing-during-geopolitical-conflict-2026",
           "ratio": 7.58,
-          "textChars": 6149,
-          "htmlBytes": 81118
+          "textChars": 6153,
+          "htmlBytes": 81211
         },
         {
           "route": "/blog/investment-property-mortgage-rates-2026",
-          "ratio": 7.25,
-          "textChars": 6388,
-          "htmlBytes": 88156
+          "ratio": 7.24,
+          "textChars": 6390,
+          "htmlBytes": 88213
         },
         {
           "route": "/blog/jolts-report-october-2026-job-openings",
-          "ratio": 9,
-          "textChars": 11438,
-          "htmlBytes": 127020
+          "ratio": 8.99,
+          "textChars": 11420,
+          "htmlBytes": 127035
         },
         {
           "route": "/blog/jumbo-mortgages-over-loan-limit",
-          "ratio": 6.43,
-          "textChars": 6209,
-          "htmlBytes": 96583
+          "ratio": 6.44,
+          "textChars": 6220,
+          "htmlBytes": 96657
         },
         {
           "route": "/blog/lender-paid-pmi-vs-borrower-paid",
-          "ratio": 8.54,
-          "textChars": 8855,
-          "htmlBytes": 103733
+          "ratio": 8.55,
+          "textChars": 8878,
+          "htmlBytes": 103843
         },
         {
           "route": "/blog/lender-quote-vs-online-calculator",
-          "ratio": 6.52,
-          "textChars": 6552,
-          "htmlBytes": 100415
+          "ratio": 6.51,
+          "textChars": 6550,
+          "htmlBytes": 100572
         },
         {
           "route": "/blog/medicare-advantage-star-ratings-2027",
           "ratio": 8.24,
-          "textChars": 6890,
-          "htmlBytes": 83576
+          "textChars": 6892,
+          "htmlBytes": 83633
         },
         {
           "route": "/blog/medicare-part-b-premium-2027-what-to-know",
-          "ratio": 7.99,
-          "textChars": 6854,
-          "htmlBytes": 85775
+          "ratio": 7.98,
+          "textChars": 6848,
+          "htmlBytes": 85854
         },
         {
           "route": "/blog/medicare-part-d-costs-2027",
-          "ratio": 8.4,
-          "textChars": 7191,
-          "htmlBytes": 85610
+          "ratio": 8.38,
+          "textChars": 7179,
+          "htmlBytes": 85673
         },
         {
           "route": "/blog/mega-backdoor-roth-ira-guide-2026",
-          "ratio": 9.88,
-          "textChars": 8549,
-          "htmlBytes": 86506
+          "ratio": 9.87,
+          "textChars": 8548,
+          "htmlBytes": 86605
         },
         {
           "route": "/blog/missing-w2-or-1099-r-2027",
-          "ratio": 8.57,
-          "textChars": 6803,
-          "htmlBytes": 79352
+          "ratio": 8.56,
+          "textChars": 6799,
+          "htmlBytes": 79464
         },
         {
           "route": "/blog/mortgage-amortization-schedule-guide",
-          "ratio": 5.94,
-          "textChars": 6590,
-          "htmlBytes": 110922
+          "ratio": 5.93,
+          "textChars": 6575,
+          "htmlBytes": 110946
         },
         {
           "route": "/blog/mortgage-broker-fees",
-          "ratio": 7.64,
-          "textChars": 5459,
-          "htmlBytes": 71409
+          "ratio": 7.63,
+          "textChars": 5452,
+          "htmlBytes": 71495
         },
         {
           "route": "/blog/mortgage-calculator-comparison-2026",
-          "ratio": 8.06,
-          "textChars": 8062,
-          "htmlBytes": 100046
+          "ratio": 8.07,
+          "textChars": 8086,
+          "htmlBytes": 100214
         },
         {
           "route": "/blog/mortgage-interest-tax-deduction-2026",
           "ratio": 7.47,
-          "textChars": 6706,
-          "htmlBytes": 89759
+          "textChars": 6684,
+          "htmlBytes": 89448
+        },
+        {
+          "route": "/blog/mortgage-payment-on-400000-home-2026",
+          "ratio": 9.38,
+          "textChars": 9652,
+          "htmlBytes": 102852
         },
         {
           "route": "/blog/mortgage-points-buydown-calculator",
-          "ratio": 8.04,
-          "textChars": 7606,
-          "htmlBytes": 94574
+          "ratio": 8.03,
+          "textChars": 7561,
+          "htmlBytes": 94118
         },
         {
           "route": "/blog/mortgage-preapproval-prequalification",
           "ratio": 7.68,
-          "textChars": 7890,
-          "htmlBytes": 102771
+          "textChars": 7902,
+          "htmlBytes": 102874
         },
         {
           "route": "/blog/mortgage-rate-lock-before-fed-meeting-2026",
-          "ratio": 8.62,
-          "textChars": 7607,
-          "htmlBytes": 88240
+          "ratio": 8.6,
+          "textChars": 7591,
+          "htmlBytes": 88280
         },
         {
           "route": "/blog/mortgage-rates-october-2026",
-          "ratio": 6.65,
-          "textChars": 5365,
-          "htmlBytes": 80696
+          "ratio": 6.59,
+          "textChars": 5318,
+          "htmlBytes": 80721
         },
         {
           "route": "/blog/mortgage-refinance-break-even-2026",
           "ratio": 7.77,
-          "textChars": 6511,
-          "htmlBytes": 83817
+          "textChars": 6521,
+          "htmlBytes": 83931
         },
         {
           "route": "/blog/multifamily-real-estate-investing-2026",
-          "ratio": 6.1,
-          "textChars": 4774,
-          "htmlBytes": 78208
+          "ratio": 6.08,
+          "textChars": 4756,
+          "htmlBytes": 78286
         },
         {
           "route": "/blog/negative-equity-upside-down-car-loan",
           "ratio": 7.43,
-          "textChars": 6695,
-          "htmlBytes": 90121
+          "textChars": 6705,
+          "htmlBytes": 90236
         },
         {
           "route": "/blog/new-vs-used-car-total-cost-ownership",
           "ratio": 7.54,
-          "textChars": 6743,
-          "htmlBytes": 89427
+          "textChars": 6747,
+          "htmlBytes": 89528
         },
         {
           "route": "/blog/no-down-payment-mortgages-va-usda-fha",
-          "ratio": 9.61,
-          "textChars": 10514,
-          "htmlBytes": 109440
+          "ratio": 9.62,
+          "textChars": 10537,
+          "htmlBytes": 109547
         },
         {
           "route": "/blog/no-pmi-mortgages-down-payment",
-          "ratio": 7.7,
-          "textChars": 7629,
-          "htmlBytes": 99056
+          "ratio": 7.69,
+          "textChars": 7619,
+          "htmlBytes": 99139
         },
         {
           "route": "/blog/november-2026-jobs-report-fed-december",
-          "ratio": 9.38,
-          "textChars": 11200,
-          "htmlBytes": 119383
+          "ratio": 9.37,
+          "textChars": 11193,
+          "htmlBytes": 119455
         },
         {
           "route": "/blog/ny-fed-consumer-expectations-november-2026",
           "ratio": 9.31,
-          "textChars": 10511,
-          "htmlBytes": 112858
+          "textChars": 10510,
+          "htmlBytes": 112948
         },
         {
           "route": "/blog/opportunity-zones-real-estate-investing",
-          "ratio": 6.09,
-          "textChars": 5842,
-          "htmlBytes": 95921
+          "ratio": 6.11,
+          "textChars": 5865,
+          "htmlBytes": 96028
         },
         {
           "route": "/blog/pay-mortgage-with-credit-card",
-          "ratio": 7.33,
-          "textChars": 5136,
-          "htmlBytes": 70090
+          "ratio": 7.32,
+          "textChars": 5141,
+          "htmlBytes": 70198
         },
         {
           "route": "/blog/pay-off-car-loan-early-vs-invest",
-          "ratio": 7.12,
-          "textChars": 6231,
-          "htmlBytes": 87527
+          "ratio": 7.13,
+          "textChars": 6250,
+          "htmlBytes": 87637
         },
         {
           "route": "/blog/pay-off-mortgage-early-strategy",
-          "ratio": 7.91,
-          "textChars": 7268,
-          "htmlBytes": 91939
+          "ratio": 7.89,
+          "textChars": 7262,
+          "htmlBytes": 92039
         },
         {
           "route": "/blog/personal-saving-rate-november-2026",
           "ratio": 9.14,
-          "textChars": 11568,
-          "htmlBytes": 126597
+          "textChars": 11581,
+          "htmlBytes": 126713
         },
         {
           "route": "/blog/piggyback-mortgage-80-10-10-strategy",
-          "ratio": 7.83,
-          "textChars": 8383,
-          "htmlBytes": 107009
+          "ratio": 7.81,
+          "textChars": 8365,
+          "htmlBytes": 107087
         },
         {
           "route": "/blog/portfolio-loans-non-qm-mortgages-2026",
-          "ratio": 7.17,
-          "textChars": 6237,
-          "htmlBytes": 86981
+          "ratio": 7.18,
+          "textChars": 6249,
+          "htmlBytes": 87084
         },
         {
           "route": "/blog/rate-and-term-vs-cashout-refinance",
           "ratio": 7.85,
-          "textChars": 8093,
-          "htmlBytes": 103079
+          "textChars": 8103,
+          "htmlBytes": 103174
         },
         {
           "route": "/blog/refinancing-costs-2026-breakdown",
-          "ratio": 7.87,
-          "textChars": 8173,
-          "htmlBytes": 103802
+          "ratio": 7.84,
+          "textChars": 8149,
+          "htmlBytes": 103904
         },
         {
           "route": "/blog/rent-vs-buy-calculator-2026-housing-market",
           "ratio": 7.7,
-          "textChars": 7823,
-          "htmlBytes": 101625
+          "textChars": 7833,
+          "htmlBytes": 101724
         },
         {
           "route": "/blog/rental-property-cap-rate-cash-on-cash-return",
-          "ratio": 7.42,
-          "textChars": 7243,
-          "htmlBytes": 97580
+          "ratio": 7.43,
+          "textChars": 7253,
+          "htmlBytes": 97679
         },
         {
           "route": "/blog/resilient-investor-checklist-2026",
           "ratio": 7.4,
-          "textChars": 6053,
-          "htmlBytes": 81802
+          "textChars": 6060,
+          "htmlBytes": 81897
         },
         {
           "route": "/blog/reverse-mortgage-hecm-pros-cons-2026",
-          "ratio": 8.81,
-          "textChars": 8250,
-          "htmlBytes": 93662
+          "ratio": 8.8,
+          "textChars": 8251,
+          "htmlBytes": 93718
         },
         {
           "route": "/blog/roth-conversion-tax-planning-2026",
-          "ratio": 8.53,
-          "textChars": 7407,
-          "htmlBytes": 86817
+          "ratio": 8.52,
+          "textChars": 7403,
+          "htmlBytes": 86899
         },
         {
           "route": "/blog/safe-yields-bonds-treasuries-2026",
-          "ratio": 8.03,
-          "textChars": 6552,
-          "htmlBytes": 81580
+          "ratio": 7.99,
+          "textChars": 6529,
+          "htmlBytes": 81671
         },
         {
           "route": "/blog/save-for-down-payment-faster-strategies",
-          "ratio": 8.19,
-          "textChars": 9878,
-          "htmlBytes": 120675
+          "ratio": 8.18,
+          "textChars": 9882,
+          "htmlBytes": 120768
         },
         {
           "route": "/blog/save-plan-borrowers-repayment-options-2026",
-          "ratio": 9.65,
-          "textChars": 8733,
-          "htmlBytes": 90455
+          "ratio": 9.62,
+          "textChars": 8714,
+          "htmlBytes": 90554
         },
         {
           "route": "/blog/second-mortgage-guide",
-          "ratio": 7.25,
-          "textChars": 5037,
-          "htmlBytes": 69469
+          "ratio": 7.21,
+          "textChars": 5017,
+          "htmlBytes": 69558
         },
         {
           "route": "/blog/selling-house-with-mortgage",
-          "ratio": 7.57,
+          "ratio": 7.56,
           "textChars": 5346,
-          "htmlBytes": 70576
+          "htmlBytes": 70705
         },
         {
           "route": "/blog/senior-loan-officer-survey-october-2026-credit-cards",
-          "ratio": 9.59,
-          "textChars": 11260,
-          "htmlBytes": 117372
+          "ratio": 9.6,
+          "textChars": 11280,
+          "htmlBytes": 117472
         },
         {
           "route": "/blog/short-term-rental-regulations-2026",
           "ratio": 6.83,
-          "textChars": 5414,
-          "htmlBytes": 79284
+          "textChars": 5421,
+          "htmlBytes": 79422
         },
         {
           "route": "/blog/should-i-refinance-2026",
-          "ratio": 8.45,
-          "textChars": 7005,
-          "htmlBytes": 82887
+          "ratio": 8.44,
+          "textChars": 7003,
+          "htmlBytes": 82980
         },
         {
           "route": "/blog/silver-tsunami-housing-shift-2026",
-          "ratio": 6.19,
-          "textChars": 4789,
-          "htmlBytes": 77323
+          "ratio": 6.2,
+          "textChars": 4798,
+          "htmlBytes": 77414
         },
         {
           "route": "/blog/snap-cola-increase-2027-chart",
-          "ratio": 8.49,
-          "textChars": 8883,
-          "htmlBytes": 104672
+          "ratio": 8.48,
+          "textChars": 8881,
+          "htmlBytes": 104738
         },
         {
           "route": "/blog/social-security-cola-increase-2026",
-          "ratio": 8.38,
-          "textChars": 6939,
-          "htmlBytes": 82782
+          "ratio": 8.39,
+          "textChars": 6957,
+          "htmlBytes": 82889
         },
         {
           "route": "/blog/sp500-vs-real-estate-investing-2026",
-          "ratio": 5.85,
-          "textChars": 4581,
-          "htmlBytes": 78251
+          "ratio": 5.83,
+          "textChars": 4563,
+          "htmlBytes": 78333
         },
         {
           "route": "/blog/spring-2026-housing-market-forecast",
-          "ratio": 9.33,
-          "textChars": 11693,
-          "htmlBytes": 125294
+          "ratio": 9.34,
+          "textChars": 11711,
+          "htmlBytes": 125413
         },
         {
           "route": "/blog/ssi-two-payments-december-2026",
-          "ratio": 7.47,
-          "textChars": 6218,
-          "htmlBytes": 83228
+          "ratio": 7.46,
+          "textChars": 6214,
+          "htmlBytes": 83327
         },
         {
           "route": "/blog/streamline-refinance-fha-va-usda",
-          "ratio": 9.79,
-          "textChars": 9989,
-          "htmlBytes": 102045
+          "ratio": 9.8,
+          "textChars": 10012,
+          "htmlBytes": 102119
         },
         {
           "route": "/blog/student-loan-auto-pay-deadline-december-31",
-          "ratio": 9.57,
-          "textChars": 8948,
-          "htmlBytes": 93535
+          "ratio": 9.55,
+          "textChars": 8938,
+          "htmlBytes": 93626
         },
         {
           "route": "/blog/student-loan-repayment-plans-2026-income-driven",
-          "ratio": 7.45,
-          "textChars": 6684,
-          "htmlBytes": 89742
+          "ratio": 7.42,
+          "textChars": 6664,
+          "htmlBytes": 89804
         },
         {
           "route": "/blog/tariffs-housing-market-impact-2026",
-          "ratio": 6.53,
-          "textChars": 5084,
-          "htmlBytes": 77861
+          "ratio": 6.51,
+          "textChars": 5074,
+          "htmlBytes": 77959
         },
         {
           "route": "/blog/tax-loss-harvesting-calculator-strategy",
-          "ratio": 7.59,
-          "textChars": 6649,
-          "htmlBytes": 87628
+          "ratio": 7.56,
+          "textChars": 6602,
+          "htmlBytes": 87304
         },
         {
           "route": "/blog/tax-loss-harvesting-wash-sale-2026",
           "ratio": 9.83,
-          "textChars": 9123,
-          "htmlBytes": 92827
+          "textChars": 9138,
+          "htmlBytes": 92957
         },
         {
           "route": "/blog/top-1-percent-wealth-share-q3-2026-fed",
           "ratio": 9.21,
-          "textChars": 13257,
-          "htmlBytes": 143980
+          "textChars": 13266,
+          "htmlBytes": 144060
         },
         {
           "route": "/blog/top-sunbelt-real-estate-markets-2026",
-          "ratio": 8.19,
-          "textChars": 6789,
-          "htmlBytes": 82944
+          "ratio": 8.16,
+          "textChars": 6774,
+          "htmlBytes": 83015
         },
         {
           "route": "/blog/usa-people-search-finance",
           "ratio": 8.14,
-          "textChars": 9094,
-          "htmlBytes": 111715
+          "textChars": 9099,
+          "htmlBytes": 111815
         },
         {
           "route": "/blog/usda-loans-rural-suburban-financing",
-          "ratio": 7.75,
-          "textChars": 7818,
-          "htmlBytes": 100841
+          "ratio": 7.77,
+          "textChars": 7841,
+          "htmlBytes": 100948
         },
         {
           "route": "/blog/va-loan-benefits-2026-military-guide",
-          "ratio": 9.39,
-          "textChars": 9443,
-          "htmlBytes": 100542
+          "ratio": 9.4,
+          "textChars": 9456,
+          "htmlBytes": 100636
         },
         {
           "route": "/blog",
-          "ratio": 8.8,
-          "textChars": 23415,
-          "htmlBytes": 265939
+          "ratio": 8.79,
+          "textChars": 23586,
+          "htmlBytes": 268449
         },
         {
           "route": "/calculators/affordability/by-salary",
@@ -3482,32 +3533,32 @@
         {
           "route": "/calculators/arizona",
           "ratio": 7.71,
-          "textChars": 7114,
-          "htmlBytes": 92222
+          "textChars": 7118,
+          "htmlBytes": 92281
         },
         {
           "route": "/calculators/arm",
           "ratio": 9.13,
-          "textChars": 7932,
-          "htmlBytes": 86853
+          "textChars": 7936,
+          "htmlBytes": 86912
         },
         {
           "route": "/calculators/biweekly-mortgage",
-          "ratio": 6.52,
-          "textChars": 5746,
-          "htmlBytes": 88067
+          "ratio": 6.53,
+          "textChars": 5749,
+          "htmlBytes": 88061
         },
         {
           "route": "/calculators/budget",
           "ratio": 6.75,
-          "textChars": 6777,
-          "htmlBytes": 100394
+          "textChars": 6775,
+          "htmlBytes": 100426
         },
         {
           "route": "/calculators/california",
           "ratio": 8.62,
-          "textChars": 8102,
-          "htmlBytes": 94020
+          "textChars": 8106,
+          "htmlBytes": 94079
         },
         {
           "route": "/calculators/cd-ladder",
@@ -3518,14 +3569,14 @@
         {
           "route": "/calculators/colorado",
           "ratio": 7.69,
-          "textChars": 7073,
-          "htmlBytes": 91917
+          "textChars": 7077,
+          "htmlBytes": 91976
         },
         {
           "route": "/calculators/comparison",
           "ratio": 6.89,
-          "textChars": 5614,
-          "htmlBytes": 81429
+          "textChars": 5618,
+          "htmlBytes": 81488
         },
         {
           "route": "/calculators/credit-card",
@@ -3559,9 +3610,9 @@
         },
         {
           "route": "/calculators/escrow-shortage",
-          "ratio": 7.67,
-          "textChars": 5909,
-          "htmlBytes": 77084
+          "ratio": 7.66,
+          "textChars": 5913,
+          "htmlBytes": 77143
         },
         {
           "route": "/calculators/fha-va-usda",
@@ -3578,26 +3629,26 @@
         {
           "route": "/calculators/florida",
           "ratio": 7.72,
-          "textChars": 6695,
-          "htmlBytes": 86705
+          "textChars": 6699,
+          "htmlBytes": 86764
         },
         {
           "route": "/calculators/georgia",
           "ratio": 7.63,
-          "textChars": 6960,
-          "htmlBytes": 91213
+          "textChars": 6964,
+          "htmlBytes": 91272
         },
         {
           "route": "/calculators/illinois",
           "ratio": 7.64,
-          "textChars": 6979,
-          "htmlBytes": 91303
+          "textChars": 6983,
+          "htmlBytes": 91362
         },
         {
           "route": "/calculators/interest-only",
           "ratio": 8.65,
-          "textChars": 7320,
-          "htmlBytes": 84658
+          "textChars": 7323,
+          "htmlBytes": 84652
         },
         {
           "route": "/calculators/investment",
@@ -3607,39 +3658,39 @@
         },
         {
           "route": "/calculators/massachusetts",
-          "ratio": 7.64,
-          "textChars": 7000,
-          "htmlBytes": 91678
+          "ratio": 7.63,
+          "textChars": 7004,
+          "htmlBytes": 91737
         },
         {
           "route": "/calculators/mortgage-payoff",
-          "ratio": 9.83,
-          "textChars": 9068,
-          "htmlBytes": 92271
+          "ratio": 9.82,
+          "textChars": 9062,
+          "htmlBytes": 92241
         },
         {
           "route": "/calculators/new-jersey",
           "ratio": 7.64,
-          "textChars": 6982,
-          "htmlBytes": 91426
+          "textChars": 6986,
+          "htmlBytes": 91485
         },
         {
           "route": "/calculators/north-carolina",
           "ratio": 7.65,
-          "textChars": 7021,
-          "htmlBytes": 91772
+          "textChars": 7025,
+          "htmlBytes": 91831
         },
         {
           "route": "/calculators/ohio",
-          "ratio": 7.72,
-          "textChars": 7102,
-          "htmlBytes": 92052
+          "ratio": 7.71,
+          "textChars": 7106,
+          "htmlBytes": 92111
         },
         {
           "route": "/calculators/options-profit",
           "ratio": 8.16,
-          "textChars": 6653,
-          "htmlBytes": 81523
+          "textChars": 6651,
+          "htmlBytes": 81555
         },
         {
           "route": "/calculators/paycheck",
@@ -3650,8 +3701,8 @@
         {
           "route": "/calculators/pennsylvania",
           "ratio": 7.63,
-          "textChars": 6987,
-          "htmlBytes": 91541
+          "textChars": 6991,
+          "htmlBytes": 91600
         },
         {
           "route": "/calculators/points-buydown",
@@ -3661,9 +3712,9 @@
         },
         {
           "route": "/calculators/rental-property",
-          "ratio": 7.97,
-          "textChars": 7504,
-          "htmlBytes": 94186
+          "ratio": 7.96,
+          "textChars": 7502,
+          "htmlBytes": 94251
         },
         {
           "route": "/calculators/student-loan",
@@ -3674,32 +3725,32 @@
         {
           "route": "/calculators/temporary-buydown",
           "ratio": 6.23,
-          "textChars": 4687,
-          "htmlBytes": 75254
+          "textChars": 4688,
+          "htmlBytes": 75283
         },
         {
           "route": "/calculators/texas",
           "ratio": 7.22,
-          "textChars": 6166,
-          "htmlBytes": 85371
+          "textChars": 6170,
+          "htmlBytes": 85430
         },
         {
           "route": "/calculators/trump-account",
-          "ratio": 6.63,
-          "textChars": 5320,
-          "htmlBytes": 80259
+          "ratio": 6.62,
+          "textChars": 5318,
+          "htmlBytes": 80291
         },
         {
           "route": "/calculators/virginia",
           "ratio": 7.62,
-          "textChars": 6953,
-          "htmlBytes": 91251
+          "textChars": 6957,
+          "htmlBytes": 91310
         },
         {
           "route": "/calculators/washington",
           "ratio": 7.64,
-          "textChars": 6981,
-          "htmlBytes": 91426
+          "textChars": 6985,
+          "htmlBytes": 91485
         },
         {
           "route": "/calculators",
@@ -3782,8 +3833,8 @@
         {
           "route": "/",
           "ratio": 5.08,
-          "textChars": 5344,
-          "htmlBytes": 105290
+          "textChars": 5348,
+          "htmlBytes": 105325
         },
         {
           "route": "/methodology",

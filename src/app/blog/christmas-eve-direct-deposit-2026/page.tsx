@@ -5,8 +5,8 @@ import { completeEditorialMetadata } from '@/lib/editorial-metadata';
 
 const path = '/blog/christmas-eve-direct-deposit-2026';
 const url = 'https://usfinnexus.com' + path;
-const title = 'Christmas Eve Direct Deposit 2026: Holiday Pay Dates';
-const description = 'Review the December 24, 2026 direct-deposit schedule, Christmas and New Year payroll shifts, and what to check if a payment missed settlement. These dates are now historical.';
+const title = 'Direct Deposit Dates: Christmas Eve and New Year 2026-27';
+const description = 'Direct deposit dates for Christmas Eve 2026 and New Year’s 2027: when Friday, January 1 paydays move, SSI timing, and what to do if a deposit is missing.';
 const image = '/images/christmas-eve-direct-deposit-2026.webp';
 const alt = 'Hands checking a banking app beside a circled desk calendar and pay stub on a winter morning';
 const date = '2026-12-19';
@@ -15,6 +15,8 @@ const fedCalendar = 'https://www.federalreserve.gov/newsevents/2026-december.htm
 const fedAch = 'https://www.frbservices.org/about/holiday-schedules/';
 const nacha = 'https://www.nacha.org/system/files/2022-08/Nacha%20Comment%20Letter%20-%20Treasury%20Digital%20Assets%20-%20August%204%202022.pdf';
 const paycor = 'https://www.paycor.com/holiday-paycheck-processing-dates/';
+const fedHolidays = 'https://www.federalreserve.gov/aboutthefed/k8.htm';
+const ssaCalendar = 'https://www.ssa.gov/benefits/retirement/planner/paymentdates.html';
 const payentry = 'https://www.payentry.com/wp-content/uploads/2026/11/2026-Winter-Holiday-Reminder-1.pdf';
 
 export const metadata: Metadata = completeEditorialMetadata({
@@ -23,7 +25,7 @@ export const metadata: Metadata = completeEditorialMetadata({
   authors: [{ name: 'USFinNexus Editorial Team', url: 'https://usfinnexus.com/about' }],
   alternates: { canonical: url },
   openGraph: {
-    type: 'article', title, description, url, publishedTime: date, modifiedTime: '2026-12-26',
+    type: 'article', title, description, url, publishedTime: date, modifiedTime: '2026-12-28',
     images: [{ url: 'https://usfinnexus.com' + image, width: 1200, height: 630, alt }],
   },
   twitter: { card: 'summary_large_image', title, description, images: [{ url: 'https://usfinnexus.com' + image, alt }] },
@@ -36,16 +38,19 @@ const faqs: [string, string][] = [
   ['Will direct deposits go through on Christmas Eve 2026?', 'Standard payroll direct deposits can settle Thursday, December 24, 2026. The Federal Reserve says its payment services will operate on their regular schedules that day. Confirm that your employer scheduled your deposit for Thursday and submitted payroll in time. Your bank can explain when a received payment will become available.'],
   ['If I normally get paid on Friday, should I expect my paycheck on December 24?', 'Thursday is a common adjustment when the regular Friday payday falls on Christmas Day. Check the date for your pay group in your payroll portal or ask payroll directly. If payroll missed a submission deadline, ask for the revised date and whether your employer has another way to pay you.'],
   ['If FedACH resumes on Sunday, can I count on a Sunday paycheck?', 'No. The service reopening on Sunday evening allows processing to resume. Monday, December 28, is the next regular ACH settlement day. Your bank might make qualifying funds available early under its own policy. Confirm the available balance before spending.'],
+  ['Will direct deposit arrive on New Year’s Eve, December 31, 2026?', 'Yes. Thursday, December 31, 2026 is a regular business day, so ACH payments can settle. Employers whose payday is Friday, January 1, 2027 usually pay on December 31 because New Year’s Day is a Federal Reserve holiday. Your employer sets the exact date, so check the payroll calendar.'],
+  ['Is there direct deposit on January 1, 2027?', 'Normally no. January 1 is a Federal Reserve holiday, and the Fed’s payment services do not settle ACH items on holidays. A Friday, January 1 payday generally moves to Thursday, December 31. Some banks display deposits early, but that is the bank’s policy and not a settlement date.'],
+  ['When will SSI be paid for January 2027?', 'SSI is normally paid on the first of the month. When the first is a weekend or federal holiday, it is paid on the prior business day, so the January 2027 payment is scheduled for Thursday, December 31, 2026. See our SSI two payments in December guide and confirm with SSA’s official calendar.'],
   ['Who should I call if my Christmas-week paycheck is missing?', 'Start with payroll to confirm the scheduled date, whether the file was accepted and the last four digits of the destination account. If payroll confirms it sent the payment, ask for the ACH trace number and contact your bank. Use the bank app or another official contact channel.'],
 ];
 
 export default function Page() {
   return (
-    <ReviewedGuide title={title} description={description} path={path} published="2026-12-19" modified="2026-12-26"
+    <ReviewedGuide title={title} description={description} path={path} published="2026-12-19" modified="2026-12-28"
       image={image} alt={alt} faqs={faqs}
-      answer={<><strong>This is a historical schedule. Thursday, December 24, 2026 was a regular Federal Reserve payment-services day, while Christmas Day, December 25, was a holiday.</strong> Employers and banks still set payroll submission and availability timing, so a scheduled pay date did not guarantee that every worker saw funds at the same hour. The dates below are now past and are not a forecast for the next holiday season.</>}
+      answer={<><strong>This is a historical schedule. Thursday, December 24, 2026 was a regular Federal Reserve payment-services day, while Christmas Day, December 25, was a holiday.</strong> Employers and banks still set payroll submission and availability timing, so a scheduled pay date did not guarantee that every worker saw funds at the same hour. The Christmas dates below are now past; scroll to the New Year’s 2027 section for the next holiday. Thursday, December 31, 2026 is a regular settlement day and Friday, January 1, 2027 is a Federal Reserve holiday.</>}
     >
-      <div className="not-prose my-4 rounded-xl border border-slate-300 bg-slate-50 p-4 text-sm text-slate-800"><strong>Archive note, updated December 26, 2026.</strong> Christmas Eve, Christmas Day and New Year’s Day 2026–27 have passed. This page preserves the published settlement schedule and payroll guidance for that period.</div>
+      <div className="not-prose my-4 rounded-xl border border-slate-300 bg-slate-50 p-4 text-sm text-slate-800"><strong>Updated December 28, 2026.</strong> The Christmas Eve and Christmas Day schedule below is preserved for reference. The new section covers New Year’s Eve, New Year’s Day and the first week of 2027.</div>
       <h2>When were Christmas-week 2026 paydays scheduled?</h2>
       <p>Find your normal payday in the first column. Your employer&apos;s payroll notice always wins if it shows a different date.</p>
       <div className="overflow-x-auto"><table className="min-w-[400px] text-sm [&_caption]:text-left [&_td]:![overflow-wrap:normal] [&_td]:![word-break:normal] [&_th]:![overflow-wrap:normal] [&_th]:![word-break:normal]"><caption>Christmas and New Year direct deposit dates, 2026 to 2027</caption><thead><tr><th scope="col">Your normal payday</th><th scope="col">Expect the deposit</th><th scope="col">Why</th></tr></thead><tbody>
@@ -77,6 +82,16 @@ export default function Page() {
       <p><a href={nacha}>Nacha describes moving a holiday payday to the prior banking day</a> as standard industry practice. The provider’s lead time still matters. For example, <a href={paycor}>Paycor recommends December 24 for its December 25 check date</a> and lists Tuesday, December 22, as the processing date for that change. <a href={payentry}>Payentry also lists December 22</a> for a December 24 check date, with December 23 for payroll scheduled to arrive Monday, December 28. These are provider examples. Another employer might have a different processing arrangement or a separate deadline for approving timesheets. If you submit hours, ask for that deadline before leaving for the holiday.</p>
       <h3>If a coworker was paid and you were not</h3>
       <p>Compare official pay dates first. If they match, ask whether you are in the same payroll batch and check whether a recent change to your direct deposit instructions took effect. Different banks can make the same payroll available at different times. A coworker’s app alert is a reason to check your own status, especially if your employer confirms the file was sent. Give payroll and your bank the information about your own payment.</p>
+      <h2>What are the New Year’s 2027 direct deposit dates?</h2>
+      <p>The next holiday is already close. January 1, 2027 falls on a Friday, and New Year’s Day appears on the <a href={fedHolidays}>Federal Reserve’s list of holidays</a>, so ACH payments do not settle that day. That leaves one regular settlement day, Thursday, December 31, before the weekend and Monday, January 4, afterward. The table below applies the same logic as the Christmas schedule. Your payroll calendar always overrides it.</p>
+      <div className="overflow-x-auto"><table className="min-w-[400px] text-sm [&_caption]:text-left"><caption>Expected direct deposit timing around New Year’s Day 2027</caption><thead><tr><th scope="col">Your normal payday</th><th scope="col">Expect the deposit</th><th scope="col">Note</th></tr></thead><tbody>
+<tr><th scope="row">Wednesday, Dec. 30</th><td>Wednesday, Dec. 30</td><td>Regular settlement day.</td></tr>
+<tr><th scope="row">Thursday, Dec. 31</th><td>Thursday, Dec. 31</td><td>Regular settlement day. Banks may cut off online transfers earlier in the day.</td></tr>
+<tr><th scope="row">Friday, Jan. 1</th><td>Usually Thursday, Dec. 31</td><td>Federal Reserve holiday, so no settlement on January 1.</td></tr>
+<tr><th scope="row">Monday, Jan. 4</th><td>Monday, Jan. 4</td><td>First regular settlement day of 2027.</td></tr>
+</tbody></table></div>
+      <p>Two year-end details affect your taxes, not your cash. A paycheck deposited on December 31 is generally 2026 income for a cash-basis employee, while one paid on January 4 belongs to 2027. The <Link href="/blog/biweekly-vs-semimonthly-pay#new-year-payday">New Year payday guide</Link> explains how that changes the wages on your W-2. Social Security retirement and SSDI benefits follow the birth-date calendar, and SSI follows the first-of-month rule, as shown on the <a href={ssaCalendar}>SSA payment schedule page</a> and in our <Link href="/blog/social-security-payment-schedule-2027">2027 Social Security payment schedule</Link> and <Link href="/blog/ssi-two-payments-december-2026">SSI two payments in December guide</Link>.</p>
+      <p>If your employer is late with a New Year’s payment, the steps in the next section apply unchanged. For a year-end money checkup, see our <Link href="/blog/year-end-tax-planning-checklist-2026">year-end tax planning checklist</Link> and plan a buffer so a holiday settlement delay cannot trigger overdraft fees.</p>
       <h2>What to do if the money is missing on the confirmed date</h2>
       <ol>
         <li><strong>Open your payroll portal.</strong> Look for the check date, net pay and deposit destination. If the pay stub splits your money between accounts, confirm the amount expected in each one. A posted stub shows what payroll recorded. Ask payroll to confirm transmission separately.</li>
