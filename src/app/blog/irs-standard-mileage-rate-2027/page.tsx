@@ -1,12 +1,13 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import ReviewedGuide from '@/components/ReviewedGuide';
+import MileageEstimate2027 from './MileageEstimate2027';
 import { completeEditorialMetadata } from '@/lib/editorial-metadata';
 
 const path = '/blog/irs-standard-mileage-rate-2027';
 const url = 'https://usfinnexus.com' + path;
 const title = 'IRS Mileage Rate 2027: 76.5¢ for Business Driving';
-const description = 'The 2027 IRS business mileage rate is 76.5¢ per mile. Compare medical, moving and charity rates, see worked examples and use the right year for each trip.';
+const description = 'The 2027 IRS business mileage rate is 76.5¢ per mile. Estimate your deduction with parking and tolls, compare other rates and use the right tax year.';
 const image = '/images/irs-standard-mileage-rate-2027.webp';
 const alt = 'Open mileage logbook, pen and car key on the passenger seat of a parked car';
 const release = 'https://www.irs.gov/newsroom/irs-sets-an-increase-in-the-business-standard-mileage-rate-to-76-point-5-cents-per-mile-for-2027';
@@ -76,6 +77,8 @@ export default function IrsStandardMileageRate2027Page() {
                 <tbody>{examples.map(row => <tr key={row.miles}><th scope="row" className="px-3 py-2">{row.miles.toLocaleString('en-US')}</th><td className="px-3 py-2">{currency.format(row.oldAmount)}</td><td className="px-3 py-2">{currency.format(row.newAmount)}</td><td className="px-3 py-2">{currency.format(row.difference)}</td></tr>)}</tbody>
             </table>
         </div>
+        <MileageEstimate2027 />
+        <p>With $120 in eligible business parking and $85 in eligible tolls, the 6,000-mile example totals $4,795 ($4,590 + $120 + $85). <a href={topic}>IRS Topic 510</a> explains which parking and tolls are separately deductible. The example does not include other separately reported business expenses.</p>
         <figure className="my-6 rounded-xl border border-slate-200 p-4" aria-labelledby="mileage-chart-caption">
             <figcaption id="mileage-chart-caption" className="font-semibold">How much the new rate adds to the deduction</figcaption>
             <ul className="!my-3 !list-none !space-y-3 !p-0">
