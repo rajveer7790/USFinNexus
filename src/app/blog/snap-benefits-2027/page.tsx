@@ -47,7 +47,7 @@ export default function SnapBenefits2027Page() {
             <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: 'SNAP Benefits 2027', item: '/blog/snap-benefits-2027' }]} />
             <article>
                 <header className="mx-auto mb-8 max-w-4xl">
-                    <p className="text-sm font-black uppercase tracking-[0.2em] text-blue-700">Government Benefits • Updated September 9, 2026</p>
+                    <p className="text-sm font-black uppercase tracking-[0.2em] text-blue-700">Government Benefits • Updated December 30, 2026</p>
                     <h1 className="mt-3 text-4xl font-black tracking-tight text-slate-950 sm:text-5xl">SNAP Benefits 2027: Maximum Allotments, Income Limits and Eligibility Guide</h1>
                     <p className="mt-5 text-xl leading-relaxed text-slate-600">USDA&apos;s new fiscal-year tables begin October 1, 2026. Here is what the headline amounts mean, how income and deductions affect a household, and where to apply safely.</p>
                 </header>
