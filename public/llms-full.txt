@@ -316,6 +316,7 @@ M = P*r/(1-(1+r)^(-n)); at zero interest M=P/n. DTI=monthly debt/gross monthly i
 - https://usfinnexus.com/blog/negative-equity-upside-down-car-loan
 - https://usfinnexus.com/blog/new-vs-used-car-total-cost-ownership
 - https://usfinnexus.com/blog/new-years-day-2027-direct-deposit-payday-friday
+- https://usfinnexus.com/blog/new-years-eve-2026-stock-market-hours-settlement
 - https://usfinnexus.com/blog/no-down-payment-mortgages-va-usda-fha
 - https://usfinnexus.com/blog/no-pmi-mortgages-down-payment
 - https://usfinnexus.com/blog/no-tax-on-overtime-deduction-2026
