@@ -6,11 +6,12 @@ import { completeEditorialMetadata } from '@/lib/editorial-metadata';
 const path = '/blog/usda-loan-income-producing-adu';
 const url = `https://usfinnexus.com${path}`;
 const title = 'USDA Loan With a Rental ADU: Eligibility and Rent Rules';
-const description = 'USDA guaranteed loans can now cover eligible homes with rental ADUs. See why projected rent cannot qualify you, what to check with your lender, and how to budget for vacancy.';
+const description = 'USDA guaranteed loans can now cover eligible homes with rental ADUs. See why ADU rent is excluded from household and repayment income, what to ask your lender, and how to budget for vacancy.';
 const image = '/images/usda-loan-income-producing-adu.webp';
 const alt = 'Rural American home with a smaller detached dwelling on the same property';
 const rule = 'https://www.govinfo.gov/content/pkg/FR-2026-10-29/html/2026-22038.htm';
 const implementation = 'https://content.govdelivery.com/accounts/USDARD/bulletins/437ce2f';
+const incomeMatrix = 'https://www.rd.usda.gov/media/file/download/usda-rd-income-matrix-hb1-3555-attachment-9-a.pdf#page=2';
 const program = 'https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-guaranteed-loan-program';
 
 export const metadata: Metadata = completeEditorialMetadata({
@@ -21,7 +22,7 @@ export const metadata: Metadata = completeEditorialMetadata({
 
 const faqs: [string, string][] = [
   ['Can I buy a home with an income-producing ADU using a USDA loan?', 'Starting December 28, 2026, a property with an income-producing accessory dwelling unit can be eligible under the USDA Single Family Housing Guaranteed Loan Program. An approved lender still has to confirm the property, borrower and transaction meet applicable requirements.'],
-  ['Does the USDA rule let me use future ADU rent to qualify?', 'No. USDA says potential ADU rent is excluded when lenders calculate the applicant’s qualifying ratios. Tell your lender about any existing lease and ask how the facts affect its review of household eligibility and documented income.'],
+  ['Does the USDA rule let me use ADU rent to qualify?', 'USDA’s December 28, 2026 income matrix lists ADU rental income as ineligible for both annual household income and repayment income. Disclose any existing lease to your lender, but plan to qualify without that rent. Rental cash flow can still affect your personal budget.'],
   ['Can the property have more than one ADU?', 'The final rule allows an otherwise qualifying property to contain one or more ADUs. The lender still checks how the property and units are classified, and local approval and site requirements still matter.'],
   ['Does zero down mean zero cash to close?', 'Zero down describes the down payment. Ask your lender for an itemized Loan Estimate showing lender charges, prepaids, escrow deposits and estimated cash to close, then budget separately for repairs and reserves.'],
   ['Does the rule cover the USDA direct loan program?', 'The final rule discussed here amends the Single Family Housing Guaranteed Loan Program. Ask USDA Rural Development separately if you are applying through its direct loan program.'],
@@ -30,7 +31,7 @@ const faqs: [string, string][] = [
 export default function Page() {
   return (
     <ReviewedGuide title={title} description={description} path={path} published="2026-12-10" modified="2026-12-30" image={image} alt={alt} faqs={faqs}
-      answer={<>Since December 28, 2026, a USDA guaranteed loan can finance an otherwise eligible single-family home with one or more rental ADUs. USDA excludes projected ADU rent from the ratios used to qualify for the loan. Ask the lender to screen the property and run your own budget with the unit vacant.</>}>
+      answer={<>Since December 28, 2026, a USDA guaranteed loan can finance an otherwise eligible single-family home with one or more rental ADUs. The <a href={incomeMatrix}>current USDA income matrix</a> excludes ADU rental income from both annual household income and repayment income. Disclose any existing lease, plan to qualify without the rent, and run your budget with the unit vacant.</>}>
       <p className="text-xs">Original AI-generated editorial illustration.</p>
 
       <h2>What changed for USDA buyers on December 28?</h2>
@@ -44,8 +45,8 @@ export default function Page() {
       <p>A listing might call the structure a guesthouse, garage apartment or in-law suite. Ask the local permitting office for the approved use of the space and request the seller’s permits, plans and inspection history. A photograph of a kitchenette tells you little about whether a unit can be rented legally. The <a href={rule}>federal rule’s living-unit definition</a> calls for separate access and facilities for water, sanitation and cooking, among other conditions. Ask the local permitting or health office whether approvals and septic capacity cover both households. If the cottage shares the main home’s septic system, ask for the permit or capacity record before pricing the unit as rentable.</p>
       <p>Share the property details with the lender before ordering an appraisal. A finished accessory unit can differ from a second principal dwelling, a property used mainly as a rental, or a planned conversion that has yet to be approved. If the lender needs to classify the property, send the site plan, photos and existing lease together so everyone is evaluating the same layout and intended use.</p>
       <h3>Ask the lender to explain the two income questions</h3>
-      <p>Start by asking your loan officer to calculate the repayment ratios without any proposed ADU rent. In the <a href={rule}>Federal Register explanation of the final rule</a>, USDA says lenders exclude potential ADU income from those ratios under the existing income-stability rules. Then ask how your lender checks the separate program household-income limit, including whose income it reviews and which documents it needs.</p>
-      <p>If a tenant is already in the unit, disclose the lease and ask how the lender will document and treat it under the current handbook. <a href="https://uscode.house.gov/us/usc/119-118/t42/s1472/">The guaranteed-loan statute</a> says its eligible-housing paragraph does not itself prohibit use of rental income from a lease for qualifying after July 11, 2026, when the property was built before that date. That provision does not require lenders to accept an estimate of future rent. Bring the lease, payment history and building records if available, then ask for a written answer before relying on the rent in your application.</p>
+      <p>Property eligibility and income eligibility are separate. In the <a href={rule}>Federal Register explanation</a>, USDA excludes potential ADU rent from repayment ratios. The updated <a href={incomeMatrix}>Handbook HB-1-3555, Attachment 9-A (December 28, 2026, page 9-2)</a> lists ADU rental income as ineligible in both columns: annual household income (used to assess the program income limit) and repayment income (used to assess ability to repay). Ask the lender to calculate both without ADU rent and explain whose other income it must review.</p>
+      <p>If a tenant is already in the unit, disclose the lease and share available payment history and building records. <a href="https://uscode.house.gov/us/usc/119-118/t42/s1472/">42 U.S.C. § 1472(h)(4)(C)</a> provides a rule of construction for leases and use of lease income after July 11, 2026, for properties built before that date. It is not an instruction to automatically count a signed lease in an underwriting worksheet. The current handbook matrix still lists ADU rent as ineligible; ask your approved lender to clarify how the statute and current guidance apply to your specific file before relying on any rental income.</p>
 
       <h2>How much would the home cost if the ADU stayed vacant?</h2>
       <p>Estimate the full scheduled housing payment first. Use the <Link href="/calculators/fha-va-usda">FHA, VA and USDA loan comparison calculator</Link> to see how principal and interest, applicable USDA fees, taxes and insurance contribute to the payment. Replace the illustrative inputs with your lender’s quote and local estimates. Add any applicable association dues and keep separate lines for maintenance and utilities your household will pay.</p>
@@ -82,7 +83,7 @@ export default function Page() {
       <p>Ask for the written cash-to-close estimate even if you qualify for zero down. It gives you a starting point for comparing the money you will actually need at settlement with the money you want to keep in reserve after you move in. Keep the same assumptions when comparing a property with a cottage to a home without one. In particular, use the same interest-rate date, reserve standard and estimate of non-housing expenses. A cheaper home without a second unit might leave more monthly cash available than a more expensive property with rent that arrives irregularly. The useful comparison is the effect on your budget in a bad month and a normal month.</p>
 
       <h2>Primary sources</h2>
-      <ul><li><a href={rule}>Federal Register final rule, October 29, 2026</a></li><li><a href={implementation}>USDA Rural Development implementation bulletin, December 28, 2026</a></li><li><a href={program}>USDA Single Family Housing Guaranteed Loan Program</a></li></ul>
+      <ul><li><a href={rule}>Federal Register final rule, October 29, 2026</a></li><li><a href={implementation}>USDA Rural Development implementation bulletin, December 28, 2026</a></li><li><a href={incomeMatrix}>USDA HB-1-3555 Attachment 9-A, Income and Documentation Matrix, December 28, 2026</a></li><li><a href={program}>USDA Single Family Housing Guaranteed Loan Program</a></li></ul>
     </ReviewedGuide>
   );
 }
