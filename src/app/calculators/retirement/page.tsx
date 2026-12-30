@@ -11,8 +11,8 @@ import RetirementClient from './RetirementClient';
 export const dynamic = 'force-static';
 export const revalidate = 86400;
 
-const pageTitle = 'Retirement Calculator 2027: Savings & Inflation';
-const pageDescription = 'Project retirement savings in today’s dollars. Test monthly contributions, age, returns and inflation with clear assumptions and 2027 401(k) limits.';
+const pageTitle = 'Retirement Calculator 2027: Estimate Your Savings';
+const pageDescription = 'Estimate how your current savings and monthly contributions could grow by retirement age. Compare results in today’s dollars using your return and inflation assumptions.';
 
 export const metadata: Metadata = {
     title: pageTitle,
@@ -52,6 +52,10 @@ const RETIREMENT_FAQS = [
         answer: 'It projects an account balance from your age, current savings, monthly contribution, return and inflation assumptions. It does not calculate a personal spending target or a required savings rate. Compare the projected balance with a separate target built from your expected spending, Social Security, pension, taxes and health costs.',
     },
     {
+        question: 'Does the calculator include withdrawals after I retire?',
+        answer: 'The chart illustrates withdrawals equal to 4% of the projected retirement balance each year after your selected retirement age. It continues the return and inflation assumptions you entered, but does not model personal spending, taxes, Social Security or pension income. The 4% illustration is not a guarantee that savings will last.',
+    },
+    {
         question: 'Are the projected balances shown in today’s dollars?',
         answer: 'Yes. The calculator converts the nominal annual return and inflation inputs to a real return, then expresses balances in today’s purchasing power. Monthly contributions stay constant in real dollars, which means their future nominal amount would rise with inflation. Enter a nominal return and inflation assumption rather than subtracting inflation yourself.',
     },
@@ -72,13 +76,13 @@ export default function RetirementPage() {
                 name="Free Retirement Savings Calculator"
                 description="Project retirement savings in today’s dollars from current savings, monthly contributions, age, return and inflation assumptions."
                 url="https://usfinnexus.com/calculators/retirement"
-                dateModified="2026-12-26"
+                dateModified="2026-12-30"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/#tools' }, { name: 'Retirement Planner', item: '/calculators/retirement' }]} />
             <RetirementClient />
             <section className="prose prose-slate mx-auto my-8 max-w-4xl px-4">
-                <h2>Compare your projected savings with a retirement target</h2>
-                <p>This retirement calculator estimates how your current balance and monthly savings could grow by a retirement age you choose. It displays balances in today’s purchasing power after applying your inflation assumption. It does not decide whether you have enough: first estimate spending and other income, then compare your portfolio-funded gap with the projection. Use the <a href="https://www.investor.gov/financial-tools-calculators/financial-tools/ballpark-etimate">Investor.gov Ballpark E$timate worksheet</a> to organize a starting target.</p>
+                <h2>What does this retirement savings calculator estimate?</h2>
+                <p>It projects how your current retirement balance and monthly contributions may grow by the age you choose, then shows the estimate in today’s purchasing power. It does not set a personal savings target. Compare the projection with your expected spending and other retirement income using the <a href="https://www.investor.gov/financial-tools-calculators/financial-tools/ballpark-etimate">Investor.gov Ballpark E$timate worksheet</a>.</p>
             </section>
             <RetirementSeoContent />
             <CalculatorFAQ faqs={RETIREMENT_FAQS} title="Retirement Planning — Frequently Asked Questions" />

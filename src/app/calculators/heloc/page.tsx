@@ -16,11 +16,11 @@ export const revalidate = 86400;
 
 export const metadata: Metadata = {
     title: 'HELOC & Home Equity Loan Calculator: Monthly Payment',
-    description: 'Free HELOC and home equity loan calculator: see how much you can borrow, your draw and repayment payments, and a payment table for 5 to 20 years.',
+    description: 'Estimate HELOC payments during the draw and repayment periods, test rate changes, and compare a fixed home equity loan payment and total interest.',
     openGraph: {
         type: 'website',
         title: 'HELOC & Home Equity Loan Calculator: Monthly Payment',
-        description: 'Calculate your HELOC payments, available equity, and total interest. Compare draw-period interest-only payments vs full repayment period costs. Free, no signup.',
+        description: 'Estimate HELOC payments during the draw and repayment periods, test rate changes, and compare a fixed home equity loan payment and total interest.',
         url: 'https://usfinnexus.com/calculators/heloc',
         images: [{ url: 'https://usfinnexus.com/images/og/heloc.webp', width: 1200, height: 630, alt: 'HELOC and Home Equity Loan Calculator' }],
     },
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     twitter: {
         card: 'summary_large_image',
         title: 'HELOC & Home Equity Loan Calculator: Monthly Payment',
-        description: 'Calculate your HELOC available equity, draw-period payments, and repayment-period costs. Free, no signup.',
+        description: 'Estimate HELOC payments during the draw and repayment periods, test rate changes, and compare a fixed home equity loan payment and total interest.',
         images: ['https://usfinnexus.com/images/og/heloc.webp'],
     },
 };
@@ -83,7 +83,7 @@ export default function HELOCPage() {
                 name="HELOC & Home Equity Loan Calculator"
                 description="Calculate HELOC and home equity loan payments, available equity, and total interest across draw and repayment periods."
                 url="https://usfinnexus.com/calculators/heloc"
-                dateModified="2026-12-26"
+                dateModified="2026-12-30"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/calculators' }, { name: 'HELOC & Home Equity Loan Calculator', item: '/calculators/heloc' }]} />
             <HELOCClient />

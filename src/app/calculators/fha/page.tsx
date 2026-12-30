@@ -13,12 +13,12 @@ export const revalidate = 86400;
 
 export const metadata: Metadata = {
     title: 'FHA Mortgage Calculator 2027: Payment, Taxes & MIP',
-    description: 'Estimate a 2027 FHA monthly payment with principal, interest, taxes, homeowners insurance and mortgage insurance. Compare down payments and check the county loan limit; approval depends on a lender.',
+    description: 'Estimate an FHA mortgage payment with principal, interest, upfront and annual MIP, property taxes and insurance. Compare down payments and check your 2027 county loan limit.',
 
     openGraph: {
         type: 'website',
         title: 'FHA Mortgage Calculator 2027: Payment, Taxes & MIP',
-        description: 'Estimate upfront and annual FHA mortgage insurance with payment, tax and insurance breakdowns.',
+        description: 'Estimate an FHA mortgage payment with principal, interest, upfront and annual MIP, property taxes and insurance. Compare down payments and check your 2027 county loan limit.',
         url: 'https://usfinnexus.com/calculators/fha',
         images: [{ url: 'https://usfinnexus.com/images/home-hero-v2.png', width: 1200, height: 630, alt: 'FHA Loan Calculator with Mortgage Insurance - USFinNexus' }],
     },
@@ -26,8 +26,8 @@ export const metadata: Metadata = {
     twitter: {
         card: 'summary_large_image',
         title: 'FHA Mortgage Calculator 2027: Payment, Taxes & MIP',
-        description: 'Estimated FHA payment with upfront and annual MIP. 3.5% down options. Free FHA mortgage calculator.',
-        images: ['https://usfinnexus.com/icon-512.png'],
+        description: 'Estimate an FHA mortgage payment with principal, interest, upfront and annual MIP, property taxes and insurance. Compare down payments and check your 2027 county loan limit.',
+        images: ['https://usfinnexus.com/images/home-hero-v2.png'],
     },
 };
 
@@ -36,13 +36,14 @@ export default function FhaLoanPage() {
         <div className="max-w-7xl mx-auto px-4 py-8">
             <WebApplicationSchema
                 name="FHA Mortgage Calculator"
-                description="Calculate your estimated FHA loan monthly payment including upfront and annual MIP fees."
+                description="Estimate an FHA mortgage payment with principal, interest, upfront and annual MIP, property taxes and insurance. Compare down payments and check your 2027 county loan limit."
                 url="https://usfinnexus.com/calculators/fha"
-                dateModified="2026-12-26"
+                dateModified="2026-12-30"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/#calculators' }, { name: 'FHA Loan Calculator', item: '/calculators/fha' }]} />
                             <GovLoanClient initialTab="fha" heading="FHA Mortgage Calculator with MIP" />
             <LoanLimitCheck fha />
+            <p className="mx-auto my-6 max-w-4xl px-4 text-sm leading-6 text-slate-600">Estimate FHA principal and interest, upfront and annual mortgage insurance, taxes and homeowners insurance together. Add HOA dues separately. Results are planning estimates, and county loan limits and lender underwriting determine the amount and terms available to you.</p>
             <FhaSeoContent />
         <ContextualInternalLinks currentSlug="fha" showBlogs showCalculators />
         <CalculatorBenchmarks slug="fha" /></div>

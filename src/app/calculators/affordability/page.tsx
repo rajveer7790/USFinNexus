@@ -19,19 +19,19 @@ export const revalidate = 86400;
 
 export const metadata: Metadata = {
     title: 'How Much House Can I Afford? 2027 Calculator',
-    description: 'Estimate a 2027 home-price range from income, monthly debts, down payment, rate, term, taxes, insurance and HOA costs. Planning tool, not preapproval.',
+    description: 'Estimate a home price from income, monthly debts, down payment, mortgage rate, taxes, insurance and HOA costs. Compare payment scenarios; this is not a lender preapproval.',
     alternates: { canonical: '/calculators/affordability' },
     openGraph: {
         type: 'website',
         title: 'How Much House Can I Afford? 2027 Calculator',
-        description: 'Estimate a home-price range from income, debt, down payment, mortgage rate and property-tax assumptions.',
+        description: 'Estimate a home price from income, monthly debts, down payment, mortgage rate, taxes, insurance and HOA costs. Compare payment scenarios; this is not a lender preapproval.',
         url: 'https://usfinnexus.com/calculators/affordability',
         images: [{ url: 'https://usfinnexus.com/images/og/affordability.webp', width: 1200, height: 630, alt: 'Home Affordability Calculator' }],
     },
     twitter: {
         card: 'summary_large_image',
         title: 'How Much House Can I Afford? 2027 Calculator',
-        description: 'Estimate how much house you can afford and compare planning scenarios.',
+        description: 'Estimate a home price from income, monthly debts, down payment, mortgage rate, taxes, insurance and HOA costs. Compare payment scenarios; this is not a lender preapproval.',
         images: ['https://usfinnexus.com/images/og/affordability.webp'],
     },
 };
@@ -43,11 +43,11 @@ const AFFORDABILITY_FAQS = [
     },
     {
         question: 'How much house can I afford on a $100,000 salary?',
-        answer: 'Using the 28% rule, $100,000 a year allows about $2,333 a month for housing. If taxes and insurance take about $500 of that, the remaining $1,833 supports a loan of about $269,000 at 7.23%, Freddie Mac\'s December 10, 2026 average. With 10% down, that is a home price near $299,000. Lower debts or a larger down payment raise the range.',
+        answer: 'Using the 28% rule, $100,000 a year allows about $2,333 a month for housing. If taxes and insurance take about $500 of that, the remaining $1,833 supports a loan of about $269,820 at 7.21%, Freddie Mac’s December 24, 2026 average. With 10% down, that is a home price near $299,800. Lower debts or a larger down payment raise the range.',
     },
     {
         question: 'What does the typical home cost now?',
-        answer: 'The National Association of Realtors reported a median existing-home price of $409,400 for November 2026. With the 9% median down payment that first-time buyers put down in NAR\'s 2026 buyer profile, principal and interest at 7.23% would be about $2,536 a month before taxes and insurance.',
+        answer: 'The National Association of REALTORS® reported a median existing-home price of $409,400 for November 2026. For illustration, 9% down leaves a $372,554 loan balance. Principal and interest at Freddie Mac’s December 24, 2026 average rate of 7.21% would be about $2,531 a month before taxes and insurance.',
     },
     {
         question: 'Is 43% DTI the current CFPB Qualified Mortgage maximum?',
@@ -74,10 +74,10 @@ export default function AffordabilityPage() {
                 name="Home Affordability Calculator"
                 description="Estimate a home-price range using income, recurring debt, down payment, mortgage rate and housing-cost assumptions."
                 url="https://usfinnexus.com/calculators/affordability"
-                dateModified="2026-12-26"
+                dateModified="2026-12-30"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/calculators' }, { name: 'Home Affordability Calculator', item: '/calculators/affordability' }]} />
-            <p className="text-xs text-gray-500 mt-1 mb-4">Reviewed December 26, 2026 &middot; 28% and 43% are planning scenarios, not universal approval limits</p>
+            <p className="text-xs text-gray-500 mt-1 mb-4">Reviewed December 30, 2026 &middot; 28% and 43% are planning scenarios, not universal approval limits</p>
             <AffordabilityClient />
             {(() => {
                 const r = PMMS.thirtyYear / 1200, n = 360, ti = 500;
@@ -111,6 +111,7 @@ export default function AffordabilityPage() {
                 <p className="mt-3 text-sm text-slate-600">See all examples in the <Link href="/calculators/affordability/by-salary" className="text-blue-700 underline">affordability by salary hub</Link>.</p>
             </section>
             <CalculatorGuide slug="affordability" />
+            <p className="mx-auto my-5 max-w-3xl px-4 text-xs leading-5 text-slate-500">Rate reference: <a className="underline" href="https://www.freddiemac.com/pmms/archive">Freddie Mac PMMS, December 24, 2026</a>. Median-price reference: <a className="underline" href="https://www.nar.realtor/newsroom/existing-home-sales-decreased-6-2-percent-in-november">NAR November 2026 existing-home sales report, published December 9, 2026</a>. These national references do not replace a property-specific quote or lender review.</p>
             <SemrushIntentSection slug="affordability" />
             <AffordabilitySeoContentV2 />
             <CalculatorFAQ faqs={AFFORDABILITY_FAQS} title="Home Affordability Calculator FAQs" />

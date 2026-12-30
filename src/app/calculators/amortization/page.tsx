@@ -16,19 +16,19 @@ export const revalidate = 86400;
 
 export const metadata: Metadata = {
     title: 'Mortgage Amortization Calculator & Payment Schedule',
-    description: 'Build a monthly mortgage amortization schedule. See principal, interest and remaining balance, test extra payments, and download the schedule.',
+    description: 'Build a monthly mortgage amortization schedule with principal, interest and remaining balance. Test extra principal payments and download your payoff schedule.',
     alternates: { canonical: '/calculators/amortization' },
     openGraph: {
         type: 'website',
         title: 'Mortgage Amortization Calculator & Payment Schedule',
-        description: 'View a month-by-month mortgage amortization schedule and model extra principal payments.',
+        description: 'Build a monthly mortgage amortization schedule with principal, interest and remaining balance. Test extra principal payments and download your payoff schedule.',
         url: 'https://usfinnexus.com/calculators/amortization',
         images: [{ url: 'https://usfinnexus.com/images/og/amortization.webp', width: 1200, height: 630, alt: 'Loan Amortization Calculator' }],
     },
     twitter: {
         card: 'summary_large_image',
         title: 'Mortgage Amortization Calculator & Payment Schedule',
-        description: 'View principal, interest and remaining balance month by month.',
+        description: 'Build a monthly mortgage amortization schedule with principal, interest and remaining balance. Test extra principal payments and download your payoff schedule.',
         images: ['https://usfinnexus.com/images/og/amortization.webp'],
     },
 };
@@ -40,7 +40,7 @@ export default function AmortizationPage() {
                 name="Mortgage Amortization Calculator"
                 description="Generate a month-by-month mortgage amortization schedule showing principal, interest, remaining balance and extra-payment impacts."
                 url="https://usfinnexus.com/calculators/amortization"
-                dateModified="2026-12-26"
+                dateModified="2026-12-30"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/calculators' }, { name: 'Mortgage Amortization Calculator', item: '/calculators/amortization' }]} />
             <MortgageCalculator initialTab="amortization" heading="Mortgage Amortization Calculator" intro="Calculate a mortgage payment and view the complete principal, interest and remaining-balance schedule." />

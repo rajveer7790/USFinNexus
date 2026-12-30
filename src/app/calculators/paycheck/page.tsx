@@ -3,19 +3,39 @@ import Link from 'next/link';
 import PaycheckClient from './PaycheckClient';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import WebApplicationSchema from '@/components/WebApplicationSchema';
+import CalculatorFAQ from '@/components/CalculatorFAQ';
 
 const url = 'https://usfinnexus.com/calculators/paycheck';
-const title = 'Salary Paycheck Calculator: 2026 & 2027 Take-Home Pay';
+const title = 'Paycheck Calculator 2026 & 2027: Take-Home Pay';
 const usd = (n: number) => '$' + Math.round(n).toLocaleString('en-US');
-const description = 'Estimate 2026 or 2027 take-home pay from salary or hourly wages: weekly, biweekly, semimonthly or monthly, after federal tax, Social Security and Medicare.';
+const description = 'Estimate 2026 or 2027 take-home pay from salary or hourly wages. Enter pay frequency, Form W-4 settings, state and local withholding, and payroll deductions.';
 export const metadata: Metadata = { title, description, alternates: { canonical: url }, openGraph: { type: 'website', title, description, url, images: [{ url: 'https://usfinnexus.com/images/og/paycheck.webp', width: 1200, height: 630, alt: 'Salary Paycheck Calculator' }] }, twitter: { card: 'summary_large_image', title, description, images: ['https://usfinnexus.com/images/og/paycheck.webp'] } };
+
+const PAYCHECK_FAQS = [
+    {
+        question: 'How do I estimate take-home pay from my salary?',
+        answer: 'Divide annual salary by the number of paychecks in the year, then subtract estimated federal withholding, Social Security, Medicare, state and local withholding, and payroll deductions. Enter your own W-4 and deduction amounts because two employees with the same salary can have different net pay.',
+    },
+    {
+        question: 'What is the difference between biweekly and semimonthly pay?',
+        answer: 'Biweekly pay usually means 26 checks a year, while semimonthly pay means 24 checks a year. The same annual salary produces a smaller gross amount per biweekly check than per semimonthly check, but two biweekly months usually have an extra paycheck compared with a semimonthly schedule.',
+    },
+    {
+        question: 'Does this paycheck calculator include state and local taxes?',
+        answer: 'It estimates state withholding for supported 2026 state methods and lets you enter state and local withholding amounts. For 2027 it does not reuse 2026 state tables, so use a current payroll estimate or paystub and enter an override where applicable.',
+    },
+    {
+        question: 'Why can my actual paycheck differ from this estimate?',
+        answer: 'Your employer’s payroll setup, W-4 entries, benefit deductions, state and local rules, year-to-date wages, bonuses and rounding can change a check. This calculator estimates withholding and does not calculate your final tax bill, refund or payroll deposit.',
+    },
+];
 
 export default function PaycheckPage() {
     return <div className="max-w-6xl mx-auto px-4 py-10">
-        <WebApplicationSchema name="Salary Paycheck Calculator" description={description} url={url} dateModified="2026-12-19" />
+        <WebApplicationSchema name="Paycheck Calculator" description={description} url={url} dateModified="2026-12-30" />
         <Breadcrumbs items={[{ name: 'Calculators', item: '/calculators' }, { name: 'Paycheck Calculator', item: '/calculators/paycheck' }]} />
         <p className="text-sm font-semibold text-sky-700">2026 and 2027 U.S. W-2 payroll estimator</p>
-        <h1 className="mt-2 text-3xl sm:text-5xl font-black">Salary Paycheck Calculator: Take-Home Pay</h1>
+        <h1 className="mt-2 text-3xl sm:text-5xl font-black">Paycheck Calculator: Estimate Your Take-Home Pay</h1>
         <p className="mt-4 mb-8 max-w-3xl">Use this payroll calculator for employees to estimate what a regular paycheck leaves after federal withholding, Social Security, Medicare, payroll deductions and the state and local withholding you enter.</p>
         <PaycheckClient />
         <section className="mt-10 space-y-3 max-w-3xl">
@@ -46,5 +66,6 @@ export default function PaycheckPage() {
             <p>Not sure what to enter for federal withholding? See the <Link className="underline" href="/blog/tax-withholding-w4-2026">Form W-4 and paycheck withholding guide</Link> for where to find these amounts and when to review your form.</p>
             <p className="text-sm text-slate-600">Educational estimate, not payroll, tax or legal advice. Check your actual withholding with your employer or a tax professional.</p>
         </section>
+        <CalculatorFAQ faqs={PAYCHECK_FAQS} title="Paycheck Calculator FAQs" />
     </div>;
 }

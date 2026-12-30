@@ -44,7 +44,7 @@ const PERSONAL_LOAN_FAQS = [
     },
     {
         question: 'Can I pay off a personal loan early?',
-        answer: 'Yes, but you must check the loan agreement for a "Prepayment Penalty." Many reputable lenders allow you to pay off the loan early with zero penalties, which saves you money on interest. Always ask the lender explicitly if they charge a prepayment penalty before signing the contract.',
+        answer: 'Check the loan agreement and required disclosures for any prepayment charge before you accept the loan. If the lender applies extra payments to principal and no fee or penalty offsets the savings, paying earlier can reduce the interest that accrues on the remaining balance. Confirm how the lender applies extra funds.',
     },
     {
         question: 'How much personal loan can I get?',
@@ -75,7 +75,7 @@ export default function PersonalLoanPage() {
                 name="Personal Loan Calculator"
                 description="Calculate your monthly personal loan payment, total interest, origination fee and estimated APR."
                 url="https://usfinnexus.com/calculators/personal-loan"
-                dateModified="2026-12-26"
+                dateModified="2026-12-30"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/calculators' }, { name: 'Personal Loan Calculator', item: '/calculators/personal-loan' }]} />
             <PersonalLoanClient />

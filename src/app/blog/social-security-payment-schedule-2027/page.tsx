@@ -8,7 +8,7 @@ import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const url='https://usfinnexus.com/blog/social-security-payment-schedule-2027';
 const title='Social Security Payment Schedule 2027: SSI & SSDI Dates';
-const description='Find 2027 Social Security, SSDI and SSI dates by benefit type or birthday. Check early holiday payments, download your payment dates, or view the official SSA calendar.';
+const description='See every 2027 Social Security, SSDI and SSI payment date by month and birthday group. Check holiday shifts and download a calendar; scheduled dates can differ from bank posting.';
 const image='https://usfinnexus.com/images/social-security-payment-schedule-2027.svg';
 type FAQ = { question: string; answer: string };
 const faqs: FAQ[] = [{"question":"What day will Social Security be paid in 2027?","answer":"Most retirement, survivor and SSDI payments arrive on the second, third or fourth Wednesday based on birth date. SSI follows the first-of-month rule with holiday shifts."},{"question":"Does SSA pay early when a holiday occurs?","answer":"SSI is generally paid on the preceding business day when the first falls on a weekend or federal holiday. Other benefits follow the official calendar."},{"question":"Can my bank post the payment later?","answer":"Yes. SSA releases the payment on the scheduled date, but a bank or card provider may display it at a different time."},{"question":"Where is the official 2027 calendar?","answer":"Use SSA Publication 05-10031, the official Schedule of Social Security Benefit Payments PDF."},{"question":"What should I do if my payment is late?","answer":"Check your bank and SSA notices, then contact the bank or SSA through official channels. Do not share account credentials with a caller."},{"question":"Does the calendar show my benefit amount?","answer":"No. It shows scheduled payment dates. Your award notice and my Social Security account show your amount."}];
@@ -20,9 +20,9 @@ export const metadata:Metadata={
  twitter:{card:'summary_large_image',title,description,images:[image]}
 };
 export default function Page(){
- return <><ArticleSchema title={title} description={description} url={url} datePublished="2026-10-06" dateModified="2026-12-18" authorName="USFinNexus Editorial Team" image={image} keywords={["Social Security payment schedule 2027","SSA payment dates 2027","SSI payment calendar 2027"]}/>
+ return <><ArticleSchema title={title} description={description} url={url} datePublished="2026-10-06" dateModified="2026-12-30" authorName="USFinNexus Editorial Team" image={image} keywords={["Social Security payment schedule 2027","SSA payment dates 2027","SSI payment calendar 2027"]}/>
  <main className="max-w-4xl mx-auto px-4 py-8"><Breadcrumbs items={[{name:'Blog',item:'/blog'},{name:title,item:'/blog/social-security-payment-schedule-2027'}]}/><article className="prose prose-slate max-w-none">
- <p className="text-sm font-bold uppercase tracking-wider text-blue-700">Social Security · Updated December 18, 2026</p>
+ <p className="text-sm font-bold uppercase tracking-wider text-blue-700">Social Security · Updated December 30, 2026</p>
  <h1>{title}</h1>
  <p className="lead"><strong>Quick answer:</strong> Most Social Security retirement, survivor and disability (SSDI) payments arrive on the second, third or fourth Wednesday, based on the worker’s birthday. Supplemental Security Income (SSI) usually arrives on the 1st. If you receive both SSI and Social Security, your Social Security payment generally follows the 3rd-of-the-month schedule. Weekend or federal-holiday dates generally move to the prior business day.</p>
  <nav aria-label="Jump to a 2027 payment calendar" className="not-prose my-4 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold">
@@ -76,7 +76,7 @@ export default function Page(){
 <h2>Useful USFinNexus tools</h2><p><Link href="/calculators/budget">budget calculator</Link> · <Link href="/calculators/retirement">retirement calculator</Link> · <Link href="/blog/social-security-payment-schedule-2026">2026 Social Security schedule</Link>.</p>
  <h2>Where to safely confirm a direct deposit</h2><p>Open your <a href="https://www.ssa.gov/myaccount/">my Social Security account</a> yourself to review your information. Do not use a link from someone claiming you must change your direct deposit to claim a prize or receive a payment. The <a href="https://oig.ssa.gov/scam-alerts/2026-09-09-beware-of-direct-deposit-offers-tied-to-prizes/">SSA Inspector General warns about direct-deposit scams</a>.</p>
  <h2>Official source</h2><p><a href="https://www.ssa.gov/pubs/EN-05-10031-2027.pdf" target="_blank" rel="noopener noreferrer">SSA Schedule of Social Security Benefit Payments for 2027</a>. Always check the latest publication, plan document or notice because rules and costs can change.</p>
- <CalculatorFAQ faqs={faqs} title="Frequently asked questions"/>
+ <CalculatorFAQ faqs={faqs} title="Social Security, SSDI and SSI Payment Schedule FAQs"/>
  <h2>Disclaimer</h2><p>This guide is educational. Use the official calendar and your SSA notice to confirm your own payment date and amount.</p>
  </article></main><ContextualInternalLinks currentSlug="social-security-payment-schedule-2027" showBlogs showCalculators /></>;
 }

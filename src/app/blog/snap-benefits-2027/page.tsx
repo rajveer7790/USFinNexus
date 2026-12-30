@@ -10,22 +10,22 @@ const URL = 'https://usfinnexus.com/blog/snap-benefits-2027';
 const IMAGE = 'https://usfinnexus.com/images/snap-benefits-2027.webp';
 
 export const metadata: Metadata = {
-    title: 'FY 2027 SNAP Eligibility: Benefits, Limits and How to Apply',
-    description: 'Check FY 2027 SNAP household eligibility, deductions and benefit estimates. Find your state agency and compare gross income, net income and maximum benefits.',
+    title: 'SNAP Benefits 2027: Amounts and Income Limits',
+    description: 'See FY 2027 SNAP maximum allotments and income limits effective Oct. 1, 2026–Sept. 30, 2027. Check gross and net income, deductions, and where to apply by state.',
     alternates: { canonical: URL },
     openGraph: {
         type: 'article',
-        title: 'SNAP Benefits 2027: New Amounts Starting October 1, 2026',
-        description: 'USDA-sourced FY 2027 SNAP tables for maximum allotments, income tests, deductions, assets and application steps.',
+        title: 'SNAP Benefits 2027: Amounts and Income Limits',
+        description: 'See FY 2027 SNAP maximum allotments and income limits effective Oct. 1, 2026–Sept. 30, 2027. Check gross and net income, deductions, and where to apply by state.',
         url: URL,
         publishedTime: '2026-09-03',
-        modifiedTime: '2026-12-06',
+        modifiedTime: '2026-12-30',
         images: [{ url: IMAGE, width: 1200, height: 630, alt: 'Multigenerational U.S. household planning a grocery budget for fiscal year 2027 SNAP benefits' }],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'SNAP Benefits 2027: Official USDA Limits Explained',
-        description: 'New FY 2027 benefit tables, income limits and deductions—without misleading viral claims.',
+        title: 'SNAP Benefits 2027: Amounts and Income Limits',
+        description: 'See FY 2027 SNAP maximum allotments and income limits effective Oct. 1, 2026–Sept. 30, 2027. Check gross and net income, deductions, and where to apply by state.',
         images: [IMAGE],
     },
 };
@@ -42,7 +42,7 @@ const faqs = [
 export default function SnapBenefits2027Page() {
     return (
         <main id="main-content" className="mx-auto max-w-5xl px-4 py-8 sm:px-6">
-            <ArticleSchema title="SNAP Benefits 2027: Maximum Allotments, Income Limits and Eligibility Guide" description="Official USDA FY 2027 SNAP maximum benefits, gross and net income standards, deductions, asset limits and application guidance effective October 1, 2026." url={URL} datePublished="2026-09-03" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['SNAP benefits 2027', 'SNAP increase 2027 chart', 'food stamp income limits 2027', 'SNAP maximum allotment 2027', 'SNAP COLA 2027', 'SNAP eligibility 2027']} />
+            <ArticleSchema title="SNAP Benefits 2027: Amounts and Income Limits" description="See FY 2027 SNAP maximum allotments and income limits effective October 1, 2026 through September 30, 2027. Review gross and net income standards, deductions, asset limits and state application steps." url={URL} datePublished="2026-09-03" dateModified="2026-12-30" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['SNAP benefits 2027', 'SNAP income limits 2027', 'SNAP maximum allotment 2027', 'food stamp income limits 2027', 'FY 2027 SNAP COLA', 'SNAP eligibility 2027']} />
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((faq) => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) }) }} />
             <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: 'SNAP Benefits 2027', item: '/blog/snap-benefits-2027' }]} />
             <article>

@@ -16,11 +16,11 @@ export const revalidate = 86400;
 
 export const metadata: Metadata = {
     title: 'Interest-Only Mortgage Calculator: Payment & Payment Jump',
-    description: 'Calculate your interest-only mortgage payments and see exactly how much your payment will jump when the loan fully amortizes.',
+    description: 'Estimate the interest-only payment, remaining balance and later fully amortizing payment. Compare the payment change using your loan amount, rate and term.',
     openGraph: {
         type: 'website',
         title: 'Interest-Only Mortgage Calculator: Payment & Payment Jump',
-        description: 'Calculate interest-only mortgage payments and see exactly how much your payment jumps when the loan fully amortizes. Compare IO vs standard payments side by side.',
+        description: 'Estimate the interest-only payment, remaining balance and later fully amortizing payment. Compare the payment change using your loan amount, rate and term.',
         url: 'https://usfinnexus.com/calculators/interest-only',
         images: [{ url: 'https://usfinnexus.com/images/home-hero-v2.png', width: 1200, height: 630, alt: 'Interest-Only Mortgage Calculator 2026 - USFinNexus' }],
     },
@@ -28,23 +28,31 @@ export const metadata: Metadata = {
     twitter: {
         card: 'summary_large_image',
         title: 'Interest-Only Mortgage Calculator: Payment & Payment Jump',
-        description: 'Calculate interest-only payments and see exactly how much your payment jumps when full amortization kicks in.',
-        images: ['https://usfinnexus.com/icon-512.png'],
+        description: 'Estimate the interest-only payment, remaining balance and later fully amortizing payment. Compare the payment change using your loan amount, rate and term.',
+        images: ['https://usfinnexus.com/images/home-hero-v2.png'],
     },
 };
 
 const INTEREST_ONLY_FAQS = [
     {
         question: 'Why does my principal balance never go down on an IO loan?',
-        answer: 'During the initial IO period (e.g., the first 10 years), the bank only requires you to pay the exact amount of interest the loan generates that month. Because you are not paying a single dollar extra toward the principal, the core balance of the debt remains completely frozen.',
+        answer: 'A scheduled interest-only payment covers interest rather than principal, so the balance does not fall from that payment alone. Some agreements let borrowers make voluntary principal payments. Check the note and servicing instructions to confirm how extra amounts are applied.',
     },
     {
         question: 'What is payment shock?',
-        answer: 'Payment shock occurs at the end of the interest-only period. For a 30-year loan with a 10-year IO period, you suddenly have to pay off the entire principal balance in just 20 years. Your payment instantly spikes by hundreds or thousands of dollars a month, which catches many homeowners off guard and can lead to foreclosure.',
+        answer: 'The payment can rise when the interest-only period ends because the remaining balance must be repaid over fewer months. The amount depends on the balance, remaining term, rate and whether the contract uses amortizing payments or a balloon. Model the later payment before taking the loan.',
     },
     {
         question: 'Are interest-only loans a good idea?',
-        answer: 'Compare the full repayment payment and any rate changes or balloon before deciding. Do not assume that future income, appreciation, a sale or a refinance will cover the higher payment.',
+        answer: 'It depends on the loan terms and your ability to handle the later payment. Compare the fully amortizing payment, rate-change terms, fees and any balloon obligation. Do not rely on future income, home appreciation, a sale or refinancing as the only repayment plan.',
+    },
+    {
+        question: 'Does an interest-only payment build home equity?',
+        answer: 'An interest-only payment does not reduce the mortgage principal. Equity may still change if you make extra principal payments or the home value changes, but future appreciation is uncertain and selling or refinancing can involve costs.',
+    },
+    {
+        question: 'What happens when the interest-only period ends?',
+        answer: 'Depending on the contract, payments may switch to principal and interest over the remaining term, the rate may adjust, or a balloon payment may become due. Review the note and ask the lender for the balance and payment schedule at the transition date.',
     },
 ];
 
@@ -55,6 +63,7 @@ export default function InterestOnlyPage() {
                 name="Interest-Only Mortgage Calculator"
                 description="Calculate interest-only mortgage payments and see the payment jump when the loan fully amortizes."
                 url="https://usfinnexus.com/calculators/interest-only"
+                dateModified="2026-12-30"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/#calculators' }, { name: 'Interest-Only Calculator', item: '/calculators/interest-only' }]} />
             <InterestOnlyClient />
