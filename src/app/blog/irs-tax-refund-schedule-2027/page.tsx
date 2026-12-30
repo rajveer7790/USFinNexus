@@ -10,13 +10,14 @@ const title = 'IRS Tax Refund Schedule 2027: When Will I Get My Refund?';
 const description = 'Estimated 2027 IRS refund dates by e-file acceptance week, the EITC and ACTC February hold, paper return timing and what to do if your refund is late.';
 const image = '/images/irs-tax-refund-schedule-2027.webp';
 const alt = 'Chart of typical IRS refund wait times in 2027: about 21 days for e-file with direct deposit, early March for EITC and ACTC filers, and 6 weeks or more for paper returns';
+const dates = { published: '2026-12-07', modified: '2026-12-30' };
 
 export const metadata: Metadata = completeEditorialMetadata({
   title,
   description,
   authors: [{ name: 'USFinNexus Editorial Team' }],
   alternates: { canonical: url },
-  openGraph: { type: 'article', url, title, description, siteName: 'USFinNexus', publishedTime: '2026-12-07', modifiedTime: '2026-12-23', images: [{ url: `https://usfinnexus.com${image}`, width: 1200, height: 630, alt }] },
+  openGraph: { type: 'article', url, title, description, siteName: 'USFinNexus', publishedTime: dates.published, modifiedTime: dates.modified, images: [{ url: `https://usfinnexus.com${image}`, width: 1200, height: 630, alt }] },
   twitter: { card: 'summary_large_image', title, description, images: [`https://usfinnexus.com${image}`] },
 });
 
@@ -39,6 +40,7 @@ const faqs: [string, string][] = [
   ['Does the Child Tax Credit delay my refund?', 'The Additional Child Tax Credit does. It is the refundable part, and the IRS cannot release those refunds before mid-February. If you only use the regular Child Tax Credit to lower your tax, that hold does not apply.'],
   ['Why is my refund smaller than I expected?', 'The IRS may have corrected your return, or the refund may have been reduced for past-due federal tax, state income tax, child support or another federal debt. The Bureau of the Fiscal Service mails a notice about a debt offset.'],
   ['Is there an official IRS refund calendar for 2027?', 'No. The IRS does not publish a fixed refund calendar. Tables like the one on this page apply the IRS rule that most e-filed refunds arrive within 21 days of acceptance; your actual date appears in Where\'s My Refund.'],
+  ['Does the TAS Act change when my 2027 tax refund will arrive?', 'The TAS Act sets later deadlines for implementing refund-tracking upgrades and deciding covered refund claims. For a 2026 return filed in early 2027, use the current IRS refund tracker and follow any notice you receive. The future 12-month rule concerns a decision on a claim, which may be approved or denied.'],
 ];
 
 function WaitChart() {
@@ -75,8 +77,8 @@ export default function Page() {
       title="IRS Tax Refund Schedule 2027: Estimated Dates by Filing Week"
       description={description}
       path={path}
-      published="2026-12-07"
-      modified="2026-12-23"
+      published={dates.published}
+      modified={dates.modified}
       image={image}
       alt={alt}
       answer={<>Most people who <strong>e-file and choose direct deposit get their refund within 21 days</strong> after the IRS accepts the return. Paper returns take <strong>6 weeks or more</strong>. If you claim the EITC or Additional Child Tax Credit, the law holds your whole refund until <strong>mid-February</strong>, and <strong>early March is a planning estimate</strong> based on the prior filing season, not an official 2027 payment date. The 2026 tax return deadline is <strong>Thursday, April 15, 2027</strong>.</>}
@@ -136,6 +138,11 @@ export default function Page() {
 
       <h2>How do I check my refund status?</h2>
       <p>Use <a href="https://www.irs.gov/refunds">Where&apos;s My Refund on IRS.gov</a>, the official <Link href="/blog/irs-mobile-app-guide-2026">IRS app</Link> or your IRS Individual Online Account. You need your Social Security number or ITIN, filing status and exact refund amount. Status is available about 24 hours after you e-file and about 4 weeks after you mail a paper return. The tool updates once a day, usually overnight, so checking more often will not show anything new.</p>
+
+      <h2>Does the TAS Act change my 2027 refund timing?</h2>
+      <p>The <a href="https://www.taxpayeradvocate.irs.gov/news/nta-blog/new-chapter-taxpayers-tas-act-is-now-law/">National Taxpayer Advocate confirmed on December 30, 2026</a> that the Taxpayer Assistance and Service Act became law. If you file your 2026 tax return in early 2027, use the current IRS refund tracker and follow the instructions on any notice. The law schedules the expanded tracker and the new refund-claim decision requirement for later.</p>
+      <p><a href="https://www.govinfo.gov/content/pkg/BILLS-119hr11373enr/html/BILLS-119hr11373enr.htm">Section 2103 of H.R. 11373</a> requires expanded online tracking for individual filers by January 1, 2028. The tracker is to show why processing was suspended and, if the IRS needs information from you, what to send, how to send it and when it is due.</p>
+      <p>Under section 2603, the IRS generally has 12 months from receipt to decide a covered refund claim unless it agrees to another date with the taxpayer. That requirement applies to claims the IRS receives more than 12 months after enactment. The deadline is for the IRS to make a decision, which can include denying the claim. For an IRS letter you already have, keep a copy and use its response deadline.</p>
 
       <h2>Why is my refund late, and what can I do?</h2>
       <ul className="list-disc pl-5">
