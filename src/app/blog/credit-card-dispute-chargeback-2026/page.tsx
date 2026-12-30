@@ -33,11 +33,11 @@ export const metadata: Metadata = {
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} datePublished="2026-10-08" dateModified="2026-12-28" authorName="USFinNexus Editorial Team" image={image} keywords={['credit card dispute 2026', 'chargeback process', '60 day credit card dispute rule', 'billing error dispute letter']} />
+    <ArticleSchema title={title} description={description} url={url} datePublished="2026-10-08" dateModified="2026-12-30" authorName="USFinNexus Editorial Team" image={image} keywords={['credit card dispute 2026', 'chargeback process', '60 day credit card dispute rule', 'billing error dispute letter']} />
     <main className="max-w-4xl mx-auto px-4 py-8">
       <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/credit-card-dispute-chargeback-2026' }]} />
       <article className="prose prose-slate max-w-none">
-        <p className="text-sm font-bold uppercase tracking-wider text-blue-700">Credit cards · Updated December 28, 2026</p>
+        <p className="text-sm font-bold uppercase tracking-wider text-blue-700">Credit cards · Updated December 30, 2026</p>
         <h1>How to Dispute a Credit Card Charge: Steps and Timelines</h1>
         <p className="lead"><strong>Answer first:</strong> If a credit card statement contains an unauthorized charge, wrong amount, duplicate charge, missing credit or another qualifying billing error, notify the issuer immediately and send a written billing-error notice to the address designated for disputes. To preserve federal Fair Credit Billing Act rights, the issuer generally must receive that notice within 60 days after the first statement showing the error.</p>
         <div className="not-prose my-8 overflow-hidden rounded-2xl border border-slate-200 bg-slate-950"><img src="/images/credit-card-dispute-chargeback-2026.webp" alt="Credit card statement, magnifying glass and secure dispute checklist" width="1200" height="630" className="h-auto w-full" /></div>
@@ -102,7 +102,7 @@ export default function Page() {
         <p>If the response appears inconsistent with federal billing-error rules, submit a complaint to the Consumer Financial Protection Bureau and attach a concise timeline and supporting records. For a significant amount, damaged credit or collection activity, consider advice from a consumer-law attorney. Do not alter documents or exaggerate facts; a knowingly false dispute can create serious consequences.</p>
 
         <h2>Credit-score and budgeting impact</h2>
-        <p>While a qualifying billing-error dispute is pending, you can generally withhold the $300 you disputed, for example, and related charges. Keep paying what is due on undisputed amounts. The issuer generally cannot collect the disputed amount or report a delinquency solely because you withheld it during the investigation, but can count it against the credit limit. See <a href="https://www.consumerfinance.gov/rules-policy/regulations/1026/13/#d">Regulation Z §1026.13(d)</a>.</p>
+        <p>While a qualifying billing-error dispute is pending, you can generally withhold the amount you dispute (for example, $300) and related charges. Keep paying what is due on undisputed amounts. The issuer generally cannot collect the disputed amount or report a delinquency solely because you withheld it during the investigation, but can count it against the credit limit. See <a href="https://www.consumerfinance.gov/rules-policy/regulations/1026/13/#d">Regulation Z §1026.13(d)</a>.</p>
         <p>A properly handled dispute should not become an excuse to stop paying the entire card bill. Pay the minimum due on undisputed amounts, track utilization and keep enough cash reserved in case a temporary credit is reversed. If the disputed purchase pushed the account close to its limit, ask the issuer how the temporary adjustment affects available credit.</p>
         <p>After resolution, verify the balance, interest, fees and credit reporting. Save the final letter and at least the next two statements. Use the <Link href="/calculators/credit-card">credit card payoff calculator</Link> to rebuild a payoff plan for legitimate balances and the <Link href="/calculators/budget">budget calculator</Link> to prevent a disputed transaction from disrupting essential bills.</p>
 

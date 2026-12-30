@@ -130,7 +130,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         { url: `${baseUrl}/`, lastModified: new Date('2026-11-13'), changeFrequency: 'weekly', priority: 1.0 },
         { url: `${baseUrl}/calculators`, changeFrequency: 'weekly', priority: 0.90 },
         { url: `${baseUrl}/canada`, changeFrequency: 'weekly', priority: 0.80 },
-        { url: `${baseUrl}/blog`, lastModified: new Date('2026-12-28'), changeFrequency: 'weekly', priority: 0.80 },
+        { url: `${baseUrl}/blog`, lastModified: new Date('2026-12-30'), changeFrequency: 'weekly', priority: 0.80 },
         { url: `${baseUrl}/guides`, changeFrequency: 'monthly', priority: 0.75 },
         { url: `${baseUrl}/articles`, lastModified: new Date('2026-11-29'), changeFrequency: 'monthly', priority: 0.75 },
         { url: `${baseUrl}/mortgage-rates`, lastModified: new Date(PMMS.date > '2026-12-26' ? PMMS.date : '2026-12-26'), changeFrequency: 'weekly', priority: 0.85 },
