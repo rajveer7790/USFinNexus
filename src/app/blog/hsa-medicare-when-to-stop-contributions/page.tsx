@@ -18,18 +18,20 @@ const faqs = [
   { question: 'Must everyone stop contributing six months before their 65th birthday?', answer: 'No. The six-month warning mainly concerns delayed premium-free Part A enrollment. Coverage cannot precede initial eligibility. Confirm your actual effective date, especially if your birthday is on the first of a month.' },
   { question: 'Can my employer keep contributing after Medicare starts?', answer: 'Employer deposits count toward your HSA contribution limit. Coordinate payroll and employer contributions with the eligible-month calculation; an employer contribution is not a separate unlimited allowance.' },
   { question: 'Can I still spend an existing HSA after enrolling in Medicare?', answer: 'Yes. Losing contribution eligibility does not close your account. Qualified medical withdrawals can continue. The rules for Medicare premiums differ from those for Medigap premiums.' },
+  { question: 'Does the last-month rule let me keep contributing after Medicare starts?', answer: 'No. IRS Publication 969 treats you as eligible for the whole year only if you are an eligible individual on the first day of the last month of the tax year, which is December 1 for most people. If Medicare coverage began earlier in the year, you are not eligible on that date, so the full-year shortcut does not apply to you.' },
+  { question: 'What is the penalty if I contribute to an HSA while on Medicare?', answer: 'Contributions for months you were not eligible are excess contributions. Publication 969 describes a 6% excise tax each year the excess stays in the account. You can generally avoid it by withdrawing the excess and its earnings by the tax-return due date, including extensions. Ask your custodian for the correction form.' },
   { question: 'What if Medicare was backdated and I contributed too much?', answer: 'Ask the HSA custodian and a tax professional to calculate whether there is an excess and arrange the correct return of excess contributions and attributable earnings. An ordinary withdrawal is not necessarily a completed correction.' },
 ];
 
 export const metadata: Metadata = completeEditorialMetadata({
   title, description, alternates: { canonical: url },
-  openGraph: { type: 'article', locale: 'en_US', title, description, url, siteName: 'USFinNexus', publishedTime: date, modifiedTime: '2026-12-06', images: [{ url: image, width: 1200, height: 630, alt }] },
+  openGraph: { type: 'article', locale: 'en_US', title, description, url, siteName: 'USFinNexus', publishedTime: date, modifiedTime: '2026-12-31', images: [{ url: image, width: 1200, height: 630, alt }] },
   twitter: { card: 'summary_large_image', title, description, images: [{ url: image, alt }] },
 });
 
 export default function Page() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-11-11" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" keywords={['HSA and Medicare', 'when to stop HSA contributions', 'retroactive Medicare Part A', 'HSA excess contributions']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-11-11" dateModified="2026-12-31" authorName="USFinNexus Editorial Team" keywords={['HSA and Medicare', 'when to stop HSA contributions', 'retroactive Medicare Part A', 'HSA excess contributions']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
       '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({
         '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer }
@@ -89,6 +91,15 @@ export default function Page() {
           <li><strong>Reconciliation:</strong> Compare the payroll ledger with the HSA transaction history and keep a copy of any correction confirmation. Form W-2 box 12 code W generally already combines employer HSA deposits and your pre-tax payroll contributions through a cafeteria plan. Do not add those payroll deductions a second time when starting from code W; reconcile direct contributions and any amounts designated for another tax year separately.</li>
         </ol>
         <p>Use a dollar total as well as a stop date. If you have contributed close to your revised limit already, merely switching off future deductions may not solve the existing excess. Conversely, a contribution posted later is not automatically impermissible if it is properly designated for an earlier eligible tax year and within that year’s limit. Ask the custodian and preparer how to document the designation.</p>
+
+        <h2 id="last-month-rule">Can the last-month rule save a late contribution?</h2>
+        <p>The last-month rule lets some people contribute a full-year amount if they are eligible on December 1, but it does not help once Medicare starts. <a href="https://www.irs.gov/publications/p969">IRS Publication 969</a> says you are an eligible individual only if you are not enrolled in Medicare, and its last-month rule applies to people who are eligible on the first day of the last month of the year. Here is how the timing plays out in a simple calendar:</p>
+        <div className="overflow-x-auto"><table className="w-full text-sm"><caption>Example: when Medicare starts in 2027 (illustrative)</caption><thead><tr><th scope="col">Medicare starts</th><th scope="col">Eligible HSA months in 2027</th><th scope="col">Last-month rule available?</th></tr></thead><tbody>
+<tr><th scope="row">January 1, 2027</th><td>0</td><td>No</td></tr>
+<tr><th scope="row">July 1, 2027</th><td>6 (January to June)</td><td>No, you are not eligible on December 1</td></tr>
+<tr><th scope="row">January 1, 2028</th><td>12 in 2027</td><td>Yes for 2027, if every other test is met</td></tr>
+</tbody></table></div>
+        <p>For the testing-period details and what happens if you use the rule and then lose eligibility, read <Link href="/blog/hsa-last-month-rule-testing-period-2026">the HSA last-month rule and testing period</Link>. If you have already overfunded the account, see <Link href="/blog/hsa-excess-contributions-2026">how to fix HSA excess contributions</Link>. For current limits, our <Link href="/blog/hsa-contribution-limits-2027">2027 HSA limits guide</Link> lists the numbers, and the <Link href="/blog/health-savings-account-hsa-investment-guide">HSA investing guide</Link> covers what to do with the balance. A secondary explanation from the Journal of Accountancy, <a href="https://www.journalofaccountancy.com/issues/2025/feb/how-does-medicare-enrollment-affect-hsa-eligibility/">How does Medicare enrollment affect HSA eligibility?</a>, walks through a retroactive Part A example with prorated limits. Its dollar figures are for 2025, so use the 2026 and 2027 limits above.</p>
 
         <h2 id="excess-correction">If you already contributed too much</h2>
         <p>First, distinguish a potentially ineligible month from the actual annual excess. Then ask the custodian for its <em>return of excess contribution</em> procedure, including attributable earnings. Do not simply spend the amount with an HSA debit card and assume that fixes the reporting.</p>

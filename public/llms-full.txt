@@ -100,6 +100,7 @@ M = P*r/(1-(1+r)^(-n)); at zero interest M=P/n. DTI=monthly debt/gross monthly i
 - https://usfinnexus.com/blog/401k-contribution-per-paycheck
 - https://usfinnexus.com/blog/401k-loan-vs-hardship-withdrawal-2026
 - https://usfinnexus.com/blog/401k-true-up-match-2026
+- https://usfinnexus.com/blog/401k-vesting-schedule-what-happens-if-you-quit
 - https://usfinnexus.com/blog/529-superfunding-five-year-gift-tax-election-2026
 - https://usfinnexus.com/blog/529-to-roth-ira-rollover-rules
 - https://usfinnexus.com/blog/aca-marketplace-plan-prices-2027
@@ -135,6 +136,7 @@ M = P*r/(1-(1+r)^(-n)); at zero interest M=P/n. DTI=monthly debt/gross monthly i
 - https://usfinnexus.com/blog/catastrophic-health-insurance-plans-2027
 - https://usfinnexus.com/blog/cd-early-withdrawal-break-even
 - https://usfinnexus.com/blog/cd-maturity-grace-period-auto-renewal-2026
+- https://usfinnexus.com/blog/change-jobs-before-mortgage-closing-employment-verification
 - https://usfinnexus.com/blog/charitable-tax-deduction-2026
 - https://usfinnexus.com/blog/chattel-mortgages-mobile-homes-financing
 - https://usfinnexus.com/blog/child-tax-credit-2026
@@ -207,6 +209,7 @@ M = P*r/(1-(1+r)^(-n)); at zero interest M=P/n. DTI=monthly debt/gross monthly i
 - https://usfinnexus.com/blog/flood-insurance-waiting-period-mortgage-closing
 - https://usfinnexus.com/blog/fomc-october-2026-mortgage-rates
 - https://usfinnexus.com/blog/forbearance-deferment-loan-modification-2026
+- https://usfinnexus.com/blog/force-placed-insurance-mortgage-servicer-notice-refund
 - https://usfinnexus.com/blog/form-1098-mortgage-interest-statement-mismatch-2026
 - https://usfinnexus.com/blog/fractional-real-estate-investing-2026
 - https://usfinnexus.com/blog/free-tax-preparation-vita-tce-2027
@@ -293,6 +296,7 @@ M = P*r/(1-(1+r)^(-n)); at zero interest M=P/n. DTI=monthly debt/gross monthly i
 - https://usfinnexus.com/blog/mega-backdoor-roth-ira-guide-2026
 - https://usfinnexus.com/blog/missing-w2-or-1099-r-2027
 - https://usfinnexus.com/blog/mortgage-amortization-schedule-guide
+- https://usfinnexus.com/blog/mortgage-apr-vs-interest-rate-which-to-compare
 - https://usfinnexus.com/blog/mortgage-broker-fees
 - https://usfinnexus.com/blog/mortgage-calculator-comparison-2026
 - https://usfinnexus.com/blog/mortgage-cash-reserves-after-closing-2026
