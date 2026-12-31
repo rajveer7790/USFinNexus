@@ -7,8 +7,8 @@ const path = '/blog/change-jobs-before-mortgage-closing-employment-verification'
 const url = `https://usfinnexus.com${path}`;
 const title = 'Changing Jobs Before Mortgage Closing: What Lenders Check';
 const description = 'Can a new job derail your mortgage? See how lenders re-verify employment before closing, what an offer letter can and cannot do, and what to do first.';
-const image = '/images/mortgage-recast-vs-refinance-2026.webp';
-const alt = 'Homebuyer reviewing mortgage paperwork at a kitchen table before closing';
+const image = '/images/change-jobs-before-mortgage-closing-employment-verification.webp';
+const alt = 'Two document folders, a house key and a pen on a desk before a mortgage closing';
 
 export const metadata: Metadata = completeEditorialMetadata({
   title,
@@ -61,6 +61,7 @@ export default function Page() {
       <div className="overflow-x-auto"><table className="w-full text-sm [&_caption]:text-left [&_td]:![overflow-wrap:normal] [&_td]:![word-break:normal] [&_th]:![overflow-wrap:normal] [&_th]:![word-break:normal]"><caption>Example: how a pay change moves the debt-to-income ratio</caption><thead><tr><th scope="col">Scenario</th><th scope="col">Gross monthly income</th><th scope="col">Total monthly debts</th><th scope="col">Debt-to-income</th></tr></thead><tbody>
 <tr><th scope="row">Current job</th><td>$7,500</td><td>$2,800</td><td>37.3%</td></tr>
 <tr><th scope="row">New job, $12,000 less a year</th><td>$6,500</td><td>$2,800</td><td>43.1%</td></tr>
+<tr><th scope="row">New job, $12,000 more a year</th><td>$8,500</td><td>$2,800</td><td>32.9%</td></tr>
 </tbody></table></div>
       <p>$2,800 divided by $7,500 is 37.3%, and $2,800 divided by $6,500 is 43.1%. A lender may allow higher ratios for some loans, but the change shows why a lower paycheck can stop a loan that was fine last week. Try your own numbers in the <Link href="/calculators/dti">debt-to-income calculator</Link> and read <Link href="/blog/front-end-vs-back-end-dti-2026">front-end vs. back-end DTI</Link> for the limits lenders use. The <a href="https://www.consumerfinance.gov/ask-cfpb/what-is-a-debt-to-income-ratio-why-is-the-43-debt-to-income-ratio-important-en-1791/">CFPB explains the debt-to-income ratio</a> in plain language.</p>
 

@@ -7,8 +7,8 @@ const path = '/blog/force-placed-insurance-mortgage-servicer-notice-refund';
 const url = `https://usfinnexus.com${path}`;
 const title = 'Force-Placed Homeowners Insurance: Notice and Refund Rules';
 const description = 'Got a notice that your mortgage servicer will buy insurance for you? See the 45-day and 15-day notice rules, how to stop the charge and get a refund.';
-const image = '/images/mortgage-recast-vs-refinance-2026.webp';
-const alt = 'Homeowner reviewing an insurance notice and mortgage statement at a table';
+const image = '/images/force-placed-insurance-mortgage-servicer-notice-refund.webp';
+const alt = 'Open envelope with an insurance notice on a porch table facing a house';
 
 export const metadata: Metadata = completeEditorialMetadata({
   title,
@@ -23,7 +23,7 @@ const faqs: [string, string][] = [
   ['What is force-placed insurance?', 'It is a policy your mortgage servicer buys on your home when it cannot confirm you have the required coverage. You pay for it, and it often costs more and protects less than a policy you choose yourself. It usually protects the lender\'s interest in the property more than your belongings.'],
   ['How much notice must a servicer give before charging me?', 'Under federal Regulation X, a servicer must send an initial written notice at least 45 days before charging you. A reminder notice must be delivered at least 15 days before the charge, and not until at least 30 days after the first notice.'],
   ['How do I stop a force-placed policy?', 'Send your servicer proof of coverage, such as a declarations page showing the insurer, policy number, dates and the property address. Ask in writing for cancellation. Keep copies and the date you sent them. Also ask your insurer to send proof directly.'],
-  ['Will I get a refund if I already have coverage?', 'Yes, for overlapping time. Regulation X says that within 15 days of receiving evidence of coverage, the servicer must cancel the force-placed policy and refund premiums for any period when your own coverage was in place at the same time.'],
+  ['Will I get a refund if I already have coverage?', 'Yes, for the period when both policies were active, if your own coverage met the loan requirements. Within 15 days of receiving proof, the servicer must cancel the force-placed policy, refund paid premiums and related fees for the overlap, and remove any unpaid charges for that period.'],
   ['Can the servicer charge any price for force-placed insurance?', 'No. Regulation X says charges must be bona fide and reasonable, meaning a charge for a service actually performed that bears a reasonable relationship to the servicer\'s cost. If a charge looks inflated, ask for the detail in writing and consider a complaint.'],
   ['Why did my insurance lapse in the first place?', 'Common reasons are a cancelled or non-renewed policy, a missed premium, a change of servicer, a changed escrow arrangement or a policy that does not meet the loan requirements. Check your escrow statement and your insurer\'s notices as soon as a servicer letter arrives.'],
 ];
@@ -46,7 +46,7 @@ export default function Page() {
 <tr><th scope="row">After you send proof of coverage</th><td>Servicer must cancel the policy and refund overlapping premiums within 15 days</td></tr>
 <tr><th scope="row">Price</th><td>Charge must be bona fide and reasonable</td></tr>
 </tbody></table></div>
-      <p>Notices must be sent by at least first-class mail. The rule also sets what the notice must say, including how to give proof of coverage. If you got a notice and cannot find your policy documents, call your insurance agent today for a declarations page.</p>
+      <p>If the servicer mails a required notice, it must use first-class mail or better. The rule also sets what the notice must say, including how to give proof of coverage. If you got a notice and cannot find your policy documents, call your insurance agent today for a declarations page.</p>
 
       <h2>How do I stop the charge before it starts?</h2>
       <ol className="list-decimal pl-5">
@@ -58,7 +58,8 @@ export default function Page() {
       </ol>
 
       <h2>What if the servicer already charged me?</h2>
-      <p>Send proof of coverage anyway and ask for cancellation and a refund. Under Regulation X, the servicer has 15 days from receiving the evidence to cancel and refund premiums for any overlap. Here is a hypothetical example, using arithmetic we checked: a force-placed policy is billed at $2,400 for a year, or $200 a month. Your own policy was active for the same two months before the servicer got your proof. The refund for the overlap is 2 months x $200 = $400. If the servicer already paid the premium out of your escrow, ask them to show the correction on your escrow statement.</p>
+      <p>Send proof of coverage anyway and ask for cancellation. Under <a href="https://www.consumerfinance.gov/rules-policy/regulations/1024/37/#g">Regulation X § 1024.37(g)</a>, the servicer has 15 days from receiving evidence that your coverage met the loan requirements to cancel the force-placed policy. For the overlap, it must repay premiums and related fees you already paid and remove outstanding charges. Ask for an itemized correction, especially if the premium came out of escrow.</p>
+      <p>Suppose the servicer billed you $400 for two months at $200 per month, with no fees. Two months of overlap would reverse all $400. One month of overlap would reverse $200. If there was a genuine two-month lapse, there is no overlap-based reversal. In a dispute, compare the exact effective dates on both policies and check how the servicer calculated the charge.</p>
       <p>Use our <Link href="/calculators/escrow-shortage">escrow shortage calculator</Link> to see how a large insurance charge changes your payment.</p>
 
       <h2>What if my insurer will not renew my policy?</h2>

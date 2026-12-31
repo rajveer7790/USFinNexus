@@ -7,8 +7,8 @@ const path = '/blog/mortgage-apr-vs-interest-rate-which-to-compare';
 const url = `https://usfinnexus.com${path}`;
 const title = 'Mortgage APR vs. Interest Rate: Which One to Compare';
 const description = 'The rate sets your payment; the APR adds fees. See a worked example, where each number sits on your Loan Estimate, and when APR can mislead you.';
-const image = '/images/mortgage-recast-vs-refinance-2026.webp';
-const alt = 'Mortgage documents and a calculator on a desk for comparing two loan offers';
+const image = '/images/mortgage-apr-vs-interest-rate-which-to-compare.webp';
+const alt = 'Two mortgage estimate forms beside a calculator and a house key';
 
 export const metadata: Metadata = completeEditorialMetadata({
   title,
@@ -53,7 +53,15 @@ export default function Page() {
 <tr><th scope="row">Monthly principal and interest</th><td>$2,022.62</td><td>$1,970.30</td></tr>
 <tr><th scope="row">Estimated APR</th><td>about 6.59%</td><td>about 6.49%</td></tr>
 </tbody></table></div>
-      <p>Offer B has the lower rate and the lower APR, and its payment is $52.32 a month lower. But it costs $4,800 more upfront. Dividing $4,800 by $52.32 gives a break-even of about 92 months, or 7.6 years. If you sell or refinance before then, Offer A can come out ahead. APR assumes you keep the loan for the full 30 years, which is why the break-even matters. Test your own numbers in our <Link href="/calculators/points-buydown">points and buydown calculator</Link> and read <Link href="/blog/mortgage-points-buydown-calculator">how discount points work</Link>.</p>
+      <p>Offer B has the lower rate and APR. Its payment is about $52.32 lower each month, with $4,800 more due upfront. That gives a simple payment-based break-even of about 92 months. If you expect to sell or refinance, also compare the loan balances at that point. Test your own numbers in our <Link href="/calculators/points-buydown">points and buydown calculator</Link> and read <Link href="/blog/mortgage-points-buydown-calculator">how discount points work</Link>.</p>
+      <h3>Compare costs at your expected payoff date</h3>
+      <p>At payoff, your borrowing cost in this example equals the upfront charges plus interest paid by that date. Equivalently, add the upfront charges, payments made and remaining balance, then subtract the $320,000 borrowed. The scenarios assume scheduled payments and no taxes, insurance, payoff fees or time-value adjustment.</p>
+      <div className="overflow-x-auto"><table className="w-full text-sm"><caption>Illustrative borrowing cost by payoff date, rounded to the nearest dollar</caption><thead><tr><th scope="col">When you pay off the loan</th><th scope="col">Offer A</th><th scope="col">Offer B</th></tr></thead><tbody>
+        <tr><th scope="row">After 3 years</th><td>$64,349</td><td>$66,742</td></tr>
+        <tr><th scope="row">After 5 years</th><td>$103,912</td><td>$104,697</td></tr>
+        <tr><th scope="row">After 8 years</th><td>$160,873</td><td>$159,255</td></tr>
+      </tbody></table></div>
+      <p>Offer A costs about $785 less if you pay it off in five years. Offer B costs about $1,618 less after eight years. Your APR comparison and your planned payoff date can point to different offers, so run both checks before choosing a rate and fee combination.</p>
 
       <h2>How do I compare two mortgage offers correctly?</h2>
       <ol className="list-decimal pl-5">

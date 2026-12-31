@@ -7,8 +7,8 @@ const path = '/blog/401k-vesting-schedule-what-happens-if-you-quit';
 const url = `https://usfinnexus.com${path}`;
 const title = '401(k) Vesting Schedule: What You Keep If You Quit';
 const description = 'Quitting before your match vests can cost you real money. See the 3-year cliff and 6-year graded schedules, a worked example and how to check your plan.';
-const image = '/images/401k-contribution-limits-2026.webp';
-const alt = 'Retirement account statement and calculator on a desk';
+const image = '/images/401k-vesting-schedule-what-happens-if-you-quit.webp';
+const alt = 'Ascending stacks of coins in front of a retirement statement on a desk';
 
 export const metadata: Metadata = completeEditorialMetadata({
   title,
