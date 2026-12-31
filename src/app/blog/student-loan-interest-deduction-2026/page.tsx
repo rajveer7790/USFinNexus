@@ -8,6 +8,8 @@ import AuthorBio from '@/components/AuthorBio';
 
 const URL = 'https://usfinnexus.com/blog/student-loan-interest-deduction-2026';
 const IMAGE = 'https://usfinnexus.com/images/student-loan-interest-deduction-2026.webp';
+const dates = { published: '2026-08-16', modified: '2026-12-31' };
+const updatedLabel = 'December 31, 2026';
 
 export const metadata: Metadata = {
     title: 'Student Loan Interest Deduction 2026: Income Limits',
@@ -18,8 +20,8 @@ export const metadata: Metadata = {
         title: '2026 Student Loan Interest Deduction: MAGI Limits and Examples',
         description: 'Learn who can deduct student loan interest, which loans qualify, how the 2026 income phaseout works and what to do with Form 1098-E.',
         url: URL,
-        publishedTime: '2026-08-16',
-        modifiedTime: '2026-12-06',
+        publishedTime: dates.published,
+        modifiedTime: dates.modified,
         images: [{ url: IMAGE, width: 1200, height: 630, alt: 'Graduate reviewing student loan statements and tax documents with a calculator' }],
     },
     twitter: {
@@ -37,24 +39,25 @@ const faqs = [
     { question: 'Can I claim the deduction without Form 1098-E?', answer: 'Potentially. A loan servicer generally must issue Form 1098-E when it receives $600 or more of student loan interest from a borrower, but eligible interest below that reporting threshold may still be deductible. Use servicer records and Publication 970 to substantiate the amount.' },
     { question: 'Do private student loans qualify for the deduction?', answer: 'A federal or private loan can qualify if it was taken out solely to pay qualified higher-education expenses for an eligible student and satisfies the related timing, enrollment and relationship rules. A personal loan or mixed-use loan does not become qualified merely because some proceeds paid tuition.' },
     { question: 'Can parents deduct interest paid on a child’s student loan?', answer: 'A parent can generally claim interest only when the parent is legally obligated on a qualified loan and meets the other requirements. If the loan is only in the child’s name, the parent is not the borrower; a payment may instead be treated as a gift to the child under the tax rules.' },
+    { question: 'Can I deduct student loan interest my employer paid?', answer: 'Exclude interest covered by tax-free payments or reimbursements under your employer’s Section 127 plan. Interest you paid yourself can still count if you meet the other deduction rules. Compare the servicer’s interest breakdown with the employer’s payment or reimbursement records before applying the income phaseout.' },
 ];
 
 export default function StudentLoanInterestDeduction2026Page() {
     return (
         <main id="main-content" className="mx-auto max-w-5xl px-4 py-8 sm:px-6">
-            <ArticleSchema title="Student Loan Interest Deduction 2026: $2,500 Limit, MAGI Phaseout and Examples" description="Official 2026 student loan interest deduction limits, qualifying-loan tests, phaseout calculations, Form 1098-E guidance and claiming steps." url={URL} datePublished="2026-08-16" dateModified="2026-12-06" authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['student loan interest deduction 2026', 'student loan tax deduction income limit', 'Form 1098-E', '2026 student loan interest MAGI phaseout', 'qualified student loan interest', 'student loan tax deduction']} />
+            <ArticleSchema title="Student Loan Interest Deduction 2026: $2,500 Limit, MAGI Phaseout and Examples" description="Official 2026 student loan interest deduction limits, qualifying-loan tests, phaseout calculations, Form 1098-E guidance and claiming steps." url={URL} datePublished={dates.published} dateModified={dates.modified} authorName="USFinNexus Editorial Team" image={IMAGE} keywords={['student loan interest deduction 2026', 'student loan tax deduction income limit', 'Form 1098-E', '2026 student loan interest MAGI phaseout', 'qualified student loan interest', 'student loan tax deduction']} />
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((faq) => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) }) }} />
 
             <Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: 'Student Loan Interest Deduction 2026', item: '/blog/student-loan-interest-deduction-2026' }]} />
             <article>
                 <header className="mx-auto mb-8 max-w-4xl">
-                    <p className="text-sm font-black uppercase tracking-[0.2em] text-blue-700">Education &amp; Taxes • Updated August 16, 2026</p>
+                    <p className="text-sm font-black uppercase tracking-[0.2em] text-blue-700">Education &amp; Taxes • Updated <time dateTime={dates.modified}>{updatedLabel}</time></p>
                     <h1 className="mt-3 text-4xl font-black tracking-tight text-slate-950 sm:text-5xl">Student Loan Interest Deduction 2026: $2,500 Limit, MAGI Phaseout and Examples</h1>
                     <p className="mt-5 text-xl leading-relaxed text-slate-600">Eligible borrowers can deduct up to $2,500 of qualified student loan interest without itemizing, but higher income can reduce or eliminate the deduction.</p>
                 </header>
 
                 <div className="relative mb-10 aspect-[1200/630] overflow-hidden rounded-3xl">
-                    <Image src="/images/student-loan-interest-deduction-2026.webp" alt="Graduate reviewing student loan statements and tax documents with a calculator" fill priority className="object-cover" sizes="(max-width: 1024px) 100vw, 960px" />
+                    <Image src="/images/student-loan-interest-deduction-2026.webp" alt="Graduate reviewing student loan statements and tax documents with a calculator" width={1200} height={630} priority className="h-full w-full object-cover" sizes="(max-width: 1024px) 100vw, 960px" />
                 </div>
 
                 <div className="prose prose-slate mx-auto max-w-3xl prose-headings:font-black prose-a:text-blue-700">
@@ -88,7 +91,7 @@ export default function StudentLoanInterestDeduction2026Page() {
                     <p>Both federal and private debt can qualify. The tax rule focuses on the loan&apos;s purpose and terms, not the lender&apos;s marketing label. A personal loan used partly for tuition and partly for a car is not taken out solely for education expenses. A loan from a related person or a qualified employer plan is not a qualified student loan under the IRS rules.</p>
 
                     <h3>Does refinancing preserve eligibility?</h3>
-                    <p>A refinanced student loan can remain qualified to the extent its proceeds are used solely to refinance qualified student-loan debt. If a borrower takes extra cash and uses it for another purpose, the new debt may fail the solely-for-education requirement or require careful allocation. Keep the old payoff statement, new loan agreement and disbursement trail.</p>
+                    <p>Interest can qualify when you refinance only qualified student loan debt for the same borrower. If you refinance for more than the original loan and use the extra money for a purpose other than qualified education expenses, <a href="https://www.irs.gov/publications/p970">IRS Publication 970</a> says you can&apos;t deduct any interest on the refinanced loan. Keep the old payoff statement, new loan agreement and records showing where the money went.</p>
 
                     <h2>Which interest payments count?</h2>
                     <p>The deduction starts with interest actually paid during 2026, not merely interest that accrued. Required interest can qualify, and IRS Publication 970 explains that certain voluntary interest payments, capitalized interest and allocated loan-origination fees may also be treated as student loan interest when the requirements are met.</p>
@@ -111,6 +114,28 @@ export default function StudentLoanInterestDeduction2026Page() {
                     <h2>Who gets the deduction when someone else pays?</h2>
                     <p>Legal responsibility for the loan matters. If a parent pays a loan that is only in the adult child&apos;s name, the parent generally cannot claim the deduction because the parent is not obligated on the debt. Under IRS guidance, when the child is not the parent&apos;s dependent, the payment may be treated as a gift to the child followed by a payment from the child; the child may be able to deduct the interest if all requirements are met.</p>
                     <p>If a parent is the borrower or co-borrower and is legally obligated to pay, the result can differ. Do not allocate the same interest to two returns. Loan documents, dependency status and who made the payment should support the position taken.</p>
+
+                    <h3>If your employer helps pay your student loans</h3>
+                    <p>Leave out any interest your employer covered tax-free under a Section 127 educational assistance plan. You can still count interest you paid yourself if you qualify. A single loan payment can include both principal and interest, so check how the servicer applied it before subtracting anything from your interest total. See <a href="https://www.irs.gov/publications/p970">IRS Publication 970, chapter 4</a>.</p>
+                    <p>These examples assume $1,000 of qualified interest was paid during the year. The borrower paid the portion the employer did not cover. Employer amounts in the table are the dollars applied to interest, including any reimbursement for interest, with principal excluded.</p>
+                    <div className="not-prose my-6 overflow-x-auto rounded-2xl border border-slate-200">
+                        <table className="w-full text-left text-sm">
+                            <caption className="px-4 py-3 text-left font-semibold text-slate-900">Illustrative annual interest amounts before the income phaseout</caption>
+                            <thead className="bg-slate-950 text-white">
+                                <tr>
+                                    <th scope="col" className="p-3">Tax-free employer payment toward interest</th>
+                                    <th scope="col" className="p-3">Interest the borrower can count if eligible</th>
+                                </tr>
+                            </thead>
+                            <tbody className="divide-y divide-slate-200">
+                                <tr><td className="p-3">$0</td><td className="p-3">$1,000</td></tr>
+                                <tr><td className="p-3">$400</td><td className="p-3">$600</td></tr>
+                                <tr><td className="p-3">$1,000</td><td className="p-3">$0</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p>Download the servicer’s transaction history and keep your employer’s benefit or reimbursement statement. Match the payments by date and loan, then check the interest portion of each. If you paid first and payroll reimbursed you, include that reimbursement in your review. If the records don’t reconcile, ask payroll or the servicer for a breakdown before relying on the amount on Form 1098-E.</p>
+                    <p><strong>What changes for 2027:</strong> The federal Section 127 exclusion rises from $5,250 for 2026 to $5,400 for tax years beginning in 2027. It is one combined limit for qualifying education assistance and eligible student loan payments under a qualifying written employer plan. For example, $2,000 of qualifying tuition assistance in 2027 leaves up to $3,400 of room under the federal exclusion, subject to what your plan covers. Ask HR whether the plan pays you or your lender and how much the plan offers. Use the 2026 rules for your 2026 return, even if you file it in 2027. See the <a href="https://www.irs.gov/irb/2026-48_irb">2027 IRS adjustment in Revenue Procedure 2026-35</a> and the <a href="https://www.irs.gov/newsroom/updates-to-frequently-asked-questions-about-educational-assistance-programs">IRS educational assistance guidance</a>.</p>
 
                     <h2>Common double-benefit traps</h2>
                     <ul>
@@ -135,11 +160,11 @@ export default function StudentLoanInterestDeduction2026Page() {
 
                     <h2>Planning beyond the deduction</h2>
                     <p>A tax deduction should not drive a borrower to keep expensive debt. Paying $1 of interest to save a fraction of a dollar in tax still costs money. Compare the loan&apos;s rate, emergency savings, employer match and other priorities. For new federal borrowing, see the <Link href="/blog/federal-student-loan-interest-rates-2026-27">2026–27 federal student loan interest rates</Link>. Students evaluating aid before borrowing can also review the <Link href="/blog/pell-grant-2026-27">2026–27 Pell Grant guide</Link>.</p>
-                    <p>Borrowers close to an income threshold should not assume that lowering taxable income has the same effect as lowering MAGI for this deduction. Follow the specific MAGI worksheet and consider qualified professional help when the return includes foreign income exclusions, adoption benefits or other adjustments.</p>
+                    <p>Lowering taxable income does not always lower MAGI for this deduction. If you are close to a threshold, use the student loan interest MAGI worksheet. Some exclusions, such as the foreign earned income exclusion, must be added back for this calculation.</p>
 
                     <h2>Official sources</h2>
                     <ul>
-                        <li><a href="https://www.irs.gov/pub/irs-irbs/irb25-45.pdf" target="_blank" rel="noopener noreferrer">IRS Revenue Procedure 2025-32: 2026 student loan interest phaseout</a></li>
+                        <li><a href="https://www.irs.gov/pub/irs-drop/rp-25-32.pdf" target="_blank" rel="noopener noreferrer">IRS Revenue Procedure 2025-32: 2026 student loan interest phaseout</a></li>
                         <li><a href="https://www.irs.gov/publications/p970" target="_blank" rel="noopener noreferrer">IRS Publication 970: Tax Benefits for Education</a></li>
                         <li><a href="https://www.irs.gov/forms-pubs/about-form-1098-e" target="_blank" rel="noopener noreferrer">IRS Form 1098-E: Student Loan Interest Statement</a></li>
                         <li><a href="https://studentaid.gov/manage-loans/repayment" target="_blank" rel="noopener noreferrer">Federal Student Aid: managing and repaying federal student loans</a></li>
@@ -148,7 +173,7 @@ export default function StudentLoanInterestDeduction2026Page() {
                     <h2>Frequently asked questions</h2>
                     {faqs.map((faq) => <section key={faq.question}><h3>{faq.question}</h3><p>{faq.answer}</p></section>)}
                 </div>
-                <div className="mx-auto mt-12 max-w-3xl"><AuthorBio updatedDate="August 16, 2026" /></div>
+                <div className="mx-auto mt-12 max-w-3xl"><AuthorBio updatedDate={updatedLabel} /></div>
             <ContextualInternalLinks currentSlug="student-loan-interest-deduction-2026" showBlogs showCalculators />
             </article>
         </main>
