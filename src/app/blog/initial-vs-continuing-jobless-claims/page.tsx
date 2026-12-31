@@ -5,42 +5,60 @@ import EditorialImage from '@/components/EditorialImage';
 import ContextualInternalLinks from '@/components/ContextualInternalLinks';
 
 const title = 'Initial vs. Continuing Jobless Claims: What They Mean';
-const description = 'See why initial jobless claims fell while continuing claims rose in the December 3 report, and how to budget if your income stops.';
+const description = 'Initial claims rose and continuing claims fell in the December 31 report. Learn what each figure measures and how to budget if your paycheck stops.';
 const url = 'https://usfinnexus.com/blog/initial-vs-continuing-jobless-claims';
 const image = '/images/initial-vs-continuing-jobless-claims.webp';
 const alt = 'A person reviewing bills beside a calculator at a kitchen table';
+const release = 'https://oui.doleta.gov/press/2026/123126.pdf';
+const updated = { modified: '2026-12-31' };
+const recentInitialClaims = [
+  { week: 'December 12', count: 180_000 },
+  { week: 'December 19', count: 182_000 },
+  { week: 'December 26', count: 188_000 },
+];
 const faqs = [
   { question: 'What does initial claim mean for unemployment?', answer: 'An initial claim is a request for an unemployment insurance eligibility determination after a separation from work. The weekly national total tracks claims filed, while state agencies determine eligibility for individual applicants.' },
   { question: 'What is a continued claim for unemployment?', answer: 'A continued claim is a claim for a week of benefits after an initial claim. The weekly release reports continuing claims on a different reference week from the headline initial-claims count.' },
   { question: 'Do lower jobless claims change my benefits?', answer: 'The national claims count describes filing activity. Check your state agency for your eligibility, amount, payment status, and instructions for certifying weeks. Use only money you can confirm when planning immediate bills.' },
+  { question: 'Why do initial and continuing claims cover different weeks?', answer: 'In the December 31 release, the Labor Department reported new filings for the week ending December 26 and continuing claims for the week ending December 19. Each measure has its own reporting timetable. The two counts cannot show what happened to the same group of people in the same week.' },
 ];
 export const metadata: Metadata = {
   title, description, alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-12-04', modifiedTime: '2026-12-04', images: [{ url: image, width: 1200, height: 630, alt }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-12-04', modifiedTime: updated.modified, images: [{ url: image, width: 1200, height: 630, alt }] },
   twitter: { card: 'summary_large_image', title, description, images: [{ url: image, alt }] },
 };
 export default function Page() {
   return <main className="mx-auto max-w-4xl px-4 py-8">
-    <ArticleSchema title={title} description={description} url={url} image={`https://usfinnexus.com${image}`} datePublished="2026-12-04" dateModified="2026-12-04" authorName="USFinNexus Editorial Team" />
+    <ArticleSchema title={title} description={description} url={url} image={`https://usfinnexus.com${image}`} datePublished="2026-12-04" dateModified={updated.modified} authorName="USFinNexus Editorial Team" />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(({ question, answer }) => ({ '@type': 'Question', name: question, acceptedAnswer: { '@type': 'Answer', text: answer } })) }) }} />
     <article className="prose prose-slate max-w-none">
-      <p>Published December 4, 2026 · USFinNexus Editorial Team</p>
+      <p>Updated <time dateTime={updated.modified}>December 31, 2026</time> · USFinNexus Editorial Team</p>
       <h1>{title}</h1>
-      <p>Initial jobless claims count requests for an unemployment insurance eligibility determination. Continuing claims count weeks claimed after an initial filing. On December 3, the U.S. Department of Labor reported that new claims fell while continuing claims rose. If you recently lost work, your state’s rules and your own cash calendar determine the decisions you need to make.</p>
+      <p>Initial jobless claims count requests for an unemployment insurance eligibility determination. Continuing claims count weeks claimed after an initial filing. On December 31, the U.S. Department of Labor reported 188,000 initial claims for the week ending December 26 and 1,637,000 continuing claims for the week ending December 19. Your state agency determines your benefits.</p>
       <EditorialImage src={image} width={1200} height={630} alt={alt} priority className="h-auto w-full rounded-2xl" />
 
-      <h2>What changed in the December 3 unemployment claims report?</h2>
-      <p>For the week ending November 28, 2026, the advance seasonally adjusted estimate of initial claims was 181,000. That was 10,000 below the revised prior-week level of 191,000. The prior week originally came in at 189,000. The four-week average of initial claims fell from a revised 196,500 to 194,000. The continuing-claims figure was 1,730,000 for the earlier week ending November 21, up 44,000 from the previous week’s revised level. <a href="https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261749.pdf">U.S. Department of Labor release, December 3, 2026</a></p>
+      <h2>What changed in the December 31 unemployment claims report?</h2>
+      <p>The <a href={release}>Labor Department’s December 31 release</a> showed that initial claims increased by 6,000 from the revised previous week, while continuing claims decreased by 1,000 for the earlier reporting week. The figures are advance estimates and seasonally adjusted. The department also posts its <a href="https://www.dol.gov/ui/data.pdf">latest weekly release</a>.</p>
       <table>
-        <caption>Seasonally adjusted counts and comparison weeks in the December 3 release</caption>
-        <thead><tr><th scope="col">Series</th><th scope="col">Week ending</th><th scope="col">Count</th><th scope="col">Change from revised prior reading</th></tr></thead>
+        <caption>Seasonally adjusted claims in the December 31, 2026 release</caption>
+        <thead><tr><th scope="col">Series</th><th scope="col">Week ending</th><th scope="col">Count</th><th scope="col">Change from prior reading in this release</th></tr></thead>
         <tbody>
-          <tr><th scope="row">Initial claims</th><td>November 28</td><td>181,000</td><td>−10,000</td></tr>
-          <tr><th scope="row">Initial claims, four-week average</th><td>November 28</td><td>194,000</td><td>−2,500</td></tr>
-          <tr><th scope="row">Continuing claims</th><td>November 21</td><td>1,730,000</td><td>+44,000</td></tr>
+          <tr><th scope="row">Initial claims</th><td>December 26</td><td>188,000</td><td>+6,000</td></tr>
+          <tr><th scope="row">Initial claims, four-week average</th><td>December 26</td><td>186,250</td><td>+1,750</td></tr>
+          <tr><th scope="row">Continuing claims</th><td>December 19</td><td>1,637,000</td><td>−1,000</td></tr>
         </tbody>
       </table>
-      <p>Read the dates before comparing the arrows. The two series refer to different activities and the newest observations cover different weeks. Fewer people can enter the claims system during one week while more weeks are being claimed by people already in it during an earlier week. The numbers cannot tell you whether the people who filed new claims over Thanksgiving quickly found work.</p>
+      <figure className="not-prose my-6 rounded-xl border border-slate-200 bg-slate-50 p-4 text-slate-900">
+        <figcaption className="font-semibold">Weekly U.S. initial jobless claims, seasonally adjusted</figcaption>
+        <ul className="mt-3 space-y-3">
+          {recentInitialClaims.map(({ week, count }) => <li key={week}>
+            <div className="flex justify-between gap-2 text-sm"><span>Week ending {week}</span><span>{count.toLocaleString('en-US')} claims</span></div>
+            <div aria-hidden="true" className="mt-1 h-2 rounded-full bg-slate-200"><div className="h-2 rounded-full bg-blue-700" style={{ width: `${count / 200_000 * 100}%` }} /></div>
+          </li>)}
+        </ul>
+        <p className="mt-3 text-xs text-slate-700">Scale: 0 to 200,000 claims. Source: U.S. Department of Labor, December 31, 2026, regular state programs.</p>
+      </figure>
+      <p>Read the dates before comparing the arrows. More claims entered the system for the week ending December 26, while fewer weeks of benefits were claimed for the week ending December 19. These figures do not track what happened to the same group of people or explain why a particular payment is delayed.</p>
 
       <h2>How the November jobs report fits with weekly claims</h2>
       <p>On December 4, the Bureau of Labor Statistics reported that November nonfarm payroll employment was essentially unchanged, with an estimated decline of 6,000 jobs. It also reported that the unemployment rate changed little at 4.0%, compared with 4.1% in October. The payroll estimate comes from a survey of employers, the rate from a survey of households, and weekly claims from unemployment insurance records. <a href="https://www.dol.gov/newsroom/economicdata/empsit_12042026.pdf">November 2026 Employment Situation report</a></p>
@@ -48,7 +66,7 @@ export default function Page() {
 
       <h2>How to read the next release without misreading the headline</h2>
       <h3>Use the revised baseline and the four-week average</h3>
-      <p>The advance value is a first estimate. If you subtract the new 181,000 figure from the previously published 189,000 figure, you get 8,000, which differs from the 10,000 decline in the release because the Labor Department revised the baseline. Use comparable readings from the same release. For trend tracking, write down the four-week average alongside the weekly value. The average spreads the effect of an unusually high or low week across several observations, while the weekly number lets you see the latest move.</p>
+      <p>The advance value is a first estimate. Comparing 188,000 with the earlier estimate of 181,000 gives a rise of 7,000. The release uses the revised baseline of 182,000, so the reported rise is 6,000. Continuing claims also show why revisions matter: the prior estimate was revised from 1,652,000 to 1,638,000, so the latest count is lower by 1,000 on a comparable basis. For trend tracking, note the four-week average alongside the weekly value.</p>
       <h3>Separate claims activity from the unemployment rate</h3>
       <p>Seasonal adjustment is designed to make comparisons more useful when activity tends to follow a recurring calendar pattern. A holiday week can still be noisy, and a single read cannot explain why any particular worker lost a job. Claims data describe activity in unemployment insurance programs. Some people looking for work never apply for benefits and others stop claiming while still looking. The monthly unemployment rate comes from a separate survey. Treat that release and the weekly claims report as different views of the labor market. <a href="https://oui.doleta.gov/unemploy/claims.asp">Labor Department weekly claims series and definitions</a></p>
 
