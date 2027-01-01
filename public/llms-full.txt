@@ -286,6 +286,7 @@ M = P*r/(1-(1+r)^(-n)); at zero interest M=P/n. DTI=monthly debt/gross monthly i
 - https://usfinnexus.com/blog/medicare-advantage-star-ratings-2027
 - https://usfinnexus.com/blog/medicare-irmaa-appeal-ssa-44
 - https://usfinnexus.com/blog/medicare-irmaa-brackets-2026
+- https://usfinnexus.com/blog/medicare-negotiated-drug-prices-2027
 - https://usfinnexus.com/blog/medicare-open-enrollment-2027
 - https://usfinnexus.com/blog/medicare-part-b-90-rebate-october-2026
 - https://usfinnexus.com/blog/medicare-part-b-premium-2027-what-to-know
