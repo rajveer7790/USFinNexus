@@ -16,7 +16,7 @@ export const metadata: Metadata = completeEditorialMetadata({
   description,
   authors: [{ name: 'USFinNexus Editorial Team', url: 'https://usfinnexus.com/about' }],
   alternates: { canonical: url },
-  openGraph: { type: 'article', title, description, url, publishedTime: '2026-05-26', modifiedTime: '2026-12-23', images: [{ url: `https://usfinnexus.com${image}`, width: 1200, height: 630, alt }] },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-05-26', modifiedTime: '2027-01-01', images: [{ url: `https://usfinnexus.com${image}`, width: 1200, height: 630, alt }] },
   twitter: { card: 'summary_large_image', title, description, images: [`https://usfinnexus.com${image}`] },
 });
 
@@ -27,12 +27,12 @@ const faqs: [string, string][] = [
   ['Can I remove PMI if my home value went up?', 'Often, but only if you ask. For a one-unit home with a Fannie Mae loan, the balance must be 75% or less of today\'s value when the loan is two to five years old, or 80% or less after five years. The servicer orders the valuation.'],
   ['Why did my servicer refuse to remove PMI?', 'Common reasons are a loan that is too new, a recent late payment, a second mortgage, or a valuation that came in low. Ask for the reason and the value used in writing, then fix that one item.'],
   ['Do I have to wait two years to remove PMI if I pay extra?', 'Not if you ask based on the original value. On a Fannie Mae loan, the two-year wait applies when you use a higher current value. If extra payments bring the balance to 80% of the original value, you can ask then.'],
-  ['Is PMI tax deductible in 2026?', 'It can be again, starting with 2026 premiums, if you itemize. The deduction shrinks by 10% for each $1,000 of adjusted gross income over $100,000, so it is gone at just over $109,000.'],
+  ['Is PMI tax deductible in 2026?', 'It can be again, starting with 2026 premiums, if you itemize. The deduction shrinks by 10% for each $1,000 or fraction above $100,000 of adjusted gross income. It is eliminated above $109,000. For married filing separately, the reduction is 10% per $500 or fraction above $50,000 and the deduction is eliminated above $54,500.'],
 ];
 
 export default function Page() {
   return (
-    <ReviewedGuide title={title} description={description} path={path} published="2026-05-26" modified="2026-12-23" image={image} alt={alt} faqs={faqs}
+    <ReviewedGuide title={title} description={description} path={path} published="2026-05-26" modified="2027-01-01" image={image} alt={alt} faqs={faqs}
       answer={<>PMI usually costs about <strong>0.46% to 1.50% of your loan each year</strong>. That is roughly $153 to $500 a month on a $400,000 loan. You can ask to cancel it when your balance reaches <strong>80% of the home&apos;s original value</strong>. It should end on its own when the balance is scheduled to reach <strong>78%</strong>, if your payments are current.</>}
     >
       <div className="not-prose my-6 rounded-xl border border-amber-300 bg-amber-50 p-4 text-slate-900"><p className="font-bold">Key takeaways</p><ul className="mt-2 list-disc space-y-1 pl-5 text-sm"><li>PMI protects the lender, not you. It does not cover your payments if you lose your job.</li><li>You must ask at 80%. You do not have to ask at 78%, but check that it happened.</li><li>A higher home value can remove PMI sooner. The rules are stricter in the first five years.</li><li>FHA mortgage insurance follows different rules and often lasts for the life of the loan.</li></ul></div>
@@ -123,10 +123,32 @@ export default function Page() {
       <p>Possibly. Lenders generally use the lower of the price and the appraisal, so a discount does not count as your down payment by itself. Ask the lender about a gift of equity, which a seller who is a relative can sometimes provide.</p>
 
       <h2>Can I deduct PMI on my taxes?</h2>
-      <p>Starting with 2026, mortgage insurance premiums count as home mortgage interest again under <a href="https://www.law.cornell.edu/uscode/text/26/163">federal tax law</a>. You must itemize to benefit. The deduction drops by 10% for each $1,000, or part of $1,000, that your adjusted gross income is over $100,000. For a married person filing separately, the steps are $500 over $50,000. If you take the standard deduction, PMI does not change your tax.</p>
+      <p>Yes, eligible homeowners can deduct qualified mortgage insurance premiums on their <strong>2026 federal return</strong>, which most individuals file in 2027. You have to itemize. The insurance contract must have been issued after December 31, 2006, and the premium must relate to qualifying home acquisition debt secured by your first or second home. The IRS identifies Schedule A line 8d in <a href="https://www.irs.gov/pub/irs-prior/p523--2026.pdf">Publication 523 for 2026 returns</a>.</p>
+
+      <h3>Apply the income limit before totaling Schedule A</h3>
+      <p>Reduce the otherwise eligible premium by 10% for every $1,000, including any fraction, by which adjusted gross income (AGI) exceeds $100,000. If you are married filing separately, reduce it by 10% for every $500 or fraction above $50,000. The deduction is zero when AGI exceeds $109,000, or $54,500 if filing separately. These amounts come from <a href="https://uscode.house.gov/us/usc/t26/s163/">26 U.S.C. §163(h)(3)(E)</a> and the <a href="https://www.irs.gov/pub/irs-dft/i1040sca--dft.pdf">IRS draft worksheet for 2026</a>. Use the final instructions when filing.</p>
+      <div className="overflow-x-auto"><table className="w-full text-left text-sm">
+        <caption>2026 illustration. Assume $1,200 of otherwise eligible premiums, an itemized return, and a filing status other than married filing separately.</caption>
+        <thead><tr><th scope="col">Adjusted gross income</th><th scope="col">Reduction</th><th scope="col">Premium deduction after the income limit</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">$100,000</th><td>0%</td><td>$1,200</td></tr>
+          <tr><th scope="row">$100,001</th><td>10%</td><td>$1,080</td></tr>
+          <tr><th scope="row">$104,200</th><td>50%</td><td>$600</td></tr>
+          <tr><th scope="row">$109,000</th><td>90%</td><td>$120</td></tr>
+          <tr><th scope="row">$109,001</th><td>100%</td><td>$0</td></tr>
+        </tbody>
+      </table></div>
+      <p>In the $104,200 example, $4,200 over the threshold counts as five steps, leaving half of the premium. The $600 is an itemized deduction, so compare your complete Schedule A total with the standard deduction before estimating a tax benefit. See the <Link href="/blog/2026-federal-tax-brackets-standard-deduction">2026 federal brackets and standard deduction guide</Link> for the amounts that apply to your filing status.</p>
+
+      <h3>What to do if Form 1098 Box 5 is blank</h3>
+      <ol>
+        <li><strong>Check each mortgage separately.</strong> The <a href="https://www.irs.gov/instructions/i1098">IRS Form 1098 instructions</a> apply the $600 premium reporting threshold mortgage by mortgage. A blank box can reflect the reporting rule even if you paid premiums. Ask your servicer or mortgage insurer for the amount and keep the statements, especially if the loan was transferred during the year.</li>
+        <li><strong>Check the premium period.</strong> Box 5 can include prepaid amounts. Under the <a href="https://www.irs.gov/pub/irs-dft/p936--dft.pdf">IRS draft 2026 Publication 936</a>, prepaid private or FHA premiums that cover future periods generally need to be allocated over the shorter of the mortgage term or 84 months, starting when the insurance was obtained. VA and Rural Housing Service premiums are exempt from that allocation rule. If the lender reports a shared loan under another co-borrower’s name, check your share before filing.</li>
+        <li><strong>Enter the allowable amount.</strong> Apply the timing and income rules, then check line 8d against the final 2026 instructions. Keep Form 1098, your servicer’s premium records and the worksheet together so you can explain how you got the number.</li>
+      </ol>
 
       <h2>Sources</h2>
-      <p><a href="https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/">CFPB: when you can remove PMI</a>, last reviewed August 28, 2026. <a href="https://servicing-guide.fanniemae.com/svc/b-8.1-04/termination-conventional-mortgage-insurance">Fannie Mae Servicing Guide B-8.1-04</a>. <a href="https://www.law.cornell.edu/uscode/text/26/163">26 U.S.C. 163(h)</a> for the tax rule. <a href="https://www.bankrate.com/mortgages/basics-of-private-mortgage-insurance-pmi/">Bankrate</a>, citing the Urban Institute, for the cost range. We chose some of the questions from titles and previews of public forum posts shown in search results. They are not a source for any rule on this page.</p>
+      <p><a href="https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/">CFPB: when you can remove PMI</a>, last reviewed August 28, 2026. <a href="https://servicing-guide.fanniemae.com/svc/b-8.1-04/termination-conventional-mortgage-insurance">Fannie Mae Servicing Guide B-8.1-04</a>. <a href="https://uscode.house.gov/us/usc/t26/s163/">26 U.S.C. 163(h)</a> for the tax rule. <a href="https://www.bankrate.com/mortgages/basics-of-private-mortgage-insurance-pmi/">Bankrate</a>, citing the Urban Institute, for the cost range. We chose some of the questions from titles and previews of public forum posts shown in search results. They are not a source for any rule on this page.</p>
     </ReviewedGuide>
   );
 }
