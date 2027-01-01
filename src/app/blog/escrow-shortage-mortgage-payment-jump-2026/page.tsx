@@ -19,7 +19,7 @@ const faqs = [
   { question: 'How much escrow cushion can a servicer collect?', answer: 'For many federally related mortgage loans, Regulation X generally permits a cushion no greater than one-sixth of estimated annual escrow disbursements—roughly two months—subject to the rule and loan terms.' },
 ];
 
-export const metadata: Metadata = { title, description, alternates: { canonical: URL }, openGraph: { type: 'article', title, description, url: URL, siteName: 'USFinNexus', publishedTime: '2026-09-16', modifiedTime: '2026-11-29', images: [{ url: IMAGE, width: 1200, height: 630, alt: 'Homeowners reviewing an escrow analysis after a mortgage payment increase' }] }, twitter: { card: 'summary_large_image', title, description, images: [IMAGE] } };
+export const metadata: Metadata = { title, description, alternates: { canonical: URL }, openGraph: { type: 'article', title, description, url: URL, siteName: 'USFinNexus', publishedTime: '2026-09-16', modifiedTime: '2026-12-06', images: [{ url: IMAGE, width: 1200, height: 630, alt: 'Homeowners reviewing an escrow analysis after a mortgage payment increase' }] }, twitter: { card: 'summary_large_image', title, description, images: [IMAGE] } };
 
 export default function EscrowShortageGuidePage() {
   return <main id="main-content" className="mx-auto max-w-5xl px-4 py-8 sm:px-6">

@@ -90,7 +90,7 @@ export default function Page() {
       description={description}
       path={path}
       published="2026-12-05"
-      modified="2026-12-05"
+      modified="2026-12-06"
       image={image}
       alt={alt}
       answer={<><strong>Cap rate</strong> is net operating income divided by the purchase price, so it ignores your loan. <strong>Cash-on-cash return</strong> is yearly cash flow after loan payments divided by the cash you put in. In our example the cap rate is <strong>{pct(capRate)}</strong>, but with 20% down at 7% the cash-on-cash return is <strong>{pct(scenarios[0].coc)}</strong>, because the loan costs more than the property earns.</>}

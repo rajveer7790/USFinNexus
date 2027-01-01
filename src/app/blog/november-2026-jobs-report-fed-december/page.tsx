@@ -135,7 +135,7 @@ export default function Page() {
       description={description}
       path={path}
       published="2026-12-05"
-      modified="2026-12-05"
+      modified="2026-12-06"
       image={image}
       alt={alt}
       answer={<>U.S. employers&apos; payrolls were <strong>essentially unchanged in November 2026, at -6,000 jobs</strong>, and the <strong>unemployment rate was 4.0%</strong>, the Bureau of Labor Statistics reported on December 4. Average hourly pay rose <strong>3.0% over 12 months</strong> to $38.10. September and October job gains were revised down by a combined <strong>78,000</strong>. The Fed announces its next rate decision on December 9.</>}

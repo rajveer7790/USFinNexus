@@ -101,7 +101,8 @@ function getBlogEntries(): Array<{ slug: string; lastModified?: Date }> {
             .filter((entry) => entry.isDirectory() && !canonicalizedAliases.has(entry.name) && fs.existsSync(path.join(blogDir, entry.name, 'page.tsx')))
             .map((entry) => {
                 const source = fs.readFileSync(path.join(blogDir, entry.name, 'page.tsx'), 'utf8');
-                const modified = source.match(/(?:dateModified|modified(?:Time)?)[=:]\s*["'](\d{4}-\d{2}-\d{2})["']/)?.[1];
+                const modified = source.match(/dateModified[=:]\s*["'](\d{4}-\d{2}-\d{2})["']/)?.[1]
+                    || source.match(/modified(?:Time)?[=:]\s*["'](\d{4}-\d{2}-\d{2})["']/)?.[1];
                 const published = source.match(/(?:datePublished|published)[=:]\s*["'](\d{4}-\d{2}-\d{2})["']/)?.[1];
                 const dateVariable = source.match(/date(?:Modified|Published)=\{date\}/)
                     ? source.match(/const date\s*=\s*["'](\d{4}-\d{2}-\d{2})["']/)?.[1]
@@ -148,26 +149,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     const calculators: MetadataRoute.Sitemap = Object.entries(CALC_PRIORITY).map(([route, priority]) => ({
         url: `${baseUrl}${route}`,
-        ...(['/calculators/personal-loan', '/calculators/paycheck'].includes(route)
-            ? { lastModified: new Date('2026-12-19') }
-            : route === '/calculators/new-york'
-            ? { lastModified: new Date('2026-12-18') }
-            : route === '/calculators/mortgage-calculator'
-            ? { lastModified: new Date('2026-12-26') }
-            : route === '/calculators/fha'
-            ? { lastModified: new Date('2026-12-11') }
-            : route === '/calculators/auto-loan'
-            ? { lastModified: new Date('2026-12-15') }
-            : route === '/calculators/dti'
-            ? { lastModified: new Date('2026-12-14') }
-            : ['/calculators/debt-payoff', '/calculators/student-loan', '/calculators/points-buydown', '/calculators/affordability/by-salary', '/calculators/refinance', '/calculators/budget', '/calculators/pmi-removal'].includes(route) || /^\/calculators\/affordability\/salary-/.test(route)
+        // The final static export derives dated pages from their rendered schema
+        // in scripts/generate-discovery.mjs. These are reviewed legacy dates for
+        // calculator pages that have no dateModified schema yet.
+        ...(['/calculators/debt-payoff', '/calculators/points-buydown'].includes(route) || /^\/calculators\/affordability\/salary-/.test(route)
             ? { lastModified: new Date('2026-12-06') }
-            : route === '/calculators/va'
-            ? { lastModified: new Date('2026-12-20') }
-            : ['/calculators/amortization', '/calculators/rent-vs-buy'].includes(route)
-            ? { lastModified: new Date('2026-11-13') }
-            : ['/calculators/income-tax'].includes(route)
-                ? { lastModified: new Date('2026-11-29') } : {}),
+            : route === '/calculators/income-tax'
+            ? { lastModified: new Date('2026-11-29') }
+            : {}),
         changeFrequency: 'monthly' as const,
         priority,
     }));

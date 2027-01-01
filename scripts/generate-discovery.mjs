@@ -1,6 +1,14 @@
 import fs from 'node:fs';
 import path from 'node:path';
-const xml=fs.readFileSync('out/sitemap.xml','utf8');
+import { reconcileSitemapDates } from './sitemap-dates.mjs';
+const rawXml=fs.readFileSync('out/sitemap.xml','utf8');
+const readHtml=url=>{
+    const route=new URL(url).pathname;
+    return fs.readFileSync(route==='/'?'out/index.html':path.join('out',route+'.html'),'utf8');
+};
+const {xml,changed}=reconcileSitemapDates(rawXml,readHtml);
+fs.writeFileSync('out/sitemap.xml',xml);
+console.log('Reviewed date signals applied:', JSON.stringify(changed));
 const entries=[...xml.matchAll(/<url>([\s\S]*?)<\/url>/g)].map(m=>({xml:m[0],url:m[1].match(/<loc>([^<]+)<\/loc>/)[1]}));
 const groups={blog:entries.filter(e=>e.url.includes('/blog/')),calculators:entries.filter(e=>e.url.includes('/calculators/')),pages:entries.filter(e=>!e.url.includes('/blog/')&&!e.url.includes('/calculators/'))};
 for(const [name,items] of Object.entries(groups))fs.writeFileSync('public/sitemap-'+name+'.xml','<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+items.map(e=>e.xml).join('')+'</urlset>\n');

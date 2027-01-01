@@ -37,7 +37,7 @@ export default function VaLoanPage() {
                 name="VA Funding Fee Calculator"
                 description="Estimate VA purchase funding fees and monthly payments with a verified exemption option."
                 url="https://usfinnexus.com/calculators/va"
-                dateModified="2026-12-10"
+                dateModified="2026-12-20"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/#calculators' }, { name: 'VA Loan Calculator', item: '/calculators/va' }]} />
                             <GovLoanClient initialTab="va" heading="VA Loan Calculator: Funding Fee & Residual Income" />

@@ -18,7 +18,7 @@ export const metadata: Metadata = completeEditorialMetadata({
         url: 'https://usfinnexus.com/blog/reverse-mortgage-hecm-pros-cons-2026',
         siteName: 'USFinNexus',
         publishedTime: '2026-05-26',
-        modifiedTime: '2026-12-06',
+        modifiedTime: '2026-12-07',
         images: [{ url: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80', width: 800, height: 533, alt: 'Reverse Mortgage' }]
     }
 });
@@ -49,7 +49,7 @@ export default function BlogPost() {
                 <div className="flex flex-wrap items-center gap-3 text-sm font-medium" style={{ color: 'var(--color-text-muted)' }}>
                     <span>By {USFinNexusEditorialTeam.name}</span>
                     <span>·</span>
-                    <span>Updated December 6, 2026</span>
+                    <span>Updated December 7, 2026</span>
                     <span>·</span>
                     <span>9 min read</span>
                 </div>

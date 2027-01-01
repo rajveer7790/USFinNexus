@@ -30,3 +30,11 @@ test('catch wrong segment, overlap and stale child entries', () => {
   const issues = audit(f).map(x => x.issue);
   for (const key of ['wrong-segment','overlapping-segments','absent-from-primary','absent-from-segments']) assert.ok(issues.includes(key));
 });
+
+test('flat and child sitemap date drift is detected', () => {
+  const f = good();
+  const entry = (url, date) => '<url><loc>' + url + '</loc><lastmod>' + date + '</lastmod></url>';
+  f['sitemap.xml'] = '<urlset>' + entry(urls[0], '2026-12-31') + entry(urls[1], '2026-12-30') + entry(urls[2], '2026-12-01') + '</urlset>';
+  f[files[0]] = '<urlset>' + entry(urls[0], '2026-12-30') + '</urlset>';
+  assert.ok(audit(f).some(x => x.issue === 'lastmod-mismatch' && x.url === urls[0]));
+});
