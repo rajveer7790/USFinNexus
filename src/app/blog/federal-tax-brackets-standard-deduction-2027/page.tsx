@@ -111,6 +111,8 @@ export default function Page() {
         <p>The same IRS inflation release raised the maximum Child Tax Credit to $2,300 per qualifying child, with up to $1,800 potentially refundable. The maximum EITC for a taxpayer with three or more qualifying children is $8,496, and the investment-income ceiling is $12,600. Eligibility and phaseouts still depend on facts beyond these maximums.</p>
         <p>The Alternative Minimum Tax exemption is $93,000 for unmarried individuals and $144,700 for joint filers. The annual gift-tax exclusion rises to $20,000 per recipient, while the estate-tax basic exclusion becomes $15.48 million. Those amounts address different taxes and should not be combined with the ordinary bracket table.</p>
 
+        <h3>Looking for IRS interest and penalty rates?</h3>
+        <p>Tax brackets do not set the interest on unpaid tax. The IRS charges individuals 8% a year, compounded daily, from January 1 through March 31, 2027. See <Link href="/blog/irs-underpayment-interest-rate-q1-2027">what IRS interest costs on $1,000 to $10,000</Link>.</p>
         <h2>2027 planning checklist</h2>
         <ol>
           <li><strong>Estimate taxable income.</strong> Start with expected wages, self-employment income, interest, dividends, retirement distributions and capital gains.</li>

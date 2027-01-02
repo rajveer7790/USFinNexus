@@ -7,7 +7,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import EditorialImage from '@/components/EditorialImage';
 
 const title = 'Biweekly vs. Semimonthly Pay: 26 or 24 Paychecks?';
-const description = 'Compare biweekly and semimonthly pay, convert annual salary to each paycheck, plan three-paycheck months and estimate 2026 payroll deductions.';
+const description = 'Compare biweekly and semimonthly pay, convert annual salary to each paycheck, plan three-paycheck months and see what payroll tax takes from each check in 2027.';
 const url = 'https://usfinnexus.com/blog/biweekly-vs-semimonthly-pay';
 const image = 'https://usfinnexus.com/images/biweekly-vs-semimonthly-pay.webp';
 const alt = 'Professional comparing a job offer, payroll calendars and paycheck estimates at a home office desk';
@@ -23,13 +23,13 @@ const faqs = [
 
 export const metadata: Metadata = completeEditorialMetadata({
   title, description, alternates: { canonical: url },
-  openGraph: { type: 'article', locale: 'en_US', title, description, url, siteName: 'USFinNexus', publishedTime: date, modifiedTime: '2026-12-21', images: [{ url: image, width: 1200, height: 630, alt }] },
+  openGraph: { type: 'article', locale: 'en_US', title, description, url, siteName: 'USFinNexus', publishedTime: date, modifiedTime: '2027-01-02', images: [{ url: image, width: 1200, height: 630, alt }] },
   twitter: { card: 'summary_large_image', title, description, images: [{ url: image, alt }] },
 });
 
 export default function BiweeklyVsSemimonthlyPayPage() {
   return <>
-    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-11-18" dateModified="2026-12-21" authorName="USFinNexus Editorial Team" keywords={['biweekly vs semimonthly pay', '26 vs 24 paychecks', 'salary to paycheck', 'biweekly take home pay calculator']} />
+    <ArticleSchema title={title} description={description} url={url} image={image} datePublished="2026-11-18" dateModified="2027-01-02" authorName="USFinNexus Editorial Team" keywords={['biweekly vs semimonthly pay', '26 vs 24 paychecks', 'salary to paycheck', 'biweekly take home pay calculator']} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }) }} />
     <div className="max-w-4xl mx-auto py-7 sm:py-9"><Breadcrumbs items={[{ name: 'Blog', item: '/blog' }, { name: title, item: '/blog/biweekly-vs-semimonthly-pay' }]} />
       <article className="prose prose-slate max-w-none">
@@ -60,15 +60,16 @@ export default function BiweeklyVsSemimonthlyPayPage() {
 
         <h2>Gross pay is not take-home pay</h2>
         <p>Payroll generally subtracts federal income-tax withholding, Social Security, Medicare, state or local withholding where applicable, benefit premiums, retirement contributions and other authorized deductions. Some deductions are pre-tax for one purpose but not another. A traditional 401(k) deferral generally reduces federal income-tax wages, for example, but does not generally reduce Social Security and Medicare wages.</p>
-        <p>For 2026, <a href="https://www.irs.gov/publications/p15">IRS Publication 15</a> lists the employee Social Security rate as 6.2% on covered wages up to the $184,500 wage base and the Medicare rate as 1.45% with no wage-base limit. Employers begin withholding an additional 0.9% Medicare tax after they pay an employee more than $200,000 of wages in the calendar year, without using the employee&apos;s filing status for that payroll trigger.</p>
+        <p>For 2027, <a href="https://www.irs.gov/publications/p15">IRS Publication 15</a> lists the employee Social Security rate as 6.2% on covered wages up to the $192,300 wage base, up from $184,500 in 2026, and the Medicare rate as 1.45% with no wage-base limit. Employers begin withholding an additional 0.9% Medicare tax after they pay an employee more than $200,000 of wages in the calendar year, without using the employee&apos;s filing status for that payroll trigger.</p>
         <h3>Three simplified deduction scenarios</h3>
-        <p>The following examples isolate employee Social Security and regular Medicare at 7.65% plus a hypothetical 6% traditional 401(k) election. All three salaries are below the 2026 Social Security wage base. The final column is <em>not take-home pay</em>; federal, state and local income-tax withholding, insurance and other deductions still must be subtracted.</p>
+        <p>The following examples isolate employee Social Security and regular Medicare at 7.65% plus a hypothetical 6% traditional 401(k) election. All three salaries are below the 2027 Social Security wage base. The final column is <em>not take-home pay</em>; federal, state and local income-tax withholding, insurance and other deductions still must be subtracted.</p>
         <div className="overflow-x-auto"><table><thead><tr><th>Salary</th><th>Annual FICA at 7.65%</th><th>6% 401(k)</th><th>Remaining before income tax and other deductions</th></tr></thead><tbody>
           <tr><td>$52,000</td><td>$3,978</td><td>$3,120</td><td>$44,902</td></tr>
           <tr><td>$78,000</td><td>$5,967</td><td>$4,680</td><td>$67,353</td></tr>
           <tr><td>$120,000</td><td>$9,180</td><td>$7,200</td><td>$103,620</td></tr>
         </tbody></table></div>
         <p>These calculations are transparent checks, not estimates of final tax. Federal withholding uses the employee&apos;s Form W-4 and the payroll-period methods in <a href="https://www.irs.gov/publications/p15t">IRS Publication 15-T</a>. State rules, local taxes and employer benefit plans can materially change the deposit.</p>
+        <p>If your January deposit does not match your last December one, our guide to <Link href="/blog/first-paycheck-2027-withholding-changes">why your first 2027 paycheck changed</Link> compares both checks line by line.</p>
 
         <h2>How to compare two job offers correctly</h2>
         <p>Normalize both offers to an annual basis. Record base salary, expected work hours, overtime eligibility, credible bonus terms, employer retirement contributions, health premiums, HSA or FSA funding, paid time off, commuting costs and any vesting schedule. Then model the regular paycheck using the correct state and pay frequency.</p>

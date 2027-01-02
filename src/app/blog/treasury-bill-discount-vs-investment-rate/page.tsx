@@ -5,8 +5,8 @@ import { completeEditorialMetadata } from '@/lib/editorial-metadata';
 
 const path = '/blog/treasury-bill-discount-vs-investment-rate';
 const url = 'https://usfinnexus.com' + path;
-const title = 'Treasury Bill Discount Rate vs. Investment Rate';
-const description = 'See how Treasury bill discount and investment rates differ, calculate the dollar return from an auction price, and compare three short-term bill examples.';
+const title = 'T-Bill High Rate vs. Investment Rate: Which to Use?';
+const description = 'TreasuryDirect shows a high rate and an investment rate for each T-bill. See what each one means, which to compare with a savings APY, and what you earn.';
 const image = '/images/treasury-bill-discount-vs-investment-rate.webp';
 const alt = 'Calculator, clock and financial worksheets on a sunlit desk';
 
@@ -22,6 +22,8 @@ export const metadata: Metadata = completeEditorialMetadata({
 });
 
 const faqs: [string, string][] = [
+  ['What is the high rate on a Treasury bill?', 'The high rate is the highest discount rate the Treasury accepted at that auction. Every winning bidder gets the price set by that rate. It is the discount rate, so it is measured against face value and a 360-day year.'],
+  ['Should I look at the high rate or the investment rate?', 'Use the investment rate when you compare a bill with a savings account or CD, because it is based on the price you pay. Use the high rate to work out the price itself.'],
   ['Is the Treasury bill discount rate what I earn?', 'The bank discount rate measures the discount against face value on a 360-day basis. Your actual dollar interest is the difference between the amount paid and the face value at maturity. The investment rate uses the purchase price as the denominator.'],
   ['Why is the investment rate higher than the discount rate?', 'For a positive discount, the purchase price is below face value. Using that smaller amount and a year-based convention can produce a higher annualized investment rate. Neither percentage is the cash return over the entire short holding period.'],
   ['Can I compare the investment rate directly with a savings APY?', 'Check the compounding conventions first. A short bill investment rate is an annualized yield, while a savings APY reflects compounding. Compare dollar returns over the same number of days using the actual purchase price and the bank’s stated terms.'],
@@ -29,9 +31,16 @@ const faqs: [string, string][] = [
 ];
 
 export default function Page() {
-  return <ReviewedGuide title={title} description={description} path={path} published="2026-12-22" modified="2026-12-22"
+  return <ReviewedGuide title={title} description={description} path={path} published="2026-12-22" modified="2027-01-02"
     image={image} alt={alt} faqs={faqs}
-    answer={<>The Treasury bill discount rate uses face value and a 360-day year. The investment rate measures the return against the price paid and uses a year-based convention. To see what you actually earn, subtract your purchase price from the face value paid at maturity.</>}>
+    answer={<><strong>Use the investment rate to compare returns.</strong> The high rate in Treasury auction results is the discount rate. It uses face value and a 360-day year. The investment rate measures the return against the price paid and uses a year-based convention. To see what you actually earn, subtract your purchase price from the face value paid at maturity.</>}>
+    <h2>High rate vs. investment rate at a glance</h2>
+    <div className="overflow-x-auto"><table className="min-w-[420px] text-sm [&_td]:![overflow-wrap:normal] [&_td]:![word-break:normal] [&_th]:![overflow-wrap:normal] [&_th]:![word-break:normal]"><caption>The two rates on a Treasury bill auction result</caption><thead><tr><th scope="col">Question</th><th scope="col">High rate</th><th scope="col">Investment rate</th></tr></thead><tbody>
+      <tr><th scope="row">Also called</th><td>Discount rate</td><td>Coupon-equivalent yield</td></tr>
+      <tr><th scope="row">Measured against</th><td>Face value</td><td>The price you pay</td></tr>
+      <tr><th scope="row">Year used</th><td>360 days</td><td>365 or 366 days</td></tr>
+      <tr><th scope="row">Best for</th><td>Finding the price</td><td>Comparing with savings or a CD</td></tr>
+    </tbody></table></div>
     <h2>Read the two rates before comparing bills</h2>
     <p>Open a Treasury auction result and you may see a high rate alongside an investment rate. Both describe the same auction outcome, but they answer different questions. The discount rate expresses the discount from face value using a standard 360-day convention. The investment rate is a coupon-equivalent measure that accounts for the price paid. You can use the price to calculate your own dollar return without guessing which percentage to multiply by your deposit.</p>
     <p>The distinction matters when you compare a bill with a savings account, a certificate of deposit or another bill with a different maturity. A short bill does not pay the quoted annual rate over its entire term. Start with the dollars you pay and the dollars due at maturity, then check the time between the issue and maturity dates.</p>
