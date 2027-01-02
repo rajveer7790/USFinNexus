@@ -11,8 +11,8 @@ import RetirementClient from './RetirementClient';
 export const dynamic = 'force-static';
 export const revalidate = 86400;
 
-const pageTitle = 'Retirement Calculator 2027: Estimate Your Savings';
-const pageDescription = 'Estimate how your current savings and monthly contributions could grow by retirement age. Compare results in today’s dollars using your return and inflation assumptions.';
+const pageTitle = 'Retirement Calculator 2027: Am I On Track? Free Tool';
+const pageDescription = 'Free retirement calculator: project your savings, see the target you need after Social Security and how much more to save each month, in today’s dollars.';
 
 export const metadata: Metadata = {
     title: pageTitle,
@@ -49,7 +49,7 @@ const RETIREMENT_FAQS = [
     },
     {
         question: 'Does this calculator tell me whether I have enough?',
-        answer: 'It projects an account balance from your age, current savings, monthly contribution, return and inflation assumptions. It does not calculate a personal spending target or a required savings rate. Compare the projected balance with a separate target built from your expected spending, Social Security, pension, taxes and health costs.',
+        answer: 'It gives a first check. Enter your yearly retirement spending and monthly Social Security, and it sets a savings target of the spending not covered by Social Security divided by 4%, shows what percent of that target your projected balance reaches, and the extra monthly saving that would close a gap. It leaves out taxes, pensions and health costs, so treat the result as a starting point.',
     },
     {
         question: 'Does the calculator include withdrawals after I retire?',
@@ -74,15 +74,15 @@ export default function RetirementPage() {
         <div className="max-w-7xl mx-auto px-4 py-8">
             <WebApplicationSchema
                 name="Free Retirement Savings Calculator"
-                description="Project retirement savings in today’s dollars from current savings, monthly contributions, age, return and inflation assumptions."
+                description="Project retirement savings in today’s dollars and check them against a target based on your spending and Social Security."
                 url="https://usfinnexus.com/calculators/retirement"
-                dateModified="2026-12-30"
+                dateModified="2027-01-02"
             />
             <Breadcrumbs items={[{ name: 'Calculators', item: '/#tools' }, { name: 'Retirement Planner', item: '/calculators/retirement' }]} />
             <RetirementClient />
             <section className="prose prose-slate mx-auto my-8 max-w-4xl px-4">
                 <h2>What does this retirement savings calculator estimate?</h2>
-                <p>It projects how your current retirement balance and monthly contributions may grow by the age you choose, then shows the estimate in today’s purchasing power. It does not set a personal savings target. Compare the projection with your expected spending and other retirement income using the <a href="https://www.investor.gov/financial-tools-calculators/financial-tools/ballpark-etimate">Investor.gov Ballpark E$timate worksheet</a>.</p>
+                <p>It projects how your current retirement balance and monthly contributions may grow by the age you choose, in today’s purchasing power, then checks that balance against a target built from your yearly spending and Social Security. For example, $60,000 of spending minus $26,040 a year of Social Security ($2,170 a month, the SSA’s estimated 2027 average for retired workers) leaves $33,960 for savings to cover, which at a 4% withdrawal is a target of $849,000. Compare the projection with your expected spending and other retirement income using the <a href="https://www.investor.gov/financial-tools-calculators/financial-tools/ballpark-etimate">Investor.gov Ballpark E$timate worksheet</a>.</p>
             </section>
             <RetirementSeoContent />
             <CalculatorFAQ faqs={RETIREMENT_FAQS} title="Retirement Planning — Frequently Asked Questions" />

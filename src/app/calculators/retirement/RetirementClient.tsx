@@ -20,6 +20,10 @@ export default function RetirementClient() {
     const [monthlyContribution, setMonthlyContribution] = useState(500);
     const [annualReturn, setAnnualReturn] = useState(7);
     const [inflationRate, setInflationRate] = useState(2.5);
+    const [spending, setSpending] = useState(60000);
+    const [socialSecurity, setSocialSecurity] = useState(2170);
+    const dSpending = useDeferredValue(spending);
+    const dSocialSecurity = useDeferredValue(socialSecurity);
 
     // Defer heavy multi-year compound interest simulation
     const dCurrentAge = useDeferredValue(currentAge);
@@ -65,6 +69,17 @@ export default function RetirementClient() {
 
     const nestEggAtRetirement = chartData.find(d => d.age === dRetireAge)?.balance || 0;
     const finalBalance = chartData[chartData.length - 1]?.balance || 0;
+
+    // "Am I on track?" check, all in today's dollars
+    const fromSavings = Math.max(0, (Number.isFinite(dSpending) ? dSpending : 0) - 12 * (Number.isFinite(dSocialSecurity) ? dSocialSecurity : 0));
+    const target = fromSavings / 0.04;
+    const onTrack = target > 0 ? Math.min(999, (nestEggAtRetirement / target) * 100) : 100;
+    const gap = Math.max(0, target - nestEggAtRetirement);
+    const months = Math.max(0, (dRetireAge - dCurrentAge) * 12);
+    const realMonthly = Math.pow((1 + dReturn / 100) / (1 + dInflation / 100), 1 / 12) - 1;
+    const growth = months > 0 ? (Math.abs(realMonthly) < 1e-9 ? months : (Math.pow(1 + realMonthly, months) - 1) / realMonthly) : 0;
+    const extraMonthly = gap > 0 && growth > 0 ? gap / growth : 0;
+    const trackColor = onTrack >= 100 ? '#059669' : onTrack >= 75 ? '#d97706' : '#dc2626';
 
     const InputSection = (
         <div className="glass-card p-4 sm:p-6 space-y-6">
@@ -130,11 +145,46 @@ export default function RetirementClient() {
                     step="0.1"
                 />
             </div>
+
+            <div className="pt-4 border-t border-gray-200 space-y-4">
+                <p className="text-xs font-bold uppercase tracking-wider text-gray-500">Am I on track? (today’s dollars)</p>
+                <LabeledInput
+                    label="Yearly Spending in Retirement"
+                    prefix="$"
+                    type="number"
+                    value={spending}
+                    onChange={(e) => setSpending(Number(e.target.value))}
+                />
+                <LabeledInput
+                    label="Social Security per Month"
+                    prefix="$"
+                    type="number"
+                    value={socialSecurity}
+                    onChange={(e) => setSocialSecurity(Number(e.target.value))}
+                />
+                <p className="text-xs text-gray-500">$2,170 is the SSA’s estimated 2027 average for retired workers. Get your own estimate at <a className="underline" href="https://www.ssa.gov/myaccount/">my Social Security</a>.</p>
+            </div>
         </div>
     );
 
     const ResultsSection = !chartData.length ? <p role="status" className="rounded-xl border border-amber-200 bg-amber-50 p-4">Enter whole ages with retirement after your current age and before age 90, nonnegative savings and contributions, and return and inflation assumptions above −100%.</p> : (
         <div className="space-y-6">
+            <div className="glass-panel p-4 sm:p-6" style={{ borderLeft: `4px solid ${trackColor}` }} role="status">
+                <p className="text-xs font-bold uppercase tracking-wider text-gray-500 mb-1">Am I on track?</p>
+                <div className="flex flex-wrap items-baseline gap-x-3">
+                    <p className="text-3xl sm:text-4xl font-black tabular-nums" style={{ color: trackColor }}>{Math.round(onTrack)}%</p>
+                    <p className="text-sm font-semibold text-navy-900">{onTrack >= 100 ? 'On track for your spending goal' : 'of the savings your goal needs'}</p>
+                </div>
+                <div className="mt-3 h-3 overflow-hidden rounded-full bg-slate-200" aria-hidden="true">
+                    <div className="h-full rounded-full" style={{ width: `${Math.min(100, onTrack)}%`, background: trackColor }} />
+                </div>
+                <dl className="mt-4 grid grid-cols-1 gap-3 text-sm sm:grid-cols-3">
+                    <div><dt className="text-gray-500">Savings target</dt><dd className="m-0 text-lg font-black text-navy-900 tabular-nums">{formatCurrency(Math.round(target))}</dd></div>
+                    <div><dt className="text-gray-500">Gap at age {retireAge}</dt><dd className="m-0 text-lg font-black text-navy-900 tabular-nums">{formatCurrency(Math.round(gap))}</dd></div>
+                    <div><dt className="text-gray-500">Extra to save per month</dt><dd className="m-0 text-lg font-black tabular-nums" style={{ color: trackColor }}>{formatCurrency(Math.ceil(extraMonthly))}</dd></div>
+                </dl>
+                <p className="mt-3 text-xs text-gray-500">Target = (yearly spending − Social Security × 12) ÷ 4%. The 4% figure is a planning rule of thumb, not a guarantee; taxes, pensions and health costs are not included.</p>
+            </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
                 <div className="glass-panel p-4 sm:p-6 border-l-4 border-l-[#0da6f2]">
                     <p className="text-xs font-bold uppercase tracking-wider text-gray-500 mb-1">Nest Egg at Age {retireAge}</p>
@@ -162,7 +212,7 @@ export default function RetirementClient() {
     return (
         <CalculatorLayout
             title="Retirement Savings Calculator"
-            description="Estimate your savings at retirement in today’s dollars. The model keeps contributions steady in purchasing power and does not include taxes, fees, Social Security or pensions."
+            description="Estimate your savings at retirement in today’s dollars and check whether they cover your spending after Social Security. Taxes, fees and pensions are not included."
             inputs={InputSection}
             results={ResultsSection}
         />
