@@ -165,7 +165,7 @@ export default function Page() {
       <p>Higher prices pushing more spending onto cards is a warning sign for household budgets, since card balances are usually the most expensive debt a family carries. The Fed&apos;s <a href="https://www.federalreserve.gov/releases/g19/current/default.htm">G.19 consumer credit report</a> tracks those balances monthly; our <Link href="/blog/consumer-credit-october-2026-fed-g19">October consumer credit guide</Link> covers the latest figures.</p>
 
       <h2>Is it harder to get approved for a credit card?</h2>
-      <p>It depends on your score. Net 4.0% of banks tightened card approval standards in the quarter, which the Fed counts as basically unchanged. Beneath that average, a net 10.2% cut back on approving applicants who fall short of their score cutoffs, and a net 6.1% tightened credit limits.</p>
+      <p>It depends on your score. Net 4.0% of banks tightened card approval standards in the quarter, which the Fed counts as basically unchanged. Beneath that average, a net 10.2% cut back on approving applicants who fall short of their score cutoffs, and a net 6.1% tightened credit limits. If a bank turned you down for a higher limit, see <Link href="/blog/credit-limit-increase-denied-2026">what to do after a credit limit increase is denied</Link>.</p>
       <p>The one-year view is sharper. Banks were asked how likely they are now, compared with a year earlier, to approve card applications in each credit score group.</p>
       <ApprovalChart />
       <div className="overflow-x-auto">
