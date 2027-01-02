@@ -52,7 +52,7 @@ export default function Page() {
     <h2>Three examples at the same discount rate</h2>
     <p>Assume a hypothetical 4% bank discount rate, $10,000 face value and no fees. These are teaching examples, not live auction quotes. The price per $100 is 100 × (1 − 0.04 × days ÷ 360). The short-bill investment rate is the discount in dollars divided by the price paid, multiplied by 365 ÷ days. Rounding the displayed price can slightly change the result.</p>
     <div className="overflow-x-auto">
-      <table>
+      <table className="min-w-[340px] text-sm [&_td]:![overflow-wrap:normal] [&_td]:![word-break:normal] [&_th]:![overflow-wrap:normal] [&_th]:![word-break:normal]">
         <caption>Illustrative bill prices and returns at a 4% discount rate</caption>
         <thead><tr><th scope="col">Days</th><th scope="col">Price per $100</th><th scope="col">Interest on $10,000 face</th><th scope="col">Annualized investment rate</th></tr></thead>
         <tbody>

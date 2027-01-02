@@ -41,7 +41,7 @@ export default function BiweeklyVsSemimonthlyPayPage() {
 
         <h2>Biweekly and semimonthly pay are different schedules</h2>
         <p>Biweekly payroll repeats every 14 days, often on the same weekday. A normal year therefore has 26 paydays. Semimonthly payroll pays twice in each calendar month, often near the middle and end, for 24 paydays. The dates can move when a scheduled payday falls on a weekend or holiday, so an employer&apos;s calendar controls the actual deposit date.</p>
-        <div className="overflow-x-auto"><table><thead><tr><th>Schedule</th><th>Normal paychecks</th><th>Common timing</th><th>Annual salary conversion</th></tr></thead><tbody>
+        <div className="overflow-x-auto"><table className="min-w-[480px] text-sm [&_td]:![overflow-wrap:normal] [&_td]:![word-break:normal] [&_th]:![overflow-wrap:normal] [&_th]:![word-break:normal]"><thead><tr><th>Schedule</th><th>Normal paychecks</th><th>Common timing</th><th>Annual salary conversion</th></tr></thead><tbody>
           <tr><td>Weekly</td><td>52</td><td>Same weekday each week</td><td>Salary ÷ 52</td></tr>
           <tr><td>Biweekly</td><td>26</td><td>Every other week</td><td>Salary ÷ 26</td></tr>
           <tr><td>Semimonthly</td><td>24</td><td>Two set dates per month</td><td>Salary ÷ 24</td></tr>
@@ -51,7 +51,7 @@ export default function BiweeklyVsSemimonthlyPayPage() {
 
         <h2>Salary-to-paycheck examples at three income levels</h2>
         <p>The first calculation should use gross pay, before withholding and benefits. These examples assume the salary is evenly distributed through a normal year. They do not include bonuses, unpaid leave, overtime, a partial first pay period or a 27-payday biweekly year.</p>
-        <div className="overflow-x-auto"><table><thead><tr><th>Annual salary</th><th>Weekly gross</th><th>Biweekly gross</th><th>Semimonthly gross</th><th>Monthly gross</th></tr></thead><tbody>
+        <div className="overflow-x-auto"><table className="min-w-[480px] text-sm [&_td]:![overflow-wrap:normal] [&_td]:![word-break:normal] [&_th]:![overflow-wrap:normal] [&_th]:![word-break:normal]"><thead><tr><th>Annual salary</th><th>Weekly gross</th><th>Biweekly gross</th><th>Semimonthly gross</th><th>Monthly gross</th></tr></thead><tbody>
           <tr><td>$52,000</td><td>$1,000.00</td><td>$2,000.00</td><td>$2,166.67</td><td>$4,333.33</td></tr>
           <tr><td>$78,000</td><td>$1,500.00</td><td>$3,000.00</td><td>$3,250.00</td><td>$6,500.00</td></tr>
           <tr><td>$120,000</td><td>$2,307.69</td><td>$4,615.38</td><td>$5,000.00</td><td>$10,000.00</td></tr>
@@ -63,7 +63,7 @@ export default function BiweeklyVsSemimonthlyPayPage() {
         <p>For 2027, <a href="https://www.irs.gov/publications/p15">IRS Publication 15</a> lists the employee Social Security rate as 6.2% on covered wages up to the $192,300 wage base, up from $184,500 in 2026, and the Medicare rate as 1.45% with no wage-base limit. Employers begin withholding an additional 0.9% Medicare tax after they pay an employee more than $200,000 of wages in the calendar year, without using the employee&apos;s filing status for that payroll trigger.</p>
         <h3>Three simplified deduction scenarios</h3>
         <p>The following examples isolate employee Social Security and regular Medicare at 7.65% plus a hypothetical 6% traditional 401(k) election. All three salaries are below the 2027 Social Security wage base. The final column is <em>not take-home pay</em>; federal, state and local income-tax withholding, insurance and other deductions still must be subtracted.</p>
-        <div className="overflow-x-auto"><table><thead><tr><th>Salary</th><th>Annual FICA at 7.65%</th><th>6% 401(k)</th><th>Remaining before income tax and other deductions</th></tr></thead><tbody>
+        <div className="overflow-x-auto"><table className="min-w-[480px] text-sm [&_td]:![overflow-wrap:normal] [&_td]:![word-break:normal] [&_th]:![overflow-wrap:normal] [&_th]:![word-break:normal]"><thead><tr><th>Salary</th><th>Annual FICA at 7.65%</th><th>6% 401(k)</th><th>Remaining before income tax and other deductions</th></tr></thead><tbody>
           <tr><td>$52,000</td><td>$3,978</td><td>$3,120</td><td>$44,902</td></tr>
           <tr><td>$78,000</td><td>$5,967</td><td>$4,680</td><td>$67,353</td></tr>
           <tr><td>$120,000</td><td>$9,180</td><td>$7,200</td><td>$103,620</td></tr>
