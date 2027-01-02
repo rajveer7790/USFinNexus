@@ -1,37 +1,117 @@
-import { completeEditorialMetadata } from '@/lib/editorial-metadata';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import ReviewedGuide from '@/components/ReviewedGuide';
-const title = "Mega Backdoor Roth in 2026: Plan Rules and Contribution Room";
-const description = "Learn how after-tax 401(k) contributions and Roth conversions work, calculate 2026 contribution room and check the plan features before acting.";
-const url = 'https://usfinnexus.com/blog/mega-backdoor-roth-ira-guide-2026';
-const image = '/images/401k-contribution-limits-2026.webp';
-export const metadata: Metadata = completeEditorialMetadata({ title, description, alternates: { canonical: url }, openGraph: { title, description, url, type: 'article', images: [{ url: image, width: 1200, height: 630 }] }, twitter: { card: 'summary_large_image', title, description, images: [image] } });
+import { completeEditorialMetadata } from '@/lib/editorial-metadata';
+import AfterTaxRoomCalculator from './AfterTaxRoomCalculator';
+
+const path = '/blog/mega-backdoor-roth-ira-guide-2026';
+const url = `https://usfinnexus.com${path}`;
+const title = 'Mega Backdoor Roth 2027: Limits, Room and Plan Rules';
+const description = 'Find your 2027 mega backdoor Roth room with a calculator, check whether your 401(k) allows it, and avoid the tax and refund problems people run into.';
+const image = '/images/mega-backdoor-roth-ira-guide-2026.webp';
+const alt = '2027 overall 401(k) limit of 75,000 dollars split into 25,500 dollars of employee deferrals, 9,000 dollars of employer money and 40,500 dollars of after-tax room';
+
+export const metadata: Metadata = completeEditorialMetadata({
+  title, description, authors: [{ name: 'USFinNexus Editorial Team', url: 'https://usfinnexus.com/about' }],
+  alternates: { canonical: url },
+  openGraph: { type: 'article', title, description, url, publishedTime: '2026-05-07', modifiedTime: '2027-01-02', images: [{ url: `https://usfinnexus.com${image}`, width: 1200, height: 630, alt }] },
+  twitter: { card: 'summary_large_image', title, description, images: [`https://usfinnexus.com${image}`] },
+});
+
+const faqs: [string, string][] = [
+  ['What is the mega backdoor Roth limit for 2027?', 'There is no separate limit. Your after-tax room is what is left of the $75,000 overall 401(k) limit after your own deferrals and employer money. With $25,500 of deferrals and $9,000 from your employer, $40,500 is left. Your plan may allow less.'],
+  ['Does every 401(k) allow a mega backdoor Roth?', 'No. The plan must accept after-tax contributions beyond normal deferrals. It must also let you move that money to Roth, either inside the plan or by rollover while you still work there.'],
+  ['Is an after-tax contribution the same as a Roth 401(k) contribution?', 'No. Roth 401(k) deferrals share the $25,500 employee limit. After-tax contributions are a third type with their own rules. Until you convert them, their earnings are taxable when withdrawn.'],
+  ['Can I do a mega backdoor Roth and a regular backdoor Roth?', 'Yes, if you meet the rules for each. They use different limits. The regular version uses the IRA limit, and the mega version uses your workplace plan limit.'],
+  ['Do I pay tax on a mega backdoor Roth conversion?', 'You do not pay tax again on the after-tax dollars. You do owe income tax on any earnings you convert to Roth. Converting soon after each contribution keeps those earnings small.'],
+  ['Can my after-tax contributions be refunded?', 'Yes. After-tax money counts in a yearly fairness test called the ACP test. If the plan fails, it may have to return part of the money to higher-paid employees.'],
+];
+
+const T = 'text-sm [&_caption]:text-left [&_td]:![overflow-wrap:normal] [&_td]:![word-break:normal] [&_th]:![overflow-wrap:normal] [&_th]:![word-break:normal]';
+const N = 'max-sm:[&_td]:!px-1.5 max-sm:[&_th]:!px-1.5';
+
 export default function Page() {
- const faqs: [string,string][] = [
- ['Is $72,000 a new Roth IRA contribution limit?', 'No. It is the 2026 overall defined-contribution annual-additions limit, excluding catch-ups and subject to compensation limits. Employer contributions and employee deferrals use part of that room. An IRA has a separate, much smaller annual contribution limit.'],
- ['Does every 401(k) allow a mega backdoor Roth?', 'No. The plan must support the necessary after-tax contributions and a permitted Roth conversion or distribution route. Plan limits, nondiscrimination testing and administrator procedures can restrict the strategy.'],
- ['Are after-tax contributions the same as Roth 401(k) deferrals?', 'No. They are separate contribution sources with different rules. Selecting Roth on a normal payroll deferral election does not automatically create a mega backdoor Roth arrangement.'],
- ['Can a rollover create taxable income?', 'Yes. Untaxed earnings or other pre-tax amounts converted to Roth may create taxable income. Obtain a source-by-source breakdown and tax advice before requesting the transaction.']
- ];
- return <ReviewedGuide title={title} description={description} path="/blog/mega-backdoor-roth-ira-guide-2026" published="2026-05-07" modified="2026-12-06" image={image} alt="Retirement contribution planning documents and a household savings worksheet" faqs={faqs} answer={<>A mega backdoor Roth uses eligible after-tax workplace-plan contributions followed by a permitted Roth conversion or rollover. It is not a larger direct Roth IRA contribution. Your plan must allow the necessary steps, and employer contributions reduce the available annual room.</>}>
- <p>The attractive headline is usually a large annual limit. The useful question is narrower: what does your employer plan actually let you contribute and move? A strategy described online can be unavailable in a perfectly ordinary 401(k). Start with the administrator’s answers, not an assumed tax-free dollar amount.</p>
- <h2>Calculate the 2026 room before requesting a payroll change</h2>
- <p>The 2026 overall defined-contribution annual-additions limit is $72,000, excluding eligible catch-up contributions and subject to the compensation ceiling. That total generally includes employee deferrals, employer contributions and non-Roth after-tax contributions. See <a href="https://www.irs.gov/pub/irs-drop/n-25-67.pdf">IRS Notice 2025-67</a> for the official limits.</p>
- <p>An illustrative employee with $24,500 of regular deferrals and $8,000 of employer contributions would have $39,500 of theoretical remaining annual-additions room: $72,000 − $24,500 − $8,000. This is arithmetic, not an authorization to contribute. The plan may allow less, additional employer allocations may arrive later, and compensation or testing rules may reduce the amount.</p>
- <p>Do not add catch-up contributions into this example without checking how the administrator accounts for them. Likewise, do not mistake the overall limit for an amount that can all be deposited directly into a Roth IRA. Our <Link href="/blog/roth-ira-vs-401k-comparison-2026">Roth IRA and 401(k) comparison</Link> separates those accounts and their ordinary contribution limits.</p>
- <h3>Recalculate if these contributions will be made in 2027</h3><p><a href="https://www.irs.gov/irb/2026-48_irb">IRS Notice 2026-66</a> raises the 2027 defined-contribution annual-additions limit to $75,000 and the regular 401(k) elective deferral limit to $25,500. With $25,500 of regular deferrals, $8,000 of employer contributions, and no other annual additions, the theoretical after-tax room becomes $41,500 in 2027, up $2,000 from the example above. Confirm compensation limits, plan caps and how any late employer allocation affects that amount before scheduling an after-tax deduction.</p>
-                    <h2>Ask these questions of the plan administrator</h2>
- <ol><li>Does the plan permit non-Roth after-tax employee contributions in addition to normal elective deferrals?</li><li>Can those amounts be converted inside the plan, distributed while employed, or both?</li><li>Which contribution sources and earnings would be included in a distribution?</li><li>What plan-specific dollar or payroll-percentage limits apply?</li><li>Could nondiscrimination testing cause a refund?</li><li>What fees, transaction schedules and tax forms should I expect?</li></ol>
- <p>Ask for the relevant plan-document section and keep the written response. A customer-service representative saying that the plan has a Roth option is not enough. Ordinary designated Roth deferrals and after-tax contributions are different sources.</p>
- <h2>Contributions and earnings can have different tax treatment</h2>
- <p>The <a href="https://www.irs.gov/retirement-plans/rollovers-of-after-tax-contributions-in-retirement-plans">IRS guidance on after-tax plan rollovers</a> explains proportional allocation of pre-tax and after-tax amounts and how simultaneous rollovers to different destinations are treated. After-tax basis and untaxed earnings should not be treated as interchangeable.</p>
- <p>For example, if an administrator identifies $10,000 of after-tax basis and $200 of untaxed earnings in an eligible transaction, a decision about the earnings still remains. Converting untaxed money to Roth can create income. Ask the administrator and tax adviser to document the source allocation and permitted destinations before submitting instructions.</p>
- <p>Automatic, frequent conversions may be a feature in some plans, but they are not a universal right. Avoid promising that any particular schedule eliminates all tax or paperwork. Keep statements showing contributions, earnings, distributions and conversion dates so the eventual tax reporting can be checked.</p>
- <h2>When the strategy may be a poor fit</h2>
- <p>Extra retirement saving should fit your liquidity needs. Money needed for a home closing, medical expense or emergency reserve may belong outside retirement accounts. A large available limit does not make the contribution affordable, and paying conversion tax can itself require cash.</p>
- <p>Compare plan fees and investment choices with other ways to save. Use the <Link href="/calculators/retirement">retirement calculator</Link> to test several contribution levels and lower-return scenarios. A projection cannot determine whether a plan permits the transaction or whether a distribution will be taxable.</p>
- <h2>Before you act</h2>
- <p>Reconcile year-to-date employee and employer contributions, obtain the plan’s after-tax limit, confirm the permitted conversion or rollover route and estimate any taxable component. Review the transaction with someone who can see your full tax situation. The strategy is an administrative and tax process, not a shortcut around ordinary IRA contribution rules.</p>
- </ReviewedGuide>;
+  return (
+    <ReviewedGuide title={title} description={description} path={path} published="2026-05-07" modified="2027-01-02" image={image} alt={alt} faqs={faqs}
+      answer={<>A mega backdoor Roth means adding <strong>after-tax money to your 401(k)</strong> and then moving it to Roth. In 2027, all 401(k) money for the year can total up to <strong>$75,000</strong>, not counting catch-up contributions. Subtract your own deferrals and your employer&apos;s money to find your room. It works only if your plan allows both steps.</>}
+    >
+      <dl className="not-prose my-6 grid gap-3 sm:grid-cols-3">
+        {[['$75,000', 'Overall 2027 limit', 'Up from $72,000'], ['$25,500', 'Your 2027 deferral limit', 'Up from $24,500'], ['2 steps', 'Your plan must allow both', 'After-tax money in, then Roth']].map(([v, l, d]) => (
+          <div key={l} className="rounded-xl border border-slate-200 bg-slate-50 p-4 text-slate-900"><dt className="text-sm font-semibold">{l}</dt><dd className="mt-1 text-2xl font-black text-blue-800">{v}</dd><dd className="mt-1 text-xs text-slate-600">{d}</dd></div>
+        ))}
+      </dl>
+      <div className="not-prose my-6 rounded-xl border border-amber-300 bg-amber-50 p-4 text-slate-900"><p className="font-bold">Key takeaways</p><ul className="mt-2 list-disc space-y-1 pl-5 text-sm"><li>A Roth 401(k) option alone is not enough. Ask about after-tax contributions by name.</li><li>Get your full employer match first.</li><li>Employer money uses up room, including money added after year-end.</li><li>Convert quickly so there is little growth to tax.</li></ul></div>
+
+      <AfterTaxRoomCalculator />
+
+      <h2>What are the 2027 mega backdoor Roth limits?</h2>
+      <p>The IRS set these amounts in <a href="https://www.irs.gov/irb/2026-48_irb">Notice 2026-66</a>. The 2026 column comes from <a href="https://www.irs.gov/pub/irs-drop/n-25-67.pdf">Notice 2025-67</a>.</p>
+      <div className="overflow-x-auto"><table className={`min-w-[280px] ${T} ${N}`}><caption>Workplace plan limits that affect after-tax room</caption><thead><tr><th scope="col">Limit</th><th scope="col">2026</th><th scope="col">2027</th></tr></thead><tbody>
+        <tr><th scope="row">All contributions together</th><td>$72,000</td><td>$75,000</td></tr>
+        <tr><th scope="row">Your pre-tax and Roth deferrals</th><td>$24,500</td><td>$25,500</td></tr>
+        <tr><th scope="row">Catch-up, age 50 or older</th><td>$8,000</td><td>$8,500</td></tr>
+        <tr><th scope="row">Catch-up, ages 60 to 63</th><td>$11,250</td><td>$11,750</td></tr>
+        <tr><th scope="row">Pay a plan may count</th><td>$360,000</td><td>$375,000</td></tr>
+      </tbody></table></div>
+      <p>Your total also cannot be more than your pay from that employer. Catch-up contributions sit on top of the overall limit, so leave them out of the room calculation.</p>
+
+      <h2>How do I work out my own room?</h2>
+      <p>Take the overall limit and subtract two things: what you put in and what your employer puts in.</p>
+      <div className="overflow-x-auto"><table className={`min-w-[280px] ${T} ${N}`}><caption>2027 after-tax room when you defer the full $25,500</caption><thead><tr><th scope="col">Employer money</th><th scope="col">Used so far</th><th scope="col">After-tax room</th></tr></thead><tbody>
+        <tr><th scope="row">$0</th><td>$25,500</td><td>$49,500</td></tr>
+        <tr><th scope="row">$5,000</th><td>$30,500</td><td>$44,500</td></tr>
+        <tr><th scope="row">$9,000</th><td>$34,500</td><td>$40,500</td></tr>
+        <tr><th scope="row">$20,000</th><td>$45,500</td><td>$29,500</td></tr>
+      </tbody></table></div>
+      <p>This is the legal ceiling. Many plans also cap after-tax money at a percentage of pay, and that cap can be much lower. On a $180,000 salary, a 10% plan cap allows $18,000.</p>
+
+      <h2>How do I know if my 401(k) allows it?</h2>
+      <p>This is where most people get stuck. Phone agents often hear &quot;Roth&quot; and answer a different question. Send these in writing and ask for the page of the plan document:</p>
+      <ol className="list-decimal pl-5">
+        <li>Can I make <strong>after-tax contributions that are not Roth deferrals</strong>?</li>
+        <li>What is the highest percentage or dollar amount for them?</li>
+        <li>Can I convert that money to Roth inside the plan? Is it automatic, or do I have to ask each time?</li>
+        <li>If not, can I roll after-tax money out to a Roth IRA while I still work here?</li>
+        <li>Did the plan refund any after-tax contributions after recent testing?</li>
+      </ol>
+      <p>You need a yes to question 1, plus a yes to question 3 or 4. If you get only the first yes, your after-tax money can go in but has no quick route to Roth.</p>
+
+      <h2>How is the conversion taxed?</h2>
+      <p>You already paid tax on the contribution, so moving it does not create tax again. Earnings are different. The <a href="https://www.irs.gov/retirement-plans/rollovers-of-after-tax-contributions-in-retirement-plans">IRS treats growth on after-tax contributions as pre-tax money</a>.</p>
+      <p>For example, you put in $10,000 and it grows to $10,200 before you convert. If all $10,200 goes to Roth, $200 counts as income. When you take an eligible payout from the plan instead, you can send $10,000 to a Roth IRA and $200 to a traditional IRA. The $200 is then not taxed until you withdraw it.</p>
+      <p>You usually cannot pick out only the after-tax dollars. Each payout generally includes a matching share of pre-tax and after-tax money from the amounts available. Ask the plan for that split before you request the transfer.</p>
+
+      <h2>Problems people run into</h2>
+      <div className="overflow-x-auto"><table className={`min-w-[460px] ${T}`}><caption>Common problems and what to do</caption><thead><tr><th scope="col">Problem</th><th scope="col">Why it happens</th><th scope="col">What to do</th></tr></thead><tbody>
+        <tr><th scope="row">Part of the money came back</th><td>The plan failed its ACP test, which compares higher-paid workers with everyone else</td><td>Ask how much was refunded in past years before you commit cash</td></tr>
+        <tr><th scope="row">You went over the limit</th><td>A late employer contribution used the room</td><td>Leave a cushion and ask payroll when employer money posts</td></tr>
+        <tr><th scope="row">A surprise tax bill</th><td>Money sat and grew before the conversion</td><td>Convert after each paycheck if the plan lets you</td></tr>
+        <tr><th scope="row">The tax form looks taxable</th><td>A rollover is reported even when no tax is due</td><td>Check the taxable amount on Form 1099-R and keep contribution records</td></tr>
+        <tr><th scope="row">You missed some match</th><td>You filled your deferrals too early in the year</td><td>Check whether the plan has a true-up, then spread deferrals out</td></tr>
+      </tbody></table></div>
+      <p>The IRS explains that after-tax contributions are part of the ACP test in its <a href="https://www.irs.gov/retirement-plans/401k-plan-fix-it-guide-the-plan-failed-the-401k-adp-and-acp-nondiscrimination-tests">401(k) plan fix-it guide</a>. For the match issue, see how a <Link href="/blog/401k-true-up-match-2026">401(k) true-up</Link> works.</p>
+
+      <h2>Who should skip it?</h2>
+      <ul className="list-disc pl-5">
+        <li><strong>You are not getting the full match.</strong> Take that first.</li>
+        <li><strong>You carry credit card debt or have no emergency fund.</strong> This money is meant for retirement and is not easy to use soon.</li>
+        <li><strong>You still have room in normal deferrals.</strong> Fill the $25,500 first, since those dollars can be pre-tax or Roth.</li>
+        <li><strong>Your plan charges high fees.</strong> Compare them with a Roth IRA or a regular brokerage account.</li>
+      </ul>
+      <p>If your income is too high for a direct Roth IRA, compare this with the <Link href="/blog/backdoor-roth-ira-pro-rata-rule-2026">regular backdoor Roth and its pro-rata rule</Link>. The <Link href="/calculators/retirement">retirement calculator</Link> shows what extra yearly saving could add.</p>
+
+      <h2>Steps to follow in order</h2>
+      <ol className="list-decimal pl-5">
+        <li>Set your normal deferral so you get the full match.</li>
+        <li>Get written answers to the five plan questions.</li>
+        <li>Use the calculator with a cushion for late employer money.</li>
+        <li>Start after-tax payroll contributions.</li>
+        <li>Turn on automatic conversion, or put a reminder on each payday.</li>
+        <li>Save statements that show contributions, earnings and conversion dates.</li>
+      </ol>
+
+      <h2>Sources</h2>
+      <p>Limits: <a href="https://www.irs.gov/irb/2026-48_irb">IRS Notice 2026-66</a> and <a href="https://www.irs.gov/pub/irs-drop/n-25-67.pdf">Notice 2025-67</a>. Tax treatment: <a href="https://www.irs.gov/retirement-plans/rollovers-of-after-tax-contributions-in-retirement-plans">IRS rollovers of after-tax contributions</a>. Testing: <a href="https://www.irs.gov/retirement-plans/401k-plan-fix-it-guide-the-plan-failed-the-401k-adp-and-acp-nondiscrimination-tests">IRS fix-it guide</a>. Checked January 2, 2027. The examples are ours.</p>
+    </ReviewedGuide>
+  );
 }
