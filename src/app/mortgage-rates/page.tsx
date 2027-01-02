@@ -4,6 +4,7 @@ import Link from 'next/link';
 import Breadcrumbs from '@/components/Breadcrumbs';
 
 import { PMMS } from '@/lib/market-data';
+import { PROGRAM_RATE_SNAPSHOT, programRateDate, programRateRows, programRateFaq, mortgageRatePageDate } from '@/lib/mortgage-program-rates';
 import { calcMonthlyPI, calcFixedLoanInterestThrough } from '@/lib/formulas';
 import CalculatorFAQ from '@/components/CalculatorFAQ';
 import RateImpactExplorer from './RateImpactExplorer';
@@ -58,8 +59,8 @@ const RATE_FAQS = [
         answer: 'Freddie Mac averages rates from conventional, conforming purchase applications submitted during the week and publishes them on Thursdays. Daily indexes track rate locks, usually across more loan types, and move with the bond market from one day to the next. Compare the date, loan type and whether a figure is a rate or an APR before comparing two numbers.',
     },
     {
-        question: 'What are FHA, VA and jumbo mortgage rates today?',
-        answer: 'Fortune’s December 24, 2026 report used Mortgage Research Center data available December 23: average rates of 6.674% for FHA, 6.774% for VA, 7.085% for USDA and 7.208% for jumbo loans, compared with 7.258% for a 30-year conventional loan. These are dated reported averages, not Freddie Mac figures or lender offers. FHA and VA pricing also depends on mortgage insurance or funding-fee rules.',
+        question: 'What are the latest FHA, VA, USDA and jumbo mortgage rates on this page?',
+        answer: programRateFaq(PROGRAM_RATE_SNAPSHOT),
     },
     {
         question: 'How does my credit score change my mortgage rate?',
@@ -79,20 +80,6 @@ const RATE_FAQS = [
     },
 ];
 
-const DAILY_SNAPSHOT = {
-    date: 'December 23, 2026',
-    published: 'December 24, 2026',
-    url: 'https://fortune.com/article/current-mortgage-rates-12-24-2026/',
-    rows: [
-        { type: '30-year conventional', rate: '7.258%', note: 'Up from 7.095% the prior week' },
-        { type: '15-year conventional', rate: '6.440%', note: 'Conventional loans only' },
-        { type: 'FHA', rate: '6.674%', note: 'Up 9 bps; adds FHA mortgage insurance' },
-        { type: 'VA', rate: '6.774%', note: 'Up 12 bps; VA funding fee may apply' },
-        { type: 'USDA', rate: '7.085%', note: 'Rural-area program' },
-        { type: 'Jumbo', rate: '7.208%', note: 'Loans above the conforming limit' },
-    ],
-};
-
 const SCORE_PREMIUMS = [0, 0.25, 0.5, 0.75, 1];
 
 export const metadata: Metadata = {
@@ -110,7 +97,7 @@ export const metadata: Metadata = {
 export default function MortgageRatesPage() {
     return (
         <div className={styles.shell}>
-            <ArticleSchema title="Mortgage Rates Today: 30-Year, 15-Year, FHA & VA" description="Freddie Mac weekly 30-year and 15-year fixed mortgage rate averages with prior-week and year-ago comparisons, plus a dated FHA, VA, USDA and jumbo rate snapshot." url="https://usfinnexus.com/mortgage-rates" datePublished="2026-08-09" dateModified={PMMS.date > "2026-12-26" ? PMMS.date : "2026-12-26"} authorName="USFinNexus Editorial Team" />
+            <ArticleSchema title="Mortgage Rates Today: 30-Year, 15-Year, FHA & VA" description="Freddie Mac weekly 30-year and 15-year fixed mortgage rate averages with prior-week and year-ago comparisons, plus a dated FHA, VA, USDA and jumbo rate snapshot." url="https://usfinnexus.com/mortgage-rates" datePublished="2026-08-09" dateModified={mortgageRatePageDate(PMMS.date)} authorName="USFinNexus Editorial Team" />
             <Breadcrumbs items={[{ name: 'Mortgage Rates', item: '/mortgage-rates' }]} />
             <article className={styles.dash}>
                 <header className={styles.hero}>
@@ -146,10 +133,11 @@ export default function MortgageRatesPage() {
 
                 <section id="by-loan-type" className={styles.panel} aria-labelledby="by-loan-type-heading">
                     <p className={styles.kicker}>02 · Other loan types</p>
-                    <h2 id="by-loan-type-heading">FHA, VA, USDA and jumbo mortgage rates today</h2>
-                    <p>Freddie Mac&apos;s average covers conventional, conforming loans only. For other programs, the table below uses Mortgage Research Center data available {DAILY_SNAPSHOT.date}, as reported by <a href={DAILY_SNAPSHOT.url} rel="noopener noreferrer">Fortune</a> on {DAILY_SNAPSHOT.published}. It is a separate dated snapshot, not directly comparable to the weekly Freddie Mac figures above.</p>
-                    <div className="overflow-x-auto"><table><caption>Average rates reported using data available {DAILY_SNAPSHOT.date}</caption><thead><tr><th scope="col">Loan type</th><th scope="col">Average rate</th><th scope="col">Notes</th></tr></thead><tbody>
-                        {DAILY_SNAPSHOT.rows.map(r => <tr key={r.type}><th scope="row">{r.type}</th><td>{r.rate}</td><td>{r.note}</td></tr>)}
+                    <h2 id="by-loan-type-heading">FHA, VA, USDA and jumbo: latest verified rate snapshot</h2>
+                    <p><strong>Data available <time dateTime={PROGRAM_RATE_SNAPSHOT.dataDate}>{programRateDate(PROGRAM_RATE_SNAPSHOT.dataDate)}</time></strong> · Published <time dateTime={PROGRAM_RATE_SNAPSHOT.publishedDate}>{programRateDate(PROGRAM_RATE_SNAPSHOT.publishedDate)}</time></p>
+                    <p>Freddie Mac&apos;s average covers conventional, conforming purchase loans only. This separate table uses purchase-rate averages from Mortgage Research Center, as reported by <a href={PROGRAM_RATE_SNAPSHOT.sourceUrl} rel="noopener noreferrer">Fortune</a>. These are interest rates, not APRs or lender offers. The data series and timing differ from the Freddie Mac weekly benchmark. If a newer report is not verified, we retain the last verified data with its original date rather than label it as today&apos;s quote.</p>
+                    <div className="overflow-x-auto"><table><caption>Purchase interest-rate averages · {programRateDate(PROGRAM_RATE_SNAPSHOT.dataDate)}</caption><thead><tr><th scope="col">Loan type</th><th scope="col">Average rate</th><th scope="col">Notes</th></tr></thead><tbody>
+                        {programRateRows(PROGRAM_RATE_SNAPSHOT).map(r => <tr key={r.type}><th scope="row">{r.type}</th><td>{r.rate}</td><td>{r.note}</td></tr>)}
                     </tbody></table></div>
                     <p>A lower FHA or VA rate does not always mean a lower cost. FHA adds an upfront and annual mortgage insurance premium; VA can add a funding fee. Compare the full monthly payment with the <Link href="/calculators/fha">FHA calculator with MIP</Link> or the <Link href="/calculators/va">VA loan calculator</Link>, and check the <Link href="/blog/fha-loan-limits-2027">2027 FHA loan limits</Link> and <Link href="/blog/2027-conforming-loan-limits">conforming loan limits</Link> to see which program your loan size fits. Jumbo loans exceed the conforming limit and are priced by each lender.</p>
                 </section>
@@ -253,7 +241,7 @@ export default function MortgageRatesPage() {
 
                 <h2>Source and update policy</h2>
                 <p>
-                    Source: <a href="https://www.freddiemac.com/pmms" >Freddie Mac Primary Mortgage Market Survey</a>. PMMS is generally published weekly. This page shows the source date prominently and should be refreshed after each new release; it does not predict future rates or represent an offer to lend.
+                    Source: <a href="https://www.freddiemac.com/pmms" >Freddie Mac Primary Mortgage Market Survey</a>. PMMS is generally published weekly. This page tracks the weekly release separately from the dated Mortgage Research Center purchase-rate snapshot above. Each retains its own observation date until newer figures are verified; neither predicts future rates or represents an offer to lend.
                 </p>
                 </div>
             </article>
